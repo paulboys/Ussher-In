@@ -4,13 +4,13 @@
 
 # Ussher In
 
-**The first English translation of James Ussher's *Britannicarum Ecclesiarum Antiquitates* (1639), working from the 1847 Elrington / Todd Latin edition.**
+**A new English translation of James Ussher's *Britannicarum Ecclesiarum Antiquitates* (1639), working from the 1847 Elrington / Todd Latin edition.**
 
-Ussher's *Britannicarum Ecclesiarum Antiquitates* (1639) has never been translated into English in its entirety. One chapter—the second, on Glastonbury traditions—was translated by H. Kendra Baker, but the remaining sixteen chapters are accessible only in Latin.
+No complete English translation of the *Antiquitates* has been published, as far as we know. Two partial English versions are known. One is an anonymous seventeenth-century manuscript translation, now Trinity College Dublin MS 1185. It is unpublished and not digitised, and it lacks chapters 1–7, about half of chapter 8, and parts of chapters 16–17 (*Notes and Queries*, 2nd ser., vii (1859), 121–3; TCD catalogue). The other is H. Kendra Baker's 1930 translation of chapter 2, on the Glastonbury traditions. We know of no English version of chapters 1 and 3–7. Sources and details: [07_documentation/PRIOR_ENGLISH_TRANSLATIONS.md](07_documentation/PRIOR_ENGLISH_TRANSLATIONS.md).
 
-This project works from the Latin text as reissued in volumes V–VI of *The Whole Works of the Most Rev. James Ussher, D.D.*, edited by Charles Richard Elrington and (after his death in 1850) James Henthorn Todd, published in Dublin by Hodges & Smith from 1847. The Elrington/Todd edition modernizes some of the 1639 orthography, regularizes references, and supplies an editorial apparatus, while preserving Ussher's text. References to "Ussher's 1639 corpus" elsewhere in this repository should be read as the 1639 work as transmitted by the 1847 Elrington/Todd reissue.
+This project works from the Latin text as reissued in volumes V–VI of *The Whole Works of the Most Rev. James Ussher, D.D.*, edited by Charles Richard Elrington and (after his death in 1850) James Henthorn Todd, published in Dublin by Hodges & Smith from 1847. The Elrington/Todd edition modernizes some of the 1639 orthography. By the editor's own account (his Advertisement to vol. i, 1847, as quoted in *Notes and Queries*), he verified Ussher's quotations and changed the references to editions in use in 1847. It is not an exact reprint of the 1639 text: an 1859 reviewer found departures from the first edition, some of them readings shared with the 1687 London edition, and noted that it adds no annotation (*Notes and Queries*, 2nd ser., vii (1859), 122–3; viii (1859), 29–31). References to "Ussher's 1639 corpus" elsewhere in this repository should be read as the 1639 work as transmitted by the 1847 Elrington/Todd reissue.
 
-As a foundational history of the early British and Irish churches—their origins, monasticism, and ties to the wider Christian world—this work has remained out of reach for English readers. This project aims to change that.
+As a foundational history of the early British and Irish churches—their origins, monasticism, and ties to the wider Christian world—this work has remained largely out of reach for English readers. This project aims to change that.
 
 ## Background
 
@@ -18,9 +18,9 @@ This project was born from two historical questions I have been asking for years
 1.  How significant was James Ussher's influence on the Westminster Assembly, given the deep parallels between his earlier works and their famous Confession and Catechisms?
 2.  How did St. Basil's monastic rule travel from 4th-century Cappadocia to the Celtic monasteries of Ireland and Scotland?
 
-This second line of inquiry led to one, untranslated primary source: Ussher's *Antiquitates*. This work documents the history of the early insular church, its key figures like Columba, and its connections to the wider Christian world.
+This second line of inquiry led to one primary source with no published English translation: Ussher's *Antiquitates*. This work documents the history of the early insular church, its key figures like Columba, and its connections to the wider Christian world.
 
-As a data scientist unable to read Latin, the only way to answer these questions was to build the tools to make the book accessible. This repository is the result—a data-driven attempt to produce the first English translation through a combination of vision-LLM OCR, paleography-aware prompting, and careful human review.
+As a data scientist unable to read Latin, the only way to answer these questions was to build the tools to make the book accessible. This repository is the result—a data-driven attempt to produce a complete English translation through a combination of vision-LLM OCR, paleography-aware prompting, and careful human review.
 
 ## How It Works
 
@@ -58,7 +58,7 @@ A small annotated gold set (Phase 3b, pages around p0030–p0060) is retained fo
 
 ### Translation Methodology
 
-Because no complete English gold standard exists for the *Antiquitates*, the translation prompt was developed on a **separate, scorable training corpus** and then transferred. William Whitaker's *Disputatio de Sacra Scriptura* (1690 Latin) was translated and scored against its published 1849 Parker Society English translation, iterating the prompt against COMET (reference-based) and an author-fidelity LLM judge that scores Greek preservation, paraphrase handling, and content/register fidelity directly against the Latin source. The resulting prompt is split into a locked **shared core** (translation rules, lexicon, output contract) and a swappable **corpus skin** (author brief, register clause); only the skin changes per author. The same core was generalization-tested on Ussher's *Annales Veteris Testamenti* and validated on the *Antiquitates* itself.
+Because no complete or accessible English gold standard exists for the *Antiquitates*, the translation prompt was developed on a **separate, scorable training corpus** and then transferred. William Whitaker's *Disputatio de Sacra Scriptura* (1690 Latin) was translated and scored against its published 1849 Parker Society English translation, iterating the prompt against COMET (reference-based) and an author-fidelity LLM judge that scores Greek preservation, paraphrase handling, and content/register fidelity directly against the Latin source. The resulting prompt is split into a locked **shared core** (translation rules, lexicon, output contract) and a swappable **corpus skin** (author brief, register clause); only the skin changes per author. The same core was generalization-tested on Ussher's *Annales Veteris Testamenti* and validated on the *Antiquitates* itself.
 
 Two reliability layers run after generation, in code rather than in the prompt:
 
