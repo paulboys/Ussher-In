@@ -1,13 +1,15 @@
 # Prior English translations of the *Antiquitates*
 
-Last updated 27 November 2026.
+Last updated 28 November 2026.
 
 ## Summary
 
 - **No complete English translation of the *Britannicarum Ecclesiarum
-  Antiquitates* has been published, as far as we know.** The documented
-  catalogue search behind that claim is not finished yet (see the
-  search log below).
+  Antiquitates* has been published, as far as we know.** On 28 November
+  2026, searches of four library catalogues (WorldCat, Jisc Library Hub
+  Discover, HathiTrust and ESTC) by the Latin title, limited to English,
+  and of the first three by English title, found no English translation.
+  The search has limits; see the search log below.
 - **Two partial English versions are known:**
   - an anonymous seventeenth-century manuscript translation, now
     **Trinity College Dublin MS 1185**, which is unpublished and not
@@ -96,7 +98,9 @@ The two volumes were read at source (page images) on 27 November 2026.
 ### Open questions
 
 - **Other versions:** whether any other English translation exists, in
-  manuscript or print. The search below is unfinished.
+  manuscript or print. The catalogue search below found none, but it can
+  miss a translation catalogued under an unrelated title, and it doesn't
+  cover periodicals, theses, or manuscript collections other than TCD's.
 - **The 1859 writer:** who "Arterus" was. It's also unclear how Arterus's
   ownership in February 1859 fits with the Kelly notes of 1858 and 1864.
 - **Mapping:** how the manuscript's pages line up with Elrington between the
@@ -154,10 +158,36 @@ This project hasn't checked it against the 1639 and 1687 printings.
 |---|---|---|---|
 | 2026-11-26 | TCD Library, Manuscripts & Archives (enquiry) | MS 1185 | Catalogue description received; not digitised |
 | 2026-11-27 | *Notes and Queries*, 2nd ser., vols. 7–8 (page images) | Articles cited by the catalogue | MS 1185 described (Arterus 1859a, 1859b) |
-| — | WorldCat | Published English translations | Not yet run |
-| — | Jisc Library Hub Discover | Published English translations | Not yet run |
-| — | HathiTrust (catalogue and full text) | Published English translations | Not yet run |
-| — | English Short Title Catalogue (ESTC) | Early printed English translations | Not yet run |
+| 2026-11-28 | WorldCat | Title *Britannicarum ecclesiarum antiquitates*; language: English | No English translation found |
+| 2026-11-28 | Jisc Library Hub Discover | Same | No English translation found |
+| 2026-11-28 | HathiTrust catalogue | Same | No English translation found |
+| 2026-11-28 | HathiTrust full-text search | Same | Found the 1859 *Notes and Queries* discussion of MS 1185 (Arterus; already known). No other English translation found |
+| 2026-11-28 | English Short Title Catalogue (ESTC; items printed to 1800) | Same | No English translation found |
+| 2026-11-28 | Check: Baker 1930 | *Glastonbury Traditions* searched by its own title | Found by its own title. The Latin-title searches above did not return it. (ESTC ends at 1800, so it can't hold Baker) |
+| 2026-11-28 | WorldCat, Jisc Library Hub Discover, HathiTrust catalogue | English titles: "antiquities of the British churches", "antiquities of the British and Irish churches" | No English translation found |
+
+**What the search shows.** None of the four catalogues lists an English
+translation under the Latin title, and none of the three searched by
+English title lists one under those titles.
+
+**Limits.**
+
+- **Titles searched.** A translation catalogued under a title we didn't
+  search, with nothing in the record linking it to the Latin, would not
+  appear. Baker 1930 is an example: it was found by its own title but not
+  by the Latin-title search. No catalogue search finds a translation inside
+  a book with an unrelated title, as Baker's is.
+- **Full text reaches further.** The HathiTrust full-text search found the
+  1859 discussion of the manuscript, which no catalogue lists as a
+  translation. Full-text search can therefore surface mentions that
+  catalogues miss, but only in digitised books.
+- **Not covered:** translations printed in periodicals, theses, and
+  manuscripts in collections other than TCD's.
+
+The claim this supports is: *searches of WorldCat, Jisc Library Hub
+Discover, HathiTrust and ESTC on 28 November 2026, by the Latin title
+limited to English and (except ESTC) by English title, found no English
+translation.*
 
 ## References
 
