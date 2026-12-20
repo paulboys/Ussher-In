@@ -134,11 +134,16 @@ def test_ch1_no_long_s_or_ligatures_or_unicode_small_caps_survive(ch1_export):
     assert not any(c in doc for c in ex.SMALL_CAPS)
 
 
-def test_printed_label_derives_from_offset_and_records_it():
+def test_printed_label_derives_from_offset_and_records_it(monkeypatch, tmp_path):
+    # p0038's annotation now carries printed_page_num, so derive against an empty
+    # annotation dir to exercise the offset path.
+    real_dir = ex.ANNOT_DIR
+    monkeypatch.setattr(ex, "ANNOT_DIR", tmp_path)
     derived = []
-    assert ex.printed_label("p0038", 21, derived) == "p. 17"          # ch1 page: no annotation value
+    assert ex.printed_label("p0038", 21, derived) == "p. 17"          # no annotation value
     assert derived == ["p0038 -> p. 17"]
     assert ex.printed_label("p0038", None) == "scan p. 38"            # offset disabled
+    monkeypatch.setattr(ex, "ANNOT_DIR", real_dir)
     assert ex.printed_label("p0054", 21, derived) == "p. 33"          # annotation value wins
     assert len(derived) == 1
 
