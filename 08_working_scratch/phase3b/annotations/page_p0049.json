@@ -7,17 +7,17 @@
       "kind": "citation",
       "marker_id": "c",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'74' is as printed; 1639 ed. p.15 (PDF 44) has 'cap. 14.' in the text. The '14' of 1639 is a misprint: the 1639 list of errata (p.1191, PDF 1224) corrects it to 'cap. 74', and 1687 ed. p.8 (PDF 29) has 74.",
       "page_id": "p0049",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0049_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Vid. cap. 74.",
-      "text_ocr_original": "Vid. cap. 74.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Vid. cap. 74."
     },
     {
       "body_line_id": "p0049_body_l0021",
@@ -28,14 +28,14 @@
       "notes": "",
       "page_id": "p0049",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0049_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Baron. tom. 1. ann. 44. sec. 32. et eum secutus Jacobus Valdesius, de dignitate reg. Hisp. cap. 6. sec. 56.",
-      "text_ocr_original": "Baron. tom. 1. ann. 44. sec. 32. et eum secutus Jacobus Valdesius, de dig-",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Baron. tom. 1. ann. 44. sec. 32. et eum secutus Jacobus Valdesius, de dig-"
     },
     {
       "body_line_id": "p0049_body_l0027",
@@ -43,17 +43,17 @@
       "kind": "citation",
       "marker_id": "e",
       "marker_number": 3,
-      "notes": "",
+      "notes": "The end of this note, from 'in Hymno de S. Jacobo' is in 1687 ed. p.8 (PDF 29) but not in the 1639 edition or its additions.",
       "page_id": "p0049",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0049_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Offic. Mozar. in festo S. Jac. tomo 2. Auctarii bibliothecæ patrum, edit. Paris. ann. 1610. col. 1659. in Hymno de S. Jacobo quem inde desumptum commentario suo in Dextri chronicon inseruit Franc Bivarius, pag. 86.",
-      "text_ocr_original": "Offic. Mozar. in festo S. Jac. tomo 2. Auctarii bibliothecæ patrum, edit.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Offic. Mozar. in festo S. Jac. tomo 2. Auctarii bibliothecæ patrum, edit."
     },
     {
       "body_line_id": "p0049_body_l0029",
@@ -64,19 +64,23 @@
       "notes": "",
       "page_id": "p0049",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0049_marginalia_l0007"
       ],
       "source_region": "marginalia",
       "text_gold": "Ibid. col. 205.",
-      "text_ocr_original": "Ibid. col. 205.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Ibid. col. 205."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:22:36+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: fn c: '74' is as printed; 1639 ed. p.15 (PDF 44) has 'cap. 14.' in the text. Chapter II edition comparison 2026-12-19: l.1: The passage from 'In Pseudo-Dextri quoque chronico' to 'illius regionis' (l.1-14) is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.973, PDF 1006) and in 1687 ed. p.8 (PDF 29). The additions have 'S. Chelidonio'. fn c: The '14' of 1639 is a misprint: the 1639 list of errata (p.1191, PDF 1224) corrects it to 'cap. 74', and 1687 ed. p.8 (PDF 29) has 74. fn e: The end of this note, from 'in Hymno de S. Jacobo' is in 1687 ed. p.8 (PDF 29) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 97.4,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -92,13 +96,23 @@
   "page_id": "p0049",
   "page_num": 49,
   "part": "part1",
+  "printed_page_num": "28",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0001",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The passage from 'In Pseudo-Dextri quoque chronico' to 'illius regionis' (l.1-14) is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.973, PDF 1006) and in 1687 ed. p.8 (PDF 29). The additions have 'S. Chelidonio'.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -111,6 +125,15 @@
         "text_ocr_original": "tum evangelium diem clausisse extremum.” In Pseudo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -127,6 +150,15 @@
         "text_ocr_original": "Dextri quoque chronico, ad annum Christi XLVIII. simi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -143,6 +175,15 @@
         "text_ocr_original": "liter legimus; “ Hierosolymitani Judæi vehementer infensi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -159,6 +200,15 @@
         "text_ocr_original": "B. Lazaro, Magdalenæ, Marthæ, Marcellæ, Maximino,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -175,6 +225,15 @@
         "text_ocr_original": "Josepho ab Arimathia nobili decurioni, et aliis plurimis ;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -191,6 +250,15 @@
         "text_ocr_original": "navi sine remigio velisque, ac sine gubernatore eos impo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -207,6 +275,15 @@
         "text_ocr_original": "nunt, et exulare mandant : qui per vastum mare divinitus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -223,6 +300,15 @@
         "text_ocr_original": "delati, ad Massiliensem portum incolumes appellunt.” Et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -239,6 +325,15 @@
         "text_ocr_original": "in fragmento Helecæ attributo; “ Fama est, Magdalenam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -255,6 +350,15 @@
         "text_ocr_original": "Lazari sororem, cum Lazaro, Maximo atque Chelidonio,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -271,6 +375,15 @@
         "text_ocr_original": "Marcella, Josepho ab Arimathia, venisse in Galliam Aqui-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -287,6 +400,15 @@
         "text_ocr_original": "tanicam; ibique prædicasse Domini Jesu sanctum evan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -303,6 +425,15 @@
         "text_ocr_original": "gelium: ut docent luculenter Gallorum historiæ, et est"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -319,6 +450,15 @@
         "text_ocr_original": "traditio ubique satis recepta illius regionis.” Quod autem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -335,6 +475,15 @@
         "text_ocr_original": "de Philippi in Galliis apostolatu habet Freculphus a"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -351,13 +500,22 @@
         "text_ocr_original": "Malmesburiensi citatus; ex Isidori libro de patribus utri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 16,
             "footnote_id": "p0049_fn_001",
-            "char_offset": 16
+            "number": 1
           }
         ],
         "notes": "",
@@ -373,6 +531,15 @@
         "text_ocr_original": "usque Testamenti ad verbum expressit. Apud utrumque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -389,6 +556,15 @@
         "text_ocr_original": "enim legimus, Philippum Gallis prædicasse Christum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -405,6 +581,15 @@
         "text_ocr_original": "“ barbarasque gentes, vicinasque tenebris, et tumenti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -421,13 +606,22 @@
         "text_ocr_original": "oceano conjunctas, ad scientiæ lucem, fideique portum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0021",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 34,
             "footnote_id": "p0049_fn_002",
-            "char_offset": 34
+            "number": 2
           }
         ],
         "notes": "",
@@ -443,6 +637,15 @@
         "text_ocr_original": "deduxisse.” Neque hic mihi Baronii conjectura placet,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -459,6 +662,15 @@
         "text_ocr_original": "Isidori ista a Gallis nostris ad Galatas Asiaticos traducen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -475,6 +687,15 @@
         "text_ocr_original": "tis : multoque minus, nuperi operum Isidori editoris, Ja-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -491,6 +712,15 @@
         "text_ocr_original": "cobi Breulii temeritas, Galatis pro Gallis in ipso textu,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -507,6 +737,15 @@
         "text_ocr_original": "sine ulla veteris lectionis commemoratione, reponentis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -523,13 +762,22 @@
         "text_ocr_original": "Nam præterquam quod Isidorus in hoc ipso opere, capite"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 50,
             "footnote_id": "p0049_fn_003",
-            "char_offset": 50
+            "number": 3
           }
         ],
         "notes": "",
@@ -545,6 +793,15 @@
         "text_ocr_original": "secundo et octogesimo et in officio Toletano, quod Go-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -561,13 +818,22 @@
         "text_ocr_original": "thicum et Mozarabum vulgo appellatur : itemque Julianus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 33,
             "footnote_id": "p0049_fn_004",
-            "char_offset": 33
+            "number": 4
           }
         ],
         "notes": "",
@@ -583,6 +849,15 @@
         "text_ocr_original": "Toletanus archiepiscopus in Nahum prophetam scribens,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -599,6 +874,15 @@
         "text_ocr_original": "et Beda (vel quicunque author fuit collectaneorum et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -615,6 +899,15 @@
         "text_ocr_original": "florum ad calcem tertii tomi operum ipsius adjectorum)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0049_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -757,6 +1050,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "28"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

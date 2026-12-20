@@ -7,6 +7,10 @@
 let currentPayload = null;
 let activeInput = null;
 let currentPdfSource = "";
+// Edition implied by the OCR-bar PDF dropdown (set by
+// applyInferredEditionFromPdf / syncOcrBarToEdition); see currentInferredEdition.
+let ocrBarEdition = "";
+let ocrBarPart = "";
 let isDirty = false;
 const DEFAULT_REVIEWER = "Paul Boys";
 
@@ -133,6 +137,11 @@ const PDF_METADATA = {
     edition: "1847_elrington_todd",
     part: "part2",
   },
+  // One-page test extract used for the early Gemini pilot (annotation p0001).
+  "Britannicarum ecclesiarum antiquitates_ONE_PAGE.pdf": {
+    edition: "1847_elrington_todd",
+    part: "part1",
+  },
   "Disputatio_de_Sacra_Scriptura_contra_R_B_ENGLISH.pdf": {
     edition: "whitaker_english",
     part: "whitaker_english",
@@ -178,21 +187,33 @@ function inferPdfMetadata(pdfName) {
 }
 
 // Source of truth for "what edition are we currently working on?"
-// Reads the read-only badge populated by applyInferredEditionFromPdf;
-// falls back to deriving from the current PDF dropdown value, then to
-// DEFAULT_EDITION. Uses getElementById to be safe to call from
-// helpers that may run before later `const` declarations are reached
-// during top-down script execution.
+// Uses ocrBarEdition (set by applyInferredEditionFromPdf, or by
+// syncOcrBarToEdition when no PDF matches); falls back to deriving from the
+// current PDF dropdown value, then to DEFAULT_EDITION. Uses getElementById
+// to be safe to call from helpers that may run before later `const`
+// declarations are reached during top-down script execution.
 function currentInferredEdition() {
-  const badge = document.getElementById("ocrEditionBadge");
-  if (badge && badge.dataset && badge.dataset.edition) {
-    return badge.dataset.edition;
-  }
+  if (ocrBarEdition) return ocrBarEdition;
   const pdfSelect = document.getElementById("ocrPdfSelect");
   if (pdfSelect && pdfSelect.value) {
     return inferPdfMetadata(pdfSelect.value).edition;
   }
   return DEFAULT_EDITION;
+}
+
+// Query string naming the folder a page is stored in. Part 2 has the same
+// edition as Part 1 but its own page numbering, so it also sends part=part2.
+function corpusQuery(edition, part) {
+  const q = [];
+  if (edition && edition !== DEFAULT_EDITION) q.push(`edition=${encodeURIComponent(edition)}`);
+  if (part === "part2") q.push("part=part2");
+  return q.length ? `?${q.join("&")}` : "";
+}
+
+function currentInferredPart() {
+  if (ocrBarEdition) return ocrBarPart;
+  const pdfSelect = document.getElementById("ocrPdfSelect");
+  return pdfSelect && pdfSelect.value ? inferPdfMetadata(pdfSelect.value).part : "";
 }
 
 const addHeaderBtn = document.getElementById("addHeaderBtn");
@@ -645,6 +666,7 @@ function buildBodyLineCard(line, idx, options = {}) {
 
   bindLineFieldEvents(card, line);
   bindFocusTracking(card);
+  card.appendChild(buildLayoutControls(line, card));
 
   const ta = card.querySelector(".body-text-gold");
   const preview = card.querySelector(".body-markers-preview");
@@ -688,6 +710,77 @@ function buildBodyLineCard(line, idx, options = {}) {
   }
 
   return card;
+}
+
+// ---------------------------------------------------------------------------
+// Print layout per body line (proposed by capture_layout.py, confirmed here).
+// line.layout = {block, para_start, centered, indent_left, indent_right,
+// smaller_type}; line.layout_status = "proposed" | "confirmed". Editing any
+// control confirms that line; "Confirm page layout" confirms the rest.
+// ---------------------------------------------------------------------------
+const LAYOUT_BLOCKS = ["prose", "verse", "block_quote", "heading", "argument"];
+const LAYOUT_INDENTS = ["none", "small", "large"];
+const LAYOUT_DEFAULT = {
+  block: "prose", para_start: false, centered: false,
+  indent_left: "none", indent_right: "none", smaller_type: false,
+};
+
+function applyLayoutClasses(card, line) {
+  const lay = line.layout || LAYOUT_DEFAULT;
+  LAYOUT_BLOCKS.forEach((b) => card.classList.toggle(`layout-${b}`, lay.block === b));
+  card.classList.toggle("layout-para", !!lay.para_start);
+  const chip = card.querySelector(".layout-status");
+  if (chip) {
+    const st = line.layout ? (line.layout_status || "proposed") : "none";
+    chip.textContent = st === "none" ? "no layout" : st;
+    chip.className = `layout-status layout-status-${st}`;
+  }
+}
+
+function buildLayoutControls(line, card) {
+  const row = document.createElement("div");
+  row.className = "layout-row";
+  const lay = line.layout || LAYOUT_DEFAULT;
+  const sel = (field, values) =>
+    `<select data-layout="${field}">${values.map(
+      (v) => `<option value="${v}" ${lay[field] === v ? "selected" : ""}>${v.replace("_", " ")}</option>`
+    ).join("")}</select>`;
+  const chk = (field, label, title) =>
+    `<label title="${title}"><input type="checkbox" data-layout="${field}" ${lay[field] ? "checked" : ""}>${label}</label>`;
+  row.innerHTML = `
+    <span class="layout-label">Layout</span>
+    ${sel("block", LAYOUT_BLOCKS)}
+    ${chk("para_start", "¶", "New paragraph starts on this line (first-line indent)")}
+    ${chk("centered", "centre", "Centred on the measure")}
+    ${chk("smaller_type", "small type", "Printed in smaller type")}
+    <span class="layout-label" title="Indent from left / right margin (whole block)">indent L</span>${sel("indent_left", LAYOUT_INDENTS)}
+    <span class="layout-label">R</span>${sel("indent_right", LAYOUT_INDENTS)}
+    <span class="layout-status"></span>
+  `;
+  row.querySelectorAll("[data-layout]").forEach((el) => {
+    el.addEventListener("change", () => {
+      const next = { ...LAYOUT_DEFAULT, ...(line.layout || {}) };
+      const f = el.dataset.layout;
+      next[f] = el.type === "checkbox" ? el.checked : el.value;
+      line.layout = next;
+      line.layout_status = "confirmed";
+      applyLayoutClasses(card, line);
+      markDirty();
+    });
+  });
+  applyLayoutClasses(card, line);
+  return row;
+}
+
+function confirmPageLayout() {
+  const body = currentPayload?.regions?.body || [];
+  let n = 0;
+  body.forEach((line) => {
+    if (!line.layout) { line.layout = { ...LAYOUT_DEFAULT }; }
+    if (line.layout_status !== "confirmed") { line.layout_status = "confirmed"; n++; }
+  });
+  if (n) { markDirty(); renderAll(); }
+  setStatus(n ? `Layout confirmed for ${n} line(s) (unsaved)` : "Layout already confirmed for every body line");
 }
 
 function bindLineFieldEvents(card, line) {
@@ -745,6 +838,7 @@ function buildMarginaliaCard(line) {
       </div>
     </div>
     <textarea class="text-gold" data-field="text_gold" rows="1">${safeText}</textarea>
+    ${mergeRowHtml}
     <div class="line-row">
       <label class="anchor-row">Anchor
         <select class="anchor-select">${anchorOpts}</select>
@@ -916,6 +1010,29 @@ function setMarginaliaAnchor(marginaliaLine, newBodyLineId, charOffset = null) {
 // ---------------------------------------------------------------------------
 // Footnote cards
 // ---------------------------------------------------------------------------
+// Footnote an unanchored (continuation) card most likely continues: walk back
+// from its first source marginalia line, in printed order, to the nearest line
+// that carries a marker, and pick the footnote built from that line.
+function likelyMergeTarget(fn) {
+  const fns = currentPayload?.footnotes || [];
+  const marg = (currentPayload?.regions?.marginalia || [])
+    .slice()
+    .sort((a, b) => (a.seq || 0) - (b.seq || 0));
+  const src = (fn.source_marginalia_line_ids || [])[0];
+  let i = marg.findIndex((l) => l.line_id === src);
+  for (i = i - 1; i >= 0; i--) {
+    if (String(marg[i].marker_id || "").trim()) {
+      const hit = fns.find(
+        (f) => f !== fn && (f.source_marginalia_line_ids || []).includes(marg[i].line_id)
+      );
+      if (hit) return hit;
+    }
+  }
+  const idx = fns.indexOf(fn);
+  for (let j = idx - 1; j >= 0; j--) if (fns[j].marker_id) return fns[j];
+  return null;
+}
+
 function buildFootnoteCard(fn) {
   const card = document.createElement("div");
   card.className = "footnote-card";
@@ -941,6 +1058,24 @@ function buildFootnoteCard(fn) {
       )
     )
     .join("");
+
+  const isContinuationCandidate = !fn.body_line_id && !String(fn.marker_id || "").trim();
+  const mergeDefault = isContinuationCandidate ? likelyMergeTarget(fn) : null;
+  const mergeOpts = (currentPayload?.footnotes || [])
+    .filter((f) => f !== fn)
+    .map((f) => {
+      const label = `${f.marker_id || f.marker_number || "?"} — ${escapeHtml((f.text_gold || "").slice(0, 40))}`;
+      return `<option value="${escapeHtml(f.footnote_id)}" ${mergeDefault && f.footnote_id === mergeDefault.footnote_id ? "selected" : ""}>${label}</option>`;
+    })
+    .join("");
+  const mergeRowHtml = isContinuationCandidate
+    ? `<div class="line-row merge-row">
+         <label class="anchor-row">Continues
+           <select class="merge-target">${mergeOpts}</select>
+         </label>
+         <button type="button" class="footnote-merge-btn" title="Append this text (new line) to the chosen footnote and delete this card">Merge into</button>
+       </div>`
+    : "";
 
   card.innerHTML = `
     <div class="footnote-head">
@@ -1000,6 +1135,43 @@ function buildFootnoteCard(fn) {
     }
     renderAll();
   });
+
+  const mergeBtn = card.querySelector(".footnote-merge-btn");
+  if (mergeBtn) {
+    mergeBtn.addEventListener("click", () => {
+      const fns = currentPayload.footnotes || [];
+      const targetId = card.querySelector(".merge-target")?.value;
+      const target = fns.find((f) => f.footnote_id === targetId);
+      const idx = fns.indexOf(fn);
+      if (!target || idx < 0) {
+        setStatus("Pick the footnote this text continues.", true);
+        return;
+      }
+      const targetBefore = clone(target);
+      const snapshot = clone(fn);
+      const join = (a, b) => (a ? `${a}
+${b}` : b);
+      target.text_gold = join(target.text_gold || "", fn.text_gold || "");
+      target.text_ocr_original = join(target.text_ocr_original || "", fn.text_ocr_original || "");
+      target.source_marginalia_line_ids = (target.source_marginalia_line_ids || []).concat(
+        (fn.source_marginalia_line_ids || []).filter(
+          (id) => !(target.source_marginalia_line_ids || []).includes(id)
+        )
+      );
+      fns.splice(idx, 1);
+      renumberFootnotes();
+      pushUndo(`Merge footnote ${snapshot.footnote_id} into ${target.footnote_id}`, () => {
+        const list = currentPayload.footnotes || (currentPayload.footnotes = []);
+        const t = list.find((f) => f.footnote_id === targetBefore.footnote_id);
+        if (t) Object.assign(t, targetBefore);
+        list.splice(Math.min(idx, list.length), 0, snapshot);
+        renumberFootnotes();
+        renderAll();
+      });
+      markDirty();
+      renderAll();
+    });
+  }
 
   card.querySelector(".footnote-remove-btn").addEventListener("click", () => {
     const fns = currentPayload.footnotes || [];
@@ -1328,6 +1500,187 @@ function renderCatchword() {
   attachSortable(catchwordContainer, lines, "catchword lines");
 }
 
+// ---------------------------------------------------------------------------
+// Brace diagrams: tree view/editor for phase3b/diagrams/diagram_*.json
+// ---------------------------------------------------------------------------
+let currentDiagrams = [];
+let diagramDirty = false;
+const diagramSection = document.getElementById("diagramSection");
+const diagramContainer = document.getElementById("diagramContainer");
+const saveDiagramBtn = document.getElementById("saveDiagramBtn");
+
+function diagramLineIds() {
+  const s = new Set();
+  const walk = (n) => { (n.line_ids || []).forEach((l) => s.add(l)); (n.children || []).forEach(walk); };
+  currentDiagrams.forEach((d) => walk(d.root));
+  return s;
+}
+
+function markDiagramLines() {
+  const owned = diagramLineIds();
+  document.querySelectorAll(".line-card-body").forEach((card) => {
+    const inDiagram = owned.has(card.dataset.lineId);
+    card.classList.toggle("in-diagram", inDiagram);
+    const head = card.querySelector(".line-head");
+    const badge = card.querySelector(".diagram-badge");
+    if (inDiagram && head && !badge) {
+      const b = document.createElement("span");
+      b.className = "diagram-badge";
+      b.title = "This line is part of a brace diagram (see the Brace diagram section)";
+      b.textContent = "⎧ diagram";
+      head.appendChild(b);
+    } else if (!inDiagram && badge) {
+      badge.remove();
+    }
+  });
+}
+
+function jumpToLine(lineId) {
+  const card = document.querySelector(`.line-card-body[data-line-id="${CSS.escape(lineId)}"]`);
+  if (!card) return;
+  card.scrollIntoView({ behavior: "smooth", block: "center" });
+  card.classList.add("flash");
+  setTimeout(() => card.classList.remove("flash"), 1500);
+}
+
+function nextNodeId(doc) {
+  let max = 0;
+  const walk = (n) => {
+    const m = /_(\d+)$/.exec(n.node_id || "");
+    if (m) max = Math.max(max, Number(m[1]));
+    (n.children || []).forEach(walk);
+  };
+  walk(doc.root);
+  return `${doc.diagram_id}_${String(max + 1).padStart(3, "0")}`;
+}
+
+function diagramNodeEl(doc, node, parent) {
+  const kids = node.children || [];
+  const wrap = document.createElement("div");
+  wrap.className = kids.length ? "dg-row" : "dg-leaf-row";
+
+  const labelCol = document.createElement("div");
+  labelCol.className = kids.length ? "dg-label" : "dg-leaf";
+  const ta = document.createElement("textarea");
+  ta.className = "dg-text";
+  ta.rows = Math.max(1, Math.ceil((node.text || "").length / (kids.length ? 34 : 95)));
+  ta.value = node.text || "";
+  ta.addEventListener("input", () => {
+    node.text = ta.value;
+    diagramDirty = true;
+    markDirty();
+  });
+  labelCol.appendChild(ta);
+
+  const meta = document.createElement("div");
+  meta.className = "dg-meta";
+  const thisPage = currentPayload?.page_id;
+  (node.line_ids || []).forEach((lid) => {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    const [pg, , ln] = lid.split("_");
+    const here = pg === thisPage;
+    chip.className = "dg-chip" + (here ? "" : " dg-chip-other");
+    chip.textContent = here ? ln : `${pg}·${ln}`;
+    chip.title = here ? `Jump to body line ${lid}` : `Printed on ${pg} (${lid})`;
+    if (here) chip.addEventListener("click", () => jumpToLine(lid));
+    meta.appendChild(chip);
+  });
+  const add = document.createElement("button");
+  add.type = "button";
+  add.className = "dg-act";
+  add.textContent = "+ child";
+  add.title = "Add a braced child under this node";
+  add.addEventListener("click", () => {
+    (node.children = node.children || []).push({ node_id: nextNodeId(doc), text: "", line_ids: [] });
+    diagramDirty = true; markDirty(); renderDiagrams();
+  });
+  meta.appendChild(add);
+  if (parent) {
+    const del = document.createElement("button");
+    del.type = "button";
+    del.className = "dg-act dg-act-del";
+    del.textContent = "✕";
+    del.title = "Delete this node and everything under it";
+    del.addEventListener("click", () => {
+      if (!window.confirm(`Delete this node${kids.length ? " and its children" : ""}?`)) return;
+      parent.children = parent.children.filter((c) => c !== node);
+      if (!parent.children.length) delete parent.children;
+      diagramDirty = true; markDirty(); renderDiagrams();
+    });
+    meta.appendChild(del);
+  }
+  labelCol.appendChild(meta);
+  wrap.appendChild(labelCol);
+
+  if (kids.length) {
+    const kidsEl = document.createElement("div");
+    kidsEl.className = "dg-kids";
+    kids.forEach((k) => kidsEl.appendChild(diagramNodeEl(doc, k, node)));
+    wrap.appendChild(kidsEl);
+  }
+  return wrap;
+}
+
+function renderDiagrams() {
+  if (!diagramContainer) return;
+  diagramContainer.innerHTML = "";
+  diagramSection.hidden = currentDiagrams.length === 0;
+  currentDiagrams.forEach((doc) => {
+    const box = document.createElement("div");
+    box.className = "dg";
+    const title = document.createElement("div");
+    title.className = "dg-title";
+    title.textContent = `${doc.diagram_id}${doc.title ? " — " + doc.title : ""}  (pages ${(doc.pages || []).join(", ")})`;
+    box.appendChild(title);
+    const rootEl = diagramNodeEl(doc, doc.root, null);
+    rootEl.classList.add("dg-root");
+    box.appendChild(rootEl);
+    diagramContainer.appendChild(box);
+  });
+  markDiagramLines();
+}
+
+async function loadDiagrams(pageId) {
+  currentDiagrams = [];
+  diagramDirty = false;
+  try {
+    const res = await fetch(`/api/diagrams/${pageId}${currentEditionQuery()}`);
+    if (res.ok) currentDiagrams = (await res.json()).diagrams || [];
+  } catch (err) {
+    setStatus(`Could not load diagrams: ${err}`, true);
+  }
+  renderDiagrams();
+}
+
+async function saveDiagrams() {
+  if (!diagramDirty) return 0;
+  let total = 0;
+  for (const doc of currentDiagrams) {
+    const res = await fetch(`/api/diagram/${encodeURIComponent(doc.diagram_id)}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(doc),
+    });
+    const data = await res.json();
+    if (!res.ok || !data.ok) throw new Error((data.errors || ["Diagram save failed"]).join(" | "));
+    total += data.edits_recorded || 0;
+  }
+  diagramDirty = false;
+  return total;
+}
+
+if (saveDiagramBtn) {
+  saveDiagramBtn.addEventListener("click", async () => {
+    try {
+      const n = await saveDiagrams();
+      setStatus(`Diagram saved (${n} edits logged)`);
+    } catch (err) {
+      setStatus(String(err), true);
+    }
+  });
+}
+
 function renderAll() {
   if (!currentPayload) return;
   applyEditionLayout();
@@ -1335,6 +1688,7 @@ function renderAll() {
   renderBodyWithMarginalia();
   renderFootnotes();
   renderCatchword();
+  markDiagramLines();
 }
 
 function applyEditionLayout() {
@@ -1419,13 +1773,28 @@ async function applyPayload(pageId, payload) {
   normalizePayload(currentPayload);
   applyDefaultReviewer(currentPayload);
   renumberFootnotes();
-  if (!currentPayload.edition) {
-    const picked = await chooseEditionInteractive({ title: "Select edition for this page" });
+  // The viewer shows the page's own source_pdf (/pdfjs/<page_id>), so the
+  // OCR-bar PDF box must name that file, not a file guessed from the edition.
+  const pagePdf = pdfBasename(currentPayload.source_pdf);
+  const pdfKnown = !!pagePdf && (!!PDF_METADATA[pagePdf] || pdfInDropdown(pagePdf));
+  if (!currentPayload.edition && pdfKnown) {
+    // The page's PDF determines its edition; no need to ask.
+    currentPayload.edition = inferPdfMetadata(pagePdf).edition;
+    setStatus(`Edition taken from this page's PDF (${pagePdf}); saved with the page on next Save.`);
+  } else if (!currentPayload.edition) {
+    // No PDF recorded (or an unrecognised one): only now ask.
+    const picked = await chooseEditionInteractive({
+      title: "Select edition for this page",
+      pdfName: pagePdf,
+    });
     currentPayload.edition = picked || DEFAULT_EDITION;
+  }
+  if (!pagePdf || !syncOcrBarToPagePdf(pagePdf)) {
     syncOcrBarToEdition(currentPayload.edition);
   }
   bindMeta(currentPayload);
   renderAll();
+  await loadDiagrams(currentPayload.page_id || pageId);
   clearUndoStack();
   clearDirty();
 
@@ -1434,18 +1803,25 @@ async function applyPayload(pageId, payload) {
   const pdfPageNum = Number.isFinite(parsed) && parsed > 0 ? parsed
     : (Number.isFinite(fallback) && fallback > 0 ? fallback : 1);
 
+  // The viewer shows the page's own PDF. When that file is in 00_source_pdf/
+  // (the dropdown list), open it by name, the same way the OCR bar does: a
+  // page with no file on disk yet (a stub) still displays, and paging within
+  // one PDF doesn't reload it. Otherwise let the server resolve the page's
+  // recorded path (only works for pages saved on disk).
   const sourcePdfKey = String(currentPayload.source_pdf || "");
-  if (!pdfFrame.src || currentPdfSource !== sourcePdfKey) {
-    currentPdfSource = sourcePdfKey;
-    const inferred = currentInferredEdition();
-    const editionParam = inferred && inferred !== DEFAULT_EDITION
-      ? `&edition=${encodeURIComponent(inferred)}`
-      : "";
-    pdfFrame.src = `/pdfjs/${pageId}?page=${pdfPageNum}${editionParam}#page=${pdfPageNum}`;
+  const viewerPdf = pdfBasename(sourcePdfKey);
+  if (viewerPdf && pdfInDropdown(viewerPdf)) {
+    showSourcePdfPage(viewerPdf, pdfPageNum);
   } else {
-    pdfFrame.contentWindow?.postMessage({ type: "setPage", page: pdfPageNum }, window.location.origin);
+    if (!pdfFrame.src || currentPdfSource !== sourcePdfKey) {
+      currentPdfSource = sourcePdfKey;
+      const editionParam = currentEditionQuery().replace("?", "&");
+      pdfFrame.src = `/pdfjs/${pageId}?page=${pdfPageNum}${editionParam}#page=${pdfPageNum}`;
+    } else {
+      pdfFrame.contentWindow?.postMessage({ type: "setPage", page: pdfPageNum }, window.location.origin);
+    }
+    updatePdfPaneHeader(sourcePdfKey, pdfPageNum);
   }
-  updatePdfPaneHeader(sourcePdfKey, pdfPageNum);
 }
 
 // /api/page reads and writes are scoped by edition via the ?edition=
@@ -1453,9 +1829,7 @@ async function applyPayload(pageId, payload) {
 // p0001 on disk. The edition is derived from the currently selected
 // PDF (see inferPdfMetadata + the OCR-bar wiring below).
 function currentEditionQuery() {
-  const v = currentInferredEdition();
-  if (!v || v === DEFAULT_EDITION) return "";
-  return `?edition=${encodeURIComponent(v)}`;
+  return corpusQuery(currentInferredEdition(), currentInferredPart());
 }
 
 async function loadPage(pageId) {
@@ -1501,7 +1875,14 @@ async function savePage() {
       currentPayload.meta = { ...currentPayload.meta, ...data.meta };
     }
     const editsCount = data.edits_recorded ?? 0;
-    setStatus(`Saved ${pageId} (${editsCount} edits logged)`);
+    const diagramEdits = await saveDiagrams();
+    const saved = `Saved ${pageId} (${editsCount} edits logged${diagramEdits ? `, ${diagramEdits} diagram edits` : ""})`;
+    const warnings = data.warnings || [];
+    if (warnings.length) {
+      setStatus(`${saved}. WARNING: page is locked but these are not, so translation would skip them: ${warnings.join("; ")}`, true);
+    } else {
+      setStatus(saved);
+    }
     clearDirty();
     clearUndoStack();
   } catch (err) {
@@ -1522,6 +1903,8 @@ addHeaderBtn.addEventListener("click", () => {
   markDirty();
   renderHeader();
 });
+
+document.getElementById("confirmLayoutBtn")?.addEventListener("click", confirmPageLayout);
 
 addBodyBtn.addEventListener("click", () => {
   if (!currentPayload) return;
@@ -1587,37 +1970,26 @@ if (window.__PAGES__ && window.__PAGES__.length > 0) {
 // ---------------------------------------------------------------------------
 const ocrPdfSelect = document.getElementById("ocrPdfSelect");
 const ocrPageInput = document.getElementById("ocrPageInput");
-const ocrEditionBadge = document.getElementById("ocrEditionBadge");
-const ocrEditionBlurb = document.getElementById("ocrEditionBlurb");
 const ocrOverwrite = document.getElementById("ocrOverwrite");
 const ocrRunBtn = document.getElementById("ocrRunBtn");
 const ocrStatus = document.getElementById("ocrStatus");
 
-// Update the read-only edition badge + blurb based on the currently
-// selected PDF, and return the inferred (edition, part) so callers
-// don't have to re-derive it.
+// Record the edition implied by the currently selected PDF, and return the
+// inferred (edition, part) so callers don't have to re-derive it.
 function applyInferredEditionFromPdf() {
   const pdfName = ocrPdfSelect ? ocrPdfSelect.value : "";
   const meta = inferPdfMetadata(pdfName);
-  const cfg = editionConfig(meta.edition);
-  if (ocrEditionBadge) {
-    ocrEditionBadge.textContent = cfg.label;
-    ocrEditionBadge.dataset.edition = meta.edition;
-  }
-  if (ocrEditionBlurb) {
-    ocrEditionBlurb.textContent = cfg.blurb;
-  }
+  ocrBarEdition = meta.edition;
+  ocrBarPart = meta.part;
   return meta;
 }
 
 // Whitaker pages live in their own annotations subdirectory, so the
 // top-of-page page selector needs to refetch the page list scoped to
-// the current edition. Ussher (no subdir) uses the flat list.
+// the current edition. Part 1 (no subdir) uses the flat list.
 async function refreshPageSelectForEdition(editionKey) {
   if (!pageSelect) return;
-  const url = editionKey && editionKey !== DEFAULT_EDITION
-    ? `/api/pages?edition=${encodeURIComponent(editionKey)}`
-    : "/api/pages";
+  const url = `/api/pages${corpusQuery(editionKey, currentInferredPart())}`;
   try {
     const res = await fetch(url);
     if (!res.ok) return;
@@ -1638,12 +2010,59 @@ async function refreshPageSelectForEdition(editionKey) {
   }
 }
 
-// Sync the OCR-bar PDF dropdown and edition badge to a given edition key.
+// Basename of a payload's source_pdf ("00_source_pdf/X.pdf" or "C:\...\X.pdf" -> "X.pdf").
+function pdfBasename(sourcePdf) {
+  const s = String(sourcePdf || "").trim();
+  if (!s) return "";
+  const parts = s.split(/[\\/]/);
+  return parts[parts.length - 1];
+}
+
+// Point the OCR-bar PDF dropdown at a specific file, if it is in the list.
+// Returns true on success. Does not fire "change" (no reload side effects).
+function pdfInDropdown(pdfName) {
+  const pdfSel = document.getElementById("ocrPdfSelect");
+  return !!pdfName && !!pdfSel && Array.from(pdfSel.options).some((o) => o.value === pdfName);
+}
+
+function selectPdfInDropdown(pdfName) {
+  const pdfSel = document.getElementById("ocrPdfSelect");
+  if (!pdfInDropdown(pdfName)) return false;
+  pdfSel.value = pdfName;
+  try {
+    if (typeof localStorage !== "undefined") localStorage.setItem(PDF_LS_KEY, pdfName);
+  } catch (e) { /* ignore */ }
+  applyInferredEditionFromPdf();
+  return true;
+}
+
+// Make the OCR bar show the PDF the viewer is actually displaying: the
+// page's own source_pdf. Returns true when the dropdown could be matched.
+function syncOcrBarToPagePdf(sourcePdf) {
+  const name = pdfBasename(sourcePdf);
+  if (!name) return false;
+  const pdfSel = document.getElementById("ocrPdfSelect");
+  if (!pdfSel || pdfSel.options.length === 0) return false;   // list not loaded yet
+  const before = currentEditionQuery();
+  if (!selectPdfInDropdown(name)) {
+    setStatus(`This page's PDF is not in 00_source_pdf/: ${name}`, true);
+    return false;
+  }
+  if (currentEditionQuery() !== before) refreshPageSelectForEdition(currentInferredEdition());
+  return true;
+}
+
+// Sync the OCR-bar PDF dropdown and recorded edition to a given edition key.
 // Called after the edition-chooser modal resolves so the OCR bar stays
-// consistent with the per-page edition the user just picked.
-function syncOcrBarToEdition(editionKey) {
+// consistent with the per-page edition the user just picked. When the page
+// names its own PDF (``preferredPdf``), that file wins over the edition guess.
+function syncOcrBarToEdition(editionKey, preferredPdf) {
   if (!editionKey || !EDITIONS[editionKey]) return;
-  const cfg = editionConfig(editionKey);
+  const preferredName = pdfBasename(preferredPdf);
+  if (preferredName && selectPdfInDropdown(preferredName)) {
+    refreshPageSelectForEdition(editionKey);
+    return;
+  }
   const pdfSel = document.getElementById("ocrPdfSelect");
   let matched = false;
   if (pdfSel && pdfSel.options.length > 0) {
@@ -1658,10 +2077,8 @@ function syncOcrBarToEdition(editionKey) {
   if (matched) {
     applyInferredEditionFromPdf();
   } else {
-    const badge = document.getElementById("ocrEditionBadge");
-    if (badge) { badge.textContent = cfg.label; badge.dataset.edition = editionKey; }
-    const blurb = document.getElementById("ocrEditionBlurb");
-    if (blurb) blurb.textContent = cfg.blurb;
+    ocrBarEdition = editionKey;
+    ocrBarPart = "";
   }
   refreshPageSelectForEdition(editionKey);
 }
@@ -1672,10 +2089,15 @@ function syncOcrBarToEdition(editionKey) {
 // ---------------------------------------------------------------------------
 let _editionChooserResolver = null;
 
-function chooseEditionInteractive({ title, currentValue } = {}) {
+function chooseEditionInteractive({ title, currentValue, pdfName } = {}) {
   if (!editionChooserModal) return Promise.resolve(DEFAULT_EDITION);
   const titleEl = document.getElementById("editionChooserTitle");
   if (titleEl && title) titleEl.textContent = title;
+  const pdfEl = document.getElementById("editionChooserPdf");
+  if (pdfEl) {
+    pdfEl.textContent = pdfName ? `This page comes from: ${pdfName}` : "";
+    pdfEl.hidden = !pdfName;
+  }
   const initial = EDITIONS[currentValue] ? currentValue : DEFAULT_EDITION;
   editionChooserModal.querySelectorAll('input[name="editionChoice"]').forEach((r) => {
     r.checked = r.value === initial;
@@ -1720,7 +2142,9 @@ if (metaEditionChangeBtn) {
     currentPayload.edition = picked;
     markDirty();
     renderAll();
-    syncOcrBarToEdition(picked);
+    // The viewer still shows the page's own PDF; only re-point the box when
+    // the page records none.
+    if (!pdfBasename(currentPayload.source_pdf)) syncOcrBarToEdition(picked);
     setStatus(`Edition changed to ${editionConfig(picked).label} (unsaved)`);
   });
 }
@@ -1820,9 +2244,7 @@ async function runOcr(forceOverwrite) {
     const finalJob = await pollOcrJob(jobId, pageId);
     setOcrStatus(`Done: ${finalJob.message || pageId}`);
 
-    const pagesUrl = edition && edition !== DEFAULT_EDITION
-      ? `/api/pages?edition=${encodeURIComponent(edition)}`
-      : "/api/pages";
+    const pagesUrl = `/api/pages${corpusQuery(edition, part)}`;
     const pagesRes = await fetch(pagesUrl);
     const pagesData = await pagesRes.json();
     const pages = pagesData.pages || [];
@@ -1846,10 +2268,13 @@ async function runOcr(forceOverwrite) {
 if (ocrRunBtn) {
   ocrRunBtn.addEventListener("click", () => runOcr(false));
   loadSourcePdfList().then(() => {
-    // After the PDF list is populated (and the last-picked PDF is
-    // restored from localStorage), apply the inferred edition to the
-    // badge + blurb, refresh the page selector to that edition, and
-    // load the PDF preview pane.
+    // If a page has already loaded, it owns the viewer: point the box at
+    // that page's PDF and leave the viewer alone (startup race: the page
+    // load and this list fetch run in parallel).
+    const loadedPdf = currentPayload ? pdfBasename(currentPayload.source_pdf) : "";
+    if (loadedPdf && syncOcrBarToPagePdf(loadedPdf)) return;
+    // Otherwise apply the restored last-picked PDF: inferred edition,
+    // page selector scope, and the PDF preview pane.
     const meta = applyInferredEditionFromPdf();
     if (meta && meta.edition !== DEFAULT_EDITION) {
       refreshPageSelectForEdition(meta.edition);
@@ -1859,7 +2284,7 @@ if (ocrRunBtn) {
 }
 
 // PDF change is now the user-facing knob: when it fires, persist the
-// new PDF, refresh the inferred edition badge, and re-scope the page
+// new PDF, record the inferred edition, and re-scope the page
 // selector to whichever corpus the new PDF belongs to.
 if (ocrPdfSelect) {
   ocrPdfSelect.addEventListener("change", () => {
@@ -1875,11 +2300,11 @@ if (ocrPdfSelect) {
   });
 }
 
-function previewOcrSelection() {
-  if (!ocrPdfSelect || !pdfFrame) return;
-  const pdfName = String(ocrPdfSelect.value || "").trim();
-  if (!pdfName) return;
-  const page = parseInt(ocrPageInput?.value || "1", 10);
+// Show page `page` of 00_source_pdf/<pdfName> in the viewer. Keyed by file
+// name, so moving between pages of one PDF re-pages the open viewer instead
+// of reloading the whole file.
+function showSourcePdfPage(pdfName, page) {
+  if (!pdfFrame || !pdfName) return;
   const safePage = Number.isFinite(page) && page > 0 ? page : 1;
   const previewKey = `source-pdf:${pdfName}`;
   if (currentPdfSource !== previewKey) {
@@ -1889,8 +2314,14 @@ function previewOcrSelection() {
     pdfFrame.contentWindow?.postMessage({ type: "setPage", page: safePage }, window.location.origin);
   }
   updatePdfPaneHeader(pdfName, safePage);
+}
 
-
+function previewOcrSelection() {
+  if (!ocrPdfSelect || !pdfFrame) return;
+  const pdfName = String(ocrPdfSelect.value || "").trim();
+  if (!pdfName) return;
+  const page = parseInt(ocrPageInput?.value || "1", 10);
+  showSourcePdfPage(pdfName, page);
 }
 
 // ---------------------------------------------------------------------------
@@ -1946,7 +2377,9 @@ let _syncSeq = 0;
 async function syncJsonToOcrSelection() {
   const pageId = pageIdFromOcrInputs();
   if (!pageId) return;
-  if (pageSelect && pageSelect.value === pageId) {
+  const selectedPdf = String(ocrPdfSelect?.value || "");
+  if (pageSelect && pageSelect.value === pageId
+      && pdfBasename(currentPayload?.source_pdf) === selectedPdf) {
     // Already showing this page; record committed values and exit.
     _lastOcrPdf = String(ocrPdfSelect?.value || "");
     _lastOcrPage = String(ocrPageInput?.value || "");
@@ -1971,12 +2404,23 @@ async function syncJsonToOcrSelection() {
   const pageNum = parseInt(ocrPageInput?.value || "0", 10);
   let payload = null;
   let isStub = false;
+  let otherPdf = "";
   try {
     const res = await fetch(`/api/page/${pageId}${currentEditionQuery()}`);
     if (mySeq !== _syncSeq) return; // stale: a newer sync started
     if (res.ok) {
       payload = await res.json();
       if (mySeq !== _syncSeq) return;
+      // Part 1 and PDFs without their own folder share one set of
+      // page_pNNNN.json names. A file recorded against another PDF is not
+      // this page: show the picked PDF with an empty stub instead of jumping
+      // to the other PDF. (The server refuses to save the stub over it.)
+      const filePdf = pdfBasename(payload.source_pdf);
+      if (filePdf && selectedPdf && filePdf !== selectedPdf) {
+        otherPdf = filePdf;
+        payload = buildStubPayload(pageId, pageNum);
+        isStub = true;
+      }
     } else if (res.status === 404) {
       payload = buildStubPayload(pageId, pageNum);
       isStub = true;
@@ -2008,7 +2452,11 @@ async function syncJsonToOcrSelection() {
   if (mySeq !== _syncSeq) return;
 
   ensurePageSelectOption(pageId);
-  setStatus(isStub ? `New page ${pageId} (no annotation yet)` : `Loaded ${pageId}`);
+  if (otherPdf) {
+    setStatus(`Viewing ${selectedPdf} p.${pageNum} only: page_${pageId}.json holds ${otherPdf}, so Save and OCR are blocked for this page.`);
+  } else {
+    setStatus(isStub ? `New page ${pageId} (no annotation yet)` : `Loaded ${pageId}`);
+  }
 
   _lastOcrPdf = String(ocrPdfSelect?.value || "");
   _lastOcrPage = String(ocrPageInput?.value || "");
@@ -2017,8 +2465,14 @@ async function syncJsonToOcrSelection() {
 if (ocrPdfSelect) ocrPdfSelect.addEventListener("change", previewOcrSelection);
 if (ocrPdfSelect) ocrPdfSelect.addEventListener("change", syncJsonToOcrSelection);
 if (ocrPageInput) {
-  ocrPageInput.addEventListener("change", previewOcrSelection);
-  ocrPageInput.addEventListener("change", syncJsonToOcrSelection);
+  // Spinner clicks and arrow keys fire "input" then "change"; typing fires
+  // "input" per keystroke and "change" on Enter or blur. Sync once per step:
+  // "change" cancels the pending debounced "input" sync and syncs now.
+  ocrPageInput.addEventListener("change", () => {
+    clearTimeout(ocrPageInput._previewTimer);
+    previewOcrSelection();
+    syncJsonToOcrSelection();
+  });
   ocrPageInput.addEventListener("input", () => {
     clearTimeout(ocrPageInput._previewTimer);
     ocrPageInput._previewTimer = setTimeout(() => {

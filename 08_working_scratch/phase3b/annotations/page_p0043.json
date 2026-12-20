@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "i",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'53' is as printed; 1639 ed. p.10 (PDF 39) has 54. 1687 ed. p.5 (PDF 26) also has 54. Elrington may have followed another numbering of Martial; the same holds for p44 fn q and p45 fn r.",
       "page_id": "p0043",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -20,20 +20,20 @@
       "text_ocr_original": "Martial. lib. 11. epigram. 53.           ^k Id. lib. 4. epigram. 13."
     },
     {
-      "footnote_id": "p0043_fn_005",
-      "page_id": "p0043",
-      "marker_number": 2,
-      "marker_id": "k",
       "body_line_id": "p0043_body_l0012",
-      "text_gold": "Id. lib. 4. epigram. 13.",
-      "text_ocr_original": "",
+      "footnote_id": "p0043_fn_005",
       "kind": "citation",
-      "source_region": "manual",
-      "source_marginalia_line_ids": [],
-      "review_status": "locked",
+      "marker_id": "k",
+      "marker_number": 2,
       "notes": "",
+      "page_id": "p0043",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
-      "reviewer": "Paul Boys"
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
+      "text_gold": "Id. lib. 4. epigram. 13.",
+      "text_ocr_original": ""
     },
     {
       "body_line_id": "p0043_body_l0024",
@@ -41,7 +41,7 @@
       "kind": "citation",
       "marker_id": "l",
       "marker_number": 3,
-      "notes": "",
+      "notes": "'102' is as printed; 1639 ed. p.11 (PDF 40) has 302. 1687 ed. p.5 (PDF 26) has 102, as in Elrington; 1639 p.11 has 302. Dempster was not consulted.",
       "page_id": "p0043",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -68,7 +68,7 @@
         "p0043_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "lib. de conjug. præcept. ad ﬁnem.",
+      "text_gold": "lib. de conjug. præcept. ad finem.",
       "text_ocr_original": "lib. de conjug. præcept. ad ﬁnem."
     },
     {
@@ -92,7 +92,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:21:18+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: l.4: OCR 'cœruleis'; scan cæruleis. 1639 ed. p.10 (PDF 39) has cæruleis.; fn i: '53' is as printed; 1639 ed. p.10 (PDF 39) has 54.; fn l: '102' is as printed; 1639 ed. p.11 (PDF 40) has 302.; paragraph start removed at l.12, 34; joined letters (ﬁ, ﬀ, ﬃ) made plain at l.4, l.27, fn m Chapter I edition comparison 2026-12-19: fn i: 1687 ed. p.5 (PDF 26) also has 54. Elrington may have followed another numbering of Martial; the same holds for p44 fn q and p45 fn r. fn l: 1687 ed. p.5 (PDF 26) has 102, as in Elrington; 1639 p.11 has 302. Dempster was not consulted. l.32: The Sidonius verses (l.32-33) and fn n are in 1687 ed. p.6 (PDF 27) but not in the 1639 edition.",
     "ocr_confidence_avg": 94.87,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -108,9 +112,19 @@
   "page_id": "p0043",
   "page_num": 43,
   "part": "part1",
+  "printed_page_num": "22",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -127,13 +141,22 @@
         "text_ocr_original": "tificalis asserit. Nostri Claudiam natione Britannam, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 56,
             "footnote_id": "p0043_fn_001",
-            "char_offset": 56
+            "number": 1
           }
         ],
         "notes": "",
@@ -149,6 +172,15 @@
         "text_ocr_original": "Pudentis uxorem fuisse, ex Martiale poeta colligunt: qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -165,10 +197,19 @@
         "text_ocr_original": "de Claudia ita cecinit:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0004",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'cœruleis'; scan cæruleis. 1639 ed. p.10 (PDF 39) has cæruleis.",
         "ocr_confidence": 0.9,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -177,10 +218,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "Claudia cœruleis cum sit Ruﬃna Britannis",
+        "text_gold": "Claudia cæruleis cum sit Ruffina Britannis",
         "text_ocr_original": "Claudia cœruleis cum sit Ruﬃna Britannis"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -197,6 +247,15 @@
         "text_ocr_original": "Edita, cur Latiæ pectora plebis habet?"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -213,6 +272,15 @@
         "text_ocr_original": "Quale decus formæ? Romanam credere matres"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -229,6 +297,15 @@
         "text_ocr_original": "Italides possunt, Atthides esse suam."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -245,6 +322,15 @@
         "text_ocr_original": "Dii bene, quod sancto peperit fœcunda marito"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -261,6 +347,15 @@
         "text_ocr_original": "Quot sperat generos, quotque puella nurus."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -277,6 +372,15 @@
         "text_ocr_original": "Sic placeat superis, ut conjuge gaudeat uno,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -293,13 +397,22 @@
         "text_ocr_original": "Et semper natis gaudeat illa tribus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 12,
             "footnote_id": "p0043_fn_005",
-            "char_offset": 12
+            "number": 2
           }
         ],
         "notes": "",
@@ -315,6 +428,15 @@
         "text_ocr_original": "Atque iterum de nuptiis Pudentis et Claudiæ:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -331,6 +453,15 @@
         "text_ocr_original": "Claudia, Rufe, meo nubit peregrina Pudenti;"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -347,6 +478,15 @@
         "text_ocr_original": "Macte esto tædis, o Hymenæe, tuis."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -363,6 +503,15 @@
         "text_ocr_original": "Tam bene rara suo miscentur cinnama nardo,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -379,6 +528,15 @@
         "text_ocr_original": "Massica Theseis tam bene vina favis."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -395,6 +553,15 @@
         "text_ocr_original": "Nec melius teneris junguntur vitibus ulmi,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -411,6 +578,15 @@
         "text_ocr_original": "Nec plus lotos aquas, littora myrtus amat."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -427,6 +603,15 @@
         "text_ocr_original": "Candida perpetuo reside Concordia lecto,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -443,6 +628,15 @@
         "text_ocr_original": "Tamque pari semper sit Venus æqua jugo."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -459,6 +653,15 @@
         "text_ocr_original": "Diligat ipsa senem quondam: sed et illa marito"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -475,6 +678,15 @@
         "text_ocr_original": "Tunc quoque cum fuerit, non videatur anus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -491,13 +703,22 @@
         "text_ocr_original": "Quod epigramma cum ad Rufum de Pudente scriptum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0024",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 25,
             "footnote_id": "p0043_fn_002",
-            "char_offset": 25
+            "number": 3
           }
         ],
         "notes": "",
@@ -513,6 +734,15 @@
         "text_ocr_original": "fuerit: Thomas Dempsterus, homo multæ lectionis, sed"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -529,6 +759,15 @@
         "text_ocr_original": "nullius plane judicii, ipsi Pudenti nomen etiam Rufi appo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -545,6 +784,15 @@
         "text_ocr_original": "suit, ut inde fortasse disceremus, quare uxor illius “Clau-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -557,10 +805,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "dia Romano cognomento assumpto Ruﬁna dicta” fuerit:",
+        "text_gold": "dia Romano cognomento assumpto Rufina dicta” fuerit:",
         "text_ocr_original": "dia Romano cognomento assumpto Ruﬁna dicta” fuerit:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -577,6 +834,15 @@
         "text_ocr_original": "pari nempe acumine, quo eandem Claudiam “inter ma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -593,13 +859,22 @@
         "text_ocr_original": "tronas laude continentiæ clarissimas numerare Plutar-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0030",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 4,
             "footnote_id": "p0043_fn_003",
-            "char_offset": 4
+            "number": 4
           }
         ],
         "notes": "",
@@ -615,6 +890,15 @@
         "text_ocr_original": "chum” idem asserit: cum is Κλαυδίας τῆς παλαιᾶς Clau-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -631,16 +915,25 @@
         "text_ocr_original": "diæ illius priscæ, Vestalis utique illius nominatissimæ,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 3,
             "footnote_id": "p0043_fn_004",
-            "char_offset": 3
+            "number": 5
           }
         ],
-        "notes": "",
+        "notes": "The Sidonius verses (l.32-33) and fn n are in 1687 ed. p.6 (PDF 27) but not in the 1639 edition.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -653,6 +946,15 @@
         "text_ocr_original": "Quæ contra satis Albulam tumentem"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -669,6 +971,15 @@
         "text_ocr_original": "Duxit virgineo ratem capillo:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0043_body_l0034",
         "marker_id": "",
         "markers": [],

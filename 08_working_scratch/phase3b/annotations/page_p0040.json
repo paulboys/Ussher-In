@@ -7,7 +7,7 @@
       "kind": "gloss",
       "marker_id": "t",
       "marker_number": 1,
-      "notes": "This is Ussher's own Latin translation of the Greek phrase about Paul (τὸν τὴν οἰκουμένην σταδεύσαντα...), placed in the footnote rather than the body. An interesting editorial choice — the Greek stays in the main text, the Latin crib goes below.",
+      "notes": "This is Ussher's own Latin translation of the Greek phrase about Paul (τὸν τὴν οἰκουμένην σταδεύσαντα...), placed in the footnote rather than the body. An interesting editorial choice — the Greek stays in the main text, the Latin crib goes below. The line-end hyphen of 'an-gustias' is missing in the print; kept. 1639 ed. p.8 (PDF 37) has angustias. 1687 ed. p.4 (PDF 25) also has angustias.",
       "page_id": "p0040",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -61,7 +61,7 @@
       "kind": "citation",
       "marker_id": "x",
       "marker_number": 4,
-      "notes": "three separate authorities all cited together for the claim about Paul preaching in the West after his first defence. Ussher is showing the tradition's breadth.",
+      "notes": "three separate authorities all cited together for the claim about Paul preaching in the West after his first defence. Ussher is showing the tradition's breadth. 1639 ed. p.8 (PDF 37) prints the titles in full: 'Hilduinus in Areopagiticis', 'in Catalogo Scriptor. Ecclesiast.', 'de festivitatibus Apostolorum'.",
       "page_id": "p0040",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -133,7 +133,7 @@
       "kind": "citation",
       "marker_id": "b",
       "marker_number": 8,
-      "notes": "three modern/early modern authorities stacked together — the Magdeburg Centuriators, Robert Persons, and John Pits. Notable because these are secondary literature rather than patristic sources — Ussher is citing the scholarly conversation about Paul in Britain.",
+      "notes": "three modern/early modern authorities stacked together — the Magdeburg Centuriators, Robert Persons, and John Pits. Notable because these are secondary literature rather than patristic sources — Ussher is citing the scholarly conversation about Paul in Britain. Both early editions have Magdeburgens(es).",
       "page_id": "p0040",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -148,7 +148,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:20:44+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: l.2: 'reversam' is as printed; 1639 ed. p.7 (PDF 36) appears to have the same.; l.8: OCR 'cælo'; scan cœlo. 1639 ed. p.8 (PDF 37) has cœlo.; l.15: 'dereliqueruut' is as printed (turned n); 1639 ed. p.8 (PDF 37) has dereliquerunt.; fn t: The line-end hyphen of 'an-gustias' is missing in the print; kept. 1639 ed. p.8 (PDF 37) has angustias.; paragraph start removed at l.26 Chapter I edition comparison 2026-12-19: l.2: 1687 ed. p.4 (PDF 25) has 'reversum', which agrees with Peter; 1639 p.7 has 'reversam', as in Elrington. l.3: 1639 ed. p.8 (PDF 37) and 1687 ed. p.4 (PDF 25) have σταδιεύσαντα; σταδεύσαντα is probably Elrington's misprint. l.8: 1639 ed. p.8 (PDF 37) and 1687 ed. p.4 (PDF 25) put '(de quo legimus; A summo cœlo ... usque ad summum ejus)' in brackets. 'Ut ante eum terra deficeret quam studium prædicandi' is then outside the psalm and speaks of Paul. l.15: 1687 ed. p.4 (PDF 25) also has dereliquerunt. fn t: 1687 ed. p.4 (PDF 25) also has angustias. fn x: 1639 ed. p.8 (PDF 37) prints the titles in full: 'Hilduinus in Areopagiticis', 'in Catalogo Scriptor. Ecclesiast.', 'de festivitatibus Apostolorum'. fn b: Both early editions have Magdeburgens(es).",
     "ocr_confidence_avg": 95.35,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -164,9 +168,19 @@
   "page_id": "p0040",
   "page_num": 40,
   "part": "part1",
+  "printed_page_num": "19",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -183,10 +197,19 @@
         "text_ocr_original": "byteros et diaconos ordinasset, XII. anno Cæsaris Neronis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0002",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'reversam' is as printed; 1639 ed. p.7 (PDF 36) appears to have the same. 1687 ed. p.4 (PDF 25) has 'reversum', which agrees with Peter; 1639 p.7 has 'reversam', as in Elrington.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -199,16 +222,25 @@
         "text_ocr_original": "rursus Romam reversam esse.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 30,
             "footnote_id": "p0040_fn_001",
-            "char_offset": 30
+            "number": 1
           }
         ],
-        "notes": "S. PAULUM doctorem Gentium τὸν τὴν οἰκουμένην στα- ",
+        "notes": "S. PAULUM doctorem Gentium τὸν τὴν οἰκουμένην στα-  1639 ed. p.8 (PDF 37) and 1687 ed. p.4 (PDF 25) have σταδιεύσαντα; σταδεύσαντα is probably Elrington's misprint.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -221,6 +253,15 @@
         "text_ocr_original": "S. PAULUM doctorem Gentium τὸν τὴν οἰκουμένην στα-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -237,6 +278,15 @@
         "text_ocr_original": "δεύσαντα, καὶ τῷ περὶ πίστεως δρόμῳ τὸν κόσμον μικρὸν"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -253,6 +303,15 @@
         "text_ocr_original": "ἀποφήναντα, (ut de eo loquitur Basilius Seleuciensis)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -269,13 +328,22 @@
         "text_ocr_original": "“ ab oceano usque ad oceanum cucurrisse,” affirmat Hie-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0007",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 7,
             "footnote_id": "p0040_fn_002",
-            "char_offset": 7
+            "number": 2
           }
         ],
         "notes": "",
@@ -291,16 +359,25 @@
         "text_ocr_original": "ronymus: “ imitantem Dominum suum et solem justitiæ,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 17,
             "footnote_id": "p0040_fn_003",
-            "char_offset": 17
+            "number": 3
           }
         ],
-        "notes": "",
+        "notes": "OCR 'cælo'; scan cœlo. 1639 ed. p.8 (PDF 37) has cœlo. 1639 ed. p.8 (PDF 37) and 1687 ed. p.4 (PDF 25) put '(de quo legimus; A summo cœlo ... usque ad summum ejus)' in brackets. 'Ut ante eum terra deficeret quam studium prædicandi' is then outside the psalm and speaks of Paul.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -309,10 +386,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
-        "text_gold": "de quo legimus; A summo cælo egressio ejus, et occursus",
+        "text_gold": "de quo legimus; A summo cœlo egressio ejus, et occursus",
         "text_ocr_original": "de quo legimus; A summo cælo egressio ejus, et occursus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -329,6 +415,15 @@
         "text_ocr_original": "ejus, usque ad summum ejus, ut ante eum terra deficeret"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -345,6 +440,15 @@
         "text_ocr_original": "quam studium prædicandi:” et post primam apologiam,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -361,13 +465,22 @@
         "text_ocr_original": "cujus ipse in posteriore ad Timotheum epistola meminit,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 29,
             "footnote_id": "p0040_fn_004",
-            "char_offset": 29
+            "number": 4
           }
         ],
         "notes": "",
@@ -383,13 +496,22 @@
         "text_ocr_original": "a Nerone dimissum, evangelium Christi in occidentis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 44,
             "footnote_id": "p0040_fn_005",
-            "char_offset": 44
+            "number": 5
           }
         ],
         "notes": "",
@@ -405,6 +527,15 @@
         "text_ocr_original": "quoque partibus prædicavisse. Verba apostoli sunt : “ In"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -421,10 +552,19 @@
         "text_ocr_original": "prima mea defensione nemo mihi adfuit; sed omnes me de-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0015",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'dereliqueruut' is as printed (turned n); 1639 ed. p.8 (PDF 37) has dereliquerunt. 1687 ed. p.4 (PDF 25) also has dereliquerunt.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -437,6 +577,15 @@
         "text_ocr_original": "reliqueruut. Non illis imputetur. Dominus autem mihi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -453,6 +602,15 @@
         "text_ocr_original": "adstitit, et confortavit; ut per me prædicatio impleatur,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -469,6 +627,15 @@
         "text_ocr_original": "et audiant omnes gentes.” In quem locum Theodoretus:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -485,6 +652,15 @@
         "text_ocr_original": "“ Quando,” inquit, “ appellatione usus, Romam a Festo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -501,6 +677,15 @@
         "text_ocr_original": "missus est, defensione audita fuit absolutus, et in Hispa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -517,13 +702,22 @@
         "text_ocr_original": "niam profectus est, et ad alias gentes excurrens, eis doc-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0021",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 48,
             "footnote_id": "p0040_fn_006",
-            "char_offset": 48
+            "number": 6
           }
         ],
         "notes": "",
@@ -539,6 +733,15 @@
         "text_ocr_original": "trinæ lucem attulit;” atque, ut alibi addit idem, “ Insulis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -555,13 +758,22 @@
         "text_ocr_original": "quæ in mari jacent, utilitatem attulit.” Unde de eo Ve-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0023",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 18,
             "footnote_id": "p0040_fn_007",
-            "char_offset": 18
+            "number": 7
           }
         ],
         "notes": "",
@@ -577,6 +789,15 @@
         "text_ocr_original": "nantius Fortunatus :"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -593,6 +814,15 @@
         "text_ocr_original": "Transiit Oceanum, vel qua facit insula portum,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -609,6 +839,15 @@
         "text_ocr_original": "Quasque Britannus habet terras, quasque ultima Thule."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -625,6 +864,15 @@
         "text_ocr_original": "Et Sophronius patriarcha Hierosolymitanus, in sermone"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -641,13 +889,22 @@
         "text_ocr_original": "de natali apostolorum, Paulum Hispanis et Britannis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0040_body_l0028",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 55,
             "footnote_id": "p0040_fn_008",
-            "char_offset": 55
+            "number": 8
           }
         ],
         "notes": "",

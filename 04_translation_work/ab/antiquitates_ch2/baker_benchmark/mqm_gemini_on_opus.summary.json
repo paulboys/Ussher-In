@@ -1,0 +1,22 @@
+{
+  "label": "gemini-judges-opus",
+  "judge_provider": "gemini",
+  "judge_model": "gemini-3.1-pro-preview",
+  "segments_file": "..\\..\\03_segmented_text\\part1\\segments_sentences_xpage_opus48.jsonl",
+  "units_scored": 114,
+  "total_errors": 19,
+  "total_penalty": 35,
+  "mqm_score_per_100_src_tokens": 0.56,
+  "by_severity": {
+    "minor": 15,
+    "major": 4
+  },
+  "by_category": {
+    "fluency/register": 1,
+    "accuracy/omission": 2,
+    "accuracy/mistranslation": 10,
+    "accuracy/addition": 3,
+    "named-entity": 2,
+    "fluency/grammar": 1
+  }
+}

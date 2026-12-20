@@ -10,14 +10,14 @@
       "notes": "",
       "page_id": "p0030",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
+      "seq": 1,
       "source_marginalia_line_ids": [
         "p0030_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Bradwardin. Præfat. in libros de causa Dei contra Pelag.",
-      "text_ocr_original": "Bradwardin. Præfat. in libros de causa Dei contra Pelag.",
-      "reviewer": "Paul Boys",
-      "seq": 1
+      "text_ocr_original": "Bradwardin. Præfat. in libros de causa Dei contra Pelag."
     }
   ],
   "meta": {
@@ -38,6 +38,7 @@
   "page_id": "p0030",
   "page_num": 30,
   "part": "part1",
+  "printed_page_num": "9",
   "regions": {
     "body": [
       {
@@ -52,18 +53,18 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "tanto periculosius) propagare,\" et Thomas Bradwardi-",
-        "text_ocr_original": "tanto periculosius) propagare,\" et Thomas Bradwardi-",
-        "seq": 1
+        "text_ocr_original": "tanto periculosius) propagare,\" et Thomas Bradwardi-"
       },
       {
         "line_id": "p0030_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 3,
             "footnote_id": "p0030_fn_001",
-            "char_offset": 3
+            "number": 1
           }
         ],
         "notes": "",
@@ -74,9 +75,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "nus conquestus est olim, et nos hodie non sine causa con-",
-        "text_ocr_original": "nus conquestus est olim, et nos hodie non sine causa con-",
-        "seq": 2
+        "text_ocr_original": "nus conquestus est olim, et nos hodie non sine causa con-"
       },
       {
         "line_id": "p0030_body_l0003",
@@ -90,9 +91,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 3,
         "text_gold": "querimur. Sicubi vero, vel in hoc, vel in argumento illo",
-        "text_ocr_original": "querimur. Sicubi vero, vel in hoc, vel in argumento illo",
-        "seq": 3
+        "text_ocr_original": "querimur. Sicubi vero, vel in hoc, vel in argumento illo"
       },
       {
         "line_id": "p0030_body_l0004",
@@ -106,9 +107,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 4,
         "text_gold": "altero, aliorum expectationi minus satisfecerim: occu-",
-        "text_ocr_original": "altero, aliorum expectationi minus satisfecerim: occu-",
-        "seq": 4
+        "text_ocr_original": "altero, aliorum expectationi minus satisfecerim: occu-"
       },
       {
         "line_id": "p0030_body_l0005",
@@ -122,9 +123,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 5,
         "text_gold": "pationes quibus indies distineor maximæ, aliquid excu-",
-        "text_ocr_original": "pationes quibus indies distineor maximæ, aliquid excu-",
-        "seq": 5
+        "text_ocr_original": "pationes quibus indies distineor maximæ, aliquid excu-"
       },
       {
         "line_id": "p0030_body_l0006",
@@ -138,9 +139,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 6,
         "text_gold": "sationis ab æquis, ut spero, rerum æstimatoribus im-",
-        "text_ocr_original": "sationis ab æquis, ut spero, rerum æstimatoribus im-",
-        "seq": 6
+        "text_ocr_original": "sationis ab æquis, ut spero, rerum æstimatoribus im-"
       },
       {
         "line_id": "p0030_body_l0007",
@@ -154,9 +155,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 7,
         "text_gold": "petrabunt. Dublinii, anno CIƆ IƆC XXXIX. IV. Non.",
-        "text_ocr_original": "petrabunt. Dublinii, anno CIƆ IƆC XXXIX. IV. Non.",
-        "seq": 7
+        "text_ocr_original": "petrabunt. Dublinii, anno CIƆ IƆC XXXIX. IV. Non."
       },
       {
         "line_id": "p0030_body_l0008",
@@ -168,11 +169,11 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0030",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 8,
         "text_gold": "August.",
-        "text_ocr_original": "August.",
-        "seq": 8
+        "text_ocr_original": "August."
       }
     ],
     "catchword": [],
@@ -188,9 +189,9 @@
         "region": "header",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "PRÆFATIO. 9",
-        "text_ocr_original": "PRÆFATIO. 9",
-        "seq": 1
+        "text_ocr_original": "PRÆFATIO. 9"
       }
     ],
     "marginalia": [
@@ -205,9 +206,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "Bradwardin. Præfat. in libros de causa Dei contra Pelag.",
-        "text_ocr_original": "Bradwardin. Præfat. in libros de causa Dei contra Pelag.",
-        "seq": 1
+        "text_ocr_original": "Bradwardin. Præfat. in libros de causa Dei contra Pelag."
       }
     ]
   },

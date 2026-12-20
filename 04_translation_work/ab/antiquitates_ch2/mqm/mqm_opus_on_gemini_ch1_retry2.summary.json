@@ -1,0 +1,21 @@
+{
+  "label": "opus-gemini-ch1-retry2",
+  "judge_provider": "anthropic",
+  "judge_model": "claude-opus-4-8",
+  "segments_file": "..\\..\\04_translation_work\\ab\\antiquitates_ch2\\mqm\\gemini_ch1_retry2.jsonl",
+  "units_scored": 4,
+  "mean_score_0_100": 94.75,
+  "total_issues": 1,
+  "mqm_penalty_per_100_src_tokens": 0.943,
+  "by_severity": {
+    "minor": 1
+  },
+  "by_dimension": {
+    "Accuracy": 1
+  },
+  "classification_distribution": {
+    "9-excellent": 2,
+    "8-very good": 1,
+    "10-perfect": 1
+  }
+}

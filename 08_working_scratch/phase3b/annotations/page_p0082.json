@@ -151,7 +151,7 @@
       "kind": "citation",
       "marker_id": "m",
       "marker_number": 9,
-      "notes": "",
+      "notes": "OCR 'procœmio'; scan proœmio.",
       "page_id": "p0082",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -160,7 +160,7 @@
         "p0082_marginalia_l0009"
       ],
       "source_region": "marginalia",
-      "text_gold": "Appianus in procœmio histor. Τῆς Βρεττανίδος νήσου τὸ κράτιστον ἔχουσιν ὑπὲρ ἥμισυ, οὐδὲν τῆς ἄλλης δεόμενοι· Οὐ γὰρ εὔφορος αὐτοῖς ἐστὶ οὐδ’ ἣν ἔχουσι.",
+      "text_gold": "Appianus in proœmio histor. Τῆς Βρεττανίδος νήσου τὸ κράτιστον ἔχουσιν ὑπὲρ ἥμισυ, οὐδὲν τῆς ἄλλης δεόμενοι· Οὐ γὰρ εὔφορος αὐτοῖς ἐστὶ οὐδ’ ἣν ἔχουσι.",
       "text_ocr_original": "Appianus in procœmio histor. Τῆς Βρεττανίδος νήσου τὸ κράτιστον"
     },
     {
@@ -205,7 +205,7 @@
       "kind": "citation",
       "marker_id": "p",
       "marker_number": 12,
-      "notes": "",
+      "notes": "No number follows 'lib.' in the print; 1687 ed. p.23 (PDF 44) has none either. This note is in 1687 ed. p.23 (PDF 44) but not in the 1639 edition or its additions.",
       "page_id": "p0082",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -256,7 +256,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:11:06+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.8: 'Caledonia' is as printed, and so 1687 ed. p.23 (PDF 44); 1639 ed. p.42 (PDF 71) has Albania.; fn m: OCR 'procœmio'; scan proœmio.; fn p: No number follows 'lib.' in the print; 1687 ed. p.23 (PDF 44) has none either. Chapter III edition comparison 2026-12-19: l.8: 'illud' and 'maximam hodiernæ Scotiæ partem complexa' are also new in 1687 ed. p.23 (PDF 44); 1639 ed. p.42 (PDF 71) has 'Ultra vallum erat ea Britanniæ pars quæ Albania appellatur'. l.16: 1639 ed. p.42 (PDF 71) and 1687 ed. p.23 (PDF 44) have 'cum Bedâ affirmat'. The circumflex marks the ablative: 'affirms with Bede'. l.17: 1639 p.42 (PDF 71) has 'liberò'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'libere'. fn p: This note is in 1687 ed. p.23 (PDF 44) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 99.67,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -272,21 +276,31 @@
   "page_id": "p0082",
   "page_num": 82,
   "part": "part1",
+  "printed_page_num": "61",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 40,
             "footnote_id": "p0082_fn_001",
-            "char_offset": 40
+            "number": 1
           },
           {
-            "number": 2,
+            "char_offset": 49,
             "footnote_id": "p0082_fn_002",
-            "char_offset": 49
+            "number": 2
           }
         ],
         "notes": "",
@@ -302,33 +316,42 @@
         "text_ocr_original": "sed pluribus regibus paruisse, ex Cæsare, Diodoro,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 8,
             "footnote_id": "p0082_fn_003",
-            "char_offset": 8
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 14,
             "footnote_id": "p0082_fn_004",
-            "char_offset": 14
+            "number": 4
           },
           {
-            "number": 5,
+            "char_offset": 24,
             "footnote_id": "p0082_fn_005",
-            "char_offset": 24
+            "number": 5
           },
           {
-            "number": 6,
+            "char_offset": 32,
             "footnote_id": "p0082_fn_006",
-            "char_offset": 32
+            "number": 6
           },
           {
-            "number": 7,
+            "char_offset": 39,
             "footnote_id": "p0082_fn_007",
-            "char_offset": 39
+            "number": 7
           }
         ],
         "notes": "",
@@ -344,18 +367,27 @@
         "text_ocr_original": "Strabone, Mela, Suetonio, Tacito, Dione, ipsoque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 5,
             "footnote_id": "p0082_fn_008",
-            "char_offset": 5
+            "number": 8
           },
           {
-            "number": 9,
+            "char_offset": 33,
             "footnote_id": "p0082_fn_009",
-            "char_offset": 33
+            "number": 9
           }
         ],
         "notes": "",
@@ -371,6 +403,15 @@
         "text_ocr_original": "Gilda manifestum est: et meliorem partem insulæ jam-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -387,13 +428,22 @@
         "text_ocr_original": "dudum in provinciam a Romanis redactam, ac non ita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 10,
+            "char_offset": 23,
             "footnote_id": "p0082_fn_010",
-            "char_offset": 23
+            "number": 10
           }
         ],
         "notes": "",
@@ -409,6 +459,15 @@
         "text_ocr_original": "pridem sub Antonino Pio a cæteris indomitis gentibus in-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -425,6 +484,15 @@
         "text_ocr_original": "terjecto vallo diremptam esse, norunt vel mediocriter in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -441,10 +509,19 @@
         "text_ocr_original": "hisce studiis versati."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0008",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Caledonia' is as printed, and so 1687 ed. p.23 (PDF 44); 1639 ed. p.42 (PDF 71) has Albania. 'illud' and 'maximam hodiernæ Scotiæ partem complexa' are also new in 1687 ed. p.23 (PDF 44); 1639 ed. p.42 (PDF 71) has 'Ultra vallum erat ea Britanniæ pars quæ Albania appellatur'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -457,6 +534,15 @@
         "text_ocr_original": "Ultra vallum illud erat ea Britanniæ pars quæ Caledonia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -473,6 +559,15 @@
         "text_ocr_original": "appellabatur, maximam hodiernæ Scotiæ partem com-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -489,6 +584,15 @@
         "text_ocr_original": "plexa: in qua sub Victore I. Eleutheri successore, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -505,6 +609,15 @@
         "text_ocr_original": "Severo imperatore primum receptam esse fidem Chris-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -521,6 +634,15 @@
         "text_ocr_original": "tianam, Scotorum tradunt historici. Quanquam au-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -537,6 +659,15 @@
         "text_ocr_original": "thor annalium lingua Anglo-Saxonica ante sexcentos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -553,6 +684,15 @@
         "text_ocr_original": "annos scriptorum, hanc ipsam Eleutheri et Lucii his-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -569,16 +709,25 @@
         "text_ocr_original": "toriam ad Severi tempora referat, quem anno Domini"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 11,
+            "char_offset": 40,
             "footnote_id": "p0082_fn_011",
-            "char_offset": 40
+            "number": 11
           }
         ],
-        "notes": "",
+        "notes": "1639 ed. p.42 (PDF 71) and 1687 ed. p.23 (PDF 44) have 'cum Bedâ affirmat'. The circumflex marks the ablative: 'affirms with Bede'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -591,16 +740,25 @@
         "text_ocr_original": "CLXXXIX. imperium adeptum esse, cum Beda affirmat."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 12,
+            "char_offset": 15,
             "footnote_id": "p0082_fn_012",
-            "char_offset": 15
+            "number": 12
           }
         ],
-        "notes": "",
+        "notes": "1639 p.42 (PDF 71) has 'liberò'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'libere'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -613,6 +771,15 @@
         "text_ocr_original": "Nec desunt, qui in hac insulæ parte quam Britanni libere"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -629,13 +796,22 @@
         "text_ocr_original": "possederunt Lucium regnasse existiment; et Tertullia-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 13,
+            "char_offset": 3,
             "footnote_id": "p0082_fn_013",
-            "char_offset": 3
+            "number": 13
           }
         ],
         "notes": "",
@@ -651,6 +827,15 @@
         "text_ocr_original": "num hic testem advocent sub Severi imperio scribentem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -667,6 +852,15 @@
         "text_ocr_original": "“ Britannorum inaccessa Romanis loca Christo subdita.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -683,6 +877,15 @@
         "text_ocr_original": "In citeriore tamen insulæ parte a Lucio Christianam fidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -699,6 +902,15 @@
         "text_ocr_original": "propagatam fuisse, communis scriptorum nostrorum est sen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -715,6 +927,15 @@
         "text_ocr_original": "tentia: pro qua etiam facit, quod de Cambro-Britannis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -731,13 +952,22 @@
         "text_ocr_original": "refert Gotcelinus Bertinianus monachus; eos Augustino"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0082_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 14,
+            "char_offset": 43,
             "footnote_id": "p0082_fn_014",
-            "char_offset": 43
+            "number": 14
           }
         ],
         "notes": "",
@@ -1059,6 +1289,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "61"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -7,17 +7,17 @@
       "kind": "citation",
       "marker_id": "i",
       "marker_number": 1,
-      "notes": "",
+      "notes": "In 1687 ed. p.12 (PDF 33) this note stands in the text itself, in square brackets after 'Johannes Capgravius': '[& eo antiquior alius, ad marginem Matthæi Florilegi MS. (in bibliothecâ D. Jacobi Waræi) Melkinus (vel potius Mewynus) qui ante Merlinum fuit, ... hæc dicit; Joseph ...] In vitâ Josephi, Melkinum addit'. 'Alius' is another writer older than Capgrave, the one who wrote in that margin. Melkinus is the author this writer quotes, not the 'alius'. The note is not in 1639 or its additions.",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Et eo antiquior alius, ad marginem Matthæi Florilegi MS. in bibliotheca D. Jacobi Waræi, Melkinus (vel potius Mewynus) qui ante Merlinum fuit, inter cætera gesta de temporibus Britonum in libro suo hæc dicit; “Joseph ab Arimathia nobilis decurio in insula Avaloniæ cum XI. sociis suis somnum cepit perpetuum: et jacet in meridiano angulo lineæ bifurcatæ oratorii adorandæ virginis. Habet enim secum duo vascula argentea alba cruore et sudore magni prophetæ Jesu perimpleta. Et per multum tempus ante diem Judicii ejus corpus integrum et illibatum reperietur; et erit apertum toti orbi terrarum. Tunc nec ros nec pluvia deficiet habitantibus insulam nobilissimam.",
-      "text_ocr_original": "Et eo antiquior alius, ad marginem Matthæi Florilegi MS. in bibliotheca",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Et eo antiquior alius, ad marginem Matthæi Florilegi MS. in bibliotheca"
     },
     {
       "body_line_id": "p0058_body_l0007",
@@ -25,17 +25,17 @@
       "kind": "citation",
       "marker_id": "k",
       "marker_number": 2,
-      "notes": "",
+      "notes": "This note is not in 1639. 1687 ed. p.12 (PDF 33) has the same words, 'in MS. Bibliothecâ Collegii S. Trinitat.' At p56 l.34 Ussher says of the same book 'qui MS. habetur in bibliotheca collegii S. Trinitatis', so 'MS.' most naturally means the book, not the library. 1687 ed. p.12 (PDF 33) goes on after 'monachus, &c.': 'Unde quidam Britonum vasic exor est, &c. Hucusque Melkinus.' Elrington leaves this out.",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0010"
       ],
       "source_region": "marginalia",
       "text_gold": "Nota monachi cujusdam Glastoniensis præfix. libro Guil. Malmes. de antiquit. Glaston. in MS. bibliotheca Collegii S. Trinitat. Cantabrig. Et subjecta chronico Glastoniensi in MS. bibliotheca Cottoniana. Tabula magna Glastoniensis, penes D. Gulielmum Howardum. Capgrav. in vita Josephi Arimath. &c. Johannes Glastoniens. monachus, &c.",
-      "text_ocr_original": "Nota monachi cujusdam Glastoniensis præfix. libro Guil. Malmes. de anti-",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Nota monachi cujusdam Glastoniensis præfix. libro Guil. Malmes. de anti-"
     },
     {
       "body_line_id": "p0058_body_l0012",
@@ -43,17 +43,17 @@
       "kind": "citation",
       "marker_id": "l",
       "marker_number": 3,
-      "notes": "",
+      "notes": "This reading, with those in notes o and p, is in 1687 ed. p.12 (PDF 33) but not in the 1639 edition or its additions.",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0015"
       ],
       "source_region": "marginalia",
       "text_gold": "al. Albadan.",
-      "text_ocr_original": "al. Albadan.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "al. Albadan."
     },
     {
       "body_line_id": "p0058_body_l0012",
@@ -64,14 +64,14 @@
       "notes": "",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0016"
       ],
       "source_region": "marginalia",
       "text_gold": "al. Masphati.",
-      "text_ocr_original": "al. Masphati.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "al. Masphati."
     },
     {
       "body_line_id": "p0058_body_l0014",
@@ -82,14 +82,14 @@
       "notes": "",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0017"
       ],
       "source_region": "marginalia",
       "text_gold": "al. Marmeria.",
-      "text_ocr_original": "al. Marmeria.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "al. Marmeria."
     },
     {
       "body_line_id": "p0058_body_l0017",
@@ -100,14 +100,14 @@
       "notes": "",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0018"
       ],
       "source_region": "marginalia",
       "text_gold": "al. præparatis.",
-      "text_ocr_original": "al. præparatis.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "al. præparatis."
     },
     {
       "body_line_id": "p0058_body_l0018",
@@ -118,19 +118,23 @@
       "notes": "",
       "page_id": "p0058",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 7,
       "source_marginalia_line_ids": [
         "p0058_marginalia_l0019"
       ],
       "source_region": "marginalia",
       "text_gold": "al. habitantibus. Jo. Glast.",
-      "text_ocr_original": "al. habitantibus. Jo. Glast.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "al. habitantibus. Jo. Glast."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:24:50+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.9: 'funere' is as printed; 1639 ed. p.22 (PDF 51) has funeris.; l.19: 'vascula' is as printed; 1639 ed. p.22 (PDF 51) has fassula.; l.20: OCR 'prophetiæ'; scan prophetæ. 1639 ed. p.22 (PDF 51) has Prophetæ.; l.22: 'toto orbi' is as printed; 1639 ed. p.22 (PDF 51) has toti orbi, as does footnote i here.; l.23: 'Et tunc' is as printed; 1639 ed. p.22 (PDF 51) has Ex tunc.; straight quotes made curly at l.4 Chapter II edition comparison 2026-12-19: fn i: In 1687 ed. p.12 (PDF 33) this note stands in the text itself, in square brackets after 'Johannes Capgravius': '[& eo antiquior alius, ad marginem Matthæi Florilegi MS. (in bibliothecâ D. Jacobi Waræi) Melkinus (vel potius Mewynus) qui ante Merlinum fuit, ... hæc dicit; Joseph ...] In vitâ Josephi, Melkinum addit'. 'Alius' is another writer older than Capgrave, the one who wrote in that margin. Melkinus is the author this writer quotes, not the 'alius'. The note is not in 1639 or its additions. l.9: 1687 ed. p.12 (PDF 33) also has 'funere'; 'funeris' (1639) is the form that goes with 'avida', 'greedy for the death'. l.19: Ussher's additions to 1639 (p.975, PDF 1008) correct 'fassula' to 'vascula', so Elrington's reading is right. l.22: 1687 ed. p.12 (PDF 33) also has 'toto orbi'. l.23: 1687 ed. p.12 (PDF 33) also has 'Et tunc'; 1639 has 'Ex tunc', 'from then on'. fn k: This note is not in 1639. 1687 ed. p.12 (PDF 33) has the same words, 'in MS. Bibliothecâ Collegii S. Trinitat.' At p56 l.34 Ussher says of the same book 'qui MS. habetur in bibliotheca collegii S. Trinitatis', so 'MS.' most naturally means the book, not the library. fn k: 1687 ed. p.12 (PDF 33) goes on after 'monachus, &c.': 'Unde quidam Britonum vasic exor est, &c. Hucusque Melkinus.' Elrington leaves this out. fn l: This reading, with those in notes o and p, is in 1687 ed. p.12 (PDF 33) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -146,9 +150,19 @@
   "page_id": "p0058",
   "page_num": 58,
   "part": "part1",
+  "printed_page_num": "37",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -165,6 +179,15 @@
         "text_ocr_original": "scriptor Christianus, qui propter excellentem eruditionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -181,6 +204,15 @@
         "text_ocr_original": "sapiens cognominatur, ante mille fere et centum annos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -197,6 +229,15 @@
         "text_ocr_original": "memoriæ prodidit; et omnes deinde Anglorum annales"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -209,17 +250,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "confirmant.\"",
+        "text_gold": "confirmant.”",
         "text_ocr_original": "confirmant.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 19,
             "footnote_id": "p0058_fn_001",
-            "char_offset": 19
+            "number": 1
           }
         ],
         "notes": "",
@@ -235,6 +285,15 @@
         "text_ocr_original": "Johannes Capgravius, in vita Josephi, his alium etiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -251,13 +310,22 @@
         "text_ocr_original": "testem addit Melkinum, quem ante Merlinum fuisse ait."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0007",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 41,
             "footnote_id": "p0058_fn_002",
-            "char_offset": 41
+            "number": 2
           }
         ],
         "notes": "",
@@ -273,6 +341,15 @@
         "text_ocr_original": "Ejus hæc producuntur verba, quæ ex variis exemplaribus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -289,10 +366,19 @@
         "text_ocr_original": "descripta hic exhibemus, licet quæ legantur prorsus indig-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0009",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'funere' is as printed; 1639 ed. p.22 (PDF 51) has funeris. 1687 ed. p.12 (PDF 33) also has 'funere'; 'funeris' (1639) is the form that goes with 'avida', 'greedy for the death'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -305,6 +391,15 @@
         "text_ocr_original": "na. “Insula Avallonis avida funere paganorum præ cæte-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -321,6 +416,15 @@
         "text_ocr_original": "ris in orbe ad sepulturam eorum omnium sperulis prophetiæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -337,18 +441,27 @@
         "text_ocr_original": "vaticinantibus decorata, et in futurum ornata, erit altissi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 25,
             "footnote_id": "p0058_fn_003",
-            "char_offset": 25
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 42,
             "footnote_id": "p0058_fn_004",
-            "char_offset": 42
+            "number": 4
           }
         ],
         "notes": "",
@@ -364,6 +477,15 @@
         "text_ocr_original": "mum laudantibus. Abbadare potens in Saphat, paga-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -380,13 +502,22 @@
         "text_ocr_original": "norum nobilissimus, cum centum et quatuor millibus, dor-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 50,
             "footnote_id": "p0058_fn_005",
-            "char_offset": 50
+            "number": 5
           }
         ],
         "notes": "",
@@ -402,6 +533,15 @@
         "text_ocr_original": "mitionem ibi accepit. Inter quos Joseph de Marmore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -418,6 +558,15 @@
         "text_ocr_original": "(ab Arimathia nomine) cepit somnum perpetuum. Et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -434,13 +583,22 @@
         "text_ocr_original": "jacet in linea bifurcata juxta meridianum angulum oratorii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 18,
             "footnote_id": "p0058_fn_006",
-            "char_offset": 18
+            "number": 6
           }
         ],
         "notes": "",
@@ -456,13 +614,22 @@
         "text_ocr_original": "cratibus præparatæ super potentem adorandam virginem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 39,
             "footnote_id": "p0058_fn_007",
-            "char_offset": 39
+            "number": 7
           }
         ],
         "notes": "",
@@ -478,10 +645,19 @@
         "text_ocr_original": "supradictis sperulatis locum habentibus tredecim. Habet"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0019",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'vascula' is as printed; 1639 ed. p.22 (PDF 51) has fassula. Ussher's additions to 1639 (p.975, PDF 1008) correct 'fassula' to 'vascula', so Elrington's reading is right.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -494,10 +670,19 @@
         "text_ocr_original": "enim secum Joseph in sarcophago duo vascula alba et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0020",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'prophetiæ'; scan prophetæ. 1639 ed. p.22 (PDF 51) has Prophetæ.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -506,10 +691,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "argentea, cruore prophetiæ Jesu et sudore perimpleta.",
+        "text_gold": "argentea, cruore prophetæ Jesu et sudore perimpleta.",
         "text_ocr_original": "argentea, cruore prophetiæ Jesu et sudore perimpleta."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -526,10 +720,19 @@
         "text_ocr_original": "Cum reperietur ejus sarcophagum integrum, illibatum, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0022",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'toto orbi' is as printed; 1639 ed. p.22 (PDF 51) has toti orbi, as does footnote i here. 1687 ed. p.12 (PDF 33) also has 'toto orbi'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -542,10 +745,19 @@
         "text_ocr_original": "futuris temporibus videbitur; et erit apertum toto orbi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0023",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Et tunc' is as printed; 1639 ed. p.22 (PDF 51) has Ex tunc. 1687 ed. p.12 (PDF 33) also has 'Et tunc'; 1639 has 'Ex tunc', 'from then on'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -558,6 +770,15 @@
         "text_ocr_original": "terrarum. Et tunc nec aqua nec ros cœli insulam nobi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0058_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -880,6 +1101,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "37"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

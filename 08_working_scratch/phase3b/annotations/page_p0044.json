@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "p",
       "marker_number": 2,
-      "notes": "Citation for Persons first, then a cross-reference via \"Vid.\" to Pontanus's history of Guelders. The pairing is interesting — Ussher is pointing to a corroborating discussion elsewhere.",
+      "notes": "Citation for Persons first, then a cross-reference via \"Vid.\" to Pontanus's history of Guelders. The pairing is interesting — Ussher is pointing to a corroborating discussion elsewhere. The reference to Pontanus is in the 1687 edition but not in 1639.",
       "page_id": "p0044",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -43,7 +43,7 @@
       "kind": "other",
       "marker_id": "q",
       "marker_number": 3,
-      "notes": "The whole thing is footnote q:  Citation — Martial. lib. 11. epigram. 4 Quotation — the actual couplet (Et qui purpureis jam tertia nomina fastis / Iane, refers Nervæ) Historical gloss — explaining that Trajan was also called Nerva after adoption Supporting citation — Aelian's Tactics in Greek as proof  It's one continuous note, moving from source location to quoted evidence to interpretive argument. I was wrong to treat it as a separate unnumbered item — the verse and the Aelian discussion are all part of q's apparatus, building the chronological case about Martial's dating.",
+      "notes": "The whole thing is footnote q:  Citation — Martial. lib. 11. epigram. 4 Quotation — the actual couplet (Et qui purpureis jam tertia nomina fastis / Iane, refers Nervæ) Historical gloss — explaining that Trajan was also called Nerva after adoption Supporting citation — Aelian's Tactics in Greek as proof  It's one continuous note, moving from source location to quoted evidence to interpretive argument. I was wrong to treat it as a separate unnumbered item — the verse and the Aelian discussion are all part of q's apparatus, building the chronological case about Martial's dating. 'epigram. 4.' is as printed; 1639 ed. p.12 (PDF 41) has 5. 1687 also has 5.",
       "page_id": "p0044",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:21:41+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: l.25: OCR 'occurrrunt'; scan occurrunt.; fn q: 'epigram. 4.' is as printed; 1639 ed. p.12 (PDF 41) has 5. Chapter I edition comparison 2026-12-19: fn p: The reference to Pontanus is in the 1687 edition but not in 1639. fn q: 1687 also has 5.",
     "ocr_confidence_avg": 99.54,
     "ocr_confidence_min": 98,
     "ocr_engine": "gemini",
@@ -74,9 +78,19 @@
   "page_id": "p0044",
   "page_num": 44,
   "part": "part1",
+  "printed_page_num": "23",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -93,6 +107,15 @@
         "text_ocr_original": "faciat. Et quo Pudentem maritum, centurionem aut pri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -109,6 +132,15 @@
         "text_ocr_original": "mipilarem in Britannia vel Germania militantem, exulem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -125,6 +157,15 @@
         "text_ocr_original": "in Scotiam, ob Christianæ pietatis professionem, extra Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -141,6 +182,15 @@
         "text_ocr_original": "mani imperii fines, relegatum fuisse colligit, ex illo Marti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -157,13 +207,22 @@
         "text_ocr_original": "alis carmine :"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 7,
             "footnote_id": "p0044_fn_001",
-            "char_offset": 7
+            "number": 1
           }
         ],
         "notes": "",
@@ -179,6 +238,15 @@
         "text_ocr_original": "Cernere Parrhasios dum te juvat, Aule, triones"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -195,6 +263,15 @@
         "text_ocr_original": "Cominus et Scythici sidera ferre poli."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -211,6 +288,15 @@
         "text_ocr_original": "Ubi argutissimus criticus Scotici vocabulum, pro Scythici,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -227,6 +313,15 @@
         "text_ocr_original": "reponendum esse conjicit: oblitus, apud Claudianum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -243,6 +338,15 @@
         "text_ocr_original": "Apollinarem Sidonium ac veteres illos, primam Scotici"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -259,6 +363,15 @@
         "text_ocr_original": "nominis syllabam semper productam legi; et in antiquis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -275,6 +388,15 @@
         "text_ocr_original": "manuscriptis Scottos geminata litera passim exarari con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -291,13 +413,22 @@
         "text_ocr_original": "suevisse. Neque sui dissimilis est, quum addit, Perso-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 13,
             "footnote_id": "p0044_fn_002",
-            "char_offset": 13
+            "number": 2
           }
         ],
         "notes": "",
@@ -313,6 +444,15 @@
         "text_ocr_original": "nium “probare in conversione Anglicana Claudiam non"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -329,6 +469,15 @@
         "text_ocr_original": "potuisse esse Anglam,” quasi quisquam eam Dempsteri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -345,6 +494,15 @@
         "text_ocr_original": "insaniret insaniam, ut Claudiæ temporibus Angliam quæ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -361,6 +519,15 @@
         "text_ocr_original": "reret in Britannia: aut id argumentatione sua conficere non"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -377,6 +544,15 @@
         "text_ocr_original": "conaretur Personius, B. Claudiam cujus Paulus meminit,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -393,6 +569,15 @@
         "text_ocr_original": "non fuisse Britannam illam, cujus formæ decus Trajano"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -409,6 +594,15 @@
         "text_ocr_original": "imperante Martialis laudaverit; et consequenter, absque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -425,6 +619,15 @@
         "text_ocr_original": "ullo fundamento vel Scotam constitui vel Anglam. Quan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -441,6 +644,15 @@
         "text_ocr_original": "quam argumentum illud, quo potissimum ille nititur, a"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -457,6 +669,15 @@
         "text_ocr_original": "temporis ratione deductum, non multum urgeat. Neque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -473,16 +694,25 @@
         "text_ocr_original": "enim si in undecimo quem citavimus epigrammatum libello"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 20,
             "footnote_id": "p0044_fn_003",
-            "char_offset": 21
+            "number": 3
           }
         ],
-        "notes": "",
+        "notes": "OCR 'occurrrunt'; scan occurrunt.",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -491,10 +721,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "occurrrunt aliqua sub tertio vel Nervæ vel Trajani consu-",
+        "text_gold": "occurrunt aliqua sub tertio vel Nervæ vel Trajani consu-",
         "text_ocr_original": "occurrrunt aliqua sub tertio vel Nervæ vel Trajani consu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -511,6 +750,15 @@
         "text_ocr_original": "latu conscripta carmina; sequetur, et reliqua omnia eodem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -527,6 +775,15 @@
         "text_ocr_original": "tempore fuisse composita. Et licet sub Trajano mortem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -543,6 +800,15 @@
         "text_ocr_original": "poeta obierit: senem tamen decessisse cogitandum est, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0044_body_l0029",
         "marker_id": "",
         "markers": [],

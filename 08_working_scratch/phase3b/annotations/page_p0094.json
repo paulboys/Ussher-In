@@ -7,17 +7,17 @@
       "kind": "citation",
       "marker_id": "y",
       "marker_number": 1,
-      "notes": "",
+      "notes": "This note is not in 1639 ed. p.52 (PDF 81). 1687 ed. p.28 (PDF 49) has 'Vid. supr. cap. 3.' without a page; the page number is Elrington's.",
       "page_id": "p0094",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0094_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Vid. supr. cap. 3. pag. 49.",
-      "text_ocr_original": "Vid. supr. cap. 3. pag. 49.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Vid. supr. cap. 3. pag. 49."
     },
     {
       "body_line_id": "p0094_body_l0004",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0094",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0094_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Naucler. chronograph. volum. 2. generat. 6.",
-      "text_ocr_original": "Naucler. chronograph. volum. 2. generat. 6.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Naucler. chronograph. volum. 2. generat. 6."
     },
     {
       "body_line_id": "p0094_body_l0029",
@@ -45,20 +45,24 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0094",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0094_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Demochar. de Missa, tom. 2. cap. 37.",
-      "text_ocr_original": "Demochar. de Missa, tom. 2. cap. 37.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Demochar. de Missa, tom. 2. cap. 37."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-20T22:30:24+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter IV OCR review 2026-12-19: l.18: 'qui sedit' is as printed, and so 1639 ed. p.52 (PDF 81); 1687 ed. p.29 (PDF 50) has 'quæ sedit'.; l.32: The passage from 'De eodem Marcello' to 'ex Anglia' (p95 l.2) is in 1687 ed. p.29 (PDF 50) but not in 1639 ed. p.53 (PDF 82). Ussher's additions at the end of the 1639 edition, p.976 (PDF 1009), have it. Chapter IV edition comparison 2026-12-19: fn y: This note is not in 1639 ed. p.52 (PDF 81). 1687 ed. p.28 (PDF 49) has 'Vid. supr. cap. 3.' without a page; the page number is Elrington's.",
     "ocr_confidence_avg": 95,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -68,15 +72,25 @@
     ],
     "ocr_page_summary": "Page 73. Latin text. Contains superscript markers and footnotes.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0094",
   "page_num": 94,
   "part": "part1",
+  "printed_page_num": "73",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -86,13 +100,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "mothei, sed ex verbis Naucleri minus recte perceptis",
         "text_ocr_original": "mothei, sed ex verbis Naucleri minus recte perceptis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -102,13 +125,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "hausisse videntur. Ille enim hanc Lucii et Eleutheri his-",
         "text_ocr_original": "hausisse videntur. Ille enim hanc Lucii et Eleutheri his-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -118,25 +150,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "toriam pertractans, verba illa subjicit, quæ de Timotheo",
         "text_ocr_original": "toriam pertractans, verba illa subjicit, quæ de Timotheo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 21,
             "footnote_id": "p0094_fn_001",
-            "char_offset": 21
+            "number": 1
           },
           {
-            "number": 2,
+            "char_offset": 42,
             "footnote_id": "p0094_fn_002",
-            "char_offset": 42
+            "number": 2
           }
         ],
         "notes": "",
@@ -145,13 +186,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "isto agentes superius apposuimus. “Invenio tamen in",
         "text_ocr_original": "isto agentes superius apposuimus. “Invenio tamen in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -161,13 +211,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "legenda sancti Timothei apostoli, quod venerit in Britan-",
         "text_ocr_original": "legenda sancti Timothei apostoli, quod venerit in Britan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -177,13 +236,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "niam, et Lucium ejus gentis regem cum tota insula ad",
         "text_ocr_original": "niam, et Lucium ejus gentis regem cum tota insula ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -193,13 +261,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "fidem Christi converterit. Et illud magis concordat le-",
         "text_ocr_original": "fidem Christi converterit. Et illud magis concordat le-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -209,13 +286,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "gendæ sancti Lucii, quæ habetur in ecclesia Curiensi.”",
         "text_ocr_original": "gendæ sancti Lucii, quæ habetur in ecclesia Curiensi.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -225,13 +311,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Ubi Timotheum, non Eleutherum in Britanniam venisse",
         "text_ocr_original": "Ubi Timotheum, non Eleutherum in Britanniam venisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -241,13 +336,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "significare voluit Nauclerus: quod Curiensis ecclesiæ an-",
         "text_ocr_original": "significare voluit Nauclerus: quod Curiensis ecclesiæ an-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -257,13 +361,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "nalibus magis convenit, in quibus Lucius Timothei disci-",
         "text_ocr_original": "nalibus magis convenit, in quibus Lucius Timothei disci-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -273,13 +386,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "pulus statuitur. “Hic beati Timothei D. Pauli discipuli",
         "text_ocr_original": "pulus statuitur. “Hic beati Timothei D. Pauli discipuli"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -289,13 +411,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "instructione ad fidem religionemque Christi inductus est:",
         "text_ocr_original": "instructione ad fidem religionemque Christi inductus est:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -305,13 +436,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "ut videas quam mature illud regnum ad Christum con-",
         "text_ocr_original": "ut videas quam mature illud regnum ad Christum con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -321,13 +461,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "cesserit.” inquit Petrus Cratepolius, in libello de sanctis",
         "text_ocr_original": "cesserit.” inquit Petrus Cratepolius, in libello de sanctis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -337,13 +486,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Germaniæ, et author antiquior, Notkerus Balbulus, in",
         "text_ocr_original": "Germaniæ, et author antiquior, Notkerus Balbulus, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -353,29 +511,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "martyrologio, ad VIII. Kalend. Junii: “Romæ, Eleu-",
         "text_ocr_original": "martyrologio, ad VIII. Kalend. Junii: “Romæ, Eleu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0018",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'qui sedit' is as printed, and so 1639 ed. p.52 (PDF 81); 1687 ed. p.29 (PDF 50) has 'quæ sedit'.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "therii papæ, qui sedit in episcopatu annis quindecim, et",
         "text_ocr_original": "therii papæ, qui sedit in episcopatu annis quindecim, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -385,13 +561,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "accepit epistolas a Lucio Britannorum rege, ut per ejus",
         "text_ocr_original": "accepit epistolas a Lucio Britannorum rege, ut per ejus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -401,13 +586,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "mandatum fieret Christianus. Quod et factum refertur",
         "text_ocr_original": "mandatum fieret Christianus. Quod et factum refertur"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -417,13 +611,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "per Timotheum virum sanctum.” Sed quisnam ille Timo-",
         "text_ocr_original": "per Timotheum virum sanctum.” Sed quisnam ille Timo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -433,13 +636,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "theus fuerit, Notkerus non explicat: an diaconus, cujus",
         "text_ocr_original": "theus fuerit, Notkerus non explicat: an diaconus, cujus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -449,13 +661,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "memoriam in Britannia ad XII. Kalendas Junii celebrari,",
         "text_ocr_original": "memoriam in Britannia ad XII. Kalendas Junii celebrari,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -465,13 +686,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "idem author est; an vero presbyter, cujus ipse ad XII.",
         "text_ocr_original": "idem author est; an vero presbyter, cujus ipse ad XII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -481,13 +711,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "Kalendas Julii ita meminit: “Romæ depositio beati No-",
         "text_ocr_original": "Kalendas Julii ita meminit: “Romæ depositio beati No-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -497,13 +736,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "vati, fratris Timothei presbyteri; qui a beatis apostolis",
         "text_ocr_original": "vati, fratris Timothei presbyteri; qui a beatis apostolis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -513,13 +761,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "eruditi sunt:” de quo in superioribus satis multa diximus.",
         "text_ocr_original": "eruditi sunt:” de quo in superioribus satis multa diximus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -529,20 +786,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "Marcellum, qui ab anno salutis CXCI. usque ad CCXX.",
         "text_ocr_original": "Marcellum, qui ab anno salutis CXCI. usque ad CCXX."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 43,
             "footnote_id": "p0094_fn_003",
-            "char_offset": 43
+            "number": 3
           }
         ],
         "notes": "",
@@ -551,13 +817,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "Tungrorum episcopus fuisse dicitur, “Lucium Britanniæ",
         "text_ocr_original": "Tungrorum episcopus fuisse dicitur, “Lucium Britanniæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -567,13 +842,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "principem tota cum gente prædicatione sua permovisse,” in",
         "text_ocr_original": "principem tota cum gente prædicatione sua permovisse,” in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -583,29 +867,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "Tungrensium episcoporum indiculo refert Antonius Mon-",
         "text_ocr_original": "Tungrensium episcoporum indiculo refert Antonius Mon-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0032",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The passage from 'De eodem Marcello' to 'ex Anglia' (p95 l.2) is in 1687 ed. p.29 (PDF 50) but not in 1639 ed. p.53 (PDF 82). Ussher's additions at the end of the 1639 edition, p.976 (PDF 1009), have it.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "chiacenus Demochares. De eodem Marcello, ex chroni-",
         "text_ocr_original": "chiacenus Demochares. De eodem Marcello, ex chroni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -615,13 +917,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "cis Tungrensium, similia refert Nussiensis monachus in",
         "text_ocr_original": "cis Tungrensium, similia refert Nussiensis monachus in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -631,13 +942,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "magno chronico Belgico a Johanne Pistorio edito: “Iste",
         "text_ocr_original": "magno chronico Belgico a Johanne Pistorio edito: “Iste"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -647,13 +967,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
         "text_gold": "prædicavit ultra mare: et obtinuit ut Lucius rex Britanniæ",
         "text_ocr_original": "prædicavit ultra mare: et obtinuit ut Lucius rex Britanniæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0094_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -663,7 +992,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 36,
         "text_gold": "mandarit Eleutherio papæ, quod cum gente sua vellet",
@@ -681,7 +1010,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0094",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. IV. ANTIQUITATES. 73",
@@ -736,6 +1065,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "73"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

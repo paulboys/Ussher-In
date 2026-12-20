@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0126",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0126_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Balæ. script. Britann. centur. 1. cap. 55.",
-      "text_ocr_original": "Balæ. script. Britann. centur. 1. cap. 55.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Balæ. script. Britann. centur. 1. cap. 55."
     },
     {
       "body_line_id": "p0126_body_l0007",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0126",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0126_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Polychronic. lib. 5. cap. 6. et 10.",
-      "text_ocr_original": "Polychronic. lib. 5. cap. 6. et 10.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Polychronic. lib. 5. cap. 6. et 10."
     },
     {
       "body_line_id": "p0126_body_l0012",
@@ -43,17 +43,17 @@
       "kind": "citation",
       "marker_id": "g",
       "marker_number": 3,
-      "notes": "",
+      "notes": "OCR 'acadeiniæ'; scan academiæ. 1639 ed. p.82 margin (PDF 111): Academiæ.",
       "page_id": "p0126",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0126_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Marian. chronic. MS. in publica Oxoniensis acadeiniæ bibliotheca.",
-      "text_ocr_original": "Marian. chronic. MS. in publica Oxoniensis acadeiniæ bibliotheca.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Marian. chronic. MS. in publica Oxoniensis academiæ bibliotheca.",
+      "text_ocr_original": "Marian. chronic. MS. in publica Oxoniensis acadeiniæ bibliotheca."
     },
     {
       "body_line_id": "p0126_body_l0032",
@@ -63,20 +63,20 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0126",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0126_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Britan. hist. lib. 11. cap. 3.",
-      "text_ocr_original": "Britan. hist. lib. 11. cap. 3.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Britan. hist. lib. 11. cap. 3."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: fn g corrected; joined letters (ﬀ/ﬃ) or extra spaces normalised in l.27. Chapter V edition comparison 2026-12-19: l.12: The full stop after 'scribit' agrees with 1639 ed. p.82 (PDF 111); 1687 ed. p.44 (PDF 65) runs on without a stop.",
     "ocr_confidence_avg": 97.46,
     "ocr_confidence_min": 92,
     "ocr_engine": "gemini",
@@ -86,15 +86,25 @@
     ],
     "ocr_page_summary": "Header with 'CAP. V.', 'ANTIQUITATES.', and '105'. Single column body text. Footnotes separated by a rule. Preserved ligatures 'æ', 'œ' and superscript footnote markers.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0126",
   "page_num": 126,
   "part": "part1",
+  "printed_page_num": "105",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -104,13 +114,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "in vita Davidis, Johannes Tinmuthensis, “ et fides sanis",
         "text_ocr_original": "in vita Davidis, Johannes Tinmuthensis, “ et fides sanis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -120,13 +139,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "pectoribus roboratur; et sanctus David totius Britanniæ",
         "text_ocr_original": "pectoribus roboratur; et sanctus David totius Britanniæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -136,13 +164,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "archiepiscopus constituitur, necnon civitas ejus totius pa-",
         "text_ocr_original": "archiepiscopus constituitur, necnon civitas ejus totius pa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -152,13 +189,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "triæ metropolis dedicatur, ita ut quicunque eam regeret,",
         "text_ocr_original": "triæ metropolis dedicatur, ita ut quicunque eam regeret,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -168,20 +214,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "archiepiscopus foret.” Anno Christi DXIX. eam syno-",
         "text_ocr_original": "archiepiscopus foret.” Anno Christi DXIX. eam syno-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 28,
             "footnote_id": "p0126_fn_001",
-            "char_offset": 28
+            "number": 1
           }
         ],
         "notes": "",
@@ -190,20 +245,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "dum coactam fuisse, Johannes Balæus asserit. Ranul-",
         "text_ocr_original": "dum coactam fuisse, Johannes Balæus asserit. Ranul-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0007",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 4,
             "footnote_id": "p0126_fn_002",
-            "char_offset": 4
+            "number": 2
           }
         ],
         "notes": "",
@@ -212,13 +276,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "phus vero Cestrensis, eodem anno quo in exilio mortuus",
         "text_ocr_original": "phus vero Cestrensis, eodem anno quo in exilio mortuus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -228,13 +301,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "est pontifex Romanus Sylverius, qui æræ Christianæ",
         "text_ocr_original": "est pontifex Romanus Sylverius, qui æræ Christianæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -244,13 +326,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "DXL. numeratur, Davidem “ præsulatum Menevensem”",
         "text_ocr_original": "DXL. numeratur, Davidem “ præsulatum Menevensem”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -260,13 +351,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "suscepisse; eodemque anno quo Gregorius magnus est",
         "text_ocr_original": "suscepisse; eodemque anno quo Gregorius magnus est"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -276,35 +376,53 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "defunctus, qui ejusdem epochæ DCIV. fuit, “ in Wallia",
         "text_ocr_original": "defunctus, qui ejusdem epochæ DCIV. fuit, “ in Wallia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 45,
             "footnote_id": "p0126_fn_003",
-            "char_offset": 45
+            "number": 3
           }
         ],
-        "notes": "",
+        "notes": "The full stop after 'scribit' agrees with 1639 ed. p.82 (PDF 111); 1687 ed. p.44 (PDF 65) runs on without a stop.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "obiisse,” scribit. Mariani Scoti interpolator, ad annum",
         "text_ocr_original": "obiisse,” scribit. Mariani Scoti interpolator, ad annum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -314,13 +432,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "Christi secundum Ecclesiam, (ut ille supputat) DLXV.",
         "text_ocr_original": "Christi secundum Ecclesiam, (ut ille supputat) DLXV."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -330,13 +457,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "secundum Dionysium vero (cujus rationes ecclesiæ nostræ",
         "text_ocr_original": "secundum Dionysium vero (cujus rationes ecclesiæ nostræ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -346,13 +482,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "sequi solent) DXLIII. Davidem “ Menevensem præsula-",
         "text_ocr_original": "sequi solent) DXLIII. Davidem “ Menevensem præsula-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -362,13 +507,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "tum in Wallia suscepisse” asserit. Priorem numerum",
         "text_ocr_original": "tum in Wallia suscepisse” asserit. Priorem numerum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -378,13 +532,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Radulphus de Baldock Londinensis episcopus in chro-",
         "text_ocr_original": "Radulphus de Baldock Londinensis episcopus in chro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -394,13 +557,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "nico suo simpliciter hic retinuit: eo anno “ Davidem,",
         "text_ocr_original": "nico suo simpliciter hic retinuit: eo anno “ Davidem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -410,13 +582,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "qui et Dewy dicitur, Menevensem episcopum factum",
         "text_ocr_original": "qui et Dewy dicitur, Menevensem episcopum factum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -426,13 +607,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "esse” annotans: ut et magnæ Glastoniensis tabulæ con-",
         "text_ocr_original": "esse” annotans: ut et magnæ Glastoniensis tabulæ con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -442,13 +632,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "sarcinator, “ anno Domini DLXV. (vel, ut alius ejusdem",
         "text_ocr_original": "sarcinator, “ anno Domini DLXV. (vel, ut alius ejusdem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -458,13 +657,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "cœnobii chronographus mavult, DLXVI.) Davidem archi-",
         "text_ocr_original": "cœnobii chronographus mavult, DLXVI.) Davidem archi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -474,13 +682,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "episcopum Menevensem Glastoniam venisse” referens.",
         "text_ocr_original": "episcopum Menevensem Glastoniam venisse” referens."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -490,13 +707,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "Ad mortis autem tempus quod attinet: Guilielmus",
         "text_ocr_original": "Ad mortis autem tempus quod attinet: Guilielmus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -506,13 +732,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "Malmesburiensis, in libro de Glastoniensis ecclesiæ",
         "text_ocr_original": "Malmesburiensis, in libro de Glastoniensis ecclesiæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -522,13 +757,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "antiquitate, et eum secutus Johannes Tinmuthensis in vita",
         "text_ocr_original": "antiquitate, et eum secutus Johannes Tinmuthensis in vita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -538,13 +782,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "S. Patricii, excessisse illum anno Domini DXLVI. aﬃr-",
+        "text_gold": "S. Patricii, excessisse illum anno Domini DXLVI. affir-",
         "text_ocr_original": "S. Patricii, excessisse illum anno Domini DXLVI. aﬃr-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -554,13 +807,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "mat. Galfridus Monemuthensis, post commemoratam ad",
         "text_ocr_original": "mat. Galfridus Monemuthensis, post commemoratam ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -570,13 +832,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "annum DXLII. Arthuri mortem, sub ejus successore",
         "text_ocr_original": "annum DXLII. Arthuri mortem, sub ejus successore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -586,13 +857,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "Constantino Cadoris filio, quem tertio deinde anno a Co-",
         "text_ocr_original": "Constantino Cadoris filio, quem tertio deinde anno a Co-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -602,20 +882,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "nano interfectum fuisse addit, Davidem mortem cum vita",
         "text_ocr_original": "nano interfectum fuisse addit, Davidem mortem cum vita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 34,
             "footnote_id": "p0126_fn_004",
-            "char_offset": 34
+            "number": 4
           }
         ],
         "notes": "",
@@ -624,13 +913,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "commutasse narrat: “ Tunc,” inquit, “ obiit sanctissimus",
         "text_ocr_original": "commutasse narrat: “ Tunc,” inquit, “ obiit sanctissimus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -640,13 +938,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "urbis Legionum archiepiscopus David in Menevia civitate,",
         "text_ocr_original": "urbis Legionum archiepiscopus David in Menevia civitate,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0126_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -656,7 +963,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "intra abbatiam suam, quam præ cæteris suæ diœcesis mo-",
@@ -674,7 +981,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0126",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 105",
@@ -744,6 +1051,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "105"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

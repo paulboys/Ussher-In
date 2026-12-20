@@ -1,0 +1,29 @@
+{
+  "label": "opus-judges-gpt61sol-ch3",
+  "judge_provider": "anthropic",
+  "judge_model": "claude-opus-4-8",
+  "judge_models_seen": [
+    "claude-opus-4-8"
+  ],
+  "segments_file": "03_segmented_text\\part1\\segments_sentences_xpage_gpt61sol_ch3.jsonl",
+  "units_scored": 131,
+  "mean_score_0_100": 94.18,
+  "total_issues": 37,
+  "mqm_penalty_per_100_src_tokens": 1.282,
+  "by_severity": {
+    "minor": 36,
+    "critical": 1
+  },
+  "by_dimension": {
+    "Terminology": 8,
+    "Accuracy": 28,
+    "Style": 1
+  },
+  "classification_distribution": {
+    "9-excellent": 94,
+    "8-very good": 14,
+    "7-good": 1,
+    "4-unreliable": 1,
+    "10-perfect": 21
+  }
+}

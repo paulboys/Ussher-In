@@ -10,14 +10,14 @@
       "notes": "",
       "page_id": "p0063",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0063_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Collect. Concil. Hispan. a Loaisa edit. pag. 291. et Concil. edit. Colon. an. 1618. tom. 2. part. 2. pag. 317, 318. Vide Baron. annal. tom. 9. an. 816. sec. 49, 50, 51, 52. et bibliothec. Floriacens. Joannis a Bosco, part. 2. pag. 184.",
-      "text_ocr_original": "Collect. Concil. Hispan. a Loaisa edit. pag. 291. et Concil. edit. Colon. an.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Collect. Concil. Hispan. a Loaisa edit. pag. 291. et Concil. edit. Colon. an."
     },
     {
       "body_line_id": "p0063_body_l0025",
@@ -28,19 +28,23 @@
       "notes": "",
       "page_id": "p0063",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0063_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Eysengrein. cent. 1. part. 6. distinct. 6.",
-      "text_ocr_original": "Eysengrein. cent. 1. part. 6. distinct. 6.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Eysengrein. cent. 1. part. 6. distinct. 6."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:26:11+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II edition comparison 2026-12-19: l.21: 1687 ed. p.15 (PDF 36) has 'aversam', a misprint; 1639 has 'eversam'. l.25: The passage on Eysengrein (l.25-30), with note a, is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions. For 'Glastonienses, et Malmesburiensis monachus in secundo Eulogii sui libro' 1639 ed. p.26 (PDF 55) has 'Antiquitates Glastonienses'.",
     "ocr_confidence_avg": 99.13,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -56,9 +60,19 @@
   "page_id": "p0063",
   "page_num": 63,
   "part": "part1",
+  "printed_page_num": "42",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -75,6 +89,15 @@
         "text_ocr_original": "falsis nititur fundamentis. Jacobi prædicationem in His-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -91,6 +114,15 @@
         "text_ocr_original": "pania, inter incerta posuit Rodericus Ximenius Toletanus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -107,6 +139,15 @@
         "text_ocr_original": "archiepiscopus, in concertatione quam anno MCCXV. in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -123,6 +164,15 @@
         "text_ocr_original": "Lateranensi concilio cum præsule Compostellano de pri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -139,13 +189,22 @@
         "text_ocr_original": "matu habuit. Ejus verba, a Garsia Loaisa e libro MS."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 42,
             "footnote_id": "p0063_fn_001",
-            "char_offset": 42
+            "number": 1
           }
         ],
         "notes": "",
@@ -161,6 +220,15 @@
         "text_ocr_original": "bibliothecæ Toletanæ edita, hæc sunt. “ Si inducat"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -177,6 +245,15 @@
         "text_ocr_original": "(Compostellanus) primam divini verbi promulgationem, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -193,6 +270,15 @@
         "text_ocr_original": "plurimorum conversionem ad fidem Christi in Hispania"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -209,6 +295,15 @@
         "text_ocr_original": "(per Jacobum factam:) qui divinam paginam noverunt,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -225,6 +320,15 @@
         "text_ocr_original": "testimonium perhibeant. Ego tantum legi, datam ei fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -241,6 +345,15 @@
         "text_ocr_original": "potestatem prædicandi in Hispania: sed interim, cum per"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -257,6 +370,15 @@
         "text_ocr_original": "Judæam et Samariam divinam legem seminaret, sub He-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -273,6 +395,15 @@
         "text_ocr_original": "rode Hierosolymis truncato capite exhalavit animam, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -289,6 +420,15 @@
         "text_ocr_original": "Domino reddidit. Quomodo ergo ibi prædicavit, quo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -305,6 +445,15 @@
         "text_ocr_original": "nondum ingressus est? aut sine prædicatione, quos, obse-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -321,6 +470,15 @@
         "text_ocr_original": "cro, convertit ad Dominum?” Nec ex parte altera certum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -337,6 +495,15 @@
         "text_ocr_original": "est, quantumvis id ita esse affirmet Alphonsus, “ quod si"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -353,6 +520,15 @@
         "text_ocr_original": "Joseph fuisset in Anglia, hoc fuisset postquam de carcere"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -369,6 +545,15 @@
         "text_ocr_original": "liberatus fuisset per Titum, et sic post octuagesimum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -385,10 +570,19 @@
         "text_ocr_original": "annum a nativitate Domini.” A Tito enim, anno æræ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0021",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.15 (PDF 36) has 'aversam', a misprint; 1639 has 'eversam'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -401,6 +595,15 @@
         "text_ocr_original": "Christianæ (non octogesimo sed) septuagesimo eversam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -417,6 +620,15 @@
         "text_ocr_original": "esse Hierosolymam certum est: quæ vero de Josepho"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -433,6 +645,15 @@
         "text_ocr_original": "Arimathæensi tunc per eum liberato pro certis assumuntur,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -449,16 +670,25 @@
         "text_ocr_original": "nugæ sunt nugerrimæ."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 10,
             "footnote_id": "p0063_fn_002",
-            "char_offset": 10
+            "number": 2
           }
         ],
-        "notes": "",
+        "notes": "The passage on Eysengrein (l.25-30), with note a, is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions. For 'Glastonienses, et Malmesburiensis monachus in secundo Eulogii sui libro' 1639 ed. p.26 (PDF 55) has 'Antiquitates Glastonienses'.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -471,6 +701,15 @@
         "text_ocr_original": "Guilielmus quidem Eysengreineus ex annalibus An-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -487,6 +726,15 @@
         "text_ocr_original": "glorum narrat eum “ post urbis Hierosolymæ destructi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -503,6 +751,15 @@
         "text_ocr_original": "onem apostolis adhæsisse; atque hoc pacto jam senem in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -519,6 +776,15 @@
         "text_ocr_original": "Britanniam profectum, in urbe Wellia Christum prædica-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -535,6 +801,15 @@
         "text_ocr_original": "visse.” Sed temporis illam circumstantiam in nullis An-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -551,6 +826,15 @@
         "text_ocr_original": "glorum annalibus expressam reperit. Glastonienses, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -567,6 +851,15 @@
         "text_ocr_original": "Malmesburiensis monachus in secundo Eulogii sui libro,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -583,6 +876,15 @@
         "text_ocr_original": "Josephi adventum ad annum Christi LXIII. referunt:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -599,6 +901,15 @@
         "text_ocr_original": "quem ab assumptione beatæ virginis XV. fuisse tradunt."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -615,6 +926,15 @@
         "text_ocr_original": "Oratores Angli, ut diximus, in Basileensi hoc concilio,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0063_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -712,6 +1032,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "42"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

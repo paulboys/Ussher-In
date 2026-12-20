@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "b",
       "marker_number": 1,
-      "notes": "",
+      "notes": "βουλευτὸς is as printed in Elrington (clear); the OCR had βουλευτής. 1687 ed. (Tooke) p.15 (PDF 36) also has βουλευτὸς, clear. 1639 ed. p.27 (PDF 56) is blurred: the ending looks more like -τὴς than -τὸς, not certain, so 1639 does not confirm either reading. The normal noun is βουλευτής ('councillor'), the word in Mark 15:43, so βουλευτὸς looks like a printing error. If 1639 has -τὴς, the error came in with 1687 and Elrington repeated it (a guess until a sharper copy of 1639 is seen). Latin kept as printed; the English footnote keeps βουλευτής. The part of this note from 'Et H. Grotii' is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions.",
       "page_id": "p0064",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -16,7 +16,7 @@
         "p0064_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Mar. cap. 15. ver. 43. εὐσχήμων βουλευτής· quod a vulgato interprete, nobilis decurio, redditur, de quo videndus commentarius B. Hieronymi in Matth. cap. 27. et Ludovici de Dieu V. C. in Marc. cap. 15. Et H. Grotii, in Matth. cap. 27. ver. 57. Qui apud Plinium Secundum, lib. 10. epist. 113. Buleutæ in Rescripto Trajani, epist. 114. decuriones appellantur.",
+      "text_gold": "Mar. cap. 15. ver. 43. εὐσχήμων βουλευτὸς· quod a vulgato interprete, nobilis decurio, redditur, de quo videndus commentarius B. Hieronymi in Matth. cap. 27. et Ludovici de Dieu V. C. in Marc. cap. 15. Et H. Grotii, in Matth. cap. 27. ver. 57. Qui apud Plinium Secundum, lib. 10. epist. 113. Buleutæ in Rescripto Trajani, epist. 114. decuriones appellantur.",
       "text_ocr_original": "Mar. cap. 15. ver. 43. εὐσχήμων βουλευτὴς· quod a vulgato interprete,"
     },
     {
@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:26:26+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.8: 'Hardingius' is as printed; 1639 ed. p.27 (PDF 56) has Hardingus.; fn b: OCR had the correct form βουλευτής, but the print has βουλευτὸς (misprint); given as printed. 1687 ed. (Tooke) p.15 (PDF 36) also has βουλευτὸς. In 1639 ed. p.27 (PDF 56) the ending is blurred; it looks more like -τὴς but is not certain.; paragraph start removed at l.8 Chapter II edition comparison 2026-12-19: l.8: 1687 ed. p.15 (PDF 36) also has Hardingius. l.23: The passage from 'Neque desunt (inquit ille)' to p65 l.2 'invenimus' is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions. fn b: The part of this note from 'Et H. Grotii' is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 97.85,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -74,9 +78,19 @@
   "page_id": "p0064",
   "page_num": 64,
   "part": "part1",
+  "printed_page_num": "43",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -93,6 +107,15 @@
         "text_ocr_original": "pore quo Petrus in Antiochia prædicavit fidem :” et in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -109,6 +132,15 @@
         "text_ocr_original": "Constantiensi, “ statim post passionem Christi” eundem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -125,6 +157,15 @@
         "text_ocr_original": "Britanniam ingressum esse, et populos ad fidem conver-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -141,13 +182,22 @@
         "text_ocr_original": "tisse defendunt. Quod et cum ipsius Josephi ætate, qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 45,
             "footnote_id": "p0064_fn_001",
-            "char_offset": 45
+            "number": 1
           }
         ],
         "notes": "",
@@ -163,6 +213,15 @@
         "text_ocr_original": "Domino passionem adeunte inter Judæos senator hono-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -179,6 +238,15 @@
         "text_ocr_original": "ratus fuerat, et cum iis quæ initio ex Gilda de tempore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -195,10 +263,19 @@
         "text_ocr_original": "summo Tiberii Cæsaris produximus, bene quadrat."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0008",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Hardingius' is as printed; 1639 ed. p.27 (PDF 56) has Hardingus. 1687 ed. p.15 (PDF 36) also has Hardingius.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -211,13 +288,22 @@
         "text_ocr_original": "Johannes enim Hardingius indignus est, cujus hic ulla"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 20,
             "footnote_id": "p0064_fn_002",
-            "char_offset": 20
+            "number": 2
           }
         ],
         "notes": "",
@@ -233,6 +319,15 @@
         "text_ocr_original": "habeatur ratio : qui Josephum per ipsos quadraginta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -249,6 +344,15 @@
         "text_ocr_original": "duos a Christi morte annos, non quidem in muro, sed"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -265,6 +369,15 @@
         "text_ocr_original": "in Caiphæ carcere detentum, sine omni cibo et potu"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -281,6 +394,15 @@
         "text_ocr_original": "vixisse ; deinde a Vespasiano liberatum, et in Britanniam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -297,6 +419,15 @@
         "text_ocr_original": "anno Christi LXXVI. perductum, ibique regi Arvirago"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -313,6 +444,15 @@
         "text_ocr_original": "et conjugi ipsius Genissæ (quæ Claudii imperatoris filia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -329,6 +469,15 @@
         "text_ocr_original": "fuisse fingitur) commendatum fuisse fabulatur. Johannes"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -345,6 +494,15 @@
         "text_ocr_original": "Balæus, Ossoriensis aliquando apud Hibernos episcopus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -361,13 +519,22 @@
         "text_ocr_original": "eodem illo anno ex vita hac migrasse eum scribit. “ In"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 24,
             "footnote_id": "p0064_fn_003",
-            "char_offset": 24
+            "number": 3
           }
         ],
         "notes": "",
@@ -383,6 +550,15 @@
         "text_ocr_original": "sancta senectute (inquit) Josephus inter discipulos tandem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -399,6 +575,15 @@
         "text_ocr_original": "quietam morte carnis dormitionem accepit, in Avalonica"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -415,6 +600,15 @@
         "text_ocr_original": "solitudine sepultus, anno a Christi incarnatione LXXVI."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -431,6 +625,15 @@
         "text_ocr_original": "Mario regnante in Britannia. Postea translatum est ejus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -447,10 +650,19 @@
         "text_ocr_original": "corpus ad Glasconiense monachorum collegium, et in pre-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0023",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The passage from 'Neque desunt (inquit ille)' to p65 l.2 'invenimus' is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -463,6 +675,15 @@
         "text_ocr_original": "tiosa theca repositum. Neque desunt (inquit ille) qui ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -479,6 +700,15 @@
         "text_ocr_original": "conjecturis habeant, contexuisse illum ad ecclesias Bri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -495,6 +725,15 @@
         "text_ocr_original": "tannorum epistolas quasdam.” Quam conjecturam ut ve-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -511,6 +750,15 @@
         "text_ocr_original": "risimiliorem redderet Guilielmus Eysengreineus, ne a præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -527,6 +775,15 @@
         "text_ocr_original": "sente ad præsentes literæ scriptæ putarentur, “ reliquisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -543,6 +800,15 @@
         "text_ocr_original": "insulam et, ut renovaret sui memoriam, scripsisse episto-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -559,6 +825,15 @@
         "text_ocr_original": "lam ad Britannos” illum fingit: Anglorum hic quoque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -575,6 +850,15 @@
         "text_ocr_original": "citatis annalibus ; in quibus tamen neque Britanniam eum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0064_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -717,6 +1001,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "43"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

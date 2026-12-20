@@ -76,7 +76,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:08:24+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III edition comparison 2026-12-19: l.16: The words 'etiam in vita Praxedis, quæ in collectione historiarum sanctorum Lovanii anno MCCCCLXXXV. edita habetur' are in 1687 ed. p.18 (PDF 39) but not in the 1639 edition or its additions. 1639 ed. p.32 (PDF 61) has only 'sed in novo quoque Martyrologio Romano'.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -92,9 +96,19 @@
   "page_id": "p0072",
   "page_num": 72,
   "part": "part1",
+  "printed_page_num": "51",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -111,6 +125,15 @@
         "text_ocr_original": "Baronius : qui tamen non Antoninum Pium (intra cujus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -127,6 +150,15 @@
         "text_ocr_original": "imperium omnes Pii episcopi annos comprehensos esse ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -143,6 +175,15 @@
         "text_ocr_original": "Eusebio intelligimus) sed Marcum Aurelium, qui vulgo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -159,6 +200,15 @@
         "text_ocr_original": "Antoninus philosophus appellatur, hic intelligendum esse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -175,6 +225,15 @@
         "text_ocr_original": "statuit ; ut suas ipsius hypotheses, quibus primorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -191,6 +250,15 @@
         "text_ocr_original": "urbis Romæ episcoporum tempora mire turbavit, tueatur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -207,6 +275,15 @@
         "text_ocr_original": "In vetere Romanæ Ecclesiæ martyrologio quod suo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -223,6 +300,15 @@
         "text_ocr_original": "præmittendum curavit Ado, ad XII. Kalendas Julii, Romæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -239,6 +325,15 @@
         "text_ocr_original": "celebrari dicitur natalis “ Novati, fratris Timothei pres-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -255,6 +350,15 @@
         "text_ocr_original": "byteri, qui ab apostolis eruditi sunt.” Idem etiam in suis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -271,6 +375,15 @@
         "text_ocr_original": "martyrologiis habent Beda, Usuardus, Ado, et Notkerus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -287,6 +400,15 @@
         "text_ocr_original": "ad eundem diem. Addit Usuardus, “ horum sorores"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -303,13 +425,22 @@
         "text_ocr_original": "fuisse beatam Potentianam et Praxedem, sacras virgines"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 28,
             "footnote_id": "p0072_fn_001",
-            "char_offset": 28
+            "number": 1
           }
         ],
         "notes": "",
@@ -325,18 +456,27 @@
         "text_ocr_original": "Christi.” Quod non in Jacobi Januensis solum legenda"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 8,
             "footnote_id": "p0072_fn_002",
-            "char_offset": 8
+            "number": 2
           },
           {
-            "number": 3,
+            "char_offset": 49,
             "footnote_id": "p0072_fn_003",
-            "char_offset": 49
+            "number": 3
           }
         ],
         "notes": "",
@@ -352,10 +492,19 @@
         "text_ocr_original": "et Petri Equilini sanctorum catalogo, et Antonini chro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0016",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The words 'etiam in vita Praxedis, quæ in collectione historiarum sanctorum Lovanii anno MCCCCLXXXV. edita habetur' are in 1687 ed. p.18 (PDF 39) but not in the 1639 edition or its additions. 1639 ed. p.32 (PDF 61) has only 'sed in novo quoque Martyrologio Romano'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -368,6 +517,15 @@
         "text_ocr_original": "nico, sed etiam in vita Praxedis, quæ in collectione histo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -384,6 +542,15 @@
         "text_ocr_original": "riarum sanctorum Lovanii anno MCCCCLXXXV. edita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -400,13 +567,22 @@
         "text_ocr_original": "habetur ; in novo quoque martyrologio Romano traditum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 22,
             "footnote_id": "p0072_fn_004",
-            "char_offset": 22
+            "number": 4
           }
         ],
         "notes": "",
@@ -422,6 +598,15 @@
         "text_ocr_original": "invenio : ut Raphaelem Volaterranum præteream qui No-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -438,6 +623,15 @@
         "text_ocr_original": "vato quidem eundem quem Praxedi et Potentianæ patrem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -454,6 +648,15 @@
         "text_ocr_original": "Pudentem assignat, sed Pudentem cum tota domo sub"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -470,6 +673,15 @@
         "text_ocr_original": "Antonino imperatore a Pio pontifice primum Christianum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -486,6 +698,15 @@
         "text_ocr_original": "factum esse asserit, licet Pudentem illum, cujus in poste-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -502,6 +723,15 @@
         "text_ocr_original": "riore epistola ad Timotheum facta est mentio, una cum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -518,6 +748,15 @@
         "text_ocr_original": "Paulo sub Nerone capite truncatum fuisse, in fine synop-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -534,6 +773,15 @@
         "text_ocr_original": "seos suæ affirmet Dorotheus. Petri Equilini verba hæc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -550,6 +798,15 @@
         "text_ocr_original": "sunt : “ Novatus discipulus fuit illustrissimi generis urbis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -566,6 +823,15 @@
         "text_ocr_original": "Romæ, Pudentis discipuli Pauli apostoli filius, et frater"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -582,6 +848,15 @@
         "text_ocr_original": "Timothei presbyteri : quorum sorores fuerunt sancta Po-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -598,6 +873,15 @@
         "text_ocr_original": "tentiana et Praxedis.” Martyrologii Romani ista : “ XII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -614,6 +898,15 @@
         "text_ocr_original": "Kalend. Julii, Romæ depositio sancti Novati, filii beati"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -630,6 +923,15 @@
         "text_ocr_original": "Pudentis senatoris, et fratris sancti Timothei presbyteri,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -646,6 +948,15 @@
         "text_ocr_original": "et sanctarum Christi virginum Pudentianæ et Praxedis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0072_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -759,6 +1070,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "51"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

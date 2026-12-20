@@ -5,10 +5,13 @@ from pdf2image import convert_from_path
 import pytesseract
 import shutil
 
-# Setup
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-tessdata = Path(r"C:\Users\User\Documents\UssherIn\06_tools_config\tessdata").resolve()
-pdf = Path(r"C:\Users\User\Documents\UssherIn\00_source_pdf\JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf")
+# Setup (paths relative to the repo; tesseract from PATH, else the Windows default install)
+ROOT = Path(__file__).resolve().parents[2]
+pytesseract.pytesseract.tesseract_cmd = (
+    shutil.which("tesseract") or r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+)
+tessdata = ROOT / "06_tools_config" / "tessdata"
+pdf = ROOT / "00_source_pdf" / "JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 config_base = f"--oem 1 --tessdata-dir {tessdata} --psm 3"
 
 images = convert_from_path(str(pdf), first_page=33, last_page=35, dpi=400)
@@ -28,7 +31,7 @@ for i, img in enumerate(images, start=33):
             "lines": text.count("\n") + 1,
         })
         # Save text for comparison
-        out = Path(f"08_working_scratch/test_lat_grc_p{i:04d}_{lang.replace('+','_')}.txt")
+        out = ROOT / "08_working_scratch" / f"test_lat_grc_p{i:04d}_{lang.replace('+','_')}.txt"
         out.write_text(text, encoding="utf-8")
         print(f"  Page {i} [{lang}]: {len(text)} chars, conf={avg_conf:.1f}%")
 

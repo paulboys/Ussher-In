@@ -161,7 +161,21 @@ Layout rules:
   be emitted with region='catchword'.
 - Do NOT transcribe show-through, watermarks, paper damage, or stamps.
   If a region is illegible, return text='' and set illegible=true.
-- One JSON line entry per physical line; do NOT join wrapped lines."""
+- One JSON line entry per physical line; do NOT join wrapped lines.
+- Footnotes that wrap: a footnote printed over several lines is emitted
+  as several entries in reading order. Only its FIRST line carries
+  marker_id; every continuation line has marker_id=''. Never invent a
+  marker for a continuation line.
+- If the first footnote lines on the page have no marker because they
+  finish a note begun on the previous page, emit them first with
+  marker_id=''.
+- If a footnote's first line has a marker you cannot read, set
+  marker_id='?' (never '') so it is not mistaken for a continuation.
+- If footnotes are set in two columns, read the left column top to
+  bottom, then the right column.
+- A printer's signature at the foot of the page (e.g. 'VOL. V.' with a
+  gathering letter such as 'H') is ONE entry with region='catchword'
+  and text 'VOL. V. H'. It is never a footnote."""
 
 OUTPUT_CONTRACT = """\
 Return ONLY a JSON object matching this shape (no prose, no code fence):

@@ -2,6 +2,19 @@
 00_source_pdf/*.pdf
 00_source_pdf/**/*.pdf
 
+# Third-party reference papers kept locally for citation (copyright — never commit)
+08_working_scratch/whitepaper/*.pdf
+
+# Editorial guidance / voice rubric (working notes, not part of the paper)
+08_working_scratch/whitepaper/draft-editorial-guidance.md
+
+# External review captures + our audits of them (local reference only, not part of the paper)
+08_working_scratch/whitepaper/external_review_*.md
+
+# Scratch scaffolds from the p0058 lemmatizer experiment (superseded by the gold + report)
+08_working_scratch/phase3b/p0058_lemma_worksheet.tsv
+08_working_scratch/phase3b/p0058_body_text.txt
+
 # Tesseract trained data (large binary)
 06_tools_config/tessdata/*.traineddata
 
@@ -28,3 +41,33 @@ Desktop.ini
 
 # GitHub Actions self-hosted runner (local artifacts)
 actions-runner/
+
+# LaTeX build leftovers (keep .tex, .pdf, .report.json)
+05_final_output/latex/**/*.aux
+05_final_output/latex/**/*.log
+05_final_output/latex/**/*.out
+05_final_output/latex/**/*.toc
+
+# Per-machine files (logs, Claude Code local permissions)
+annotation_ui.log
+.claude/settings.local.json
+
+# Hand-made backups before edits
+*.bak_*
+
+# Agent / CLI scratch outputs
+/p0*_out.json
+08_working_scratch/pipeline_scripts/p0*_out.json
+08_working_scratch/pipeline_scripts/_p0*_out.json
+08_working_scratch/pipeline_scripts/_tmp_*
+08_working_scratch/pipeline_scripts/p0*_translation_out.json
+08_working_scratch/pipeline_scripts/p0*_translation.json
+08_working_scratch/phase8_tmp/
+08_working_scratch/phase3b/annotations/p0*_translation.json
+08_working_scratch/phase3b/p0*_translation.json
+
+# Third-party training data, downloaded locally, not redistributed (see ATTRIBUTION.md)
+09_analysis/external_corpora/litera/FineTuningData.jsonl
+
+# Provider config with API keys (copy of providers.example.json)
+06_tools_config/providers.json

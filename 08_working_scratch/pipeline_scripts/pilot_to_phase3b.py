@@ -205,6 +205,125 @@ def _coalesce_marginalia_groups(
     return groups
 
 
+# ---------------------------------------------------------------------------
+# Marker-keyed footnote grouping (editions printed with footnotes at the page
+# foot, e.g. the 1847 reissue). Gemini returns one entry per printed line and
+# only the first line of a note carries the marker, so a line with an empty
+# marker_id continues the note above it.
+# ---------------------------------------------------------------------------
+_SIGNATURE_RE = re.compile(r"^\s*VOL\.?\s*[IVXL]+\.?(\s+[A-Z](\s?[A-Z])?\s*\d*)?\s*$")
+_GATHERING_RE = re.compile(r"^\s*[A-Z](\s?[A-Za-z])?(\s*\d+)?\s*$")
+_FN_LETTER_WRAP = "xyz"
+
+
+def is_signature_line(text: str) -> bool:
+    """True for a printer's signature such as 'VOL. V.' or 'VOL. V. H'."""
+    return bool(text and _SIGNATURE_RE.match(text))
+
+
+def is_gathering_mark(text: str) -> bool:
+    """True for a bare gathering letter such as 'H', 'C c' or 'B 2'."""
+    return bool(text and _GATHERING_RE.match(text))
+
+
+def group_footnote_lines(lines: list[dict]) -> list[dict]:
+    """Group converted footnote lines (printed order) into logical notes.
+
+    A line with a non-empty ``marker_id`` starts a group; an unmarked line
+    joins the group above. Unmarked lines before the first marked line form
+    one group flagged ``leading`` (they finish a note from the previous page).
+    Empty lines and signature lines are skipped.
+    """
+    groups: list[dict] = []
+    current: dict | None = None
+    leading: dict | None = None
+    for src in lines:
+        text = str(src.get("text_gold") or "")
+        marker = str(src.get("marker_id") or "").strip()
+        if not marker and (not text.strip() or is_signature_line(text)):
+            continue
+        if marker:
+            current = {
+                "anchor": None,
+                "body_line_id": None,
+                "fragments": [src],
+                "text_parts": [text] if text else [],
+                "leading": False,
+                "note": "",
+            }
+            if marker == "?":
+                current["note"] = "OCR could not read this footnote's marker."
+            groups.append(current)
+            continue
+        if current is None:
+            if leading is None:
+                leading = {
+                    "anchor": None,
+                    "body_line_id": None,
+                    "fragments": [],
+                    "text_parts": [],
+                    "leading": True,
+                    "note": (
+                        "Continues the last footnote of the previous page "
+                        "(auto-detected); run merge_footnote_continuations.py."
+                    ),
+                }
+                groups.append(leading)
+            leading["fragments"].append(src)
+            leading["text_parts"].append(text)
+            continue
+        current["fragments"].append(src)
+        current["text_parts"].append(text)
+    return groups
+
+
+def marker_order_anomaly(markers: list[str]) -> bool:
+    """True when single-letter markers are not ascending (z -> a wrap allowed)."""
+    letters = [m for m in markers if len(m) == 1 and m.isalpha()]
+    for a, b in zip(letters, letters[1:]):
+        if not (ord(b) > ord(a) or (a in _FN_LETTER_WRAP and b in "abc")):
+            return True
+    return False
+
+
+def normalise_signatures(raw_lines: list[dict]) -> list[dict]:
+    """Move printer's signatures out of the footnote stream into ``catchword``.
+
+    Gemini may return 'VOL. V.' as a footnote line and the gathering letter as
+    a separate catchword. Fold them into one catchword line 'VOL. V. H'.
+    Returns a new list; input dicts are not mutated.
+    """
+    out = [dict(x) for x in raw_lines]
+    sig_i = [
+        i for i, x in enumerate(out)
+        if x.get("region") in ("footnote", "marginalia")
+        and not str(x.get("marker_id") or "").strip()
+        and is_signature_line(str(x.get("text_raw_ocr") or ""))
+    ]
+    if not sig_i:
+        return out
+    sig = out[sig_i[0]]
+    sig_text = str(sig.get("text_raw_ocr") or "").strip()
+    cw_i = next(
+        (i for i, x in enumerate(out)
+         if x.get("region") == "catchword"
+         and is_gathering_mark(str(x.get("text_raw_ocr") or ""))),
+        None,
+    )
+    if cw_i is not None:
+        cw_text = str(out[cw_i].get("text_raw_ocr") or "").strip()
+        if not sig_text.endswith(cw_text):
+            sig_text = f"{sig_text} {cw_text}"
+        out[cw_i]["text_raw_ocr"] = sig_text
+        out[cw_i]["normalized_form"] = sig_text
+        drop = set(sig_i)
+    else:
+        sig["region"] = "catchword"
+        sig["text_raw_ocr"] = sig_text
+        drop = set(sig_i[1:])
+    return [x for i, x in enumerate(out) if i not in drop]
+
+
 def _join_fragments(text_parts: list[str]) -> str:
     """Join fragment texts, repairing OCR end-of-line hyphenation."""
     if not text_parts:
@@ -225,12 +344,31 @@ def _build_footnotes(
     body_lines: list[dict],
     marginalia_lines: list[dict],
     body_anchor_to_lineid: dict[int, str],
+    *,
+    group_by_marker: bool = False,
 ) -> list[dict]:
-    """Construct footnotes[] from coalesced marginalia and attach markers[]."""
+    """Construct footnotes[] from coalesced marginalia and attach markers[].
+
+    With ``group_by_marker`` an unmarked line continues the note above it
+    (see ``group_footnote_lines``) and lines are joined with newlines.
+    """
     body_id_to_line = {line["line_id"]: line for line in body_lines}
     body_id_to_index = {line["line_id"]: idx for idx, line in enumerate(body_lines)}
 
-    groups = _coalesce_marginalia_groups(marginalia_lines, body_anchor_to_lineid)
+    if group_by_marker:
+        groups = group_footnote_lines(marginalia_lines)
+        order_markers = [
+            str(g["fragments"][0].get("marker_id") or "")
+            for g in groups if not g.get("leading")
+        ]
+        if marker_order_anomaly(order_markers):
+            print(
+                f"[pilot_to_phase3b] {page_id}: footnote markers not in "
+                f"ascending order ({''.join(order_markers)}); check column order.",
+                file=sys.stderr,
+            )
+    else:
+        groups = _coalesce_marginalia_groups(marginalia_lines, body_anchor_to_lineid)
 
     # Stamp each group with marker_id (first non-empty from its fragments)
     # and a slot for the matched body anchor's char_offset.
@@ -290,7 +428,11 @@ def _build_footnotes(
 
     footnotes: list[dict] = []
     for ordinal, group in enumerate(groups_sorted, start=1):
-        text_gold = _join_fragments(group["text_parts"])
+        text_gold = (
+            "\n".join(group["text_parts"])
+            if group_by_marker
+            else _join_fragments(group["text_parts"])
+        )
         body_line_id = group.get("body_line_id") or ""
         fn_id = _footnote_id(page_id, ordinal)
         source_ids = [frag.get("line_id", "") for frag in group["fragments"]]
@@ -309,7 +451,7 @@ def _build_footnotes(
                 "source_region": "marginalia",
                 "source_marginalia_line_ids": source_ids,
                 "review_status": "draft",
-                "notes": "",
+                "notes": group.get("note", ""),
             }
         )
 
@@ -345,6 +487,9 @@ def convert_record(
     page_num = int(record.get("page_num", 0))
 
     raw_lines: list[dict] = list(record.get("lines", []))
+    group_by_marker = edition_value in EDITIONS_WITHOUT_MARGINALIA
+    if group_by_marker:
+        raw_lines = normalise_signatures(raw_lines)
 
     # First pass over body lines so marginalia anchor_index → body line_id.
     body_anchor_to_lineid: dict[int, str] = {}
@@ -385,6 +530,7 @@ def convert_record(
         regions["body"],
         regions["marginalia"],
         body_anchor_to_lineid,
+        group_by_marker=group_by_marker,
     )
 
     payload: dict = {

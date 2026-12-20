@@ -109,7 +109,7 @@ if ($OcrEngine -eq "kraken") {
 } else {
     # Tesseract fallback (runs natively on Windows)
     $PilotScript = Join-Path $ProjectRoot "08_working_scratch\pipeline_scripts\pilot_ocr.py"
-    $PythonExe = "C:\Users\User\miniforge3\envs\ussher\python.exe"
+    $PythonExe = $(if ($env:USSHERIN_PYTHON) { $env:USSHERIN_PYTHON } else { "python" })  # set USSHERIN_PYTHON to override
 
     Write-Host "Running Tesseract OCR (fallback)..." -ForegroundColor Yellow
     & $PythonExe $PilotScript --pdf $AbsPdf --part $Part --start-page $StartPage --end-page $EndPage --output-root $AbsOutput --split-footnotes --normalize-ae

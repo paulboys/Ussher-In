@@ -1,0 +1,48 @@
+{
+  "page_id": "p0068",
+  "model": "gemini-3.1-pro-preview",
+  "page_note": "The page is unusually short, containing only five lines of body text and one footnote.",
+  "layouts": {
+    "p0068_body_l0001": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0068_body_l0002": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0068_body_l0003": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0068_body_l0004": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0068_body_l0005": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    }
+  },
+  "raw": "{\n  \"lines\": [\n    {\n      \"line_id\": \"p0068_body_l0001\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0068_body_l0002\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0068_body_l0003\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0068_body_l0004\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0068_body_l0005\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    }\n  ],\n  \"page_note\": \"The page is unusually short, containing only five lines of body text and one footnote.\"\n}"
+}

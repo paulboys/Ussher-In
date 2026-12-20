@@ -440,3 +440,86 @@ def test_edition_can_be_carried_on_record():
     assert payload["edition"] == "1847_elrington_todd"
 
 
+
+
+# ---------------------------------------------------------------------------
+# 1847 edition: marker-keyed footnote grouping (wrapped notes, signatures)
+# ---------------------------------------------------------------------------
+def _fn_line(i, text, marker=""):
+    return {"region": "footnote", "line_index": i, "text_raw_ocr": text, "confidence": 0.95,
+            "illegible": False, "marker_id": marker, "marginalia_anchor_index": None}
+
+
+def _record_1847(footnote_lines, extra=()):
+    body = [
+        {"region": "body", "line_index": i, "text_raw_ocr": t, "confidence": 0.95,
+         "illegible": False, "marker_id": "", "marginalia_anchor_index": None}
+        for i, t in enumerate(["Samsonem^i et alium", "Dubricio^k regis"])
+    ]
+    return {"part": "part1", "page_num": 118, "page_id": "p0118", "ocr_engine": "gemini",
+            "lines": body + list(footnote_lines) + list(extra)}
+
+
+def test_1847_wrapped_footnote_is_one_footnote_joined_with_newline():
+    rec = _record_1847([
+        _fn_line(0, "Vita S. Samsonis in bibliotheca", "i"),
+        _fn_line(1, "Floriacensi, cap. 3."),
+        _fn_line(2, "Vita S. Maglorii."),
+        _fn_line(3, "Vit. Samsonis et Capgravii", "k"),
+    ])
+    p = convert_record(rec, edition="1847_elrington_todd")
+    fns = p["footnotes"]
+    assert [f["marker_id"] for f in fns] == ["i", "k"]
+    assert fns[0]["text_gold"] == "Vita S. Samsonis in bibliotheca\nFloriacensi, cap. 3.\nVita S. Maglorii."
+    assert fns[0]["text_ocr_original"] == fns[0]["text_gold"]
+    assert len(fns[0]["source_marginalia_line_ids"]) == 3
+    assert all(f["body_line_id"] for f in fns)  # both anchored via ^i / ^k
+
+
+def test_1847_hyphen_at_line_end_is_kept():
+    rec = _record_1847([_fn_line(0, "ad-", "i"), _fn_line(1, "pellantur.")])
+    p = convert_record(rec, edition="1847_elrington_todd")
+    assert p["footnotes"][0]["text_gold"] == "ad-\npellantur."
+
+
+def test_1847_signature_footnote_and_gathering_catchword_fold_into_catchword():
+    rec = _record_1847(
+        [_fn_line(0, "Petr. ibid.", "i"), _fn_line(1, "VOL. V.")],
+        extra=[{"region": "catchword", "line_index": 0, "text_raw_ocr": "H", "confidence": 0.9,
+                "illegible": False, "marker_id": "", "marginalia_anchor_index": None}],
+    )
+    p = convert_record(rec, edition="1847_elrington_todd")
+    assert [f["text_gold"] for f in p["footnotes"]] == ["Petr. ibid."]
+    assert [c["text_gold"] for c in p["regions"]["catchword"]] == ["VOL. V. H"]
+
+
+def test_1847_leading_unmarked_lines_form_one_flagged_unanchored_note():
+    rec = _record_1847([
+        _fn_line(0, "tur \"in Britannia V."), _fn_line(1, "primatem."),
+        _fn_line(2, "Tom. 1. Concil.", "i"),
+    ])
+    p = convert_record(rec, edition="1847_elrington_todd")
+    lead, anchored = p["footnotes"][1], p["footnotes"][0]  # anchored sorts first
+    assert anchored["marker_id"] == "i"
+    assert lead["marker_id"] == "" and lead["body_line_id"] == ""
+    assert lead["text_gold"] == "tur \"in Britannia V.\nprimatem."
+    assert "previous page" in lead["notes"]
+
+
+def test_1847_unreadable_marker_is_separate_unanchored_note():
+    rec = _record_1847([_fn_line(0, "Text one", "i"), _fn_line(1, "Text two", "?")])
+    p = convert_record(rec, edition="1847_elrington_todd")
+    q = [f for f in p["footnotes"] if f["marker_id"] == "?"][0]
+    assert q["body_line_id"] == "" and "marker" in q["notes"]
+
+
+def test_1847_out_of_order_markers_warn(capsys):
+    rec = _record_1847([_fn_line(0, "a", "b"), _fn_line(1, "b", "d"), _fn_line(2, "c", "c")])
+    convert_record(rec, edition="1847_elrington_todd")
+    assert "ascending order" in capsys.readouterr().err
+
+
+def test_1687_path_unchanged_by_marker_grouping():
+    # Default edition keeps the integer-anchor coalescing behaviour.
+    p = convert_record(_sample_record())
+    assert len(p["footnotes"]) == 2

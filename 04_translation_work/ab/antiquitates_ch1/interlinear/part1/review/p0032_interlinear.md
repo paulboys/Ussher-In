@@ -93,6 +93,7 @@
 **EN**  anyone should doubt. “For neither was Britain, a province fertile in
 
 **NOTES** The Latin should be translated 'And not infact was Britain a province abundant with tyrants'.  Ussher seems to be disputing Porphyry's false claims about tyrants in Britain and about the Scottish peoples knowing Moses and the prophets.
+**PAUL'S NOTE** Ussher is making the point that even the impious Porphyry (who was mocking Christian claims that the gospel had reached all nations) notes that Brittain was without a knowledge of Moses (building on his quotation of Ephesians...indicating they were without Christ).
 
 <a id="line-p0032-l0015"></a>
 

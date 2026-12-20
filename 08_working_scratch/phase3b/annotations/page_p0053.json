@@ -41,7 +41,7 @@
       "kind": "citation",
       "marker_id": "r",
       "marker_number": 3,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.10 (PDF 31) but not in the 1639 edition or its additions.",
       "page_id": "p0053",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -56,7 +56,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:23:26+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.15: OCR 'ali0' (zero); scan alio. 1639 ed. p.18 (PDF 47) has alio.; straight quotes made curly at l.9, l.11, l.15, l.17, l.22, l.24, l.32, l.34 Chapter II edition comparison 2026-12-19: l.32: After 'tricesimo primo' 1687 ed. p.10 (PDF 31) prints the Eulogium passage of p52 l.32 - p53 l.9 a second time, ending '(Vid. reliqua in Au. pag. 29.)'. Elrington leaves the repetition out. fn r: This note is in 1687 ed. p.10 (PDF 31) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 99.46,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -76,6 +80,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -92,6 +105,15 @@
         "text_ocr_original": "XV. duodecim discipuli venerunt in Britanniam majorem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -108,6 +130,15 @@
         "text_ocr_original": "missi a beato Philippo apostolo ad verbum Dei ibidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -124,6 +155,15 @@
         "text_ocr_original": "prædicandum: quorum primus fuit Joseph ab Arimathia,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -140,6 +180,15 @@
         "text_ocr_original": "qui Jesum Christum sepelivit. Quibus rex Arviragus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -156,6 +205,15 @@
         "text_ocr_original": "licet paganus, ne ulterius laborarent, duodecim hidas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -172,6 +230,15 @@
         "text_ocr_original": "terræ eis contulit in insula Avalloniæ, quæ nunc dicitur"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -188,6 +255,15 @@
         "text_ocr_original": "Glastonia. In quo loco ecclesiam in honore beatæ virgi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -204,6 +280,15 @@
         "text_ocr_original": "nis per admonitionem S. Michaelis archangeli, de virgis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -216,17 +301,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
-        "text_gold": "torquatis muros facientes, construxerunt.\"",
+        "text_gold": "torquatis muros facientes, construxerunt.”",
         "text_ocr_original": "torquatis muros facientes, construxerunt.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 11,
             "footnote_id": "p0053_fn_001",
-            "char_offset": 11
+            "number": 1
           }
         ],
         "notes": "",
@@ -242,6 +336,15 @@
         "text_ocr_original": "In chronico quoque Glastoniensi anno MCCLIX. ex-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -254,10 +357,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "arato, scriptum legimus: \"Anno ab Incarnatione LXIII.",
+        "text_gold": "arato, scriptum legimus: “Anno ab Incarnatione LXIII.",
         "text_ocr_original": "arato, scriptum legimus: \"Anno ab Incarnatione LXIII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -274,6 +386,15 @@
         "text_ocr_original": "discipuli sanctorum Philippi et Jacobi apostolorum vene-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -290,6 +411,15 @@
         "text_ocr_original": "runt in Britanniam: a quibus primum oratorium in insula"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -306,16 +436,25 @@
         "text_ocr_original": "Avalloniæ, in honore S. Mariæ fuit constructum, in anno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 52,
             "footnote_id": "p0053_fn_004",
-            "char_offset": 52
+            "number": 2
           }
         ],
-        "notes": "",
+        "notes": "OCR 'ali0' (zero); scan alio. 1639 ed. p.18 (PDF 47) has alio.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -324,10 +463,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "post assumptionem ejusdem quinto decimo.\" Et in ali0,",
+        "text_gold": "post assumptionem ejusdem quinto decimo.” Et in alio,",
         "text_ocr_original": "post assumptionem ejusdem quinto decimo.\" Et in alio,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -344,6 +492,15 @@
         "text_ocr_original": "a monacho cœnobii S. Augustini Cantuariensis anno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -356,10 +513,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "MCCCCVI. conscripto: \"Rex Yna fuit primus fundator",
+        "text_gold": "MCCCCVI. conscripto: “Rex Yna fuit primus fundator",
         "text_ocr_original": "MCCCCVI. conscripto: \"Rex Yna fuit primus fundator"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -376,6 +542,15 @@
         "text_ocr_original": "monasterii Glastoniensis. Monachi tamen ibidem aliam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -392,6 +567,15 @@
         "text_ocr_original": "prætendunt fundationem a rege Arvirago (filio Kimbelini"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -408,6 +592,15 @@
         "text_ocr_original": "regis Britonum, in cujus tempore Christus Jesus de Maria"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -424,6 +617,15 @@
         "text_ocr_original": "virgine natus fuit) et quod ab Arthuro rege dotatum fuit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -436,10 +638,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
-        "text_gold": "pluribus possessionibus.\" Item in libro de prærogativis",
+        "text_gold": "pluribus possessionibus.” Item in libro de prærogativis",
         "text_ocr_original": "pluribus possessionibus.\" Item in libro de prærogativis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -456,6 +667,15 @@
         "text_ocr_original": "et dignitatibus ordinem monasticum concernentibus, qui a"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -468,10 +688,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "Thoma Walsinghamio scriptus putatur: \"S. Philippus",
+        "text_gold": "Thoma Walsinghamio scriptus putatur: “S. Philippus",
         "text_ocr_original": "Thoma Walsinghamio scriptus putatur: \"S. Philippus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -488,6 +717,15 @@
         "text_ocr_original": "apostolus Jesu Christi misit in Britanniam duodecim præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -504,6 +742,15 @@
         "text_ocr_original": "dicatores, quorum primus et præcipuus fuit Joseph ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -520,6 +767,15 @@
         "text_ocr_original": "Arimathia, qui Christum sepelivit. Qui Glasconiam ve-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -536,6 +792,15 @@
         "text_ocr_original": "nientes, acceperunt possessionem hidarum duodecim, ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -552,6 +817,15 @@
         "text_ocr_original": "Arvirago nobili rege Britanniæ, adhuc paganicis erroribus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -568,6 +842,15 @@
         "text_ocr_original": "involuto. Hi per Gabrielis archangeli admonitionem, ec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -584,10 +867,19 @@
         "text_ocr_original": "clesiam in honore sanctæ Dei genetricis Mariæ construxe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0032",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "After 'tricesimo primo' 1687 ed. p.10 (PDF 31) prints the Eulogium passage of p52 l.32 - p53 l.9 a second time, ending '(Vid. reliqua in Au. pag. 29.)'. Elrington leaves the repetition out.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -596,10 +888,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
-        "text_gold": "runt anno post passionem Domini tricesimo primo.\"",
+        "text_gold": "runt anno post passionem Domini tricesimo primo.”",
         "text_ocr_original": "runt anno post passionem Domini tricesimo primo.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -616,13 +917,22 @@
         "text_ocr_original": "Johannes Tinmuthensis, ex Glastoniensis monasterii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0034",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 27,
             "footnote_id": "p0053_fn_002",
-            "char_offset": 27
+            "number": 3
           }
         ],
         "notes": "",
@@ -634,10 +944,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
-        "text_gold": "libris, ita rem narrat: \"Ex quo apostoli in regiones di-",
+        "text_gold": "libris, ita rem narrat: “Ex quo apostoli in regiones di-",
         "text_ocr_original": "libris, ita rem narrat: \"Ex quo apostoli in regiones di-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0053_body_l0035",
         "marker_id": "",
         "markers": [],

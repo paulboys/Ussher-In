@@ -1,0 +1,6 @@
+{
+  "_about": "Human layout decisions for this build, applied by export_latex_facing.py on every rebuild. keep_whole: never split these sentences at footnote anchors; the post-compile page check still verifies the fit.",
+  "keep_whole": {
+    "seg_p0048_s0002": "2026-11-13, Paul: the 4-line tail (from 'conjectura placet') fits with the rest of the sentence on the p. 27 cont. spread; the anchor split left a near-empty spread."
+  }
+}

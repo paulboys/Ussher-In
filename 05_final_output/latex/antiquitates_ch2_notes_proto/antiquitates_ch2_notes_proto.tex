@@ -1,0 +1,139 @@
+\documentclass[11pt,twoside,openany]{book}
+\usepackage[paperwidth=6.14in,paperheight=9.21in,inner=0.85in,outer=0.65in,top=0.8in,bottom=0.95in]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+\setotherlanguage{latin}
+\setotherlanguage[variant=polytonic]{greek}
+\setmainfont{Libertinus Serif}
+\newfontfamily\greekfont[Script=Greek]{Libertinus Serif}
+\newfontfamily\insularfont{Times New Roman}
+\newcommand{\insular}[1]{{\insularfont #1}}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\textsc{\leftmark}}
+\fancyhead[RO]{\small\textsc{\rightmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+% translator's notes: a second footnote series (numerals) below Ussher's lettered notes
+\usepackage{manyfoot}
+\DeclareNewFootnote{T}[arabic]
+\raggedbottom
+\newcommand{\gr}[1]{\textgreek{#1}}
+\makeatletter
+% footnote with the PRINT's own letter (never auto-numbered)
+\newcommand{\fnx}[2]{{\protected@xdef\@thefnmark{#1}\@footnotemark\@footnotetext{#2}}}
+% print verse: lines start 2em in, both margins indented; a line too long for the measure
+% wraps with a deep 3em hang (never mistaken for a deliberately indented line); no hyphens
+\newenvironment{usverse}{\let\\\@centercr\list{}{\itemsep\z@\itemindent -3em%
+  \listparindent\itemindent\rightmargin 2em\leftmargin 5em\topsep 0.5\baselineskip}%
+  \item\relax\small\hyphenpenalty\@M\exhyphenpenalty\@M}{\endlist}
+\makeatother
+% continuation note on the Latin page: small italic, then one blank line before the body text
+\newcommand{\cue}[1]{{\footnotesize\emph{#1}\par}\vspace{\baselineskip}}
+% parity: Latin on even (verso) pages, English on odd (recto) pages
+\newcommand{\startverso}{\clearpage\ifodd\value{page}\mbox{}\thispagestyle{empty}\clearpage\fi}
+\newcommand{\startrecto}{\clearpage\ifodd\value{page}\else\mbox{}\thispagestyle{empty}\clearpage\fi}
+\begin{document}
+\frontmatter
+\pagestyle{empty}
+\begin{titlepage}
+\centering\vspace*{0.2\textheight}
+{\Large\textsc{Britannicarum Ecclesiarum Antiquitates}\par}
+\vspace{1.2em}{\large Chapter I\par}
+\vspace{1.2em}{\small \par}
+\end{titlepage}
+\mainmatter
+\pagestyle{fancy}
+% ---- p0049 p. 28 ----
+\startverso
+\label{firstspread}
+\markboth{Antiquitates}{p. 28}
+\cue{The opening lines of p. 28 in the 1847 edition complete a sentence that begins on p. 27. The whole sentence is printed with p. 27, on an earlier spread.}
+
+\begin{otherlanguage}{latin}
+\noindent Nam præterquam quod Isidorus in hoc ipso opere, capite secundo et octogesimo et in officio Toletano, quod\fnx{e}{Offic. Mozar. in festo S. Jac. tomo 2. Auctarii bibliothecæ patrum, edit. Paris. ann. 1610. col. 1659. in Hymno de S. Jacobo quem inde desumptum commentario suo in Dextri chronicon inseruit Franc Bivarius, pag. 86.} Gothicum et Mozarabum vulgo appellatur : itemque Julianus Toletanus archiepiscopus in Nahum\fnx{f}{Ibid. col. 205.} prophetam scribens, et Beda (vel quicunque author fuit collectaneorum et florum ad calcem tertii tomi operum ipsius adjectorum) Philippo Galliam assignant: idemque “ Gallis prædicavisse Christum” legitur, in libello de festis apostolorum, qui in Hieronymiano martyrologio manuscripto habetur, ex quo pleraque omnia in librum suum de patribus novi Testamenti transcripsit Isidorus: illa barbararum gentium oceano conjunctarum mentio, Europæos Gallos, non GalloGræcos ab Isidoro intellectos esse satis evincit.
+\end{otherlanguage}
+\startrecto
+\noindent For besides the fact that Isidore, in this very work, at chapter 82, and in the Toledan office, which\fnx{e}{Mozarabic Office, on the feast of St. James, in volume 2 of the Auctarium of the Bibliotheca Patrum, Paris edition of 1610, column 1659, in the hymn on St. James, which Franciscus Bivarius\textsuperscript{1} took from there and inserted into his commentary on the Chronicle of Dexter, page 86.}\footnotetextT[1]{The Latin abbreviates the forename as \emph{Franc}, expanded here to its full Latin form \emph{Franciscus}; the surname \emph{Bivarius} is kept in the Latin form the text gives rather than reduced to its vernacular equivalent.} is commonly called the Gothic and Mozarabic — and likewise Julian, archbishop of Toledo, writing on the prophet Nahum\fnx{f}{Ibid., col. 205.}, and Bede (or whoever was the author of the collections and excerpts appended at the end of the third volume of his works) — assign Gaul to Philip, and the same man is read to have “preached Christ to the Gauls” in the little book on the feasts of the apostles which is contained in the manuscript Hieronymian martyrology, from which Isidore transcribed nearly everything into his book “On the Fathers of the New Testament,” that mention of barbarian peoples adjoining the ocean sufficiently proves that Isidore understood the European Gauls, not the Gallo-Greeks\footnoteT[2]{The Latin \emph{GalloGræcos} names the Asian people elsewhere called Galatians, but it is kept as “Gallo-Greeks” to preserve the shared root: the European \emph{Gallos} set against these Asiatic \emph{GalloGræcos}. Calling them “Galatians” would hide that verbal parallel.}.
+
+% ---- p0050 p. 29 ----
+\startverso
+\markboth{Antiquitates}{p. 29}
+\cue{The first 6 lines of p. 29 in the 1847 edition complete a sentence that begins on p. 28. The whole sentence is printed with p. 28, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Quod vero Josephi Arimathæensis opera in gentibus Britannicis ad fidem perducendis Philippus usus fuerit, id totum ex Glastoniensium monachorum lacunis haustum est: a quibus et barbari illi manarunt versiculi, ex chronicis quibusdam de rege Arvirago agentibus citati\fnx{g}{Joh. Capgrav. in vita Josephi. Tabula magna Glastoniensis.}:
+\begin{usverse}
+Intrat Avalloniam duodena caterva virorum;\\
+Flos Arimathææ Joseph est primus eorum.\\
+Josephes ex Joseph genitus patrem comitatur;\\
+His aliisque decem jus Glastoniæ propriatur.
+\end{usverse}
+
+
+Atque ex\fnx{h}{Ex appendice chronici Glastoniensis, MS. in bibliotheca Cottoniana.} aliis, paris elegantiæ, isti:
+\begin{usverse}
+Joseph cum sociis jussit transire Philippus\\
+Ad terram Britonum divinum promere verbum.\\
+Fert\fnx{i}{Habetur ineptissima hæc fabella in magna Glastoniensis ecclesiæ tabula, et apud Capgravium in vita Josephi.} hos camisia qui promissum tenuerunt:\\
+Navigio ceteri terræ mox applicuerunt.
+\end{usverse}
+\end{otherlanguage}
+\startrecto
+But the claim that Philip made use of the services of Joseph of Arimathea in bringing the British peoples to the faith is drawn entirely from the pools of the Glastonbury monks: from whom also those barbarous little verses flowed, cited from certain chronicles dealing with King Arviragus\fnx{g}{John Capgrave, in the Life of Joseph\textsuperscript{3}. The great tablet of Glastonbury.}\footnotetextT[3]{The capital in “Life” renders \emph{vita Josephi} as the title of Capgrave’s hagiographical work (a \emph{vita}) rather than as a common phrase describing Joseph’s life; the Latin, lacking such capitalization, leaves the two readings formally alike.}:
+\begin{usverse}
+“A band of twelve men enters Avallonia\footnoteT[4]{The verse has the accusative \emph{Avalloniam} as the place entered by the band; the English retains the Latin name rather than the English form “Avalon,” giving it in the nominative “Avallonia.”};\\
+Joseph, the flower of Arimathea, is the first of them.”\\
+Josephes, begotten of Joseph\footnoteT[5]{The Latin marks the son with the Grecized nominative \emph{Josephes}, distinct from the father \emph{Joseph}; the English keeps both forms so the two men are not confused.}, accompanies his father;\\
+to these and ten others the right of Glastonbury is appropriated.
+\end{usverse}
+
+
+And from\fnx{h}{From the appendix to the Glastonbury chronicle, a manuscript in the Cottonian library.} others, of equal elegance, these:
+\begin{usverse}
+‘Philip ordered Joseph\footnoteT[6]{In the verse the words are interlaced, but the cases fix the sense: \emph{Philippus} is nominative and so the one commanding, while \emph{Joseph} is accusative, the one ordered to cross. \emph{cum sociis} is an ablative of accompaniment, ‘with his companions,’ not a second person commanded.} with his companions to cross over\\
+to the land of the Britons, to bring forth the divine word.’\\
+A shirt\footnoteT[7]{\emph{Camisia} is a post-classical and medieval Latin word (not classical) for a linen shirt or undergarment, here the nominative subject that \emph{fert hos}, “carries these men”; “shirt” renders it literally.} carries\fnx{i}{This most absurd little fable is found on the great tablet\textsuperscript{8} of the church of Glastonbury, and in Capgrave, in the Life of Joseph.}\footnotetextT[8]{Latin \emph{tabula} here denotes not a small tablet but the large inscribed display board or panel mounted in Glastonbury church; “great tablet” renders \emph{magna...tabula} in that sense.} those who kept the promise:\\
+the rest soon reached land by ship.
+\end{usverse}
+
+% ---- p0050 p. 29, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 29, cont.}
+\begin{otherlanguage}{latin}
+\begin{usverse}
+Regi consuluit Joseph tunc credere Christum:\\
+Arviragus renuit rex hoc, nec credit in ipsum.\\
+Glastoniæ bis sex hidas dedit Arviragus rex:\\
+\hspace*{1.5em}Joseph cum sociis jura reliquit eis.\\
+Anno trigeno primo post vulnera Christi,\\
+Ecclesiam virgis faciunt cum laudibus isti.
+\end{usverse}
+\end{otherlanguage}
+\startrecto
+\begin{usverse}
+Joseph then advised the king to believe in Christ:\\
+King Arviragus refused this, and does not believe in him\footnoteT[9]{The surrounding verbs \emph{consuluit} and \emph{renuit} are past, but \emph{credit} is a present tense; the English preserves this shift with ‘does not believe’ rather than smoothing it to a past form matching the narrative.}.\\
+King Arviragus gave twelve hides to Glastonbury\footnoteT[10]{\emph{Glastoniæ} is read here as a dative, the recipient of \emph{dedit} (‘gave … to Glastonbury’); it could instead be genitive (‘twelve hides of Glastonbury’), leaving the recipient unnamed. The reading is uncertain.};\\
+\hspace*{1.5em}Joseph with his companions left the rights to them.\\
+In the thirty-first year after the wounds of Christ,\\
+these men, with praises, build a church of wattles\footnoteT[11]{\emph{virgis} is an ablative of material from \emph{virga}, a rod or twig: the church is built of interwoven twigs, i.e. wattlework, hence “of wattles” rather than simply “with rods.”}.
+\end{usverse}
+
+% ---- p0050 p. 29, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 29, cont.}
+\begin{otherlanguage}{latin}
+Habetur et hodie Welliæ in ædibus D. Thomæ Hugonis equitis aurati, tabula ænea, columnæ Glastoniensis ecclesiæ olim affixa: cui incisum legitur: “ Anno post passionem Domini XXXI. duodecim sancti, ex quibus Joseph ab Arimathia primus erat, huc venerunt, qui Ecclesiam hujus regni primam in hoc loco construxerunt, quam Christus in honorem suæ matris et locum pro eorum sepultura præsentialiter dedicavit.” Est etiam penes nobilissimum virum, D. Guilielmum Howardum, Thomæ Norfolciæ Ducis filium, ingens tabula, Glastonienses antiquitates undique conquisitas complectens : in qua, inter alia fabulosissima, et ista legimus : “ Joseph ab Arimathia beati Philippi apostoli discipulatui se contulit, atque ejus salubri doctrina affluenter refertus et ab ipso cum filio suo Josepho baptizatus est. Postea vero a beato Johanne apostolo ipsi prædicationi Ephesiorum insudante, beatæ perpetuæque virginis Mariæ paranymphus delegatus est : ejusdem quoque gloriosæ virginis venerandæ assumptioni cum beato Philippo cæterisque discipulis interfuit, atque ea quæ de Domino Jesu Christo atque ejus gloriosa genitrice Maria audierat et viderat instanter per diversas regiones prædicans, ac multos convertens et baptizans ; tandem decimo quinto post eandem gloriosam assumptionem anno, cum memorato filio suo Josepho ad sanctum Philippum in Gallias venit. Ac deinde secundum quod legitur in libro qui dicitur Graal, Joseph ab Arimathia, qui dominum sepelivit, baptizatus a beato Philippo apostolo venit in majorem Britanniam, sibi et semini ejus promissam, cum uxore, et filio Josephe nomine, quem ipse Salvator noster in civitate Saraz prius in episcopum consecraverat.”
+\end{otherlanguage}
+\startrecto
+A bronze tablet, formerly affixed to a column of the Glastonbury church, is still kept today at Wells in the house of Sir Thomas Hughes, knight; its inscription reads: “In the thirty-first year after the Lord’s Passion, twelve saints, foremost among whom was Joseph of Arimathea, came here and built on this site the first church of this kingdom, which Christ dedicated in person in honour of his mother and as a place for their burial.” There is also in the possession of the most noble Lord William Howard, son of Thomas, Duke of Norfolk, an enormous tablet comprising Glastonbury antiquities collected from every quarter, in which, among other utterly fabulous matters, we read the following: “Joseph of Arimathea became a disciple of the blessed apostle Philip, was abundantly filled with his wholesome doctrine, and was baptized by him together with his son Joseph. Afterwards, the blessed apostle John, who was engaged in preaching to the Ephesians, appointed him paranymph of the blessed and ever-virgin Mary; he also attended the venerable Assumption of that same glorious Virgin with the blessed Philip and the other disciples, and, earnestly preaching throughout various regions what he had heard and seen concerning the Lord Jesus Christ and his glorious mother Mary, and converting and baptizing many, he came at length, in the fifteenth year after that same glorious Assumption, to Saint Philip in Gaul with his aforementioned son Joseph. Then, according to what is read in the book called ‘Graal,’ Joseph of Arimathea, who buried the Lord and was baptized by the blessed apostle Philip, came into Greater Britain, promised to him and to his seed, with his wife and his son named Josephe\footnoteT[12]{The Latin uses two forms for the son’s name: \emph{Josepho} (ablative of Josephus) in the inscription above, and the distinct \emph{Josephe} here in the Graal quotation. The English preserves this difference, printing “Joseph” earlier and “Josephe” here rather than regularizing both to one spelling.}, whom our Saviour himself had previously consecrated bishop in the city of Saraz.”
+
+\label{lastspread}
+\clearpage
+\end{document}

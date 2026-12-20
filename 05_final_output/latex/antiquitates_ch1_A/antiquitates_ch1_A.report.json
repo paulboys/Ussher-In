@@ -1,0 +1,57 @@
+{
+  "warnings": [],
+  "split_spreads": [
+    "p0032 -> part 2",
+    "p0036 -> part 2",
+    "p0040 -> part 2",
+    "p0043 -> part 2"
+  ],
+  "normalisations": [
+    "aﬀulsit: -> affulsit:",
+    "ﬁnes -> fines",
+    "ﬁrmamento -> firmamento",
+    "Ruﬃna -> Ruffina",
+    "Ruﬁna -> Rufina",
+    "ﬁnem. -> finem."
+  ],
+  "layout_file": "C:\\Users\\User\\Documents\\UssherIn\\05_final_output\\latex\\antiquitates_ch1_A\\antiquitates_ch1_A.layout.json",
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "layout_markup_used": {
+    "confirmed": 0,
+    "proposed": 30
+  },
+  "anchor_split_sentences": [
+    "seg_p0032_s0003 -> 2 parts"
+  ],
+  "derived_page_labels": [
+    "p0032 -> p. 11",
+    "p0033 -> p. 12",
+    "p0034 -> p. 13",
+    "p0035 -> p. 14",
+    "p0036 -> p. 15",
+    "p0037 -> p. 16",
+    "p0038 -> p. 17",
+    "p0039 -> p. 18",
+    "p0040 -> p. 19",
+    "p0041 -> p. 20",
+    "p0042 -> p. 21",
+    "p0043 -> p. 22",
+    "p0044 -> p. 23",
+    "p0045 -> p. 24"
+  ],
+  "pages": 14,
+  "spreads": 18,
+  "source": "segments_sentences_xpage.jsonl",
+  "cpl": 66,
+  "capacity": 40.0,
+  "compile": {
+    "compiled": true,
+    "pages": 39,
+    "spread_pages": 36,
+    "spread_pages_expected": 36,
+    "page_check": "ok",
+    "overfull_hbox": 2,
+    "missing_glyphs": [],
+    "undefined_refs": 0
+  }
+}

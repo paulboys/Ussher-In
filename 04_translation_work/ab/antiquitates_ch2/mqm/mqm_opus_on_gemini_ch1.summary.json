@@ -1,0 +1,25 @@
+{
+  "label": "opus-judges-gemini-ch1",
+  "judge_provider": "anthropic",
+  "judge_model": "claude-opus-4-8",
+  "judge_models_seen": [
+    "claude-opus-4-8"
+  ],
+  "segments_file": "03_segmented_text\\part1\\segments_sentences_xpage_gemini31_ch1.jsonl",
+  "units_scored": 103,
+  "mean_score_0_100": 96.07,
+  "total_issues": 18,
+  "mqm_penalty_per_100_src_tokens": 0.578,
+  "by_severity": {
+    "minor": 17,
+    "major": 1
+  },
+  "by_dimension": {
+    "Accuracy": 18
+  },
+  "classification_distribution": {
+    "9-excellent": 45,
+    "10-perfect": 45,
+    "8-very good": 13
+  }
+}

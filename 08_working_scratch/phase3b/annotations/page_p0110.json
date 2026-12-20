@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0110",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0110_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Galfrid. Monemuth. lib. 6. cap. 4, 5. (edit. Heidelberg. et vel ipse, vel alius",
-      "text_ocr_original": "Galfrid. Monemuth. lib. 6. cap. 4, 5. (edit. Heidelberg. et vel ipse, vel alius",
-      "reviewer": "Paul Boys"
+      "text_gold": "Galfrid. Monemuth. lib. 6. cap. 4, 5. (edit. Heidelberg. et vel ipse, vel alius\npoeticus ejus interpres, (cui falsum Gildæ nomen est tributum) libro 5.",
+      "text_ocr_original": "Galfrid. Monemuth. lib. 6. cap. 4, 5. (edit. Heidelberg. et vel ipse, vel alius"
     },
     {
       "body_line_id": "p0110_body_l0025",
@@ -25,17 +25,17 @@
       "kind": "citation",
       "marker_id": "d",
       "marker_number": 2,
-      "notes": "",
+      "notes": "Worn line-end hyphen had been read as a full stop (Rof-fens.).",
       "page_id": "p0110",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0110_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Galfrid. ibid. cap. 6. Pseudo-Gilda, lib. 5. Matth. Florileg. et histor. Rof.",
-      "text_ocr_original": "Galfrid. ibid. cap. 6. Pseudo-Gilda, lib. 5. Matth. Florileg. et histor. Rof.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Galfrid. ibid. cap. 6. Pseudo-Gilda, lib. 5. Matth. Florileg. et histor. Rof-\nfens. ad annum 445.",
+      "text_ocr_original": "Galfrid. ibid. cap. 6. Pseudo-Gilda, lib. 5. Matth. Florileg. et histor. Rof."
     },
     {
       "body_line_id": "p0110_body_l0026",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0110",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0110_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Jo. Major. de gest. Scotor. lib. 2. cap. 3.",
-      "text_ocr_original": "Jo. Major. de gest. Scotor. lib. 2. cap. 3.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jo. Major. de gest. Scotor. lib. 2. cap. 3."
     },
     {
       "body_line_id": "p0110_body_l0033",
@@ -63,56 +63,20 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0110",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0110_marginalia_l0006"
       ],
       "source_region": "marginalia",
       "text_gold": "Hect. Boeth. Scotor. histor. lib. 8.",
-      "text_ocr_original": "Hect. Boeth. Scotor. histor. lib. 8.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0110_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0110",
-      "review_status": "draft",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0110_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "poeticus ejus interpres, (cui falsum Gildæ nomen est tributum) libro 5.",
-      "text_ocr_original": "poeticus ejus interpres, (cui falsum Gildæ nomen est tributum) libro 5.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0110_fn_006",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 6,
-      "notes": "",
-      "page_id": "p0110",
-      "review_status": "draft",
-      "seq": 6,
-      "source_marginalia_line_ids": [
-        "p0110_marginalia_l0004"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "ſens. ad annum 445.",
-      "text_ocr_original": "ſens. ad annum 445.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Hect. Boeth. Scotor. histor. lib. 8."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: fn d corrected; joined letters (ﬀ/ﬃ) or extra spaces normalised in l.20, fn d. Chapter V edition comparison 2026-12-19: l.25: The passage on Gosselinus (l.25-30) is as in 1687 ed. p.37 (PDF 58). 1639 ed. p.68 (PDF 97) has instead '& Gosselinum nescio quem illi successisse, Johannes Major innuit': there Gosselinus is a separate person who succeeded Guithelinus. Ussher's additions at the end of the 1639 edition, p.978 (PDF 1011), replace that sentence with the later text.",
     "ocr_confidence_avg": 95,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -122,15 +86,25 @@
     ],
     "ocr_page_summary": "Page with header, body text, and footnotes. Contains early-modern Roman numerals and superscript markers for footnotes.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0110",
   "page_num": 110,
   "part": "part1",
+  "printed_page_num": "89",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -140,13 +114,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "VII. Stephanus.",
         "text_ocr_original": "VII. Stephanus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -156,13 +139,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "VIII. Iltutus.",
         "text_ocr_original": "VIII. Iltutus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -172,13 +164,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "IX. Dedwin, sive Theodwinus.",
         "text_ocr_original": "IX. Dedwin, sive Theodwinus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -188,13 +189,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "X. Thedred, sive Theodredus.",
         "text_ocr_original": "X. Thedred, sive Theodredus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -204,13 +214,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "XI. Hilarius.",
         "text_ocr_original": "XI. Hilarius."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -220,13 +239,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "XII. Guidelinus, qui et Guittelinus, et Vitelinus.",
         "text_ocr_original": "XII. Guidelinus, qui et Guittelinus, et Vitelinus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -236,13 +264,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "XIII. Vodinus, a Saxonibus occisus.",
         "text_ocr_original": "XIII. Vodinus, a Saxonibus occisus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -252,13 +289,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "XIV. Theanus, vel Theonus : qui cum Britannis in Cambriam fugit, circa annum",
         "text_ocr_original": "XIV. Theanus, vel Theonus : qui cum Britannis in Cambriam fugit, circa annum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -268,13 +314,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Christi DLXXXVII.",
         "text_ocr_original": "Christi DLXXXVII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -284,13 +339,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "Postremorum trium ab aliis etiam facta habetur mentio.",
         "text_ocr_original": "Postremorum trium ab aliis etiam facta habetur mentio."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -300,13 +364,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "Guitelini quidem in Britannica historia : ubi post tertium",
         "text_ocr_original": "Guitelini quidem in Britannica historia : ubi post tertium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -316,20 +389,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Agitii, vel Aetii potius, qui in annum CCCCXLVI.",
         "text_ocr_original": "Agitii, vel Aetii potius, qui in annum CCCCXLVI."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 27,
             "footnote_id": "p0110_fn_001",
-            "char_offset": 27
+            "number": 1
           }
         ],
         "notes": "",
@@ -338,13 +420,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "incidit, consulatum, Pictis et Scotis Britanniam vastan-",
         "text_ocr_original": "incidit, consulatum, Pictis et Scotis Britanniam vastan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -354,13 +445,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "tibus, legatus ad Aldroenum, Letaviæ sive Armoricæ",
         "text_ocr_original": "tibus, legatus ad Aldroenum, Letaviæ sive Armoricæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -370,13 +470,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "regem a civibus suis missus, Constantinum ejus fratrem",
         "text_ocr_original": "regem a civibus suis missus, Constantinum ejus fratrem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -386,13 +495,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "cum exercitu in patriam perduxisse, regem inunxisse, cum",
         "text_ocr_original": "cum exercitu in patriam perduxisse, regem inunxisse, cum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -402,13 +520,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "conjuge, quam ex nobili Romanorum genere ortam ipse",
         "text_ocr_original": "conjuge, quam ex nobili Romanorum genere ortam ipse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -418,13 +545,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "educaverat, copulasse, atque filios ex eo conjugio genitos,",
         "text_ocr_original": "educaverat, copulasse, atque filios ex eo conjugio genitos,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -434,13 +570,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "Aurelium Ambrosium et Utherum Pendragon, enutrivisse",
         "text_ocr_original": "Aurelium Ambrosium et Utherum Pendragon, enutrivisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -450,13 +595,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "memoratur. Quæ a Matthæo Florilego, et Roﬀensis his-",
+        "text_gold": "memoratur. Quæ a Matthæo Florilego, et Roffensis his-",
         "text_ocr_original": "memoratur. Quæ a Matthæo Florilego, et Roﬀensis his-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -466,13 +620,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "toriæ collectore repetuntur etiam omnia: apud quos,",
         "text_ocr_original": "toriæ collectore repetuntur etiam omnia: apud quos,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -482,13 +645,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "“Anno gratiæ CCCCXXXV. Guithelinus Londinensis",
         "text_ocr_original": "“Anno gratiæ CCCCXXXV. Guithelinus Londinensis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -498,13 +670,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "archiepiscopus scientia et virtutibus insignis habetur.”",
         "text_ocr_original": "archiepiscopus scientia et virtutibus insignis habetur.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -514,42 +695,60 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "Eum Constantino regi nequaquam fuisse superstitem, ab",
         "text_ocr_original": "Eum Constantino regi nequaquam fuisse superstitem, ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 6,
             "footnote_id": "p0110_fn_002",
-            "char_offset": 6
+            "number": 2
           }
         ],
-        "notes": "",
+        "notes": "The passage on Gosselinus (l.25-30) is as in 1687 ed. p.37 (PDF 58). 1639 ed. p.68 (PDF 97) has instead '& Gosselinum nescio quem illi successisse, Johannes Major innuit': there Gosselinus is a separate person who succeeded Guithelinus. Ussher's additions at the end of the 1639 edition, p.978 (PDF 1011), replace that sentence with the later text.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "iisdem est proditum authoribus: licet Guilielmus Cax-",
         "text_ocr_original": "iisdem est proditum authoribus: licet Guilielmus Cax-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0026",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 48,
             "footnote_id": "p0110_fn_003",
-            "char_offset": 48
+            "number": 3
           }
         ],
         "notes": "",
@@ -558,13 +757,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "tonus, et eum (uti solet) secutus Johannes Major, sublato",
         "text_ocr_original": "tonus, et eum (uti solet) secutus Johannes Major, sublato"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -574,13 +782,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "post Constantinum filiorum ejus natu maximo, minores",
         "text_ocr_original": "post Constantinum filiorum ejus natu maximo, minores"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -590,13 +807,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "duos, Aurelium et Utherum, a Londoniarum præsule Gos-",
         "text_ocr_original": "duos, Aurelium et Utherum, a Londoniarum præsule Gos-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -606,13 +832,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "selino (sic enim Guithelinum nominant) ad parvæ Bri-",
         "text_ocr_original": "selino (sic enim Guithelinum nominant) ad parvæ Bri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -622,13 +857,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "tanniæ regem missos fuisse significent. Hunc secutum",
         "text_ocr_original": "tanniæ regem missos fuisse significent. Hunc secutum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -638,13 +882,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "Vodinum, virum omnium opinione præcipua sanctitate,",
         "text_ocr_original": "Vodinum, virum omnium opinione præcipua sanctitate,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -654,20 +907,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "ab Hengisto Anglo-Saxonum duce interfectum tradit alter",
         "text_ocr_original": "ab Hengisto Anglo-Saxonum duce interfectum tradit alter"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 35,
             "footnote_id": "p0110_fn_004",
-            "char_offset": 35
+            "number": 4
           }
         ],
         "notes": "",
@@ -676,13 +938,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "Scotorum historicus Hector Boethius: quod Britannorum",
         "text_ocr_original": "Scotorum historicus Hector Boethius: quod Britannorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0110_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -692,7 +963,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "regem Vortigernum ob nuptias, quas cum filia ipsius,",
@@ -710,7 +981,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0110",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 89",
@@ -810,6 +1081,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "89"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

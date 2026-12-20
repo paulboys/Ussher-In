@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "h",
       "marker_number": 1,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.16 (PDF 37) but not in the 1639 edition or its additions. 1687 gives its own pages, 10 and 12.",
       "page_id": "p0067",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:27:14+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.13: Printed in small capitals; given in capitals, as elsewhere. Chapter II edition comparison 2026-12-19: fn h: This note is in 1687 ed. p.16 (PDF 37) but not in the 1639 edition or its additions. 1687 gives its own pages, 10 and 12. l.29: The passage from 'De iisdem eulogii author' to l.35 'detulerat' is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.16 (PDF 37).",
     "ocr_confidence_avg": 99.47,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -38,9 +42,19 @@
   "page_id": "p0067",
   "page_num": 67,
   "part": "part1",
+  "printed_page_num": "46",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -57,6 +71,15 @@
         "text_ocr_original": "ab Arvirago rege, Glasconiæ quæ tunc erat insula dicta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -73,13 +96,22 @@
         "text_ocr_original": "Avalonia, habitare, tanquam solitarios viros et simplices :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 57,
             "footnote_id": "p0067_fn_001",
-            "char_offset": 57
+            "number": 1
           }
         ],
         "notes": "",
@@ -95,6 +127,15 @@
         "text_ocr_original": "et quod attulerit secum duo vasa argentea non grandia, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -111,6 +152,15 @@
         "text_ocr_original": "quibus erat de sanguine et aqua sacratissima, quæ pro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -127,6 +177,15 @@
         "text_ocr_original": "fluxerat de latere Christi mortui. Crux autem ista erecta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -143,6 +202,15 @@
         "text_ocr_original": "est ante multos annos ad denotandam longitudinem sacelli"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -159,6 +227,15 @@
         "text_ocr_original": "ab eodem sancto Josepho ex vimineis cratibus constructi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -175,6 +252,15 @@
         "text_ocr_original": "in honorem beatissimæ virginis; deducta scilicet linea"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -191,6 +277,15 @@
         "text_ocr_original": "recta a medio illius crucis ad latus sacelli postea lapidibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -207,6 +302,15 @@
         "text_ocr_original": "quadratis exædificati: sub qua item erat olim illud sa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -223,6 +327,15 @@
         "text_ocr_original": "cellum Sancti Josephi in crypta subterranea. Foris autem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -239,10 +352,19 @@
         "text_ocr_original": "in muro hujus sacelli beatæ virginis erant in lapide sculpta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0013",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Printed in small capitals; given in capitals, as elsewhere.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -251,10 +373,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "vetustissimis literis hæc duo verba, Jesus, Maria. Et",
+        "text_gold": "vetustissimis literis hæc duo verba, JESUS, MARIA. Et",
         "text_ocr_original": "vetustissimis literis hæc duo verba, Jesus, Maria. Et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -271,6 +402,15 @@
         "text_ocr_original": "confirmant antiqua arma Glasconiensis monasterii, quæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -287,6 +427,15 @@
         "text_ocr_original": "sunt hujusmodi: Scutum album in quo per longum erigi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -303,6 +452,15 @@
         "text_ocr_original": "tur stipes crucis viridis et nodosæ, et de latere ad latus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -319,6 +477,15 @@
         "text_ocr_original": "extenduntur brachia seu rami crucis stipiti consimilia."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -335,6 +502,15 @@
         "text_ocr_original": "Sparguntur guttæ sanguinis per omnem aream scuti."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -351,6 +527,15 @@
         "text_ocr_original": "Utrinque ad latera stipitis, et sub alis crucis, ponitur am-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -367,6 +552,15 @@
         "text_ocr_original": "pulla inaurata. Et hæc semper denominabantur insignia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -383,6 +577,15 @@
         "text_ocr_original": "Sancti Josephi: qui ibi habitasse pie credebatur, et for-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -399,6 +602,15 @@
         "text_ocr_original": "tasse sepultus esse.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -415,6 +627,15 @@
         "text_ocr_original": "Eundem cum sociis ibi fuisse sepultum, in magna Glas-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -431,6 +652,15 @@
         "text_ocr_original": "toniensium tabula ita traditum invenio. “ Ibi requiescunt"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -447,6 +677,15 @@
         "text_ocr_original": "XII. discipuli: quorum primas et custos fuit Joseph ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -463,6 +702,15 @@
         "text_ocr_original": "Arimathia, qui Dominum sepelivit. Multi ex paganis per"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -479,6 +727,15 @@
         "text_ocr_original": "eos ad fidem Christi conversi ac baptizati ibidem requies-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -495,10 +752,19 @@
         "text_ocr_original": "cunt, quorum, propter eorum multitudinem, non est nu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The passage from 'De iisdem eulogii author' to l.35 'detulerat' is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.16 (PDF 37).",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -511,6 +777,15 @@
         "text_ocr_original": "merus.” De iisdem eulogii author, libro secundo: “ Ibidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -527,6 +802,15 @@
         "text_ocr_original": "diu commorantes, multisque de dicto regno ad locum con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -543,6 +827,15 @@
         "text_ocr_original": "fluentibus per eosdem ad Christum conversis, tandem in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -559,6 +852,15 @@
         "text_ocr_original": "pace quieverunt. Joseph vero ab Arimathia ibidem se-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -575,6 +877,15 @@
         "text_ocr_original": "pultus est juxta dictam Ecclesiam [B. Mariæ] cum duabus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -591,6 +902,15 @@
         "text_ocr_original": "phialis plenis de sudore Christi sanguineo, quas secum de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -607,6 +927,15 @@
         "text_ocr_original": "terra sancta detulerat.” Quis vero inde usque ad Lucii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0067_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -659,6 +988,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "46"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

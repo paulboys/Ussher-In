@@ -1,0 +1,29 @@
+{
+  "label": "opus-on-v3",
+  "judge_provider": "anthropic",
+  "judge_model": "claude-opus-4-8",
+  "segments_file": "..\\..\\04_translation_work\\ab\\antiquitates_ch2\\mqm\\fluent_v3\\runs\\v3_input.jsonl",
+  "units_scored": 107,
+  "mean_score_0_100": 82.78,
+  "total_issues": 78,
+  "mqm_penalty_per_100_src_tokens": 15.184,
+  "by_severity": {
+    "minor": 39,
+    "major": 35,
+    "critical": 4
+  },
+  "by_dimension": {
+    "Accuracy": 71,
+    "Terminology": 2,
+    "Fluency": 3,
+    "Style": 2
+  },
+  "classification_distribution": {
+    "8-very good": 20,
+    "9-excellent": 48,
+    "4-unreliable": 17,
+    "7-good": 9,
+    "6-understandable but flawed": 12,
+    "3-failed gist": 1
+  }
+}

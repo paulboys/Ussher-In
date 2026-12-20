@@ -1,0 +1,280 @@
+{
+  "page_id": "p0043",
+  "model": "gemini-3.1-pro-preview",
+  "page_note": "The page includes three verse blocks set in elegiac couplets, visibly smaller in type, with alternating small and large indentations to represent hexameters and pentameters respectively.",
+  "layouts": {
+    "p0043_body_l0001": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0002": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0003": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0004": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0005": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0006": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0007": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0008": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0009": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0010": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0011": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0012": {
+      "block": "prose",
+      "para_start": true,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0013": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0014": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0015": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0016": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0017": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0018": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0019": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0020": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0021": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0022": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0023": {
+      "block": "prose",
+      "para_start": true,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0024": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0025": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0026": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0027": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0028": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0029": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0030": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0031": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0043_body_l0032": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "small",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0033": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0043_body_l0034": {
+      "block": "prose",
+      "para_start": true,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    }
+  },
+  "raw": "{\n  \"lines\": [\n    {\"line_id\": \"p0043_body_l0001\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0002\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0003\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0004\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0005\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0006\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0007\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0008\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0009\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0010\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0011\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0012\", \"block\": \"prose\", \"para_start\": true, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0013\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0014\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0015\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0016\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0017\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0018\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0019\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0020\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0021\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0022\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0023\", \"block\": \"prose\", \"para_start\": true, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0024\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0025\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0026\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0027\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0028\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0029\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0030\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0031\", \"block\": \"prose\", \"para_start\": false, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false},\n    {\"line_id\": \"p0043_body_l0032\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"small\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0033\", \"block\": \"verse\", \"para_start\": false, \"centered\": false, \"indent_left\": \"large\", \"indent_right\": \"none\", \"smaller_type\": true},\n    {\"line_id\": \"p0043_body_l0034\", \"block\": \"prose\", \"para_start\": true, \"centered\": false, \"indent_left\": \"none\", \"indent_right\": \"none\", \"smaller_type\": false}\n  ],\n  \"page_note\": \"The page includes three verse blocks set in elegiac couplets, visibly smaller in type, with alternating small and large indentations to represent hexameters and pentameters respectively.\"\n}"
+}

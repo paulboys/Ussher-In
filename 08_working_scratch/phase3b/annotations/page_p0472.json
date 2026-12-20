@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0472",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0472_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Bed. hist. lib. 1. cap. 15.",
-      "text_ocr_original": "Bed. hist. lib. 1. cap. 15.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Bed. hist. lib. 1. cap. 15."
     },
     {
       "body_line_id": "p0472_body_l0004",
@@ -27,15 +27,16 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0472",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
-        "p0472_marginalia_l0002"
+        "p0472_marginalia_l0002",
+        "p0472_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Malmesbur. de gest. reg. lib. 1. cap. 6. Et Radulphus Niger, in chronico ;",
-      "text_ocr_original": "Malmesbur. de gest. reg. lib. 1. cap. 6. Et Radulphus Niger, in chronico ;",
-      "reviewer": "Paul Boys"
+      "text_gold": "Malmesbur. de gest. reg. lib. 1. cap. 6. Et Radulphus Niger, in chronico ;\net Matth. Florileg. ann. 586.",
+      "text_ocr_original": "Malmesbur. de gest. reg. lib. 1. cap. 6. Et Radulphus Niger, in chronico ;\net Matth. Florileg. ann. 586."
     },
     {
       "body_line_id": "p0472_body_l0010",
@@ -45,15 +46,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0472",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0472_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Bed. lib. 4. cap. 16.",
-      "text_ocr_original": "Bed. lib. 4. cap. 16.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Bed. lib. 4. cap. 16."
     },
     {
       "body_line_id": "p0472_body_l0016",
@@ -63,123 +64,20 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0472",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
-        "p0472_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "“ Provincia australium Saxonum, quæ post Cantuarios ad austrum et ad",
-      "text_ocr_original": "“ Provincia australium Saxonum, quæ post Cantuarios ad austrum et ad",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0472_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0472",
-      "review_status": "draft",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0472_marginalia_l0003"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "et Matth. Florileg. ann. 586.",
-      "text_ocr_original": "et Matth. Florileg. ann. 586.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0472_fn_006",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 6,
-      "notes": "",
-      "page_id": "p0472",
-      "review_status": "draft",
-      "seq": 6,
-      "source_marginalia_line_ids": [
-        "p0472_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "occidentem usque ad occidentales Saxones pertingit.” Bed. lib. 4. cap. 13. Et",
-      "text_ocr_original": "occidentem usque ad occidentales Saxones pertingit.” Bed. lib. 4. cap. 13. Et",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0472_fn_007",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 7,
-      "notes": "",
-      "page_id": "p0472",
-      "review_status": "draft",
-      "seq": 7,
-      "source_marginalia_line_ids": [
-        "p0472_marginalia_l0007"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "partem Surræ. Guil. Lambard. Provincia Suthriæcum Suthseaxe, i. e. medii et",
-      "text_ocr_original": "partem Surræ. Guil. Lambard. Provincia Suthriæcum Suthseaxe, i. e. medii et",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0472_fn_008",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 8,
-      "notes": "",
-      "page_id": "p0472",
-      "review_status": "draft",
-      "seq": 8,
-      "source_marginalia_line_ids": [
-        "p0472_marginalia_l0008"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "australes Angli (Fab. Ethelwerd. chronic. lib. 3. cap. 2.) Saxones procul-",
-      "text_ocr_original": "australes Angli (Fab. Ethelwerd. chronic. lib. 3. cap. 2.) Saxones procul-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0472_fn_009",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 9,
-      "notes": "",
-      "page_id": "p0472",
-      "review_status": "draft",
-      "seq": 9,
-      "source_marginalia_line_ids": [
-        "p0472_marginalia_l0009"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "dubio, ut nomen Suthseaxe demonstrat, et Suthangliæ metropolis in appendice",
-      "text_ocr_original": "dubio, ut nomen Suthseaxe demonstrat, et Suthangliæ metropolis in appendice",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0472_fn_010",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 10,
-      "notes": "",
-      "page_id": "p0472",
-      "review_status": "draft",
-      "seq": 10,
-      "source_marginalia_line_ids": [
+        "p0472_marginalia_l0005",
+        "p0472_marginalia_l0006",
+        "p0472_marginalia_l0007",
+        "p0472_marginalia_l0008",
+        "p0472_marginalia_l0009",
         "p0472_marginalia_l0010"
       ],
       "source_region": "marginalia",
-      "text_gold": "Florentii Wigorn. 560. Dorcestria statuitur in comitatu Oxoniensi.",
-      "text_ocr_original": "Florentii Wigorn. 560. Dorcestria statuitur in comitatu Oxoniensi.",
-      "reviewer": "Paul Boys"
+      "text_gold": "“ Provincia australium Saxonum, quæ post Cantuarios ad austrum et ad\noccidentem usque ad occidentales Saxones pertingit.” Bed. lib. 4. cap. 13. Et\npartem Surræ. Guil. Lambard. Provincia Suthriæcum Suthseaxe, i. e. medii et\naustrales Angli (Fab. Ethelwerd. chronic. lib. 3. cap. 2.) Saxones procul-\ndubio, ut nomen Suthseaxe demonstrat, et Suthangliæ metropolis in appendice\nFlorentii Wigorn. 560. Dorcestria statuitur in comitatu Oxoniensi.",
+      "text_ocr_original": "“ Provincia australium Saxonum, quæ post Cantuarios ad austrum et ad\noccidentem usque ad occidentales Saxones pertingit.” Bed. lib. 4. cap. 13. Et\npartem Surræ. Guil. Lambard. Provincia Suthriæcum Suthseaxe, i. e. medii et\naustrales Angli (Fab. Ethelwerd. chronic. lib. 3. cap. 2.) Saxones procul-\ndubio, ut nomen Suthseaxe demonstrat, et Suthangliæ metropolis in appendice\nFlorentii Wigorn. 560. Dorcestria statuitur in comitatu Oxoniensi."
     }
   ],
   "meta": {
@@ -194,12 +92,13 @@
     ],
     "ocr_page_summary": "Page features text arranged in complex brackets (braces) displaying geographical origins. The layout has a header with chapter and page number, a main body, and footnotes. The table-like structure uses large printed braces which I am representing as best as possible line-by-line.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0472",
   "page_num": 472,
   "part": "part1",
+  "printed_page_num": "449",
   "regions": {
     "body": [
       {
@@ -212,11 +111,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "tione prima in laudem Constantii imperatoris confirmat",
-        "text_ocr_original": "tione prima in laudem Constantii imperatoris confirmat"
+        "text_ocr_original": "tione prima in laudem Constantii imperatoris confirmat",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0002",
@@ -228,11 +136,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "Julianus.",
-        "text_ocr_original": "Julianus."
+        "text_ocr_original": "Julianus.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0003",
@@ -244,25 +161,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "Loca vero Britanniæ a tribus istis gentibus insessa, ex",
-        "text_ocr_original": "Loca vero Britanniæ a tribus istis gentibus insessa, ex"
+        "text_ocr_original": "Loca vero Britanniæ a tribus istis gentibus insessa, ex",
+        "layout": {
+          "block": "prose",
+          "para_start": true,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 4,
             "footnote_id": "p0472_fn_001",
-            "char_offset": 4
+            "number": 1
           },
           {
-            "number": 2,
+            "char_offset": 33,
             "footnote_id": "p0472_fn_002",
-            "char_offset": 33
+            "number": 2
           }
         ],
         "notes": "",
@@ -271,11 +197,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "Beda cum Guilielmo Malmesburiensi collato, in hac sub-",
-        "text_ocr_original": "Beda cum Guilielmo Malmesburiensi collato, in hac sub-"
+        "text_ocr_original": "Beda cum Guilielmo Malmesburiensi collato, in hac sub-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0005",
@@ -287,11 +222,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "jecta tabella conspicienda exhibemus.",
-        "text_ocr_original": "jecta tabella conspicienda exhibemus."
+        "text_ocr_original": "jecta tabella conspicienda exhibemus.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0006",
@@ -303,11 +247,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "Qui in Britanniam venerunt ex",
-        "text_ocr_original": "Qui in Britanniam venerunt ex"
+        "text_ocr_original": "Qui in Britanniam venerunt ex",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0007",
@@ -319,11 +272,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "Cantium.",
-        "text_ocr_original": "Cantium."
+        "text_ocr_original": "Cantium.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0008",
@@ -335,11 +297,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "Vectam insulam.",
-        "text_ocr_original": "Vectam insulam."
+        "text_ocr_original": "Vectam insulam.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0009",
@@ -351,20 +322,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Southantoniensis agri partem Vectæ ob-",
-        "text_ocr_original": "Southantoniensis agri partem Vectæ ob-"
+        "text_ocr_original": "Southantoniensis agri partem Vectæ ob-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 26,
             "footnote_id": "p0472_fn_003",
-            "char_offset": 26
+            "number": 3
           }
         ],
         "notes": "",
@@ -373,11 +353,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "Jutia; jectam, qua Homelea sive Humble fluvius",
-        "text_ocr_original": "Jutia; jectam, qua Homelea sive Humble fluvius"
+        "text_ocr_original": "Jutia; jectam, qua Homelea sive Humble fluvius",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0011",
@@ -389,11 +378,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "possederunt oceanum intrat : quæ licet ad provinciam",
-        "text_ocr_original": "possederunt oceanum intrat : quæ licet ad provinciam"
+        "text_ocr_original": "possederunt oceanum intrat : quæ licet ad provinciam",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0012",
@@ -405,27 +403,45 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "occidentalium Saxonum pertineret, a pri-",
-        "text_ocr_original": "occidentalium Saxonum pertineret, a pri-"
+        "text_ocr_original": "occidentalium Saxonum pertineret, a pri-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0013",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Saxon type: insular t (ꞇ) and dotted y (ẏ) transcribed as printed; same change made in the brace-diagram tree (dg1_005).",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "ma tamen sua origine iutnacynn, id est,",
-        "text_ocr_original": "ma tamen sua origine iutnacynn, id est,"
+        "text_gold": "ma tamen sua origine iuꞇnacẏnn, id est,",
+        "text_ocr_original": "ma tamen sua origine iutnacynn, id est,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0014",
@@ -437,11 +453,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "Jutarum nationis appellationem Anglo-",
-        "text_ocr_original": "Jutarum nationis appellationem Anglo-"
+        "text_ocr_original": "Jutarum nationis appellationem Anglo-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0015",
@@ -453,20 +478,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "Saxonum temporibus retinuit.",
-        "text_ocr_original": "Saxonum temporibus retinuit."
+        "text_ocr_original": "Saxonum temporibus retinuit.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 9,
             "footnote_id": "p0472_fn_004",
-            "char_offset": 9
+            "number": 4
           }
         ],
         "notes": "",
@@ -475,11 +509,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Australes: Qui Suthsexiam tenuerunt ;",
-        "text_ocr_original": "Australes: Qui Suthsexiam tenuerunt ;"
+        "text_ocr_original": "Australes: Qui Suthsexiam tenuerunt ;",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0017",
@@ -491,11 +534,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Orientales : Essexiam.",
-        "text_ocr_original": "Orientales : Essexiam."
+        "text_ocr_original": "Orientales : Essexiam.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0018",
@@ -507,11 +559,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "Middlesexiam.",
-        "text_ocr_original": "Middlesexiam."
+        "text_ocr_original": "Middlesexiam.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0019",
@@ -523,11 +584,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "qui occupa- Hertfordiæ partem austra-",
-        "text_ocr_original": "qui occupa- Hertfordiæ partem austra-"
+        "text_ocr_original": "qui occupa- Hertfordiæ partem austra-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0020",
@@ -539,11 +609,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "runt lem.",
-        "text_ocr_original": "runt lem."
+        "text_ocr_original": "runt lem.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0472_body_l0021",
@@ -555,11 +634,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Saxonia :",
-        "text_ocr_original": "Saxonia :"
+        "text_ocr_original": "Saxonia :",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       }
     ],
     "catchword": [
@@ -575,7 +663,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "VOL. V. G G",
+        "text_gold": "VOL. V.    G G",
         "text_ocr_original": "VOL. V. G G"
       }
     ],
@@ -589,7 +677,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0472",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. XII. ANTIQUITATES. 449",

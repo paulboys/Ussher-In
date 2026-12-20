@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "a",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'cap. 9.' is as printed, and so 1687 ed. p.17 (PDF 38); 1639 ed. p.30 (PDF 59) has cap. 7. Harrison's Description was not consulted, so it is not settled whether chapter 7 (1639) or chapter 9 (1687, Elrington) is right. At p77 l.45 Ussher cites the same work, 'libro primo, capite nono'.",
       "page_id": "p0069",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -148,7 +148,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:07:43+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: fn a: 'cap. 9.' is as printed, and so 1687 ed. p.17 (PDF 38); 1639 ed. p.30 (PDF 59) has cap. 7. Chapter III edition comparison 2026-12-19: fn a: Harrison's Description was not consulted, so it is not settled whether chapter 7 (1639) or chapter 9 (1687, Elrington) is right. At p77 l.45 Ussher cites the same work, 'libro primo, capite nono'.",
     "ocr_confidence_avg": 95.15,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -168,6 +172,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -184,6 +197,15 @@
         "text_ocr_original": "CAP. III."
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -200,6 +222,15 @@
         "text_ocr_original": "De Taurino, Eutropio, Timotheo, Novato, Praxede, Pudentiana, Marcello, et"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -216,6 +247,15 @@
         "text_ocr_original": "Lucio primo Bavarorum ac Rhætorum doctore. De tempore quo Lucius in"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -232,6 +272,15 @@
         "text_ocr_original": "Britannia regnavisse dicitur, variantes authorum sententiæ, et in qua insulæ"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -248,13 +297,22 @@
         "text_ocr_original": "parte imperium ille obtinuerit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 17,
             "footnote_id": "p0069_fn_001",
-            "char_offset": 17
+            "number": 1
           }
         ],
         "notes": "",
@@ -270,6 +328,15 @@
         "text_ocr_original": "SUNT qui Taurinum Eboracensem episcopum primis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -286,6 +353,15 @@
         "text_ocr_original": "hisce Christianismi temporibus martyrium pertulisse pu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -302,6 +378,15 @@
         "text_ocr_original": "tent: Vincentii Bellovacensis eam in rem producto testi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -318,6 +403,15 @@
         "text_ocr_original": "monio. Verum ex ipso Vincentio apparet, non Ebora-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -334,13 +428,22 @@
         "text_ocr_original": "censium in Britannia, sed Ebroicensium in Gallia, Tau-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 36,
             "footnote_id": "p0069_fn_002",
-            "char_offset": 36
+            "number": 2
           }
         ],
         "notes": "",
@@ -356,23 +459,32 @@
         "text_ocr_original": "rinum fuisse episcopum: ut tabularum Ebroicensium,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 12,
             "footnote_id": "p0069_fn_003",
-            "char_offset": 12
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 29,
             "footnote_id": "p0069_fn_004",
-            "char_offset": 29
+            "number": 4
           },
           {
-            "number": 5,
+            "char_offset": 47,
             "footnote_id": "p0069_fn_005",
-            "char_offset": 47
+            "number": 5
           }
         ],
         "notes": "",
@@ -388,13 +500,22 @@
         "text_ocr_original": "martyrologii Romani, Orderici Vitalis, Radulphi de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 16,
             "footnote_id": "p0069_fn_006",
-            "char_offset": 16
+            "number": 6
           }
         ],
         "notes": "",
@@ -410,13 +531,22 @@
         "text_ocr_original": "Diceto, Antonini, et aliorum testimonia huc advocare"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 42,
             "footnote_id": "p0069_fn_007",
-            "char_offset": 42
+            "number": 7
           }
         ],
         "notes": "",
@@ -432,6 +562,15 @@
         "text_ocr_original": "necesse non sit. Quanquam etiam in Werneri Laerii Fas-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -448,13 +587,22 @@
         "text_ocr_original": "ciculo Eboracensis ille episcopus appelletur; et in Hart-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 5,
             "footnote_id": "p0069_fn_008",
-            "char_offset": 5
+            "number": 8
           }
         ],
         "notes": "",
@@ -470,6 +618,15 @@
         "text_ocr_original": "manni Schedelii chronico, inter eos qui sub Trajano flo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -486,6 +643,15 @@
         "text_ocr_original": "ruerunt, non solum Thaurinus episcopus Eboracensis re-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -502,6 +668,15 @@
         "text_ocr_original": "censeatur, sed etiam Eutropius episcopus Cantu. Qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -518,6 +693,15 @@
         "text_ocr_original": "tamen non alius accipiendus videtur, quam ille Santonicæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -534,6 +718,15 @@
         "text_ocr_original": "urbis in Gallia episcopus; cujus, præter alios, in primo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -550,6 +743,15 @@
         "text_ocr_original": "libro de gloria martyrum, capite quinquagesimo et sexto"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0069_body_l0022",
         "marker_id": "",
         "markers": [],

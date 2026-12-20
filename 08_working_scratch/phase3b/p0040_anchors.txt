@@ -1,0 +1,52 @@
+=== MARGINALIA ===
+marker='t' seq=1 : Terræ habitabilis stadia percurrentem, et cursu pro fide suscepto mundi an
+marker='' seq=2 : gustias demonstrantem. Basil. Seleuc. orat. 2. (sive de Adamo I.)
+marker='u' seq=3 : Hieron. com. in Amos, cap. 5.
+marker='w' seq=4 : Psal. 19. ver. 6.
+marker='x' seq=5 : Hier. in catal. Script. eccl. in Paulo, et Hilduinus in Areopag. et Ado in
+marker='' seq=6 : libello de festiv. apost.
+marker='y' seq=7 : 2 Tim. cap. 4. ver. 16, 17.
+marker='z' seq=8 : Theodoret. in Psal. 116.
+marker='a' seq=9 : libro 3. de vita Martini.
+marker='b' seq=10 : Madgeburgens. Centur. 1. lib. 2. cap. 2. Rob. Person. de 3. convers. Angliæ,
+marker='' seq=11 : part. 1. cap. 1. sec. 22. Jo. Pits. tom. 1. relat. Anglic. pag. 11.
+
+=== FOOTNOTES (anchor -> citation) ===
+body_line=p0040_body_l0003 marker='t' : Terræ habitabilis stadia percurrentem, et cursu pro fide suscepto mundi an gustias demonstrantem. Basil. Seleuc. orat. 2. (sive de Adamo I.)
+body_line=p0040_body_l0007 marker='u' : Hieron. com. in Amos, cap. 5.
+body_line=p0040_body_l0008 marker='w' : Psal. 19. ver. 6.
+body_line=p0040_body_l0012 marker='x' : Hier. in catal. Script. eccl. in Paulo, et Hilduinus in Areopag. et Ado in libello de festiv. apost.
+body_line=p0040_body_l0013 marker='y' : 2 Tim. cap. 4. ver. 16, 17.
+body_line=p0040_body_l0021 marker='z' : Theodoret. in Psal. 116.
+body_line=p0040_body_l0023 marker='a' : libro 3. de vita Martini.
+body_line=p0040_body_l0028 marker='b' : Madgeburgens. Centur. 1. lib. 2. cap. 2. Rob. Person. de 3. convers. Angliæ, part. 1. cap. 1. sec. 22. Jo. Pits. tom. 1. relat. Anglic. pag. 11.
+
+=== BODY with markers ===
+[01] {} byteros et diaconos ordinasset, XII. anno Cæsaris Neronis
+[02] {} rursus Romam reversam esse.”
+[03] {} S. PAULUM doctorem Gentium τὸν τὴν οἰκουμένην στα-
+[04] {} δεύσαντα, καὶ τῷ περὶ πίστεως δρόμῳ τὸν κόσμον μικρὸν
+[05] {} ἀποφήναντα, (ut de eo loquitur Basilius Seleuciensis)
+[06] {} “ ab oceano usque ad oceanum cucurrisse,” affirmat Hie-
+[07] {} ronymus: “ imitantem Dominum suum et solem justitiæ,
+[08] {} de quo legimus; A summo cælo egressio ejus, et occursus
+[09] {} ejus, usque ad summum ejus, ut ante eum terra deficeret
+[10] {} quam studium prædicandi:” et post primam apologiam,
+[11] {} cujus ipse in posteriore ad Timotheum epistola meminit,
+[12] {} a Nerone dimissum, evangelium Christi in occidentis
+[13] {} quoque partibus prædicavisse. Verba apostoli sunt : “ In
+[14] {} prima mea defensione nemo mihi adfuit; sed omnes me de-
+[15] {} reliqueruut. Non illis imputetur. Dominus autem mihi
+[16] {} adstitit, et confortavit; ut per me prædicatio impleatur,
+[17] {} et audiant omnes gentes.” In quem locum Theodoretus:
+[18] {} “ Quando,” inquit, “ appellatione usus, Romam a Festo
+[19] {} missus est, defensione audita fuit absolutus, et in Hispa-
+[20] {} niam profectus est, et ad alias gentes excurrens, eis doc-
+[21] {} trinæ lucem attulit;” atque, ut alibi addit idem, “ Insulis
+[22] {} quæ in mari jacent, utilitatem attulit.” Unde de eo Ve-
+[23] {} nantius Fortunatus :
+[24] {} Transiit Oceanum, vel qua facit insula portum,
+[25] {} Quasque Britannus habet terras, quasque ultima Thule.
+[26] {} Et Sophronius patriarcha Hierosolymitanus, in sermone
+[27] {} de natali apostolorum, Paulum Hispanis et Britannis
+[28] {} evangelium prædicasse significat: quod tamen ex aliorum

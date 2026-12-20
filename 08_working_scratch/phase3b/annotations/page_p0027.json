@@ -33,9 +33,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "Et in Britannia quidem ipsis apostolorum temporibus",
-        "text_ocr_original": "Et in Britannia quidem ipsis apostolorum temporibus",
-        "seq": 1
+        "text_ocr_original": "Et in Britannia quidem ipsis apostolorum temporibus"
       },
       {
         "line_id": "p0027_body_l0002",
@@ -49,9 +49,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "annunciatum fuisse Christi evangelium, authores habemus",
-        "text_ocr_original": "annunciatum fuisse Christi evangelium, authores habemus",
-        "seq": 2
+        "text_ocr_original": "annunciatum fuisse Christi evangelium, authores habemus"
       },
       {
         "line_id": "p0027_body_l0003",
@@ -65,9 +65,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 3,
         "text_gold": "locupletissimos, Eusebium, Theodoretum, Arnobium ju-",
-        "text_ocr_original": "locupletissimos, Eusebium, Theodoretum, Arnobium ju-",
-        "seq": 3
+        "text_ocr_original": "locupletissimos, Eusebium, Theodoretum, Arnobium ju-"
       },
       {
         "line_id": "p0027_body_l0004",
@@ -81,9 +81,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 4,
         "text_gold": "niorem et Gildam Britannum : a Josepho vero Arima-",
-        "text_ocr_original": "niorem et Gildam Britannum : a Josepho vero Arima-",
-        "seq": 4
+        "text_ocr_original": "niorem et Gildam Britannum : a Josepho vero Arima-"
       },
       {
         "line_id": "p0027_body_l0005",
@@ -97,9 +97,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 5,
         "text_gold": "thæensi id fuisse præstitum, Glastoniensium monacho-",
-        "text_ocr_original": "thæensi id fuisse præstitum, Glastoniensium monacho-",
-        "seq": 5
+        "text_ocr_original": "thæensi id fuisse præstitum, Glastoniensium monacho-"
       },
       {
         "line_id": "p0027_body_l0006",
@@ -113,9 +113,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 6,
         "text_gold": "rum traditio est; nec ita tamen antiqua, ut ante Norman-",
-        "text_ocr_original": "rum traditio est; nec ita tamen antiqua, ut ante Norman-",
-        "seq": 6
+        "text_ocr_original": "rum traditio est; nec ita tamen antiqua, ut ante Norman-"
       },
       {
         "line_id": "p0027_body_l0007",
@@ -129,9 +129,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 7,
         "text_gold": "nica tempora certum aliquod in probatæ fidei scriptore",
-        "text_ocr_original": "nica tempora certum aliquod in probatæ fidei scriptore",
-        "seq": 7
+        "text_ocr_original": "nica tempora certum aliquod in probatæ fidei scriptore"
       },
       {
         "line_id": "p0027_body_l0008",
@@ -145,9 +145,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 8,
         "text_gold": "quoquam deprehendi possit illius vestigium. De primo",
-        "text_ocr_original": "quoquam deprehendi possit illius vestigium. De primo",
-        "seq": 8
+        "text_ocr_original": "quoquam deprehendi possit illius vestigium. De primo"
       },
       {
         "line_id": "p0027_body_l0009",
@@ -161,9 +161,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 9,
         "text_gold": "similiter Christiano Britannorum rege, in Beda et libro",
-        "text_ocr_original": "similiter Christiano Britannorum rege, in Beda et libro",
-        "seq": 9
+        "text_ocr_original": "similiter Christiano Britannorum rege, in Beda et libro"
       },
       {
         "line_id": "p0027_body_l0010",
@@ -177,9 +177,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 10,
         "text_gold": "pontificali, B. Hieronymo et Damaso perperam attributo,",
-        "text_ocr_original": "pontificali, B. Hieronymo et Damaso perperam attributo,",
-        "seq": 10
+        "text_ocr_original": "pontificali, B. Hieronymo et Damaso perperam attributo,"
       },
       {
         "line_id": "p0027_body_l0011",
@@ -193,9 +193,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 11,
         "text_gold": "primum legimus : Lucium regem Britannicum, missa",
-        "text_ocr_original": "primum legimus : Lucium regem Britannicum, missa",
-        "seq": 11
+        "text_ocr_original": "primum legimus : Lucium regem Britannicum, missa"
       },
       {
         "line_id": "p0027_body_l0012",
@@ -209,9 +209,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 12,
         "text_gold": "ad Eleutherum Romanum episcopum epistola, illius opera",
-        "text_ocr_original": "ad Eleutherum Romanum episcopum epistola, illius opera",
-        "seq": 12
+        "text_ocr_original": "ad Eleutherum Romanum episcopum epistola, illius opera"
       },
       {
         "line_id": "p0027_body_l0013",
@@ -225,9 +225,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 13,
         "text_gold": "Christianum effectum fuisse. Britannicæ consarcinator",
-        "text_ocr_original": "Christianum effectum fuisse. Britannicæ consarcinator",
-        "seq": 13
+        "text_ocr_original": "Christianum effectum fuisse. Britannicæ consarcinator"
       },
       {
         "line_id": "p0027_body_l0014",
@@ -241,9 +241,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 14,
         "text_gold": "historiæ, id satis esse non existimans, regulo hoc in",
-        "text_ocr_original": "historiæ, id satis esse non existimans, regulo hoc in",
-        "seq": 14
+        "text_ocr_original": "historiæ, id satis esse non existimans, regulo hoc in"
       },
       {
         "line_id": "p0027_body_l0015",
@@ -257,9 +257,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 15,
         "text_gold": "Romanæ insulæ monarcham transformato, in urbibus",
-        "text_ocr_original": "Romanæ insulæ monarcham transformato, in urbibus",
-        "seq": 15
+        "text_ocr_original": "Romanæ insulæ monarcham transformato, in urbibus"
       },
       {
         "line_id": "p0027_body_l0016",
@@ -273,9 +273,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 16,
         "text_gold": "illius XXVIII. totidem ab eo constitutos episcopos som-",
-        "text_ocr_original": "illius XXVIII. totidem ab eo constitutos episcopos som-",
-        "seq": 16
+        "text_ocr_original": "illius XXVIII. totidem ab eo constitutos episcopos som-"
       },
       {
         "line_id": "p0027_body_l0017",
@@ -289,9 +289,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 17,
         "text_gold": "niavit: cui et suum de Flaminibus et Archiflaminibus",
-        "text_ocr_original": "niavit: cui et suum de Flaminibus et Archiflaminibus",
-        "seq": 17
+        "text_ocr_original": "niavit: cui et suum de Flaminibus et Archiflaminibus"
       },
       {
         "line_id": "p0027_body_l0018",
@@ -305,9 +305,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 18,
         "text_gold": "centonem Galfridus Monemuthensis deinde assuit. Neque",
-        "text_ocr_original": "centonem Galfridus Monemuthensis deinde assuit. Neque",
-        "seq": 18
+        "text_ocr_original": "centonem Galfridus Monemuthensis deinde assuit. Neque"
       },
       {
         "line_id": "p0027_body_l0019",
@@ -321,9 +321,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 19,
         "text_gold": "quisquam fere locus repertus est illustrior, qui non a",
-        "text_ocr_original": "quisquam fere locus repertus est illustrior, qui non a",
-        "seq": 19
+        "text_ocr_original": "quisquam fere locus repertus est illustrior, qui non a"
       },
       {
         "line_id": "p0027_body_l0020",
@@ -337,9 +337,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 20,
         "text_gold": "Lucio institutorum suorum vel originem vel amplificatio-",
-        "text_ocr_original": "Lucio institutorum suorum vel originem vel amplificatio-",
-        "seq": 20
+        "text_ocr_original": "Lucio institutorum suorum vel originem vel amplificatio-"
       },
       {
         "line_id": "p0027_body_l0021",
@@ -353,9 +353,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 21,
         "text_gold": "nem deinceps arcesseret.",
-        "text_ocr_original": "nem deinceps arcesseret.",
-        "seq": 21
+        "text_ocr_original": "nem deinceps arcesseret."
       },
       {
         "line_id": "p0027_body_l0022",
@@ -369,9 +369,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 22,
         "text_gold": "Harum vero antiquitatum, sive verarum sive falsarum,",
-        "text_ocr_original": "Harum vero antiquitatum, sive verarum sive falsarum,",
-        "seq": 22
+        "text_ocr_original": "Harum vero antiquitatum, sive verarum sive falsarum,"
       },
       {
         "line_id": "p0027_body_l0023",
@@ -385,9 +385,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 23,
         "text_gold": "reliquias ut undique dispersas sub uno aspectu ponerem ;",
-        "text_ocr_original": "reliquias ut undique dispersas sub uno aspectu ponerem ;",
-        "seq": 23
+        "text_ocr_original": "reliquias ut undique dispersas sub uno aspectu ponerem ;"
       },
       {
         "line_id": "p0027_body_l0024",
@@ -401,9 +401,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 24,
         "text_gold": "omnibus unum in locum coactis scriptoribus, ex ingenti",
-        "text_ocr_original": "omnibus unum in locum coactis scriptoribus, ex ingenti",
-        "seq": 24
+        "text_ocr_original": "omnibus unum in locum coactis scriptoribus, ex ingenti"
       },
       {
         "line_id": "p0027_body_l0025",
@@ -417,9 +417,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 25,
         "text_gold": "immensoque isto campo quæ ad rem nostram spectare",
-        "text_ocr_original": "immensoque isto campo quæ ad rem nostram spectare",
-        "seq": 25
+        "text_ocr_original": "immensoque isto campo quæ ad rem nostram spectare"
       },
       {
         "line_id": "p0027_body_l0026",
@@ -433,9 +433,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 26,
         "text_gold": "videbantur studiose excerpsi: usu continuo ad laborem",
-        "text_ocr_original": "videbantur studiose excerpsi: usu continuo ad laborem",
-        "seq": 26
+        "text_ocr_original": "videbantur studiose excerpsi: usu continuo ad laborem"
       },
       {
         "line_id": "p0027_body_l0027",
@@ -449,9 +449,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 27,
         "text_gold": "istum obdurescente et percallescente nostra patientia. Ac",
-        "text_ocr_original": "istum obdurescente et percallescente nostra patientia. Ac",
-        "seq": 27
+        "text_ocr_original": "istum obdurescente et percallescente nostra patientia. Ac"
       },
       {
         "line_id": "p0027_body_l0028",
@@ -465,9 +465,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 28,
         "text_gold": "primum, ne quid hic me fugeret, editorum nostrorum",
-        "text_ocr_original": "primum, ne quid hic me fugeret, editorum nostrorum",
-        "seq": 28
+        "text_ocr_original": "primum, ne quid hic me fugeret, editorum nostrorum"
       },
       {
         "line_id": "p0027_body_l0029",
@@ -481,9 +481,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 29,
         "text_gold": "historicorum antiquiores quidem, Gildam, Adamnanum,",
-        "text_ocr_original": "historicorum antiquiores quidem, Gildam, Adamnanum,",
-        "seq": 29
+        "text_ocr_original": "historicorum antiquiores quidem, Gildam, Adamnanum,"
       },
       {
         "line_id": "p0027_body_l0030",
@@ -497,9 +497,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 30,
         "text_gold": "Bedam, Asserium Menevensem, integros, posteriores vero",
-        "text_ocr_original": "Bedam, Asserium Menevensem, integros, posteriores vero",
-        "seq": 30
+        "text_ocr_original": "Bedam, Asserium Menevensem, integros, posteriores vero"
       },
       {
         "line_id": "p0027_body_l0031",
@@ -513,9 +513,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 31,
         "text_gold": "ubi videbatur opus, cum manuscriptis codicibus diligenter,",
-        "text_ocr_original": "ubi videbatur opus, cum manuscriptis codicibus diligenter,",
-        "seq": 31
+        "text_ocr_original": "ubi videbatur opus, cum manuscriptis codicibus diligenter,"
       },
       {
         "line_id": "p0027_body_l0032",
@@ -529,9 +529,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 32,
         "text_gold": "nec sine fructu, contuli. In scriptorum deinde nondum luci",
-        "text_ocr_original": "nec sine fructu, contuli. In scriptorum deinde nondum luci",
-        "seq": 32
+        "text_ocr_original": "nec sine fructu, contuli. In scriptorum deinde nondum luci"
       },
       {
         "line_id": "p0027_body_l0033",
@@ -545,9 +545,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 33,
         "text_gold": "redditorum sylvam me abstrusi densam atque asperam :",
-        "text_ocr_original": "redditorum sylvam me abstrusi densam atque asperam :",
-        "seq": 33
+        "text_ocr_original": "redditorum sylvam me abstrusi densam atque asperam :"
       },
       {
         "line_id": "p0027_body_l0034",
@@ -561,9 +561,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 34,
         "text_gold": "quorum, præ aliis, maximam mihi suppeditavit copiam",
-        "text_ocr_original": "quorum, præ aliis, maximam mihi suppeditavit copiam",
-        "seq": 34
+        "text_ocr_original": "quorum, præ aliis, maximam mihi suppeditavit copiam"
       },
       {
         "line_id": "p0027_body_l0035",
@@ -577,9 +577,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 35,
         "text_gold": "bibliotheca illa Cottoniana nobilis; quæ una ad Britan-",
-        "text_ocr_original": "bibliotheca illa Cottoniana nobilis; quæ una ad Britan-",
-        "seq": 35
+        "text_ocr_original": "bibliotheca illa Cottoniana nobilis; quæ una ad Britan-"
       },
       {
         "line_id": "p0027_body_l0036",
@@ -593,9 +593,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 36,
         "text_gold": "nicæ gentis historiam perficiendam plura confert admini-",
-        "text_ocr_original": "nicæ gentis historiam perficiendam plura confert admini-",
-        "seq": 36
+        "text_ocr_original": "nicæ gentis historiam perficiendam plura confert admini-"
       }
     ],
     "catchword": [],
@@ -611,12 +611,13 @@
         "region": "header",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "6 PRÆFATIO.",
-        "text_ocr_original": "6 PRÆFATIO.",
-        "seq": 1
+        "text_ocr_original": "6 PRÆFATIO."
       }
     ],
     "marginalia": []
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
+  "printed_page_num": "6"
 }

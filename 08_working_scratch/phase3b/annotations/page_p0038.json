@@ -130,7 +130,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:20:17+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I edition comparison 2026-12-19: l.13: 1687 ed. p.3 (PDF 24) has Tisiphon; 1639 has Tisephon.",
     "ocr_confidence_avg": 98.78,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -146,9 +150,19 @@
   "page_id": "p0038",
   "page_num": 38,
   "part": "part1",
+  "printed_page_num": "17",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -165,13 +179,22 @@
         "text_ocr_original": "in Galæcia ista facta referunt. “ Novem discipulos in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 40,
             "footnote_id": "p0038_fn_001",
-            "char_offset": 40
+            "number": 1
           }
         ],
         "notes": "",
@@ -187,6 +210,15 @@
         "text_ocr_original": "Galæcia,” ait in præfatione sua Calixtus, “ dum adhuc vi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -203,6 +235,15 @@
         "text_ocr_original": "veret, apostolus elegisse dicitur: quorum septem, aliis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -219,6 +260,15 @@
         "text_ocr_original": "duobus in Galæcia prædicandi causa remanentibus, cum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -235,6 +285,15 @@
         "text_ocr_original": "eo Hierosolymis perrexerunt, ejusque corpus post passi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -251,6 +310,15 @@
         "text_ocr_original": "onem per mare ad Galæciam deportaverunt. De quibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -267,6 +335,15 @@
         "text_ocr_original": "beatus Hieronymus in suo martyrologio sic dixit, ac beato"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -283,6 +360,15 @@
         "text_ocr_original": "Chromatio scripsit : quod sepulto in Galæcia beati Jacobi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -299,6 +385,15 @@
         "text_ocr_original": "corpore, ab apostolis Petro et Paulo infulis episcopalibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -315,6 +410,15 @@
         "text_ocr_original": "apud Romam ordinantur, et ad prædicandum Dei verbum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -331,6 +435,15 @@
         "text_ocr_original": "ad Hispanias, adhuc gentili errore implicatas, diriguntur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -347,16 +460,25 @@
         "text_ocr_original": "Tandem vero prædicatione sua innumeris gentibus illus-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 32,
             "footnote_id": "p0038_fn_002",
-            "char_offset": 32
+            "number": 2
           }
         ],
-        "notes": "",
+        "notes": "1687 ed. p.3 (PDF 24) has Tisiphon; 1639 has Tisephon.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -369,13 +491,22 @@
         "text_ocr_original": "tratis, Torquatus Acci, Tisephon Vergi, Secundus Abu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 47,
             "footnote_id": "p0038_fn_003",
-            "char_offset": 47
+            "number": 3
           }
         ],
         "notes": "",
@@ -391,6 +522,15 @@
         "text_ocr_original": "læ, Indalecius Ursi, Cæcilius Eliberri, Esicius Carsecæ,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -407,13 +547,22 @@
         "text_ocr_original": "Eufrasius Eliturgi, scilicet Idibus Maii quieverunt.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 50,
             "footnote_id": "p0038_fn_004",
-            "char_offset": 50
+            "number": 4
           }
         ],
         "notes": "",
@@ -429,13 +578,22 @@
         "text_ocr_original": "Et ita sane in martyrologio Romano (quod Hieronymi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 29,
             "footnote_id": "p0038_fn_005",
-            "char_offset": 29
+            "number": 5
           }
         ],
         "notes": "",
@@ -451,6 +609,15 @@
         "text_ocr_original": "nomine olim editum, supposita quoque ejusdem ad Chro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -467,6 +634,15 @@
         "text_ocr_original": "matium et Heliodorum epistola, confirmat Baronius) ut et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -483,6 +659,15 @@
         "text_ocr_original": "in Bedæ, Usuardi, Notkeri et Adonis martyrologiis, ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -499,6 +684,15 @@
         "text_ocr_original": "Idus Maii, legimus; “ Romæ hos a sanctis apostolis epis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -515,6 +709,15 @@
         "text_ocr_original": "copos ordinatos, et ad prædicandum verbum Dei in His-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -531,6 +734,15 @@
         "text_ocr_original": "panias directos esse: cumque diversis urbibus evangeli-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -547,6 +759,15 @@
         "text_ocr_original": "zassent, et innumeras multitudines Christi fidei subjugas-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -563,6 +784,15 @@
         "text_ocr_original": "sent ;” tandem in dictis Hispaniæ locis quievisse. In ve-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -579,6 +809,15 @@
         "text_ocr_original": "tere Romanæ Ecclesiæ martyrologio, quod suo præfixit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -595,18 +834,27 @@
         "text_ocr_original": "Ado, non aliud de illis dicitur, quam quod “ Romæ ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 9,
             "footnote_id": "p0038_fn_006",
-            "char_offset": 9
+            "number": 6
           },
           {
-            "number": 7,
+            "char_offset": 44,
             "footnote_id": "p0038_fn_007",
-            "char_offset": 44
+            "number": 7
           }
         ],
         "notes": "",
@@ -622,6 +870,15 @@
         "text_ocr_original": "apostolis ordinati sunt.” In Britannico vero, quod de-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -638,6 +895,15 @@
         "text_ocr_original": "scribendum curavit Ricemarchus Sulgeni Menevensis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -654,6 +920,15 @@
         "text_ocr_original": "episcopi filius, ne nominantur quidem. In apostolorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0038_body_l0030",
         "marker_id": "",
         "markers": [],

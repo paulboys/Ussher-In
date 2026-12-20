@@ -1,0 +1,16 @@
+{
+  "note": "Per-unit calibration of reference-free CometKiwi against reference-based COMET (vs Baker) on ch2. If CometKiwi tracks COMET here, it is some evidence the reference-free signal is meaningful on the 16 chapters with no reference; a weak correlation would undercut that assumption.",
+  "kiwi_model": "Unbabel/wmt22-cometkiwi-da",
+  "comet_model": "Unbabel/wmt22-comet-da",
+  "labels": [
+    "opus-4-8",
+    "gemini-3-1-pro"
+  ],
+  "n_units": 116,
+  "comet_mean": 0.757,
+  "cometkiwi_mean": 0.6703,
+  "pearson_r": 0.0466,
+  "pearson_p": 0.619457,
+  "spearman_r": 0.1363,
+  "spearman_p": 0.144547
+}

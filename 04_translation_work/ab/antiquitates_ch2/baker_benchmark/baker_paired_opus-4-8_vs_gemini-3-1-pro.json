@@ -1,0 +1,23 @@
+{
+  "note": "Paired COMET comparison of 'opus-4-8' vs 'gemini-3-1-pro' on the ch2 Baker benchmark (n=58 shared units). Reference-based Unbabel/wmt22-comet-da. Paired t and Wilcoxon signed-rank via scipy.",
+  "a_label": "opus-4-8",
+  "b_label": "gemini-3-1-pro",
+  "n_paired_units": 58,
+  "a_mean_comet": 0.7565,
+  "b_mean_comet": 0.7576,
+  "mean_delta_b_minus_a": 0.0011,
+  "stdev_of_per_unit_deltas": 0.0229,
+  "pooled_per_unit_score_stdev": 0.0749,
+  "score_stdev_vs_delta_ratio": "score sd is about 65x the mean delta",
+  "per_unit_wins": {
+    "opus-4-8": 24,
+    "gemini-3-1-pro": 32,
+    "ties": 2
+  },
+  "paired_t": 0.3819,
+  "paired_t_p_two_tailed": 0.7039,
+  "wilcoxon_statistic": 690.5,
+  "wilcoxon_p_two_tailed": 0.3805,
+  "wilcoxon_method": "scipy.stats.wilcoxon(zero_method='wilcox', method='approx')",
+  "conclusion": "The two systems are not statistically distinguishable on this benchmark (neither test rejects at conventional levels)."
+}

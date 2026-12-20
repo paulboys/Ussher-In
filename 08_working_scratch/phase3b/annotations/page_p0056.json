@@ -10,14 +10,14 @@
       "notes": "",
       "page_id": "p0056",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0056_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Domus Dei, in magno Glastoniensis monasterii registro, quod secretum Domini vocatur, fol. 249. b.",
-      "text_ocr_original": "Domus Dei, in magno Glastoniensis monasterii registro, quod secretum Do-",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Domus Dei, in magno Glastoniensis monasterii registro, quod secretum Do-"
     },
     {
       "body_line_id": "p0056_body_l0029",
@@ -28,14 +28,14 @@
       "notes": "",
       "page_id": "p0056",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0056_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Ploughlands.",
-      "text_ocr_original": "Ploughlands.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Ploughlands."
     },
     {
       "body_line_id": "p0056_body_l0032",
@@ -43,22 +43,26 @@
       "kind": "citation",
       "marker_id": "a",
       "marker_number": 3,
-      "notes": "",
+      "notes": "1639 ed. p.21 (PDF 50) and 1687 ed. p.12 (PDF 33) have 'Cant. 11', in Arabic figures: Song 11, not Song 2. Elrington's 'II' looks like a misreading of 11. Selden was not consulted. The reference to the notes on Hengham is in 1687 ed. p.12 (PDF 33) but not in the 1639 edition or its additions.",
       "page_id": "p0056",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0056_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Guil. Lambard in Ἀρχαιονομ. Jo. Selden, in Polyolb. Cant. II. Et Not. in Hengham, pag. 127, 128. Et D. Hen. Spelman. in Glossario. verb. Hida.",
-      "text_ocr_original": "Guil. Lambard in Ἀρχαιονομ. Jo. Selden, in Polyolb. Cant. II. Et Not.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Guil. Lambard in Ἀρχαιονομ. Jo. Selden, in Polyolb. Cant. II. Et Not."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:24:20+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.25: Printed insular d restored, as in chapter V. 1639 ed. p.21 (PDF 50) has the same word.; l.26: Printed insular d restored, as in chapter V. Chapter II edition comparison 2026-12-19: fn a: 1639 ed. p.21 (PDF 50) and 1687 ed. p.12 (PDF 33) have 'Cant. 11', in Arabic figures: Song 11, not Song 2. Elrington's 'II' looks like a misreading of 11. Selden was not consulted. fn a: The reference to the notes on Hengham is in 1687 ed. p.12 (PDF 33) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 99.39,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -74,9 +78,19 @@
   "page_id": "p0056",
   "page_num": 56,
   "part": "part1",
+  "printed_page_num": "35",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -93,6 +107,15 @@
         "text_ocr_original": "Ealdcirc, id est, vetusta ecclesia dicta est, ita ille disserens"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -109,6 +132,15 @@
         "text_ocr_original": "introducitur. “Ostenderunt mihi fratres scripta sancto-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -125,6 +157,15 @@
         "text_ocr_original": "rum Phagani et Deruviani: in quibus continebatur, quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -141,6 +182,15 @@
         "text_ocr_original": "duodecim discipuli sanctorum Philippi et Jacobi ipsam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -157,6 +207,15 @@
         "text_ocr_original": "vetustam ecclesiam construxerant in honore prælibatæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -173,6 +232,15 @@
         "text_ocr_original": "advocatricis nostræ, B. Mariæ virginis, per doctrinamen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -189,6 +257,15 @@
         "text_ocr_original": "tum beati archangeli Gabrielis. Insuper et quod Dominus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -205,6 +282,15 @@
         "text_ocr_original": "eandem ecclesiam cœlitus in honore suæ matris dedica-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -221,6 +307,15 @@
         "text_ocr_original": "verat: et quod tres reges pagani ipsis duodecim, ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -237,6 +332,15 @@
         "text_ocr_original": "eorum sustenementum, duodecim portiones terræ dede-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -253,6 +357,15 @@
         "text_ocr_original": "runt.” Indeque Malmesburiensis: “ Duodecim discipulis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -269,6 +382,15 @@
         "text_ocr_original": "sanctorum Philippi et Jacobi anno Dominicæ Incarna-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -285,6 +407,15 @@
         "text_ocr_original": "tionis LXIII. in Britanniam venientibus, tres reges licet"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -301,6 +432,15 @@
         "text_ocr_original": "pagani XII. portiones terræ contulerunt: unde adhuc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -317,6 +457,15 @@
         "text_ocr_original": "nomen XII. hidarum perseverat.” Hæc ille in libro de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -333,6 +482,15 @@
         "text_ocr_original": "antiquitate Glastoniensis ecclesiæ: ubi XII. harum hida-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -349,6 +507,15 @@
         "text_ocr_original": "rum metas cum locis præcipuis quæ intra earum limites"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -365,6 +532,15 @@
         "text_ocr_original": "continentur, diligenter describit. Earundem etiam in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -381,13 +557,22 @@
         "text_ocr_original": "libro censuali Guilielmi I. Anglorum regis, qui Domes-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0020",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 3,
             "footnote_id": "p0056_fn_001",
-            "char_offset": 3
+            "number": 1
           }
         ],
         "notes": "",
@@ -403,6 +588,15 @@
         "text_ocr_original": "day appellatur, ejusmodi fit mentio. “ Ecclesia Glastin-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -419,6 +613,15 @@
         "text_ocr_original": "gebury habet in ipsa villa XII. hydas quæ nunquam gel-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -435,6 +638,15 @@
         "text_ocr_original": "daverunt.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -451,6 +663,15 @@
         "text_ocr_original": "Dicitur autem hida tanta terræ portio, quanta ad fa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -467,10 +688,19 @@
         "text_ocr_original": "miliam alendam sufficiat (unde quod Beda in ecclesiastica"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0025",
         "marker_id": "",
         "markers": [],
-        "notes": "parens contain Ussher's quotation of Bede in old English",
+        "notes": "parens contain Ussher's quotation of Bede in old English Printed insular d restored, as in chapter V. 1639 ed. p.21 (PDF 50) has the same word.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -479,14 +709,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "historia familiam vocat, Saxonicus illius interpres Hẏde-",
+        "text_gold": "historia familiam vocat, Saxonicus illius interpres Hẏꝺe-",
         "text_ocr_original": "historia familiam vocat, Saxonicus illius interpres Hẏde-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0026",
         "marker_id": "",
         "markers": [],
-        "notes": "parens contain Ussher's quotation of Bede in old English",
+        "notes": "parens contain Ussher's quotation of Bede in old English Printed insular d restored, as in chapter V.",
         "ocr_confidence": 0.9,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -495,10 +734,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
-        "text_gold": "landeꞃ vertit) vel quanta unico per annum coli possit",
+        "text_gold": "lanꝺeꞃ vertit) vel quanta unico per annum coli possit",
         "text_ocr_original": "landeꞃ vertit) vel quanta unico per annum coli possit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -515,6 +763,15 @@
         "text_ocr_original": "aratro; quemadmodum tum ex Dunstani charta anno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -531,13 +788,22 @@
         "text_ocr_original": "DCCCCLXIII. data, in qua terræ partem concedit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 18,
             "footnote_id": "p0056_fn_002",
-            "char_offset": 18
+            "number": 2
           }
         ],
         "notes": "",
@@ -553,6 +819,15 @@
         "text_ocr_original": "“ septem aratrorum, quod Anglice dicitur septem hidas :”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -569,6 +844,15 @@
         "text_ocr_original": "tum ex Matthæo Parisiensi, Henrico Huntindoniensi, Jo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -585,13 +869,22 @@
         "text_ocr_original": "hanne Londinensi, Thoma Walsinghamo, et aliis nostri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 20,
             "footnote_id": "p0056_fn_003",
-            "char_offset": 20
+            "number": 3
           }
         ],
         "notes": "",
@@ -607,6 +900,15 @@
         "text_ocr_original": "observant antiquarii. Tres vero istos reges paganos,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -623,6 +925,15 @@
         "text_ocr_original": "Arviragum, Marium et Coillum fuisse, ad marginem libri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0056_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -751,6 +1062,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "35"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

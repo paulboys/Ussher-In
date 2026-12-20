@@ -1,0 +1,39 @@
+{
+  "warnings": [],
+  "split_spreads": [
+    "p0070 -> part 2",
+    "p0072 -> part 2",
+    "p0075 -> part 2",
+    "p0077 -> part 2",
+    "p0078 -> part 2",
+    "p0081 -> part 2",
+    "p0082 -> part 2",
+    "p0083 -> part 2"
+  ],
+  "normalisations": [],
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "layout_markup_used": {
+    "confirmed": 0,
+    "proposed": 23
+  },
+  "derived_page_labels": [],
+  "anchor_split_sentences": [
+    "seg_p0072_s0001 -> 2 parts",
+    "seg_p0083_s0001 -> 2 parts"
+  ],
+  "pages": 15,
+  "spreads": 23,
+  "source": "segments_sentences_xpage_reconciled_ch3.jsonl",
+  "cpl": 66,
+  "capacity": 40.0,
+  "compile": {
+    "compiled": true,
+    "pages": 49,
+    "spread_pages": 46,
+    "spread_pages_expected": 46,
+    "page_check": "ok",
+    "overfull_hbox": 2,
+    "missing_glyphs": [],
+    "undefined_refs": 0
+  }
+}

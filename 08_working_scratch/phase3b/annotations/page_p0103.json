@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0103",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0103_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Bed. lib. 1. hist. ecclesiast. cap. 1. et H. Huntingdon. histor. lib. 1.",
-      "text_ocr_original": "Bed. lib. 1. hist. ecclesiast. cap. 1. et H. Huntingdon. histor. lib. 1.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Bed. lib. 1. hist. ecclesiast. cap. 1. et H. Huntingdon. histor. lib. 1."
     },
     {
       "body_line_id": "p0103_body_l0009",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0103",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0103_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Galfrid. histor. Britan. lib. 1. cap. 2.",
-      "text_ocr_original": "Galfrid. histor. Britan. lib. 1. cap. 2.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Galfrid. histor. Britan. lib. 1. cap. 2."
     },
     {
       "body_line_id": "p0103_body_l0027",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0103",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0103_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Brit. hist. cap. 6. lib. 5.",
-      "text_ocr_original": "Brit. hist. cap. 6. lib. 5.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Brit. hist. cap. 6. lib. 5."
     },
     {
       "body_line_id": "p0103_body_l0032",
@@ -63,20 +63,20 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0103",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0103_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Alphred. Beverl. et H. Huntingdon.",
-      "text_ocr_original": "Alphred. Beverl. et H. Huntingdon.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Alphred. Beverl. et H. Huntingdon."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: last two body lines were the end of p.102 fn i and were moved there; layout marked. Chapter V edition comparison 2026-12-19: l.29: The sentence 'Hartechiam ... affirmat' (l.29-31) is also in 1687 ed. p.33 (PDF 54) but not in 1639 ed. p.60 (PDF 89). Ussher's additions at the end of the 1639 edition, p.977 (PDF 1010), have it, with 'Harlechiam' and 'Caer Colun'. 1687 and Elrington print 'Hartechiam', probably a misprint for Harlech. l.38: 'Gruffuni' as in 1687 ed. p.33 (PDF 54); 1639 ed. p.60 (PDF 89) has Gruffini.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -86,15 +86,25 @@
     ],
     "ocr_page_summary": "Standard layout with header, body, and footnotes. The body includes a numbered list. Footnotes are at the bottom of the page.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0103",
   "page_num": 103,
   "part": "part1",
+  "printed_page_num": "82",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -104,13 +114,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "“ Erant tum in Britannia tres archiflamines, et viginti et",
         "text_ocr_original": "“ Erant tum in Britannia tres archiflamines, et viginti et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -120,13 +139,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "quinque flamines: quorum in locum archiepiscopos et",
         "text_ocr_original": "quinque flamines: quorum in locum archiepiscopos et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -136,13 +164,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "episcopos instituit.” Ita pontifices in universum viginti et",
         "text_ocr_original": "episcopos instituit.” Ita pontifices in universum viginti et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -152,13 +189,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "octo fuerint: secundum numerum civitatum, quibus or-",
         "text_ocr_original": "octo fuerint: secundum numerum civitatum, quibus or-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -168,20 +214,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "nata fuit olim Britannia. Fuisse enim eam “ viginti et",
         "text_ocr_original": "nata fuit olim Britannia. Fuisse enim eam “ viginti et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 55,
             "footnote_id": "p0103_fn_001",
-            "char_offset": 55
+            "number": 1
           }
         ],
         "notes": "",
@@ -190,13 +245,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "octo civitatibus quondam nobilissimis insignitam,” Beda;",
         "text_ocr_original": "octo civitatibus quondam nobilissimis insignitam,” Beda;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -206,13 +270,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "“ bis denis bisque quaternis civitatibus decoratam,” in",
         "text_ocr_original": "“ bis denis bisque quaternis civitatibus decoratam,” in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -222,20 +295,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "epistola de Britanniæ excidio scribit Gildas, et post eum",
         "text_ocr_original": "epistola de Britanniæ excidio scribit Gildas, et post eum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 15,
             "footnote_id": "p0103_fn_002",
-            "char_offset": 15
+            "number": 2
           }
         ],
         "notes": "",
@@ -244,13 +326,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "etiam Galfridus Monemuthensis. Earum catalogum con-",
         "text_ocr_original": "etiam Galfridus Monemuthensis. Earum catalogum con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -260,13 +351,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "texuit Ninius: quem, quia Britannicorum episcopatuum",
         "text_ocr_original": "texuit Ninius: quem, quia Britannicorum episcopatuum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -276,13 +376,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "notitiam aliunde nancisci non possumus, ex duobus anti-",
         "text_ocr_original": "notitiam aliunde nancisci non possumus, ex duobus anti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -292,13 +401,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "quissimis exemplaribus Cottonianis descriptum, et cum",
         "text_ocr_original": "quissimis exemplaribus Cottonianis descriptum, et cum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -308,13 +426,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "novem aliis MSS. collatum, una cum Britannicorum nomi-",
         "text_ocr_original": "novem aliis MSS. collatum, una cum Britannicorum nomi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -324,13 +451,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "num interpretationibus, hic subjiciendum curavimus.",
         "text_ocr_original": "num interpretationibus, hic subjiciendum curavimus."
       },
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -340,13 +476,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "HÆC SUNT NOMINA OMNIUM CIVITATUM, QUÆ SUNT IN TOTA BRITANNIA",
         "text_ocr_original": "HÆC SUNT NOMINA OMNIUM CIVITATUM, QUÆ SUNT IN TOTA BRITANNIA"
       },
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -356,13 +501,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "QUARUM NUMERUS EST XXVIII.",
         "text_ocr_original": "QUARUM NUMERUS EST XXVIII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -372,13 +526,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "I. Cair-Guintguic, quæ Norwicum fortasse fuerit, Britannis Cair-Guntin ap-",
         "text_ocr_original": "I. Cair-Guintguic, quæ Norwicum fortasse fuerit, Britannis Cair-Guntin ap-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -388,13 +551,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "pellatum, vel potius Winwick Lancastrensium. Veteri Ninii glossatori",
         "text_ocr_original": "pellatum, vel potius Winwick Lancastrensium. Veteri Ninii glossatori"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -404,13 +576,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "Wincestria sive Wintonia est.",
         "text_ocr_original": "Wincestria sive Wintonia est."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -420,13 +601,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "II. Cair Mincip, vel Municip, apud Henricum Huntingdoniensem perperam Mer-",
         "text_ocr_original": "II. Cair Mincip, vel Municip, apud Henricum Huntingdoniensem perperam Mer-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -436,13 +626,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "cipit scriptum. Est Verolamium, juxta oppidum sancti Albani: quod Ro-",
         "text_ocr_original": "cipit scriptum. Est Verolamium, juxta oppidum sancti Albani: quod Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -452,13 +651,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "manorum temporibus municipium fuisse ex Tacito constat.",
         "text_ocr_original": "manorum temporibus municipium fuisse ex Tacito constat."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -468,13 +676,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "III. Cair Ligualid, aliis Legeuit, et Lualid, id est, Luguballia: quæ Hunting-",
         "text_ocr_original": "III. Cair Ligualid, aliis Legeuit, et Lualid, id est, Luguballia: quæ Hunting-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -484,13 +701,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "doniensi Cair-Leil, vulgo Carlile dicitur.",
         "text_ocr_original": "doniensi Cair-Leil, vulgo Carlile dicitur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -500,13 +726,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "IV. Cair Meguaid, aliis Meiguod, vulgo Meiuod in Montgomeriensi comitatu po-",
         "text_ocr_original": "IV. Cair Meguaid, aliis Meiguod, vulgo Meiuod in Montgomeriensi comitatu po-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -516,20 +751,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "sita et Ptolemæo ac Antonino Mediolanum olim dicta.",
         "text_ocr_original": "sita et Ptolemæo ac Antonino Mediolanum olim dicta."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 50,
             "footnote_id": "p0103_fn_003",
-            "char_offset": 50
+            "number": 3
           }
         ],
         "notes": "",
@@ -538,13 +782,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "V. Cair Colun vel Colon, quæ Galfrido Monemuthensi et Henrico Huntingdo-",
         "text_ocr_original": "V. Cair Colun vel Colon, quæ Galfrido Monemuthensi et Henrico Huntingdo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -554,29 +807,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "niensi, Colcestria est; ad Coln fluvium sita, et Antonino in Itinerario Colo-",
         "text_ocr_original": "niensi, Colcestria est; ad Coln fluvium sita, et Antonino in Itinerario Colo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The sentence 'Hartechiam ... affirmat' (l.29-31) is also in 1687 ed. p.33 (PDF 54) but not in 1639 ed. p.60 (PDF 89). Ussher's additions at the end of the 1639 edition, p.977 (PDF 1010), have it, with 'Harlechiam' and 'Caer Colun'. 1687 and Elrington print 'Hartechiam', probably a misprint for Harlech.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "nia appellata. Hartechiam etiam Merviniæ urbem, ad mare Hibernicum",
         "text_ocr_original": "nia appellata. Hartechiam etiam Merviniæ urbem, ad mare Hibernicum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -586,13 +857,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "positam, Cair Colun olim fuisse dictam, Camdenus in Merioneth-shire affir-",
         "text_ocr_original": "positam, Cair Colun olim fuisse dictam, Camdenus in Merioneth-shire affir-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -602,20 +882,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "mat.",
         "text_ocr_original": "mat."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 47,
             "footnote_id": "p0103_fn_004",
-            "char_offset": 47
+            "number": 4
           }
         ],
         "notes": "",
@@ -624,13 +913,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "VI. Cair Ebrauc, aliis Cair-Branc, Eboracum est.",
         "text_ocr_original": "VI. Cair Ebrauc, aliis Cair-Branc, Eboracum est."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -640,13 +938,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "VII. Cair Custeint, id est, urbs Constantii vel Constantini. Cair-Seiont est, prope",
         "text_ocr_original": "VII. Cair Custeint, id est, urbs Constantii vel Constantini. Cair-Seiont est, prope"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -656,13 +963,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "Caer-nervon. Constantii enim filii Constantini magni “ sepulchrum mon-",
         "text_ocr_original": "Caer-nervon. Constantii enim filii Constantini magni “ sepulchrum mon-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -672,13 +988,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
         "text_gold": "strari juxta urbem, quæ vocatur Cair Segeint,” refert Ninius; “ ut literæ,",
         "text_ocr_original": "strari juxta urbem, quæ vocatur Cair Segeint,” refert Ninius; “ ut literæ,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -688,13 +1013,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 36,
         "text_gold": "inquit, quæ sunt in lapide tumuli ejus ostendunt: et antiquam urbem Con-",
         "text_ocr_original": "inquit, quæ sunt in lapide tumuli ejus ostendunt: et antiquam urbem Con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0037",
         "marker_id": "",
         "markers": [],
@@ -704,75 +1038,61 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 37,
         "text_gold": "stantii imperatoris, filii Constantini magni,” in Arvonia collocat Britanni-",
         "text_ocr_original": "stantii imperatoris, filii Constantini magni,” in Arvonia collocat Britanni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0038",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Gruffuni' as in 1687 ed. p.33 (PDF 54); 1639 ed. p.60 (PDF 89) has Gruffini.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 38,
         "text_gold": "cus scriptor vitæ Gruffuni filii Conani Venedotiæ principis: quanquam anno",
         "text_ocr_original": "cus scriptor vitæ Gruffuni filii Conani Venedotiæ principis: quanquam anno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0103_body_l0039",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Two lines after this one were the end of p.102 fn i, not body text; moved there. The sentence runs on to p.104 ('corpus / maximi principis').",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 39,
         "text_gold": "Domini MCCLXXXIII. “ apud Caer-nervon prope Snoudunam, corpus",
         "text_ocr_original": "Domini MCCLXXXIII. “ apud Caer-nervon prope Snoudunam, corpus"
-      },
-      {
-        "line_id": "p0103_body_l0040",
-        "marker_id": "",
-        "markers": [],
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0103",
-        "region": "body",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 40,
-        "text_gold": "paganorum necnon et III. archiflamines quorum potestati cæteri judices morum",
-        "text_ocr_original": "paganorum necnon et III. archiflamines quorum potestati cæteri judices morum"
-      },
-      {
-        "line_id": "p0103_body_l0041",
-        "marker_id": "",
-        "markers": [],
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0103",
-        "region": "body",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 41,
-        "text_gold": "atque fanatici submitebantur.”",
-        "text_ocr_original": "atque fanatici submitebantur.”"
       }
     ],
     "catchword": [],
@@ -786,7 +1106,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0103",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "82 BRITANNICARUM ECCLESIARUM CAP. V.",
@@ -856,6 +1176,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "82"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

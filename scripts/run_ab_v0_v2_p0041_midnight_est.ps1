@@ -10,7 +10,7 @@
 #   4. Build spot-check file.
 
 $ErrorActionPreference = 'Stop'
-Set-Location 'C:\Users\User\Documents\UssherIn'
+Set-Location (Split-Path -Parent $PSScriptRoot)
 
 # ---------------------------------------------------------------------------
 # 0. Wait until the next midnight in Eastern time

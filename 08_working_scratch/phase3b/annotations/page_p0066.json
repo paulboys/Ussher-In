@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:27:00+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.17: 'crypta' is as printed; 1639 ed. p.28 (PDF 57) has cryptæ.; paragraph start removed at l.21; straight quotes made curly at l.16, l.26, l.27 Chapter II edition comparison 2026-12-19: l.5: 1639 ed. p.28 (PDF 57) runs 'Teste Rege apud Westmonaster. VIII. die Junii.' on as one sentence, with 'Per ipsum Regem' at the end of the line. 1687 ed. p.16 (PDF 37) sets the place and date on the left and 'Per ipsum Regem' on the right. Elrington puts 'PER IPSUM REGEM' between 'Teste Rege' and the place, which breaks the sentence. l.17: 1687 ed. p.16 (PDF 37) also has 'crypta'. l.19: 1687 ed. p.16 (PDF 37) has 'minutissime', a misprint; 1639 has 'munitissime', as in Elrington.",
     "ocr_confidence_avg": 97.65,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -38,9 +42,19 @@
   "page_id": "p0066",
   "page_num": 66,
   "part": "part1",
+  "printed_page_num": "45",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -57,6 +71,15 @@
         "text_ocr_original": "nobis in Christo, abbatis et conventus dicti monasterii, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -73,6 +96,15 @@
         "text_ocr_original": "ruina ecclesiæ et domorum suarum ibidem id fieri valeat;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -89,6 +121,15 @@
         "text_ocr_original": "et quod ad id ipsorum abbatis et conventus licentiam ha-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -105,10 +146,19 @@
         "text_ocr_original": "beat et assensum. In cujus, &c. Teste Rege"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0005",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.28 (PDF 57) runs 'Teste Rege apud Westmonaster. VIII. die Junii.' on as one sentence, with 'Per ipsum Regem' at the end of the line. 1687 ed. p.16 (PDF 37) sets the place and date on the left and 'Per ipsum Regem' on the right. Elrington puts 'PER IPSUM REGEM' between 'Teste Rege' and the place, which breaks the sentence.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -121,6 +171,15 @@
         "text_ocr_original": "PER IPSUM REGEM."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -137,6 +196,15 @@
         "text_ocr_original": "Apud Westmonaster."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -153,6 +221,15 @@
         "text_ocr_original": "VIII. die Junii."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -169,6 +246,15 @@
         "text_ocr_original": "Quem habuerit eventum ista inquisitio, non invenio:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -185,6 +271,15 @@
         "text_ocr_original": "ab his tamen qui Glastoniense monasterium viderunt est"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -201,6 +296,15 @@
         "text_ocr_original": "proditum, et sacellum ibi Josephi nomini dicatum, et tu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -217,6 +321,15 @@
         "text_ocr_original": "mulum etiam positum fuisse, hoc inscriptum epitaphio."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -233,6 +346,15 @@
         "text_ocr_original": "Ad Britones veni, postquam Christum sepelivi;"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -249,6 +371,15 @@
         "text_ocr_original": "docui, requievi."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -265,6 +396,15 @@
         "text_ocr_original": "Quibus adde, si libet, et Guilielmi Goodi Jesuitæ nar-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -281,13 +421,22 @@
         "text_ocr_original": "rationem, qui Henrico VIII. regnante Glastoniæ natus et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 30,
             "footnote_id": "p0066_fn_001",
-            "char_offset": 30
+            "number": 1
           }
         ],
         "notes": "",
@@ -299,14 +448,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "puer educatus est. \" Glasconiæ extabant (inquit) laminæ",
+        "text_gold": "puer educatus est. “ Glasconiæ extabant (inquit) laminæ",
         "text_ocr_original": "puer educatus est. \" Glasconiæ extabant (inquit) laminæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0017",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'crypta' is as printed; 1639 ed. p.28 (PDF 57) has cryptæ. 1687 ed. p.16 (PDF 37) also has 'crypta'.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -319,6 +477,15 @@
         "text_ocr_original": "æneæ sculptæ ad perpetuandam memoriam, sacella, crypta,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -335,10 +502,19 @@
         "text_ocr_original": "cruces, arma, observatio festi S. Josephi ad VI. Calendas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0019",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.16 (PDF 37) has 'minutissime', a misprint; 1639 has 'munitissime', as in Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -351,6 +527,15 @@
         "text_ocr_original": "Augusti, quamdiu monachi regum chartis munitissime"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -367,6 +552,15 @@
         "text_ocr_original": "gaudebant: nunc omnia cum ruinis confusa perierunt."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -383,6 +577,15 @@
         "text_ocr_original": "Nemo tamen monachorum unquam scivit certum locum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -399,6 +602,15 @@
         "text_ocr_original": "sepulchri hujus sancti, vel designavit. Reconditum abdi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -415,6 +627,15 @@
         "text_ocr_original": "tissime dixerunt, vel ibi, vel in monte, qui monti acuto"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -431,6 +652,15 @@
         "text_ocr_original": "vicinus, et cui nomen Hamden-hill : et futurum, ut quando"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -447,6 +677,15 @@
         "text_ocr_original": "reperietur corpus ejus, universus eo mundus confluat præ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -459,10 +698,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
-        "text_gold": "magnitudine et numero miraculorum quæ fient.\"",
+        "text_gold": "magnitudine et numero miraculorum quæ fient.”",
         "text_ocr_original": "magnitudine et numero miraculorum quæ fient.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -475,10 +723,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "\" Et inter cætera memini me vidisse Glasconiæ in cruce",
+        "text_gold": "“ Et inter cætera memini me vidisse Glasconiæ in cruce",
         "text_ocr_original": "\" Et inter cætera memini me vidisse Glasconiæ in cruce"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -495,6 +752,15 @@
         "text_ocr_original": "lapidea, quæ sub regina Elizabetha subversa fuit, lami-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -511,6 +777,15 @@
         "text_ocr_original": "nam æneam in qua scribebatur, Josephum ab Arimathæa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -527,6 +802,15 @@
         "text_ocr_original": "trigesimo anno post passionem Christi venisse in Britan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0066_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -594,6 +878,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "45"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -79,7 +79,7 @@
       "kind": "citation",
       "marker_id": "d",
       "marker_number": 5,
-      "notes": "",
+      "notes": "1687 ed. p.24 (PDF 45) has the same two notes. Note e there begins 'Ib.', so both cite one book, the Historia Britannica also cited on p83 note t.",
       "page_id": "p0084",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -112,7 +112,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:11:33+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: straight quotes made curly at l.1, l.3, l.4, l.7, l.8, l.10, l.13, l.16, l.17, l.25 Chapter III edition comparison 2026-12-19: l.21: 1687 ed. p.24 (PDF 45) has 'extitisset'; 1639 has 'extitisse', as in Elrington. l.22: 1687 ed. p.24 (PDF 45) has 'rebellionem'; 1639 has 'rebellionum', as in Elrington. l.25: The passage on Geoffrey of Monmouth (l.25-33), with notes d and e, is in 1687 ed. p.24 (PDF 45) but not in the 1639 edition or its additions. The chapter in 1639 ends at 'dignitate'. fn d: 1687 ed. p.24 (PDF 45) has the same two notes. Note e there begins 'Ib.', so both cite one book, the Historia Britannica also cited on p83 note t.",
     "ocr_confidence_avg": 98.75,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -132,6 +136,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -144,10 +157,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "servitutis et reges.\" Atque ut hoc ipso tempore de quo",
+        "text_gold": "servitutis et reges.” Atque ut hoc ipso tempore de quo",
         "text_ocr_original": "servitutis et reges.\" Atque ut hoc ipso tempore de quo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -164,6 +186,15 @@
         "text_ocr_original": "agimus, Lucium Verum imperatorem in oriente confecto"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -176,17 +207,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "bello Parthico, \" regna regibus, provincias vero comitibus",
+        "text_gold": "bello Parthico, “ regna regibus, provincias vero comitibus",
         "text_ocr_original": "bello Parthico, \" regna regibus, provincias vero comitibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 41,
             "footnote_id": "p0084_fn_001",
-            "char_offset": 41
+            "number": 1
           }
         ],
         "notes": "",
@@ -198,10 +238,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "suis regendas dedisse,\" docet Capitolinus: ita hic \" Lu-",
+        "text_gold": "suis regendas dedisse,” docet Capitolinus: ita hic “ Lu-",
         "text_ocr_original": "suis regendas dedisse,\" docet Capitolinus: ita hic \" Lu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -218,6 +267,15 @@
         "text_ocr_original": "cium Pium, Coilli filium unicum, Romanorum fautorem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -234,6 +292,15 @@
         "text_ocr_original": "Cæsaris Marci Antonini Veri tum benevolentia, tum autho-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -246,22 +313,31 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
-        "text_gold": "ritate, Britannis post patrem imperasse;\" non male scripsit",
+        "text_gold": "ritate, Britannis post patrem imperasse;” non male scripsit",
         "text_ocr_original": "ritate, Britannis post patrem imperasse;\" non male scripsit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 6,
             "footnote_id": "p0084_fn_002",
-            "char_offset": 6
+            "number": 2
           },
           {
-            "number": 3,
+            "char_offset": 25,
             "footnote_id": "p0084_fn_003",
-            "char_offset": 25
+            "number": 3
           }
         ],
         "notes": "",
@@ -273,10 +349,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
-        "text_gold": "Balæus noster. Addit idem, postea \" Britannis ademp-",
+        "text_gold": "Balæus noster. Addit idem, postea “ Britannis ademp-",
         "text_ocr_original": "Balæus noster. Addit idem, postea \" Britannis ademp-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -293,6 +378,15 @@
         "text_ocr_original": "tam fuisse publico et perpetuo Romanorum decreto dig-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -305,10 +399,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "nitatem regiam:\" quod etiam a Scotorum chronographis",
+        "text_gold": "nitatem regiam:” quod etiam a Scotorum chronographis",
         "text_ocr_original": "nitatem regiam:\" quod etiam a Scotorum chronographis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -325,6 +428,15 @@
         "text_ocr_original": "proditum invenio; a Johanne Fordono quidem obscurius,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -341,13 +453,22 @@
         "text_ocr_original": "ab Hectore vero Boethio, quem secutus videtur Balæus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 52,
             "footnote_id": "p0084_fn_004",
-            "char_offset": 52
+            "number": 4
           }
         ],
         "notes": "",
@@ -359,10 +480,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "multo expressius. Fordoni verba hæc sunt: \" Defuncto,",
+        "text_gold": "multo expressius. Fordoni verba hæc sunt: “ Defuncto,",
         "text_ocr_original": "multo expressius. Fordoni verba hæc sunt: \" Defuncto,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -379,6 +509,15 @@
         "text_ocr_original": "vel, ut alibi, non comparente Britonum rege Lucio, post"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -395,6 +534,15 @@
         "text_ocr_original": "quem eorum regia stirps in Britannia regnare desiit, tri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -407,10 +555,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "buni pro regibus constituuntur ibidem a Romanis :\" Bo-",
+        "text_gold": "buni pro regibus constituuntur ibidem a Romanis :” Bo-",
         "text_ocr_original": "buni pro regibus constituuntur ibidem a Romanis :\" Bo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -423,10 +580,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "ethii ista, libro quinto historiæ suæ: \" Post Lucium",
+        "text_gold": "ethii ista, libro quinto historiæ suæ: “ Post Lucium",
         "text_ocr_original": "ethii ista, libro quinto historiæ suæ: \" Post Lucium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -443,6 +609,15 @@
         "text_ocr_original": "Britonum regem extinctum, cujus paulo ante mentionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -459,6 +634,15 @@
         "text_ocr_original": "feci, (dixerat autem antea, illum Britonibus Cæsaris bene-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -475,10 +659,19 @@
         "text_ocr_original": "volentia et authoritate imperitasse, et Romanorum fauto-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0021",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.24 (PDF 45) has 'extitisset'; 1639 has 'extitisse', as in Elrington.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -491,10 +684,19 @@
         "text_ocr_original": "rem extitisse:) Romani gnari Britannos reges, multa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0022",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.24 (PDF 45) has 'rebellionem'; 1639 has 'rebellionum', as in Elrington.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -507,6 +709,15 @@
         "text_ocr_original": "rum in populo seditionum, et rebellionum in se fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -523,6 +734,15 @@
         "text_ocr_original": "autores; ut res Romana in Britannia foret quietior, pub-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -539,10 +759,19 @@
         "text_ocr_original": "lico vetuere decreto, ne quispiam Britannici sanguinis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0025",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The passage on Geoffrey of Monmouth (l.25-33), with notes d and e, is in 1687 ed. p.24 (PDF 45) but not in the 1639 edition or its additions. The chapter in 1639 ends at 'dignitate'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -551,17 +780,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "deinceps regia insigniretur dignitate.\" Galfridus Mone-",
+        "text_gold": "deinceps regia insigniretur dignitate.” Galfridus Mone-",
         "text_ocr_original": "deinceps regia insigniretur dignitate.\" Galfridus Mone-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0026",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 56,
             "footnote_id": "p0084_fn_005",
-            "char_offset": 56
+            "number": 5
           }
         ],
         "notes": "",
@@ -577,6 +815,15 @@
         "text_ocr_original": "muthensis, et ejus sequaces, id tantum referunt: Coillum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -593,6 +840,15 @@
         "text_ocr_original": "Marii regis filium, Arviragi nepotem, ab infantia Romæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -609,6 +865,15 @@
         "text_ocr_original": "nutritum, moresque Romanorum edoctum, tributum quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -625,6 +890,15 @@
         "text_ocr_original": "ab eis exigebatur solventem in pace regnum suum obti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -641,6 +915,15 @@
         "text_ocr_original": "nuisse; filium ejus Lucium, ut alterum Coillum habitum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -657,13 +940,22 @@
         "text_ocr_original": "omnes bonitatis paternæ actus imitatum esse, eoque demum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 4,
             "footnote_id": "p0084_fn_006",
-            "char_offset": 4
+            "number": 6
           }
         ],
         "notes": "",
@@ -679,6 +971,15 @@
         "text_ocr_original": "sine sobole quæ sibi succederet defuncto Britannos a Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0084_body_l0033",
         "marker_id": "",
         "markers": [],

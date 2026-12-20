@@ -302,6 +302,31 @@ def group_lines_into_sentences(
     return units
 
 
+def find_unlocked_lines(
+    pages: Sequence[tuple[str, Sequence[dict]]],
+) -> list[dict]:
+    """Return the body lines the segmenter would silently skip.
+
+    Segmentation keeps only ``review_status == 'locked'`` lines, so a line
+    left in draft (or reviewed) drops out of the translation without any
+    sign in the output. In chapter 1, ``p0034_body_l0024`` was lost this way
+    while its page was marked locked. Callers that translate should refuse
+    to run while this list is non-empty.
+
+    *pages* is ``[(page_id, body_lines), ...]``, as passed to
+    :func:`group_pages_into_sentences`. Lines with no text are ignored.
+    """
+    found: list[dict] = []
+    for _pid, body in pages:
+        for ln in body:
+            if ln.get("review_status") == "locked":
+                continue
+            if not _latin_text(ln):
+                continue
+            found.append(ln)
+    return found
+
+
 def group_pages_into_sentences(
     pages: Sequence[tuple[str, Sequence[dict]]],
     marker_lookup: dict[str, str] | None = None,
@@ -370,10 +395,27 @@ def _page_path(part: str | None, page_id: str) -> Path:
     return ANNOTATIONS_DIR / f"page_{page_id}.json"
 
 
-def load_page_body(part: str | None, page_id: str) -> list[dict]:
+_DIAGRAM_LINES: set[str] | None = None
+
+
+def _diagram_lines() -> set[str]:
+    global _DIAGRAM_LINES
+    if _DIAGRAM_LINES is None:
+        from diagram_io import diagram_line_ids
+        _DIAGRAM_LINES = diagram_line_ids()
+    return _DIAGRAM_LINES
+
+
+def load_page_body(part: str | None, page_id: str, *,
+                   exclude_diagram_lines: bool = True) -> list[dict]:
     path = _page_path(part, page_id)
     payload = json.loads(path.read_text(encoding="utf-8"))
     body = (payload.get("regions") or {}).get("body") or []
+    if exclude_diagram_lines:
+        # Brace-diagram lines are structure, not running prose: they are
+        # translated per node by translate_diagrams.py, never as sentences.
+        owned = _diagram_lines()
+        body = [ln for ln in body if ln.get("line_id") not in owned]
     body_sorted = sorted(body, key=lambda ln: ln.get("seq") or 0)
     return body_sorted
 
@@ -446,6 +488,14 @@ def main(argv: Sequence[str] | None = None) -> int:
             loaded.append((pid, load_page_body(args.part, pid)))
         except FileNotFoundError:
             print(f"  {pid}: annotation file not found — skipping", file=sys.stderr)
+
+    unlocked = find_unlocked_lines(loaded)
+    if unlocked:
+        print(f"WARN: {len(unlocked)} unlocked line(s) with text will be "
+              f"skipped by segmentation:", file=sys.stderr)
+        for ln in unlocked:
+            print(f"  {ln.get('line_id')}  [{ln.get('review_status', 'draft')}]  "
+                  f"{_latin_text(ln)[:70]}", file=sys.stderr)
 
     if args.cross_page:
         units = group_pages_into_sentences(loaded)

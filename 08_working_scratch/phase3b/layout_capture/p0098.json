@@ -1,0 +1,296 @@
+{
+  "page_id": "p0098",
+  "model": "gemini-3.1-pro-preview",
+  "page_note": "Contains three small-type indented verse quotations interspersed with running prose.",
+  "layouts": {
+    "p0098_body_l0001": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0002": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0003": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0004": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0005": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0006": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0007": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0008": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0009": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0010": {
+      "block": "prose",
+      "para_start": true,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0011": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0012": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0013": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0014": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0015": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0016": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0017": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0018": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0019": {
+      "block": "prose",
+      "para_start": true,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0020": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0021": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0022": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0023": {
+      "block": "prose",
+      "para_start": true,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0024": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0025": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0026": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0027": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0028": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0029": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0030": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0098_body_l0031": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0032": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0033": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0034": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0035": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    },
+    "p0098_body_l0036": {
+      "block": "verse",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "large",
+      "indent_right": "none",
+      "smaller_type": true
+    }
+  },
+  "raw": "{\n  \"lines\": [\n    {\n      \"line_id\": \"p0098_body_l0001\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0002\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0003\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0004\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0005\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0006\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0007\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0008\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0009\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0010\",\n      \"block\": \"prose\",\n      \"para_start\": true,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0011\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0012\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0013\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0014\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0015\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0016\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0017\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0018\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0019\",\n      \"block\": \"prose\",\n      \"para_start\": true,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0020\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0021\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0022\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0023\",\n      \"block\": \"prose\",\n      \"para_start\": true,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0024\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0025\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0026\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0027\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0028\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0029\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0030\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0098_body_l0031\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0032\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0033\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0034\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0035\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    },\n    {\n      \"line_id\": \"p0098_body_l0036\",\n      \"block\": \"verse\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"large\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": true\n    }\n  ],\n  \"page_note\": \"Contains three small-type indented verse quotations interspersed with running prose.\"\n}"
+}

@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0198",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0198_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Supr. cap. 5. pag. 82.",
-      "text_ocr_original": "Supr. cap. 5. pag. 82.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Supr. cap. 5. pag. 82."
     },
     {
       "body_line_id": "p0198_body_l0017",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0198",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0198_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "A. Gell. Noct. Attic. lib. 16. cap. 13.",
-      "text_ocr_original": "A. Gell. Noct. Attic. lib. 16. cap. 13.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "A. Gell. Noct. Attic. lib. 16. cap. 13."
     },
     {
       "body_line_id": "p0198_body_l0019",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0198",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0198_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Fortunat. lib. 8. carm. 4.",
-      "text_ocr_original": "Fortunat. lib. 8. carm. 4.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Fortunat. lib. 8. carm. 4."
     },
     {
       "body_line_id": "p0198_body_l0029",
@@ -63,33 +63,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0198",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0198_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Breviar. Sarisbur. in officio S. Albani.",
-      "text_ocr_original": "Breviar. Sarisbur. in officio S. Albani.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0198_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0198",
-      "review_status": "draft",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0198_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "VOL. V.",
-      "text_ocr_original": "VOL. V.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Breviar. Sarisbur. in officio S. Albani."
     }
   ],
   "meta": {
@@ -104,15 +86,25 @@
     ],
     "ocr_page_summary": "Page with a running header, main body containing verses, and footnotes at the bottom.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0198",
   "page_num": 198,
   "part": "part1",
+  "printed_page_num": "177",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -122,13 +114,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "rentur, non minimum intuentium mentibus ardorem divinæ",
         "text_ocr_original": "rentur, non minimum intuentium mentibus ardorem divinæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -138,13 +139,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "charitatis incuterent. Sanctum Albanum Verolamiensem,",
         "text_ocr_original": "charitatis incuterent. Sanctum Albanum Verolamiensem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -154,13 +164,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "Aaron et Julium Legionum urbis cives, cæterosque utrius-",
         "text_ocr_original": "Aaron et Julium Legionum urbis cives, cæterosque utrius-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -170,13 +189,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "que sexus diversis in locis summa magnanimitate in acie",
         "text_ocr_original": "que sexus diversis in locis summa magnanimitate in acie"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -186,13 +214,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "Christi perstantes dico.” Deinde, descripto S. Albani",
         "text_ocr_original": "Christi perstantes dico.” Deinde, descripto S. Albani"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -202,13 +239,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "certamine, de reliquis subdit, “ Cæteri vero sic diversis",
         "text_ocr_original": "certamine, de reliquis subdit, “ Cæteri vero sic diversis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -218,13 +264,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "cruciatibus torti sunt, et inaudita membrorum discerp-",
         "text_ocr_original": "cruciatibus torti sunt, et inaudita membrorum discerp-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -234,13 +289,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "tione lacerati; ut absque cunctamine gloriosi in egregiis",
         "text_ocr_original": "tione lacerati; ut absque cunctamine gloriosi in egregiis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -250,13 +314,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Hierusalem veluti portis martyrii sui trophæa defigerent.",
         "text_ocr_original": "Hierusalem veluti portis martyrii sui trophæa defigerent."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -266,13 +339,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "Nam qui superfuerant, sylvis ac desertis abditisque spe-",
         "text_ocr_original": "Nam qui superfuerant, sylvis ac desertis abditisque spe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -282,13 +364,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "luncis se occultavere; expectantes a justorectore omnium",
+        "text_gold": "luncis se occultavere; expectantes a justo rectore omnium",
         "text_ocr_original": "luncis se occultavere; expectantes a justorectore omnium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -298,13 +389,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Deo carnificibus severa quandoque judicia, sibi vero ani-",
         "text_ocr_original": "Deo carnificibus severa quandoque judicia, sibi vero ani-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -314,13 +414,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "marum tutamina.”",
         "text_ocr_original": "marum tutamina.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -330,13 +439,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "Purpurati hujus agminis dux fuit ille primo loco nomi-",
         "text_ocr_original": "Purpurati hujus agminis dux fuit ille primo loco nomi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -346,20 +464,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "natus Albanus, Verolamii (quod Britannorum erat oppi-",
         "text_ocr_original": "natus Albanus, Verolamii (quod Britannorum erat oppi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 44,
             "footnote_id": "p0198_fn_001",
-            "char_offset": 44
+            "number": 1
           }
         ],
         "notes": "",
@@ -368,20 +495,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "dum, suis quidem usum legibus, sed municipii, quo dona-",
         "text_ocr_original": "dum, suis quidem usum legibus, sed municipii, quo dona-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 22,
             "footnote_id": "p0198_fn_002",
-            "char_offset": 22
+            "number": 2
           }
         ],
         "notes": "",
@@ -390,13 +526,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "tum erat jure, munerum et honorum publicorum cum popu-",
         "text_ocr_original": "tum erat jure, munerum et honorum publicorum cum popu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -406,20 +551,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "lo Romano particeps) generosus civis: de quo Venantius",
         "text_ocr_original": "lo Romano particeps) generosus civis: de quo Venantius"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 14,
             "footnote_id": "p0198_fn_003",
-            "char_offset": 14
+            "number": 3
           }
         ],
         "notes": "",
@@ -428,13 +582,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "Fortunatus, in Carmine de virginitate;",
         "text_ocr_original": "Fortunatus, in Carmine de virginitate;"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -444,13 +607,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "Egregium Albanum fœcunda Britannia profert.",
         "text_ocr_original": "Egregium Albanum fœcunda Britannia profert."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -460,13 +632,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Et longo post illum intervallo Alexander Necchamus, de",
         "text_ocr_original": "Et longo post illum intervallo Alexander Necchamus, de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -476,13 +657,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "Verolamio suo canens:",
         "text_ocr_original": "Verolamio suo canens:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -492,13 +682,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "Hic est martyrii roseo decoratus honore",
         "text_ocr_original": "Hic est martyrii roseo decoratus honore"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -508,13 +707,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "Albanus, civis, inclyta Roma, tuus.",
         "text_ocr_original": "Albanus, civis, inclyta Roma, tuus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -524,13 +732,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "Et Johannes de Garlandia libro secundo de triumphis Ec-",
         "text_ocr_original": "Et Johannes de Garlandia libro secundo de triumphis Ec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -540,13 +757,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "clesiæ:",
         "text_ocr_original": "clesiæ:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -556,13 +782,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Bacchatur sanctos dum Maximianus in omnes,",
         "text_ocr_original": "Bacchatur sanctos dum Maximianus in omnes,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -572,20 +807,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "Albanus martyr Amphibalusque cadunt.",
         "text_ocr_original": "Albanus martyr Amphibalusque cadunt."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 14,
             "footnote_id": "p0198_fn_004",
-            "char_offset": 14
+            "number": 4
           }
         ],
         "notes": "",
@@ -594,13 +838,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "Et hymnus, die S. Albani memoriæ dicato cantari solitus:",
         "text_ocr_original": "Et hymnus, die S. Albani memoriæ dicato cantari solitus:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -610,13 +863,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "Ave protomartyr Anglorum,",
         "text_ocr_original": "Ave protomartyr Anglorum,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -626,13 +888,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "Miles regis Angelorum;",
         "text_ocr_original": "Miles regis Angelorum;"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0198_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -642,7 +913,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "O Albane, flos martyrum.",
@@ -662,7 +933,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "VOL V.  N",
+        "text_gold": "VOL. V.  N",
         "text_ocr_original": "N"
       }
     ],
@@ -676,41 +947,11 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0198",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "CAP. VII.",
+        "text_gold": "CAP. VII. ANTIQUITATES. 177",
         "text_ocr_original": "CAP. VII."
-      },
-      {
-        "line_id": "p0198_header_l0002",
-        "marker_id": "",
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0198",
-        "region": "header",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 2,
-        "text_gold": "ANTIQUITATES.",
-        "text_ocr_original": "ANTIQUITATES."
-      },
-      {
-        "line_id": "p0198_header_l0003",
-        "marker_id": "",
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0198",
-        "region": "header",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 3,
-        "text_gold": "177",
-        "text_ocr_original": "177"
       }
     ],
     "marginalia": [

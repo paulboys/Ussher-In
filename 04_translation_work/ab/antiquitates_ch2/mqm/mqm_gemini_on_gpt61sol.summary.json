@@ -1,0 +1,25 @@
+{
+  "label": "gemini-judges-gpt61sol",
+  "judge_provider": "gemini",
+  "judge_model": "gemini-3.1-pro-preview",
+  "segments_file": "03_segmented_text\\part1\\segments_sentences_xpage_gpt61sol.jsonl",
+  "units_scored": 115,
+  "mean_score_0_100": 99.17,
+  "total_issues": 13,
+  "mqm_penalty_per_100_src_tokens": 0.471,
+  "by_severity": {
+    "major": 4,
+    "minor": 9
+  },
+  "by_dimension": {
+    "Accuracy": 11,
+    "Style": 1,
+    "Fluency": 1
+  },
+  "classification_distribution": {
+    "10-perfect": 102,
+    "7-good": 2,
+    "9-excellent": 8,
+    "8-very good": 3
+  }
+}

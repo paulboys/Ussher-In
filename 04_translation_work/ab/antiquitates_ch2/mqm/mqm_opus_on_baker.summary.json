@@ -1,0 +1,13 @@
+{
+  "label": "opus-judges-baker",
+  "judge_model": "claude-opus-4-8",
+  "units_scored": 58,
+  "mean_score_0_100": 76.12,
+  "total_issues": 155,
+  "mqm_penalty_per_100_src_tokens": 13.523,
+  "by_severity": {
+    "minor": 99,
+    "major": 39,
+    "critical": 17
+  }
+}

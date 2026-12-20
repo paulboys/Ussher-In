@@ -1,0 +1,604 @@
+{
+  "warnings": [],
+  "split_spreads": [
+    "p0046 -> part 2",
+    "p0048 -> part 2",
+    "p0050 -> part 2",
+    "p0053 -> part 2",
+    "p0055 -> part 2",
+    "p0058 -> part 2",
+    "p0060 -> part 2",
+    "p0062 -> part 2",
+    "p0066 -> part 2"
+  ],
+  "normalisations": [],
+  "layout_file": "05_final_output\\latex\\antiquitates_ch2\\antiquitates_ch2.layout.json",
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "translator_notes_file": "04_translation_work\\ab\\antiquitates_ch2\\reconciled\\translator_notes_final_candidate.jsonl",
+  "layout_markup_used": {
+    "confirmed": 0,
+    "proposed": 44
+  },
+  "derived_page_labels": [],
+  "kept_whole": [
+    "seg_p0048_s0002: 2026-11-13, Paul: the 4-line tail (from 'conjectura placet') fits with the rest of the sentence on the p. 27 cont. spread; the anchor split left a near-empty spread."
+  ],
+  "translator_notes": {
+    "printed": 93,
+    "numbered": [
+      {
+        "number": 1,
+        "segment_id": "seg_p0046_s0001",
+        "anchor": "touted",
+        "note": "*Venditatæ* is a frequentative of *vendo*, \"to cry up, hawk, puff, make a show of,\" and carries a pejorative, advertising sense rather than neutral promotion. \"Touted\" preserves that scornful force, which parallels *fucatæ* (\"painted over, falsified\") in describing how the traditions were dressed up and pushed."
+      },
+      {
+        "number": 2,
+        "segment_id": "seg_p0046_s0003",
+        "anchor": "(William of Malmesbury)",
+        "note": "The Latin subject here is only the pronoun *ille* (\"he\"); the name in parentheses is supplied from the context, since it is William of Malmesbury whose work Ussher is describing."
+      },
+      {
+        "number": 3,
+        "segment_id": "seg_p0046_s0004",
+        "anchor": "allotted to them",
+        "note": "The reflexive *sibi* in *a Domino sibi delegata* could in principle point back either to the Lord or to the believers; because *petierunt* keeps the scattered believers as the acting subject, *sibi* is here taken of them, the kingdoms being those allotted to the believers rather than reserved by the Lord to himself."
+      },
+      {
+        "number": 4,
+        "segment_id": "seg_p0047_s0001",
+        "anchor": "by charter",
+        "note": "Here *brevi* is read as medieval Latin *breve*, a royal writ or charter, taken instrumentally (\"by charter\"). Ussher's own footnote, *Literis* (\"by letters\"), shows that he took it so, and not as the classical adverb *brevi*, \"shortly\"."
+      },
+      {
+        "number": 5,
+        "segment_id": "seg_p0047_s0002",
+        "anchor": "dwelling",
+        "note": "The participle *conversantes* can mean either to pass one's life or conduct oneself generally or, more concretely, to reside in a place; \"dwelling\" takes it in the latter sense, of physical residence in the wilderness rather than mere activity there."
+      },
+      {
+        "number": 6,
+        "segment_id": "seg_p0047_s0003",
+        "anchor": "dedicating it",
+        "note": "The pronoun *ipsam* is feminine accusative, agreeing with the chapel (*eam*, *capellam*) as the thing dedicated; it is not the masculine *ipse* that would make it emphatic ('himself') of the subject *Dei filius*. Hence simply 'it,' with no added stress on the Son as agent."
+      },
+      {
+        "number": 7,
+        "segment_id": "seg_p0048_s0001",
+        "anchor": "Marvellous!",
+        "note": "*Papæ* is a Latin interjection of astonishment or wonder (unrelated to *papa*, \"pope\"); it is rendered here as an exclamation of surprise, which carries the elder monk's amazement, rather than as a word of mere assent."
+      },
+      {
+        "number": 8,
+        "segment_id": "seg_p0048_fn_001",
+        "anchor": "Blessed Mary",
+        "note": "The Latin abbreviates *Beatae Mariae*, “Blessed Mary”; the title “Virgin” is not present in the Latin and has not been supplied here."
+      },
+      {
+        "number": 9,
+        "segment_id": "seg_p0048_s0002",
+        "anchor": "joined to the swelling ocean",
+        "note": "The Latin pairs two distinct relations: *vicinasque tenebris* (\"neighbors to darkness\") and *tumenti oceano conjunctas*. Here *conjunctas* means \"joined\" or \"connected,\" not mere nearness, so the English keeps it distinct from the adjacency of *vicinasque* rather than collapsing both into one word of proximity."
+      },
+      {
+        "number": 10,
+        "segment_id": "seg_p0049_fn_002",
+        "anchor": "under the year 44",
+        "note": "The abbreviation *ann.* here is *anno*, \"at/under the year,\" since Baronius's *Annales* are arranged chronologically by year rather than by volume-like ordinal; *reg. Hisp.* is likewise the plural *regum Hispaniae*, \"of the Kings of Spain.\""
+      },
+      {
+        "number": 11,
+        "segment_id": "seg_p0049_fn_003",
+        "anchor": "Franciscus Bivarius",
+        "note": "The Latin abbreviates the forename as *Franc*, expanded here to its full Latin form *Franciscus*; the surname *Bivarius* is kept in the Latin form the text gives rather than reduced to its vernacular equivalent."
+      },
+      {
+        "number": 12,
+        "segment_id": "seg_p0049_s0001",
+        "anchor": "not the Gallo-Greeks",
+        "note": "The Latin *GalloGræcos* names the Asian people elsewhere called Galatians, but it is kept as \"Gallo-Greeks\" to preserve the shared root: the European *Gallos* set against these Asiatic *GalloGræcos*. Calling them \"Galatians\" would hide that verbal parallel."
+      },
+      {
+        "number": 13,
+        "segment_id": "seg_p0050_fn_001",
+        "anchor": "the Life of Joseph",
+        "note": "The capital in \"Life\" renders *vita Josephi* as the title of Capgrave's hagiographical work (a *vita*) rather than as a common phrase describing Joseph's life; the Latin, lacking such capitalization, leaves the two readings formally alike."
+      },
+      {
+        "number": 14,
+        "segment_id": "seg_p0050_s0001",
+        "anchor": "Avallonia",
+        "note": "The verse has the accusative *Avalloniam* as the place entered by the band; the English retains the Latin name rather than the English form \"Avalon,\" giving it in the nominative \"Avallonia.\""
+      },
+      {
+        "number": 15,
+        "segment_id": "seg_p0050_s0002",
+        "anchor": "Josephes, begotten of Joseph",
+        "note": "The Latin marks the son with the Grecized nominative *Josephes*, distinct from the father *Joseph*; the English keeps both forms so the two men are not confused."
+      },
+      {
+        "number": 16,
+        "segment_id": "seg_p0050_s0003",
+        "anchor": "Philip ordered Joseph",
+        "note": "In the verse the words are interlaced, but the cases fix the sense: *Philippus* is nominative and so the one commanding, while *Joseph* is accusative, the one ordered to cross. *cum sociis* is an ablative of accompaniment, 'with his companions,' not a second person commanded."
+      },
+      {
+        "number": 17,
+        "segment_id": "seg_p0050_s0004",
+        "anchor": "A shirt",
+        "note": "*Camisia* is a post-classical and medieval Latin word (not classical) for a linen shirt or undergarment, here the nominative subject that *fert hos*, \"carries these men\"; \"shirt\" renders it literally."
+      },
+      {
+        "number": 18,
+        "segment_id": "seg_p0050_fn_003",
+        "anchor": "great tablet",
+        "note": "Latin *tabula* here denotes not a small tablet but the large inscribed display board or panel mounted in Glastonbury church; \"great tablet\" renders *magna...tabula* in that sense."
+      },
+      {
+        "number": 19,
+        "segment_id": "seg_p0050_s0005",
+        "anchor": "does not believe in him",
+        "note": "The surrounding verbs *consuluit* and *renuit* are past, but *credit* is a present tense; the English preserves this shift with 'does not believe' rather than smoothing it to a past form matching the narrative."
+      },
+      {
+        "number": 20,
+        "segment_id": "seg_p0050_s0006",
+        "anchor": "to Glastonbury",
+        "note": "*Glastoniæ* is read here as a dative, the recipient of *dedit* ('gave … to Glastonbury'); it could instead be genitive ('twelve hides of Glastonbury'), leaving the recipient unnamed. The reading is uncertain."
+      },
+      {
+        "number": 21,
+        "segment_id": "seg_p0050_s0007",
+        "anchor": "of wattles",
+        "note": "*virgis* is an ablative of material from *virga*, a rod or twig: the church is built of interwoven twigs, i.e. wattlework, hence \"of wattles\" rather than simply \"with rods.\""
+      },
+      {
+        "number": 22,
+        "segment_id": "seg_p0050_s0008",
+        "anchor": "named Josephe",
+        "note": "The Latin printed here has *Josepho* twice for the son, and *Josephe* at this place; the English keeps the difference. It is not Ussher's: the 1639 edition (pp. 16–17) has *Josephe* all three times."
+      },
+      {
+        "number": 23,
+        "segment_id": "seg_p0051_s0001",
+        "anchor": "noble decurion",
+        "note": "*Decurio* is a technical term for a member of a town or municipal council; the English retains the Latin word untranslated rather than converting it into an English office such as 'councillor', since no exact equivalent fits the ancient magistracy it names."
+      },
+      {
+        "number": 24,
+        "segment_id": "seg_p0052_s0001",
+        "anchor": "real blood",
+        "note": "Ussher writes *realis* ('real, actual'), not *regalis* ('royal'), glossing the name *Sangreal* as *sanguis realis*; his following words on *pretiosissimi sanguinis Servatoris*, the Saviour's own blood, confirm that 'real' is meant, not the French etymology 'royal blood'."
+      },
+      {
+        "number": 25,
+        "segment_id": "seg_p0052_fn_001",
+        "anchor": "published by Malory",
+        "note": "*edit.* abbreviates *edita* (from *edere*, \"to bring out, issue\"), hence \"published\" rather than \"edited\": the verb marks Malory as the work's author-publisher, not as reviser of another's text. *Molorio* is a misprint for *Malorio*, the form in the 1687 edition and in Ussher's additions to that of 1639."
+      },
+      {
+        "number": 26,
+        "segment_id": "seg_p0052_s0002",
+        "anchor": "Avallonia",
+        "note": "The place names *Avalloniæ* and *Glastonia* are kept here in their Latin forms rather than the now-familiar English Avalon and Glastonbury, which they name."
+      },
+      {
+        "number": 27,
+        "segment_id": "seg_p0053_fn_004",
+        "anchor": "Robert Hare",
+        "note": "The surname appears in Latinized genitive form *Haræi* (nominative *Haræus*); it is given here under the antiquary's actual English name, Hare. The preceding *M.* is the honorific *Magistri*, 'Master', rendered 'Mr.'"
+      },
+      {
+        "number": 28,
+        "segment_id": "seg_p0053_s0001",
+        "anchor": "Kimbelinus",
+        "note": "*Kimbelini* (genitive) is kept in the spelling of the printed Latin rather than modernized to the more familiar Cunobelinus or Cymbeline; likewise *Yna* is retained as printed rather than normalized to Ine."
+      },
+      {
+        "number": 29,
+        "segment_id": "seg_p0053_s0002",
+        "anchor": "twelve hides were granted",
+        "note": "*Hidæ* is the medieval Latin *hida*, the hide: an old English unit of land assessment, not a fixed area. The English keeps this technical term untranslated rather than converting it to a modern measure."
+      },
+      {
+        "number": 30,
+        "segment_id": "seg_p0054_fn_001",
+        "anchor": "Tynemouth",
+        "note": "The Latin spells the place-name *Tinmouth*, an abbreviated citation form (*Jo.* for John); the English gives the author's name in its settled modern spelling, \"Tynemouth\"."
+      },
+      {
+        "number": 31,
+        "segment_id": "seg_p0053_s0002",
+        "anchor": "this prologue",
+        "note": "The 1687 edition (p. 11) prints *[Jo. Tinmuth.]* before this prologue and again before the epilogue, so both are the words of John of Tynemouth, whom Capgrave copied. Elrington leaves the label out, and his Latin could be taken to mean Capgrave."
+      },
+      {
+        "number": 32,
+        "segment_id": "seg_p0054_fn_002",
+        "anchor": "Anglica Historia (\"English History\")",
+        "note": "The Latin here is an abbreviated citation: *Angl. hist.* stands for the work's own Latin title, *Anglica Historia*, with *lib. 2* for its second book; the English keeps the Latin title and adds a gloss rather than rendering it as an ordinary phrase."
+      },
+      {
+        "number": 33,
+        "segment_id": "seg_p0054_s0001",
+        "anchor": "Glastonbury",
+        "note": "The Latin names the place *Glasconia*; it is given here in its familiar English form Glastonbury, in keeping with the other place names rendered into English, *Britanniam* as Britain and *Welliam* as Wells."
+      },
+      {
+        "number": 34,
+        "segment_id": "seg_p0055_fn_001",
+        "anchor": "Sir Robert Wingfield",
+        "note": "The *D.* before *Robertum* abbreviates *Dominum*, a courtesy title here rendered \"Sir\"; without it the name would stand unqualified."
+      },
+      {
+        "number": 35,
+        "segment_id": "seg_p0055_s0001",
+        "anchor": "valley of Avilon",
+        "note": "The Latin prints *valle Avilonis*, and the English keeps that form, \"Avilon,\" rather than normalizing it to the now-familiar \"Avalon,\" the spelling the printed source does not use."
+      },
+      {
+        "number": 36,
+        "segment_id": "seg_p0055_s0002",
+        "anchor": "The church of Glastingebury",
+        "note": "The quoted Domesday entry keeps the antique spelling *Glastingebury*, unlike the form *Glastoniensis* (\"of Glastonbury\") used earlier, because this is a verbatim quotation of a named source whose exact wording is preserved here."
+      },
+      {
+        "number": 37,
+        "segment_id": "seg_p0056_fn_003",
+        "anchor": "Song II",
+        "note": "The editions of 1639 and 1687 print *Cant. 11*, \"Song 11\"; Elrington's *II* is probably a misreading of that number."
+      },
+      {
+        "number": 38,
+        "segment_id": "seg_p0056_fn_003",
+        "anchor": "in his Notes on Hengham",
+        "note": "*Et Not. in Hengham* (\"and Notes on Hengham\") is taken as a second work still under *Jo. Selden*, not as a fresh citation, so both the Poly-Olbion notes and the Hengham notes are attributed to Selden; the following *D. Hen. Spelman* begins the next authority."
+      },
+      {
+        "number": 39,
+        "segment_id": "seg_p0056_s0001",
+        "anchor": "these three pagan kings were",
+        "note": "The accusative-and-infinitive *Tres vero istos reges paganos ... fuisse* can take *paganos* either as an attribute of the already-mentioned *reges* or as a predicate. Read attributively, the clause identifies who those pagan kings were — *Arviragum, Marium et Coillum* — rather than asserting that three kings were pagan."
+      },
+      {
+        "number": 40,
+        "segment_id": "seg_p0057_fn_004",
+        "anchor": "White",
+        "note": "*Vit.* abbreviates *Vitus*. The text at this footnote's mark names the author in full, *Richardus Vitus Basinstochius*: Richard White of Basingstoke (1539–1611), who wrote a Latin history of Britain under that name."
+      },
+      {
+        "number": 41,
+        "segment_id": "seg_p0057_fn_005",
+        "anchor": "by me",
+        "note": "Ussher writes *a nobis* (\"by us\"), the editorial plural a scholarly author conventionally uses of himself; it is here rendered as the singular \"me\"."
+      },
+      {
+        "number": 42,
+        "segment_id": "seg_p0057_s0001",
+        "anchor": "whereas",
+        "note": "The subjunctive *dicatur* after *quum* permits either a temporal sense (\"when\") or an adversative one; it is taken here as \"whereas,\" setting Arviragus's reign under Domitian against Joseph's earlier death under Vespasian."
+      },
+      {
+        "number": 43,
+        "segment_id": "seg_p0057_s0002",
+        "anchor": "peddles",
+        "note": "*Venditanti* is from *venditare*, to hawk or cry up wares; the English keeps its commercial, dismissive force with “peddles,” marking the authority of Gildas as something Sander is touting rather than soberly citing."
+      },
+      {
+        "number": 44,
+        "segment_id": "seg_p0058_fn_001",
+        "anchor": "who is to be adored",
+        "note": "*adorandæ* is a gerundive expressing obligation or worthiness, hence \"to be adored\"; it describes the Virgin as the proper object of devotion and should not be read as the modern \"adorable\" in the sense of charming."
+      },
+      {
+        "number": 45,
+        "segment_id": "seg_p0058_fn_002",
+        "anchor": "in a manuscript in the library",
+        "note": "*MS.* is taken here of the book, not of the library: a manuscript kept in the library of Trinity College. Ussher says of the same book on an earlier page that it is kept there in manuscript (*qui MS. habetur in bibliotheca collegii S. Trinitatis*)."
+      },
+      {
+        "number": 46,
+        "segment_id": "seg_p0058_s0002",
+        "anchor": "greedy for the death of pagans",
+        "note": "Elrington, like the 1687 edition, prints *avida funere*. The translation follows the sense of *avida funeris*, the reading of the 1639 edition (p. 22)."
+      },
+      {
+        "number": 47,
+        "segment_id": "seg_p0058_s0002",
+        "anchor": "the Most High",
+        "note": "This clause is corrupt and its reading is uncertain. Here *altissimum* (accusative) is taken as the object of *laudantibus*, \"the Most High\"; alternatively *altissimum* could be read as a neuter predicate, giving \"will be most exalted for those who praise.\""
+      },
+      {
+        "number": 48,
+        "segment_id": "seg_p0058_fn_003",
+        "anchor": "Or,",
+        "note": "The Latin *al.* is a standard apparatus abbreviation (for *alias* or *aliter*) marking an alternative reading of the preceding name; the English \"Or,\" renders it without specifying whether the variant comes from manuscript copies or another source, which *al.* alone does not say."
+      },
+      {
+        "number": 49,
+        "segment_id": "seg_p0058_fn_004",
+        "anchor": "Or",
+        "note": "The Latin *al.* abbreviates *alias*, \"otherwise (called),\" the standard way of flagging an alternative form of a name; here it introduces *Masphati* as a variant spelling, rendered \"Or.\""
+      },
+      {
+        "number": 50,
+        "segment_id": "seg_p0058_fn_005",
+        "anchor": "Or",
+        "note": "The Latin *al.* abbreviates *alias* (\"otherwise\"), the standard apparatus formula introducing an alternative spelling of the preceding name; it is given here as \"Or,\" with *Marmeria* kept in the form the Latin prints."
+      },
+      {
+        "number": 51,
+        "segment_id": "seg_p0058_fn_006",
+        "anchor": "Or, præparatis.",
+        "note": "Here *al.* abbreviates *alias* (or *aliter*), the standard apparatus marker introducing an alternative reading of a word in the main text; the variant word itself, *præparatis*, is quoted unchanged and left in Latin."
+      },
+      {
+        "number": 52,
+        "segment_id": "seg_p0058_fn_007",
+        "anchor": "Or",
+        "note": "'Or' renders the abbreviation *al.* (for *alias*/*aliter*), Ussher's marginal flag that *habitantibus* is a variant of the word standing in the main text; *Jo. Glast.* names its source, Joannes Glastoniensis, John of Glastonbury. The variant is cited bare, with no translation of its own."
+      },
+      {
+        "number": 53,
+        "segment_id": "seg_p0058_s0003",
+        "anchor": "whole and undisturbed",
+        "note": "The adjectives *integrum, illibatum* agree with *sarcophagum* within the *cum*-clause, describing the state in which the tomb is found; the English keeps them there rather than attaching them to *videbitur*, which would make the sarcophagus “seen whole and undisturbed” in future times."
+      },
+      {
+        "number": 54,
+        "segment_id": "seg_p0058_s0003",
+        "anchor": "these things will be open",
+        "note": "Elrington prints *erant*, \"were\". The translation follows *erunt*, the reading of the editions of 1639 and 1687, which agrees with the other future tenses of the prophecy."
+      },
+      {
+        "number": 55,
+        "segment_id": "seg_p0058_s0003",
+        "anchor": "his chronicle in verse",
+        "note": "The printed edition letters this footnote ‘p’, but the superscript it answers in the text is ‘q’. The footnote letter is taken to be a printer’s error and is set to ‘q’ here, so that mark and note agree."
+      },
+      {
+        "number": 56,
+        "segment_id": "seg_p0059_fn_001",
+        "anchor": "most distinguished",
+        "note": "The abbreviation *V. Cl.* stands for *Vir Clarissimus*, 'most distinguished man,' a standard honorific formula; the superlative force of *Clarissimus* is rendered here by 'most distinguished' rather than a plain 'distinguished.'"
+      },
+      {
+        "number": 57,
+        "segment_id": "seg_p0059_s0001",
+        "anchor": "that is, he entered England",
+        "note": "Here *videlicet* glosses *Angliam* as an appositive naming of *vineam Domini* (England = the Lord's vineyard), and the gerundive *colendam* expresses purpose; the thing entered is thus the vineyard, England being its name, not England entered in order to tend a separate vineyard."
+      },
+      {
+        "number": 58,
+        "segment_id": "seg_p0060_s0001",
+        "anchor": "The same claim was also put forward",
+        "note": "The Latin *Idem etiam* supplies no verb, its predicate being gapped from the surrounding account of successive councils; the English accordingly fills in “the same claim was also put forward” to complete the sense. The unit is a dependent fragment, not a closed sentence."
+      },
+      {
+        "number": 59,
+        "segment_id": "seg_p0060_s0002",
+        "anchor": "those of the king of Castile",
+        "note": "The Latin has a single *regis* governing both *Angliæ* and *Castellæ*, so it could read as one king of both realms; the English supplies a second king, since the dispute set the envoys of two separate monarchs, England and Castile, against each other."
+      },
+      {
+        "number": 60,
+        "segment_id": "seg_p0060_s0003",
+        "anchor": "not long after the passion of Christ",
+        "note": "Here *post* and *a passione Christi* together frame a single temporal relation measured from the Passion, with the ablative *non longo tempore* supplying its short interval; \"not long after the passion of Christ\" renders this whole frame rather than treating *post* as a separate \"afterwards.\""
+      },
+      {
+        "number": 61,
+        "segment_id": "seg_p0060_s0004",
+        "anchor": "By destruction of the claim",
+        "note": "*Per interemptionem* literally denotes a 'killing off' or elimination; here it names the method of destroying the opposing claim, deliberately kept distinct from the outright denial (*Nego*) that immediately follows rather than merged with it."
+      },
+      {
+        "number": 62,
+        "segment_id": "seg_p0060_s0005",
+        "anchor": "a written testimony to the contrary",
+        "note": "Latin *scriptura* could suggest canonical Scripture, but the authorities named here are the *Flores Sanctorum* and the apocryphal Gospel of Nicodemus, not the Bible; it is therefore rendered as a written testimony to the contrary rather than “Scripture.”"
+      },
+      {
+        "number": 63,
+        "segment_id": "seg_p0061_fn_001",
+        "anchor": "as given in",
+        "note": "The ablative *gestis Pilati* names the source cited, while *apud* with an author's name marks where that source is reported; hence \"as given in\" renders *apud* rather than collapsing it into a second \"in.\""
+      },
+      {
+        "number": 64,
+        "segment_id": "seg_p0061_s0001",
+        "anchor": "that whole realm",
+        "note": "*Solium* literally means a throne or seat; here it stands by metonymy for the sovereignty or dominion it represents, so *totum solium illud* is rendered \"that whole realm\" to fit the argument that a whole kingdom adopted the faith."
+      },
+      {
+        "number": 65,
+        "segment_id": "seg_p0061_s0003",
+        "anchor": "or from that of",
+        "note": "The Latin does not repeat *persecutione* in the second limb: the genitive *præsidum Romanorum* depends on an unexpressed \"persecution,\" which the English supplies as \"that of the Roman governors.\""
+      },
+      {
+        "number": 66,
+        "segment_id": "seg_p0062_fn_001",
+        "anchor": "page 27",
+        "note": "In the 1687 edition (p. 14) Ussher adds that Dempster took this \"old wives' tale\" from Petrus de Natalibus, and quotes Petrus: after Titus captured Jerusalem, Joseph stayed with the disciples for the rest of his life and died in a good old age. Elrington leaves this out."
+      },
+      {
+        "number": 67,
+        "segment_id": "seg_p0062_fn_001",
+        "anchor": "De veritate epistolæ B. Mariæ ad Messanenses",
+        "note": "The work-titles are retained in Latin, as scholarly convention does with cited titles, the abbreviated first being expanded to *Apparatus ad historiam Scoticam*. In the second, *B. Mariæ* stands for *Beatæ Mariæ*, \"the Blessed Mary\"; the Latin contains no word for \"Virgin.\""
+      },
+      {
+        "number": 68,
+        "segment_id": "seg_p0062_fn_002",
+        "anchor": "Januensis",
+        "note": "The abbreviated *Januens.* expands to *Januensis*, literally \"of Genoa,\" an epithet of the author; it is kept in its Latin form as part of the proper name rather than rendered as a place-description."
+      },
+      {
+        "number": 69,
+        "segment_id": "seg_p0062_s0001",
+        "anchor": "Ludovicus Vives",
+        "note": "The Latin gives the name in the ablative *Ludovico Vive* as required by the preposition *a*; it is printed here in its standard nominative form, Ludovicus Vives, the humanist scholar's name."
+      },
+      {
+        "number": 70,
+        "segment_id": "seg_p0062_fn_003",
+        "anchor": "corruptarum",
+        "note": "The Latin abbreviates the title word as *corrupt.*, here expanded to its full form *corruptarum*, the genitive plural agreeing with *artium* (\"of the corrupted arts\"). The work's title is kept in Latin by convention."
+      },
+      {
+        "number": 71,
+        "segment_id": "seg_p0062_fn_004",
+        "anchor": "Cano",
+        "note": "The Latin abbreviates the author's name to *Can.*, here expanded to Cano (Melchior Cano), whose *De locis theologicis* is cited; the work-title is kept in Latin, and the book and chapter numerals follow the Latin exactly."
+      },
+      {
+        "number": 72,
+        "segment_id": "seg_p0062_s0003",
+        "anchor": "with the prelate of Compostela",
+        "note": "Latin *præsule* (from *præsul*) is a general term for a senior churchman, here rendered neutrally as “prelate” rather than narrowing it to “bishop”—fitting the metropolitan of Santiago in a dispute over primacy."
+      },
+      {
+        "number": 73,
+        "segment_id": "seg_p0063_fn_001",
+        "anchor": "Joannes a Bosco",
+        "note": "The Latin gives the compiler's name in the genitive, *Joannis a Bosco*, and it is kept here in its Latin form rather than resolved to a vernacular, which the Latin does not supply. *Bosco* is the Latin for this name and should not be read as implying any particular modern form."
+      },
+      {
+        "number": 74,
+        "segment_id": "seg_p0063_s0001",
+        "anchor": "he finds",
+        "note": "The verb *reperit* has no expressed subject; it is understood from context as Eysengrein, the figure named just before, carried over as the one who finds this detail absent from the English annals."
+      },
+      {
+        "number": 75,
+        "segment_id": "seg_p0063_s0002",
+        "anchor": "an honoured senator",
+        "note": "The Latin *senator honoratus* is kept in its literal form; Ussher applies the Roman word *senator* to Joseph's standing in the Jewish council, and the English preserves that term rather than softening it to “councillor” or “member of the council.”"
+      },
+      {
+        "number": 76,
+        "segment_id": "seg_p0064_fn_001",
+        "anchor": "noble decurion",
+        "note": "The Vulgate's *decurio* is a technical term for a member of a town's municipal council, the Roman office answering to the Greek βουλευτής. It is kept untranslated here because the argument turns on its identity with the *decuriones appellantur* of Trajan's rescript, which an English equivalent would obscure."
+      },
+      {
+        "number": 77,
+        "segment_id": "seg_p0064_fn_002",
+        "anchor": "Harding",
+        "note": "The Latin's spelling *Harding* is kept here, rather than the more usual form *Hardyng* under which this chronicler's name is often printed."
+      },
+      {
+        "number": 78,
+        "segment_id": "seg_p0064_s0001",
+        "anchor": "Wilhelm Eysengrein",
+        "note": "The Latin Latinizes the name as *Guilielmus Eysengreineus*; the surname is here printed in that early-modern spelling rather than the now-standard \"Eisengrein,\" and the forename is given in its German form."
+      },
+      {
+        "number": 79,
+        "segment_id": "seg_p0065_fn_001",
+        "anchor": "\"at Glastonbury\"",
+        "note": "*Glasconiæ* is the Latin name of Glastonbury, here given its standard English form to match the Latin's own glossing of *Septoniæ* as Shaftesbury. The ending of *Glasconiæ* carries locative force ('at'), which is why the cited reading is rendered 'at Glastonbury' rather than the bare place name."
+      },
+      {
+        "number": 80,
+        "segment_id": "seg_p0065_s0001",
+        "anchor": "written in Saxon, and published in Latin",
+        "note": "The Latin distributes each adverb to its own participle: *Saxonice* with *scriptus* (the Saxon writing) and *Latine* with *editus* (the Latin issuing by Goscelin). This reading is uncertain, since the words could instead attach both adverbs to a single act, making the work written in Saxon and Latin alike."
+      },
+      {
+        "number": 81,
+        "segment_id": "seg_p0065_fn_002",
+        "anchor": "part,",
+        "note": "Elrington prints *part.* without a number. The editions of 1639 (p. 27) and 1687 (p. 15) have *part. 1*, \"part 1, membrane 8\"."
+      },
+      {
+        "number": 82,
+        "segment_id": "seg_p0065_s0002",
+        "anchor": "Tower of London",
+        "note": "The Latin *arce Londinensi* means literally \"in the London citadel,\" a fortress or stronghold; \"Tower of London\" names this place, where the royal archives mentioned here were kept."
+      },
+      {
+        "number": 83,
+        "segment_id": "seg_p0065_s0003",
+        "anchor": "to honour beforehand",
+        "note": "The verb *prævenire* means literally \"to come before, forestall\"; with *devotis honoribus* it denotes paying honour in advance to the monument and relics, the act of veneration itself, not the modern sense of \"anticipate\" (expect)."
+      },
+      {
+        "number": 84,
+        "segment_id": "seg_p0066_s0001",
+        "anchor": "At Westminster",
+        "note": "In the 1639 edition (p. 28) the closing formula runs on: \"Witness the King at Westminster, on the eighth day of June\", with \"By the King himself\" set apart at the end of the line. Elrington's arrangement separates the King's name from the place and date."
+      },
+      {
+        "number": 85,
+        "segment_id": "seg_p0066_s0004",
+        "anchor": "I taught, I rested",
+        "note": "The long row of dashes before *docui, requievi* reproduces a gap in the printed source itself, kept here verbatim; whether words have been lost at this point or the break is merely a visual device is uncertain."
+      },
+      {
+        "number": 86,
+        "segment_id": "seg_p0066_fn_001",
+        "anchor": "English Congregation",
+        "note": "The adjective *Anglican.* agrees with *congregat.* (congregation), not with *ordinis Benedict.*, so it marks the English Congregation within the Benedictine Order rather than an \"English Benedictine Order\" as a whole."
+      },
+      {
+        "number": 87,
+        "segment_id": "seg_p0066_s0005",
+        "anchor": "the sixth day before the Calends of August [27 July]",
+        "note": "Roman dates were counted backward and inclusively from a fixed point, here the Calends (first) of August. *ad VI. Calendas Augusti* thus names the sixth day before 1 August, which by that inclusive reckoning is 27 July."
+      },
+      {
+        "number": 88,
+        "segment_id": "seg_p0066_s0006",
+        "anchor": "the sharp hill (Montacute)",
+        "note": "*Monti acuto* means \"the sharp hill\" and denotes Montacute in Somerset, near Hamden Hill; the editor adds the place-name in parentheses. The same noun appears in the neighbouring *in monte*, so the English prints \"hill\" for both rather than varying the word."
+      },
+      {
+        "number": 89,
+        "segment_id": "seg_p0066_s0007",
+        "anchor": "as men leading a solitary and simple life",
+        "note": "The leave is granted to Joseph alone — *permissumque ei* has a singular dative — but the predicate *solitarios viros et simplices* is plural; the English \"as men\" follows that plural, extending the solitary, simple life to the companions just named while the permission itself still names only him."
+      },
+      {
+        "number": 90,
+        "segment_id": "seg_p0067_s0001",
+        "anchor": "field of the shield",
+        "note": "In this heraldic description *aream scuti* is rendered \"field of the shield\": *aream* here is not a plain \"area\" but the heraldic surface of the shield across which the drops of blood are sprinkled."
+      },
+      {
+        "number": 91,
+        "segment_id": "seg_p0067_s0002",
+        "anchor": "gilded cruet",
+        "note": "Latin *ampulla* means simply a small flask or vessel; the English \"cruet\" renders it in its specialized heraldic sense, the vessels associated with Saint Joseph at Glastonbury that the passage goes on to describe as his *insignia*."
+      },
+      {
+        "number": 92,
+        "segment_id": "seg_p0067_s0003",
+        "anchor": "“Eulogium”",
+        "note": "Here *eulogii* is not the common noun “eulogy” but the title of a specific multi-book work, cited with its book-division (*libro secundo*, “in his second book”); the capitalized title marks it as a named source rather than a generic praise-piece."
+      },
+      {
+        "number": 93,
+        "segment_id": "seg_p0068_fn_001",
+        "anchor": "On the Antiquity of Glastonbury",
+        "note": "The Latin gives only the abbreviated title *de antiquitat. Glaston.*, that is *De Antiquitate Glastoniensis Ecclesiae*; the singular *antiquitate* is here rendered \"Antiquity,\" not a plural \"Antiquities.\""
+      }
+    ]
+  },
+  "pages": 22,
+  "spreads": 31,
+  "source": "segments_sentences_xpage_reconciled_markers_slim.jsonl",
+  "cpl": 66,
+  "capacity": 40.0,
+  "compile": {
+    "compiled": true,
+    "pages": 75,
+    "spread_pages": 62,
+    "spread_pages_expected": 62,
+    "page_check": "ok",
+    "overfull_hbox": 4,
+    "missing_glyphs": [],
+    "undefined_refs": 0
+  }
+}

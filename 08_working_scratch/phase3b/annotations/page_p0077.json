@@ -10,14 +10,14 @@
       "notes": "",
       "page_id": "p0077",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0077_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Chronic. de Pipwell.",
-      "text_ocr_original": "Chronic. de Pipwell.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Chronic. de Pipwell."
     },
     {
       "body_line_id": "p0077_body_l0014",
@@ -28,19 +28,23 @@
       "notes": "",
       "page_id": "p0077",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0077_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Vid. Naucler. volum. 1. generat. 6. fol. 25. et generat. 30.",
-      "text_ocr_original": "Vid. Naucler. volum. 1. generat. 6. fol. 25. et generat. 30.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Vid. Naucler. volum. 1. generat. 6. fol. 25. et generat. 30."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:09:55+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.1: 'viginti quinque' is as printed, and Elrington's list has 25 dates; 1639 ed. p.36 (PDF 65) and 1687 ed. p.20 (PDF 41) have XXIII. Chapter III edition comparison 2026-12-19: l.1: The shorter list of 1639 (pp.36-38, PDF 65-67) has 23 dates, so XXIII was right there. 1687 ed. p.20 (PDF 41) enlarged the list to 25 dates but kept XXIII. Elrington's 'viginti quinque' fits the list as he prints it. l.4: 1639 ed. p.36 (PDF 65) has 'Annales de Crokysdene'. l.6: 1639 ed. p.37 (PDF 66) has only 'Galfridus Malmesburiensis'. 1687 ed. p.20 (PDF 41) adds '& Johannes Gerbrandus Leydensis, in Chronic. Bel. lib. 2. cap. 1.' This is one title, Chronicon Belgicum, and it belongs to Gerbrandus alone. Ussher cites the same place on p410: 'Johan. Leydens. chronic. Belgic. lib. 2. cap. 1.' l.9: 1639 ed. p.37 (PDF 66) has no Guido de Columna: the entry runs 'Gotcelinus ... cap. 32. Author libri de primo statu Landavensis Ecclesiæ: eumq; secutus Johannes Tinmuthensis'. 1687 ed. p.20 (PDF 41) adds 'Guido de Columnâ (à Fabiano citatus)' in front of 'Author', with a capital. The author of the Llandaff book is therefore very probably another, unnamed writer, not Guido; the dates support this (the Llandaff book is copied in a manuscript of about 1132-34, Guido finished his history of Troy in 1287). l.13: Caxton, with the reference to Nauclerus (note q), is in 1687 ed. p.20 (PDF 41) but not in the 1639 edition or its additions. l.15: This entry is in 1687 ed. p.20 (PDF 41) but not in 1639, which has instead 'CLVIII. Matthæus Florilegus, in historiâ anni 596.' (1639 ed. p.37 (PDF 66)). l.22: The text on the copies of Ninius (l.22-30) has this form in 1687 ed. p.20 (PDF 41) and p.21. 1639 p.37 (PDF 66) has a shorter one, which Ussher's additions (pp.975-976, PDF 1008-1009) replace with nearly the same words as here; they call the two Cottonian copies 'antiquissimis' where 1687 and Elrington have 'anonymis'. l.42: 'ab H. Canisio edito (si prima pars illius sit)', the Winchester chronicle and Harrison (l.42-45) are in 1687 ed. p.21 (PDF 42) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -56,13 +60,23 @@
   "page_id": "p0077",
   "page_num": 77,
   "part": "part1",
+  "printed_page_num": "56",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0001",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'viginti quinque' is as printed, and Elrington's list has 25 dates; 1639 ed. p.36 (PDF 65) and 1687 ed. p.20 (PDF 41) have XXIII. The shorter list of 1639 (pp.36-38, PDF 65-67) has 23 dates, so XXIII was right there. 1687 ed. p.20 (PDF 41) enlarged the list to 25 dates but kept XXIII. Elrington's 'viginti quinque' fits the list as he prints it.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -75,6 +89,15 @@
         "text_ocr_original": "viginti quinque visum est subjicere. Assignant enim hic"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -91,6 +114,15 @@
         "text_ocr_original": "annum Christi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -107,10 +139,19 @@
         "text_ocr_original": "CXXXVII. Burtonensium annalium interpolator."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0004",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.36 (PDF 65) has 'Annales de Crokysdene'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -123,6 +164,15 @@
         "text_ocr_original": "CL. Annales monasterii de Crokysdene, et Bartholomæus de Cotton, in tractatu"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -139,10 +189,19 @@
         "text_ocr_original": "de archiepiscopis et episcopis Angliæ."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0006",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.37 (PDF 66) has only 'Galfridus Malmesburiensis'. 1687 ed. p.20 (PDF 41) adds '& Johannes Gerbrandus Leydensis, in Chronic. Bel. lib. 2. cap. 1.' This is one title, Chronicon Belgicum, and it belongs to Gerbrandus alone. Ussher cites the same place on p410: 'Johan. Leydens. chronic. Belgic. lib. 2. cap. 1.'",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -155,6 +214,15 @@
         "text_ocr_original": "CLV. Galfridus Malmesburiensis, et Johannes Gerbrandus Leydensis, in chronic."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -171,6 +239,15 @@
         "text_ocr_original": "Bel. lib. 2. cap. 1."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -187,10 +264,19 @@
         "text_ocr_original": "CLVI. Gotcelinus Bertinianus monachus, in majore historia vitæ Augustini,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0009",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.37 (PDF 66) has no Guido de Columna: the entry runs 'Gotcelinus ... cap. 32. Author libri de primo statu Landavensis Ecclesiæ: eumq; secutus Johannes Tinmuthensis'. 1687 ed. p.20 (PDF 41) adds 'Guido de Columnâ (à Fabiano citatus)' in front of 'Author', with a capital. The author of the Llandaff book is therefore very probably another, unnamed writer, not Guido; the dates support this (the Llandaff book is copied in a manuscript of about 1132-34, Guido finished his history of Troy in 1287).",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -203,6 +289,15 @@
         "text_ocr_original": "capite tricesimo secundo. Guido de Columna, a Fabiano citatus, author libri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -219,6 +314,15 @@
         "text_ocr_original": "de primo statu Landavensis Ecclesiæ : eumque secutus Johannes Tinmu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -235,6 +339,15 @@
         "text_ocr_original": "thensis et Johannes Capgravius in vita Dubricii. Thomas Rudburnus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -251,16 +364,25 @@
         "text_ocr_original": "senior in chronico minore. Thomas Stubs in libro de Eboracensibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 31,
             "footnote_id": "p0077_fn_001",
-            "char_offset": 31
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "Caxton, with the reference to Nauclerus (note q), is in 1687 ed. p.20 (PDF 41) but not in the 1639 edition or its additions.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -273,13 +395,22 @@
         "text_ocr_original": "archiepiscopis. Chronicon vetus, vocatum Brutus, &c. Guil. Caxton in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 15,
             "footnote_id": "p0077_fn_002",
-            "char_offset": 15
+            "number": 2
           }
         ],
         "notes": "",
@@ -295,10 +426,19 @@
         "text_ocr_original": "chronic. Anglic."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0015",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "This entry is in 1687 ed. p.20 (PDF 41) but not in 1639, which has instead 'CLVIII. Matthæus Florilegus, in historiâ anni 596.' (1639 ed. p.37 (PDF 66)).",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -311,6 +451,15 @@
         "text_ocr_original": "CLVII. Rogerus de Wendover, et Matthæus Westmonasteriensis MS. (nam im-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -327,6 +476,15 @@
         "text_ocr_original": "pressus habet CLVIII.)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -343,6 +501,15 @@
         "text_ocr_original": "CLXII. Marianus Scotus, Florentius Wigorniensis, et Johannes de Taxster in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -359,6 +526,15 @@
         "text_ocr_original": "suis chronicis. Item Robertus Glocestrensis in historico poemate de re-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -375,6 +551,15 @@
         "text_ocr_original": "gibus Angliæ : author historiæ Eboracensium archiepiscoporum, qui circa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -391,6 +576,15 @@
         "text_ocr_original": "annum MCCCCLX. floruit ; et Richardus Lepidus Bartholinus, in epistola"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -407,10 +601,19 @@
         "text_ocr_original": "ad D. Robertum Wingfeld."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0022",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The text on the copies of Ninius (l.22-30) has this form in 1687 ed. p.20 (PDF 41) and p.21. 1639 p.37 (PDF 66) has a shorter one, which Ussher's additions (pp.975-976, PDF 1008-1009) replace with nearly the same words as here; they call the two Cottonian copies 'antiquissimis' where 1687 and Elrington have 'anonymis'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -423,6 +626,15 @@
         "text_ocr_original": "CLXIV. Antiquitatum Wintoniensis ecclesiæ collector ; et ante eum Ninius in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -439,6 +651,15 @@
         "text_ocr_original": "cujus apographo, ad Dunelmensium monachorum bibliothecam quondam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -455,6 +676,15 @@
         "text_ocr_original": "spectante, hujusmodi etiam habetur veteris librarii annotatio : “ Ex quo Brit-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -471,6 +701,15 @@
         "text_ocr_original": "tones primum fidem Christi, tradente papa Euaristo, regnante rege Lucio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -487,6 +726,15 @@
         "text_ocr_original": "susceperunt ; Hoc anno gratiæ MCLXVI. duo supra mille anni transacti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -503,6 +751,15 @@
         "text_ocr_original": "sunt.” Nam in eo codice, et duobus aliis quæ consului Ninii exemplaribus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -519,6 +776,15 @@
         "text_ocr_original": "“ Post CLXIV. annos post adventum Christi Lucius” baptismum suscepisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -535,6 +801,15 @@
         "text_ocr_original": "legitur : licet in alio CXLIV. et duobus anonymis Cottonianis CLXVII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -551,6 +826,15 @@
         "text_ocr_original": "annos exaratos invenerim."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -567,6 +851,15 @@
         "text_ocr_original": "CLXV. Thomas Rudburnus junior, in majore historia."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -583,6 +876,15 @@
         "text_ocr_original": "CLXVI. Guilielmus Malmesburiensis, in libro de antiquitate Glastoniensis eccle-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -599,6 +901,15 @@
         "text_ocr_original": "siæ : necnon Johannes Tinmuthensis et Jo. Capgravius, in vita Patricii, ex li-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -615,6 +926,15 @@
         "text_ocr_original": "bris Glastoniensis monasterii. Item author annalium tempore regis Stephani"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -631,6 +951,15 @@
         "text_ocr_original": "(ut videtur) scriptorum, et annalium S. Augustini Cantuarensis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -647,6 +976,15 @@
         "text_ocr_original": "CLXVII. Beda, et veteres annales Saxonici, eum secuti. Item monachus cœno-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0037",
         "marker_id": "",
         "markers": [],
@@ -663,6 +1001,15 @@
         "text_ocr_original": "bii Augustini Cantuar. qui scripsit anno MCCCCVI. et annalium Roffensis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0038",
         "marker_id": "",
         "markers": [],
@@ -679,6 +1026,15 @@
         "text_ocr_original": "ecclesiæ author, qui circa annum MCCCXXIV. claruit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0039",
         "marker_id": "",
         "markers": [],
@@ -695,6 +1051,15 @@
         "text_ocr_original": "CLXIX. Henricus de Erphordia, et legum S. Edvardi interpolator."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0040",
         "marker_id": "",
         "markers": [],
@@ -711,6 +1076,15 @@
         "text_ocr_original": "CLXXV. Annales Lichfeldenses."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0041",
         "marker_id": "",
         "markers": [],
@@ -727,10 +1101,19 @@
         "text_ocr_original": "CLXXVII. Dodechinus, vel quicunque vulgatum Mariani Scoti chronicon edidit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0042",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'ab H. Canisio edito (si prima pars illius sit)', the Winchester chronicle and Harrison (l.42-45) are in 1687 ed. p.21 (PDF 42) but not in the 1639 edition or its additions.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -743,6 +1126,15 @@
         "text_ocr_original": "Hermannus Contractus, in chronico ab H. Canisio edito (si prima pars il-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0043",
         "marker_id": "",
         "markers": [],
@@ -759,6 +1151,15 @@
         "text_ocr_original": "lius sit.) Annales monachi de Waverly, &c. Chronicon Wintoniense, ad an-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0044",
         "marker_id": "",
         "markers": [],
@@ -775,6 +1176,15 @@
         "text_ocr_original": "num MCCLXXVII. productum. Et Guilielmus Harrison descript. Britanniæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0077_body_l0045",
         "marker_id": "",
         "markers": [],
@@ -842,6 +1252,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "56"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

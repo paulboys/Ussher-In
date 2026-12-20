@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0100",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0100_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Histor. Britan. lib. 2. cap. 1. edit. Ascensian. vel lib. 4. cap. 19. edit. Hei-",
-      "text_ocr_original": "Histor. Britan. lib. 2. cap. 1. edit. Ascensian. vel lib. 4. cap. 19. edit. Hei-",
-      "reviewer": "Paul Boys"
+      "text_gold": "Histor. Britan. lib. 2. cap. 1. edit. Ascensian. vel lib. 4. cap. 19. edit. Heidelberg.",
+      "text_ocr_original": "Histor. Britan. lib. 2. cap. 1. edit. Ascensian. vel lib. 4. cap. 19. edit. Hei-"
     },
     {
       "body_line_id": "p0100_body_l0027",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0100",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0100_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Gervas. de otiis imperialib. ad Othonem imp.",
-      "text_ocr_original": "Gervas. de otiis imperialib. ad Othonem imp.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Gervas. de otiis imperialib. ad Othonem imp."
     },
     {
       "body_line_id": "p0100_body_l0027",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0100",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0100_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Naucler. vol. 1. chronograph. generat. 30.",
-      "text_ocr_original": "Naucler. vol. 1. chronograph. generat. 30.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Naucler. vol. 1. chronograph. generat. 30."
     },
     {
       "body_line_id": "p0100_body_l0027",
@@ -63,38 +63,20 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0100",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0100_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Tritem. compend. lib. 1. annalium l. v. loc.",
-      "text_ocr_original": "Tritem. compend. lib. 1. annalium l. v. loc.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0100_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0100",
-      "review_status": "draft",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0100_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "delberg.",
-      "text_ocr_original": "delberg.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Tritem. compend. lib. 1. annalium l. v. loc."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: layout marked. Chapter V edition comparison 2026-12-19: l.2: This longer chapter argument (l.2-7) is also in 1687 ed. p.31 (PDF 52) but not in 1639 ed. p.56 (PDF 85). Ussher's additions at the end of the 1639 edition, p.977 (PDF 1010), have the longer argument (Canturiariensem for Cantuariensem). l.8: 'Duviano' as in 1687 ed. p.31 (PDF 52); 1639 ed. p.56 (PDF 85) has Derwiano, the name this text itself uses at p108 l.6.",
     "ocr_confidence_avg": 99.06,
     "ocr_confidence_min": 99,
     "ocr_engine": "gemini",
@@ -104,15 +86,25 @@
     ],
     "ocr_page_summary": "Standard layout with header, centered chapter title, abstract block, body text, and footnotes at bottom.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0100",
   "page_num": 100,
   "part": "part1",
+  "printed_page_num": "79",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -122,29 +114,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V.",
         "text_ocr_original": "CAP. V."
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0002",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "This longer chapter argument (l.2-7) is also in 1687 ed. p.31 (PDF 52) but not in 1639 ed. p.56 (PDF 85). Ussher's additions at the end of the 1639 edition, p.977 (PDF 1010), have the longer argument (Canturiariensem for Cantuariensem).",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "De XXV. episcopatibus et archiepiscopatibus III. qui Lucii temporibus, flami-",
         "text_ocr_original": "De XXV. episcopatibus et archiepiscopatibus III. qui Lucii temporibus, flami-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -154,13 +164,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "num et archiflaminum loco, instituti fuisse dicuntur. De Londinensi sede",
         "text_ocr_original": "num et archiflaminum loco, instituti fuisse dicuntur. De Londinensi sede"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -170,13 +189,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "metropolitica, et ejus translatione ad Cantuariensem. De Eboracensi, et",
         "text_ocr_original": "metropolitica, et ejus translatione ad Cantuariensem. De Eboracensi, et"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -186,13 +214,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "pallio inde translato ad Dolensem in Britannia Armorica. De Legionensi, et",
         "text_ocr_original": "pallio inde translato ad Dolensem in Britannia Armorica. De Legionensi, et"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -202,13 +239,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "ejus translatione ad sedem Menevensem ac Landavensem. De tomo Ana-",
         "text_ocr_original": "ejus translatione ad sedem Menevensem ac Landavensem. De tomo Ana-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -218,29 +264,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "cleti ; et provinciarum numero, in quas a Romanis divisa est Britannia.",
         "text_ocr_original": "cleti ; et provinciarum numero, in quas a Romanis divisa est Britannia."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0008",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Duviano' as in 1687 ed. p.31 (PDF 52); 1639 ed. p.56 (PDF 85) has Derwiano, the name this text itself uses at p108 l.6.",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "DE hierarchia ecclesiastica a Fagano et Duviano hoc",
         "text_ocr_original": "DE hierarchia ecclesiastica a Fagano et Duviano hoc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -250,20 +314,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "tempore constituta, ita narrare pergit Galfridus : “ Fue-",
         "text_ocr_original": "tempore constituta, ita narrare pergit Galfridus : “ Fue-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 4,
             "footnote_id": "p0100_fn_001",
-            "char_offset": 4
+            "number": 1
           }
         ],
         "notes": "",
@@ -272,13 +345,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "runt tunc in Britannia viginti et octo flamines, necnon et",
         "text_ocr_original": "runt tunc in Britannia viginti et octo flamines, necnon et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -288,13 +370,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "tres archiflamines, quorum potestati cæteri judices morum",
         "text_ocr_original": "tres archiflamines, quorum potestati cæteri judices morum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -304,13 +395,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "atque fanatici submittebantur. Hos etiam ex præcepto",
         "text_ocr_original": "atque fanatici submittebantur. Hos etiam ex præcepto"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -320,13 +420,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "apostolici idololatriæ eripuerunt: et ubi erant flamines",
         "text_ocr_original": "apostolici idololatriæ eripuerunt: et ubi erant flamines"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -336,13 +445,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "episcopos, ubi archiflamines archiepiscopos posuerunt.",
         "text_ocr_original": "episcopos, ubi archiflamines archiepiscopos posuerunt."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -352,13 +470,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "Sedes autem archiflaminum in tribus nobilioribus civita-",
         "text_ocr_original": "Sedes autem archiflaminum in tribus nobilioribus civita-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -368,13 +495,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "tibus fuerant : Londoniis videlicet, atque Eboraci, et in",
         "text_ocr_original": "tibus fuerant : Londoniis videlicet, atque Eboraci, et in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -384,13 +520,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "urbe legionum, quam super Oscam fluvium in Glamor-",
         "text_ocr_original": "urbe legionum, quam super Oscam fluvium in Glamor-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -400,13 +545,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "gantia veteres muri et ædificia sitam fuisse testantur.",
         "text_ocr_original": "gantia veteres muri et ædificia sitam fuisse testantur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -416,13 +570,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "His igitur tribus, evacuata superstitione, octo et viginti",
         "text_ocr_original": "His igitur tribus, evacuata superstitione, octo et viginti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -432,13 +595,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "episcopi subduntur. Divisisque parochiis, subjacuit me-",
         "text_ocr_original": "episcopi subduntur. Divisisque parochiis, subjacuit me-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -448,13 +620,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "tropolitano Eboracensi Deira et Albania: quas magnum",
         "text_ocr_original": "tropolitano Eboracensi Deira et Albania: quas magnum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -464,13 +645,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "flumen Humbri a Loegria secernit. Londoniensi vero me-",
         "text_ocr_original": "flumen Humbri a Loegria secernit. Londoniensi vero me-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -480,13 +670,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "tropolitano submissa est Loegria et Cornubia. Has duas",
         "text_ocr_original": "tropolitano submissa est Loegria et Cornubia. Has duas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -496,13 +695,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "provincias sejungit Sabrina a Cambria, id est, Gualia,",
         "text_ocr_original": "provincias sejungit Sabrina a Cambria, id est, Gualia,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -512,13 +720,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "quæ urbi Legionum subjacuit.” Hæc ille: Gildam hic",
         "text_ocr_original": "quæ urbi Legionum subjacuit.” Hæc ille: Gildam hic"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -528,30 +745,39 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "authorem secutus, in libro de victoria Aurelii Ambrosii,",
         "text_ocr_original": "authorem secutus, in libro de victoria Aurelii Ambrosii,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 12,
             "footnote_id": "p0100_fn_002",
-            "char_offset": 12
+            "number": 2
           },
           {
-            "number": 3,
+            "char_offset": 39,
             "footnote_id": "p0100_fn_003",
-            "char_offset": 39
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 50,
             "footnote_id": "p0100_fn_004",
-            "char_offset": 50
+            "number": 4
           }
         ],
         "notes": "",
@@ -560,13 +786,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "ut Gervasius Tillesburiensis, Nauclerus, Tritemius, et",
         "text_ocr_original": "ut Gervasius Tillesburiensis, Nauclerus, Tritemius, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0100_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -576,7 +811,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "historiolæ Wintoniensis ecclesiæ author, a quo Gildas",
@@ -594,7 +829,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0100",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 79",
@@ -679,6 +914,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "79"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

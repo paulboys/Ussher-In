@@ -1,0 +1,208 @@
+[
+  {
+    "part": "part2",
+    "page_num": 18,
+    "page_id": "p0018",
+    "ocr_engine": "gemini",
+    "ocr_provider_model": "gemini-3.1-pro-preview",
+    "ocr_lang": [
+      "lat",
+      "grc"
+    ],
+    "ocr_edition": "1847_elrington_todd",
+    "raw_text_path": "01_raw_ocr_output\\part2\\page_0018_raw.txt",
+    "raw_confidence_avg": 100.0,
+    "raw_confidence_min": 100.0,
+    "page_summary": "Contents page from a Latin scholarly work, with a header and main body block; some right-aligned page numbers.",
+    "lines": [
+      {
+        "alignment_index": 0,
+        "region": "header",
+        "line_index": 0,
+        "text_raw_ocr": "CONTENTS. vii",
+        "normalized_form": "CONTENTS. vii",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 1,
+        "region": "header",
+        "line_index": 1,
+        "text_raw_ocr": "PAG.",
+        "normalized_form": "PAG.",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 2,
+        "region": "body",
+        "line_index": 0,
+        "text_raw_ocr": "et legationis Hibernicæ susceptio. Primi ejus in gentilitia su-",
+        "normalized_form": "et legationis Hibernicae susceptio. Primi ejus in gentilitia su-",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 3,
+        "region": "body",
+        "line_index": 1,
+        "text_raw_ocr": "perstitione debellanda conatus, et primum Pascha in Hibernia",
+        "normalized_form": "perstitione debellanda conatus, et primum Pascha in Hibernia",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 4,
+        "region": "body",
+        "line_index": 2,
+        "text_raw_ocr": "celebratum. Trimmensis, Louthianæ, Clochorensis, Armacha-",
+        "normalized_form": "celebratum. Trimmensis, Louthianae, Clochorensis, Armacha-",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 5,
+        "region": "body",
+        "line_index": 3,
+        "text_raw_ocr": "næ, Dubliniensis et Slebhtiensis ecclesiæ fundatio. Almogith",
+        "normalized_form": "nae, Dubliniensis et Slebhtiensis ecclesiae fundatio. Almogith",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 6,
+        "region": "body",
+        "line_index": 4,
+        "text_raw_ocr": "regis Connaciæ septem filii et Ængus rex Momoniæ, cum suis,",
+        "normalized_form": "regis Connaciae septem filii et AEngus rex Momoniae, cum suis,",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 7,
+        "region": "body",
+        "line_index": 5,
+        "text_raw_ocr": "ad fidem conversi. Postremum Patricii iter Romanum: et",
+        "normalized_form": "ad fidem conversi. Postremum Patricii iter Romanum: et",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 8,
+        "region": "body",
+        "line_index": 6,
+        "text_raw_ocr": "quid per triginta reliquos vitæ suæ annos ille egerit. De suc-",
+        "normalized_form": "quid per triginta reliquos vitae suae annos ille egerit. De suc-",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 9,
+        "region": "body",
+        "line_index": 7,
+        "text_raw_ocr": "cessoribus ejusdem, recessu ejus Avallonico, mortis tempore et",
+        "normalized_form": "cessoribus ejusdem, recessu ejus Avallonico, mortis tempore et",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 10,
+        "region": "body",
+        "line_index": 8,
+        "text_raw_ocr": "sepulturæ loco. Tres sanctorum Hiberniæ ordines; et eorum",
+        "normalized_form": "sepulturae loco. Tres sanctorum Hiberniae ordines; et eorum",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 11,
+        "region": "body",
+        "line_index": 9,
+        "text_raw_ocr": "in liturgia ecclesiastica, regulis monasticis, tonsura, observatione",
+        "normalized_form": "in liturgia ecclesiastica, regulis monasticis, tonsura, observatione",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 12,
+        "region": "body",
+        "line_index": 10,
+        "text_raw_ocr": "paschali, et mulierum contubernio, consuetudines variæ. Regum",
+        "normalized_form": "paschali, et mulierum contubernio, consuetudines variae. Regum",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 13,
+        "region": "body",
+        "line_index": 11,
+        "text_raw_ocr": "Hibernicorum, sub quibus illi claruerunt, tempora; et alia ad",
+        "normalized_form": "Hibernicorum, sub quibus illi claruerunt, tempora; et alia ad",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 14,
+        "region": "body",
+        "line_index": 12,
+        "text_raw_ocr": "eosdem speciatim pertinentia . . . . . . . . 372",
+        "normalized_form": "eosdem speciatim pertinentia . . . . . . . . 372",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 15,
+        "region": "body",
+        "line_index": 13,
+        "text_raw_ocr": "Ad Britannicarum Antiquitatum Collectanea Index Chronologi-",
+        "normalized_form": "Ad Britannicarum Antiquitatum Collectanea Index Chronologi-",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      },
+      {
+        "alignment_index": 16,
+        "region": "body",
+        "line_index": 14,
+        "text_raw_ocr": "cus . . . . . . . . . . . . . . 547",
+        "normalized_form": "cus . . . . . . . . . . . . . . 547",
+        "confidence": 1.0,
+        "illegible": false,
+        "marker_id": "",
+        "marginalia_anchor_index": null
+      }
+    ],
+    "qc_status": "pending"
+  }
+]

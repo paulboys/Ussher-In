@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:27:24+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.1: Long s made plain s, as printed.; joined letters (ﬁ, ﬀ, ﬃ) made plain at l.2",
     "ocr_confidence_avg": 99.38,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -38,19 +42,29 @@
   "page_id": "p0068",
   "page_num": 68,
   "part": "part1",
+  "printed_page_num": "47",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0068_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 36,
             "footnote_id": "p0068_fn_001",
-            "char_offset": 36
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "Long s made plain s, as printed.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -59,10 +73,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "burienſis his verbis edocet. “Sancti igitur memorati in",
+        "text_gold": "buriensis his verbis edocet. “Sancti igitur memorati in",
         "text_ocr_original": "burienſis his verbis edocet. “Sancti igitur memorati in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0068_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -75,10 +98,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
-        "text_gold": "eadem eremo sic degentes, eﬄuentibus multis annorum",
+        "text_gold": "eadem eremo sic degentes, effluentibus multis annorum",
         "text_ocr_original": "eadem eremo ſic degentes, eﬄuentibus multis annorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0068_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -95,6 +127,15 @@
         "text_ocr_original": "curriculis carnis ergaſtulo ſunt educti: idemque locus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0068_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -111,6 +152,15 @@
         "text_ocr_original": "cœpit eſſe ferarum latibulum, qui prius fuerat habitatio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0068_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -178,6 +228,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "47"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

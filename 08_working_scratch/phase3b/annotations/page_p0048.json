@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "b",
       "marker_number": 1,
-      "notes": "",
+      "notes": "The part of this note from 'Vid. Petrum de Natalibus' is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.973, PDF 1006) and in 1687 ed. p.8 (PDF 29).",
       "page_id": "p0048",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:22:23+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II edition comparison 2026-12-19: l.34: 1639 ed. p.15 (PDF 44) and 1687 ed. p.8 (PDF 29) have '(inquit)' after 'quem tradunt': Baronius's words go on. Elrington leaves it out. fn b: The part of this note from 'Vid. Petrum de Natalibus' is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.973, PDF 1006) and in 1687 ed. p.8 (PDF 29).",
     "ocr_confidence_avg": 98.69,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -42,6 +46,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -58,6 +71,15 @@
         "text_ocr_original": "bus vacantes, ejusdem virginis auxilio ac visione (ut credi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -74,6 +96,15 @@
         "text_ocr_original": "pium est) in omnibus necessitatibus refocillabantur. Hæc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -90,6 +121,15 @@
         "text_ocr_original": "autem ita se habere, tum ex charta beati Patricii, tum ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -106,6 +146,15 @@
         "text_ocr_original": "scriptis seniorum cognoscimus.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -122,6 +171,15 @@
         "text_ocr_original": "Addit præterea Malmesburiensis, ad Glastoniensis ec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -138,6 +196,15 @@
         "text_ocr_original": "clesiæ antiquitatem comprobandam, et sequens testimo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -154,6 +221,15 @@
         "text_ocr_original": "nium: “Monachus quidam Glastoniæ, Godefridus no-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -170,6 +246,15 @@
         "text_ocr_original": "mine, (de cujus epistola hoc capitulum assumpsimus) tem-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -186,6 +271,15 @@
         "text_ocr_original": "pore Henrici Blesensis, abbatis Glastoniensis, cum in pago"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -202,6 +296,15 @@
         "text_ocr_original": "Parisiacensi apud sanctum Dionysium moraretur; senior"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -218,6 +321,15 @@
         "text_ocr_original": "quidam ex monachis interrogavit eum: quo genus, unde"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -234,6 +346,15 @@
         "text_ocr_original": "domo? Respondit, Normannum, e Britanniæ monasterio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -250,6 +371,15 @@
         "text_ocr_original": "quod Glastingeia dicitur, monachum. Papæ, inquit, an"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -266,6 +396,15 @@
         "text_ocr_original": "adhuc stat illa perpetuæ virginis et misericordiæ matris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -282,6 +421,15 @@
         "text_ocr_original": "vetusta ecclesia? Stat, inquit. Tum ille lepido attactu"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -298,6 +446,15 @@
         "text_ocr_original": "caput G. Glastoniensis demulcens, diu silentio suspensum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -314,6 +471,15 @@
         "text_ocr_original": "tenuit, ac sic demum ora resolvit; hæc gloriosissimi mar-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -330,6 +496,15 @@
         "text_ocr_original": "tyris Dionysii ecclesia, et illa de qua te asseris, eandem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -346,6 +521,15 @@
         "text_ocr_original": "privilegii dignitatem habent: ista in Gallia, illa in Britan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -362,6 +546,15 @@
         "text_ocr_original": "nia uno eodem tempore exortæ, a summo et magno pon-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -378,6 +571,15 @@
         "text_ocr_original": "tifice consecratæ. Uno tamen gradu illa supereminet: Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -394,13 +596,22 @@
         "text_ocr_original": "ma etenim secunda vocatur.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0023",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 24,
             "footnote_id": "p0048_fn_001",
-            "char_offset": 24
+            "number": 1
           }
         ],
         "notes": "",
@@ -416,6 +627,15 @@
         "text_ocr_original": "Refert Cæsar Baronius ex actis Mariæ Magdalenæ et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -432,6 +652,15 @@
         "text_ocr_original": "sociorum, dispersione facta post mortem Stephani, “La-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -448,6 +677,15 @@
         "text_ocr_original": "zarum, Mariam Magdalenam, Martham, et Marcellam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -464,6 +702,15 @@
         "text_ocr_original": "pedissequam, in quos Judæi majori odio exardescebant,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -480,6 +727,15 @@
         "text_ocr_original": "non tantum Hierosolymis pulsos esse, sed una cum Maxi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -496,6 +752,15 @@
         "text_ocr_original": "mino discipulo, navi absque remigio impositos, in certum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -512,6 +777,15 @@
         "text_ocr_original": "periculum mari fuisse creditos: quos divina providentia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -528,6 +802,15 @@
         "text_ocr_original": "Massiliam tradunt appulisse.” Additque ex historia An-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -544,6 +827,15 @@
         "text_ocr_original": "glorum, quæ manuscripta habetur in bibliotheca Vaticana,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -560,6 +852,15 @@
         "text_ocr_original": "sed (quod ille tacet, et nos suo loco patefaciemus) nostris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -576,10 +877,19 @@
         "text_ocr_original": "temporibus scripta, “comitem ejusdem discriminis Jose-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0034",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.15 (PDF 44) and 1687 ed. p.8 (PDF 29) have '(inquit)' after 'quem tradunt': Baronius's words go on. Elrington leaves it out.",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -592,6 +902,15 @@
         "text_ocr_original": "phum ab Arimathæa nobilem decurionem; quem tradunt"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0048_body_l0035",
         "marker_id": "",
         "markers": [],

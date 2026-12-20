@@ -33,9 +33,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "CAPUT V. PAG.",
-        "text_ocr_original": "CAPUT V. PAG.",
-        "seq": 1
+        "text_ocr_original": "CAPUT V. PAG."
       },
       {
         "line_id": "p0019_body_l0002",
@@ -49,9 +49,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "De XXV. episcopatibus et archiepiscopatibus III. qui Lucii tem-",
-        "text_ocr_original": "De XXV. episcopatibus et archiepiscopatibus III. qui Lucii tem-",
-        "seq": 2
+        "text_ocr_original": "De XXV. episcopatibus et archiepiscopatibus III. qui Lucii tem-"
       },
       {
         "line_id": "p0019_body_l0003",
@@ -65,9 +65,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 3,
         "text_gold": "poribus, flaminum et archiflaminum loco, instituti fuisse dicuntur.",
-        "text_ocr_original": "poribus, flaminum et archiflaminum loco, instituti fuisse dicuntur.",
-        "seq": 3
+        "text_ocr_original": "poribus, flaminum et archiflaminum loco, instituti fuisse dicuntur."
       },
       {
         "line_id": "p0019_body_l0004",
@@ -81,9 +81,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 4,
         "text_gold": "De Londinensi sede metropolitica, et ejus translatione ad Can-",
-        "text_ocr_original": "De Londinensi sede metropolitica, et ejus translatione ad Can-",
-        "seq": 4
+        "text_ocr_original": "De Londinensi sede metropolitica, et ejus translatione ad Can-"
       },
       {
         "line_id": "p0019_body_l0005",
@@ -97,9 +97,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 5,
         "text_gold": "tuariensem. De Eboracensi, et pallio inde translato ad Dolen-",
-        "text_ocr_original": "tuariensem. De Eboracensi, et pallio inde translato ad Dolen-",
-        "seq": 5
+        "text_ocr_original": "tuariensem. De Eboracensi, et pallio inde translato ad Dolen-"
       },
       {
         "line_id": "p0019_body_l0006",
@@ -113,9 +113,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 6,
         "text_gold": "sem in Britannia Armorica. De Legionensi, et ejus translatione",
-        "text_ocr_original": "sem in Britannia Armorica. De Legionensi, et ejus translatione",
-        "seq": 6
+        "text_ocr_original": "sem in Britannia Armorica. De Legionensi, et ejus translatione"
       },
       {
         "line_id": "p0019_body_l0007",
@@ -129,9 +129,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 7,
         "text_gold": "ad sedem Menevensem ac Landavensem. De tomo Anacleti;",
-        "text_ocr_original": "ad sedem Menevensem ac Landavensem. De tomo Anacleti;",
-        "seq": 7
+        "text_ocr_original": "ad sedem Menevensem ac Landavensem. De tomo Anacleti;"
       },
       {
         "line_id": "p0019_body_l0008",
@@ -145,9 +145,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 8,
         "text_gold": "et provinciarum numero, in quas a Romanis divisa est Britannia 79",
-        "text_ocr_original": "et provinciarum numero, in quas a Romanis divisa est Britannia 79",
-        "seq": 8
+        "text_ocr_original": "et provinciarum numero, in quas a Romanis divisa est Britannia 79"
       },
       {
         "line_id": "p0019_body_l0009",
@@ -161,9 +161,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 9,
         "text_gold": "CAPUT VI.",
-        "text_ocr_original": "CAPUT VI.",
-        "seq": 9
+        "text_ocr_original": "CAPUT VI."
       },
       {
         "line_id": "p0019_body_l0010",
@@ -177,9 +177,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 10,
         "text_gold": "Fagani et Duviani iter Romanum, et reditus in Britanniam. Eleu-",
-        "text_ocr_original": "Fagani et Duviani iter Romanum, et reditus in Britanniam. Eleu-",
-        "seq": 10
+        "text_ocr_original": "Fagani et Duviani iter Romanum, et reditus in Britanniam. Eleu-"
       },
       {
         "line_id": "p0019_body_l0011",
@@ -193,9 +193,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 11,
         "text_gold": "theri papæ epistola ad Lucium. Fagani et Duviani res gestæ",
-        "text_ocr_original": "theri papæ epistola ad Lucium. Fagani et Duviani res gestæ",
-        "seq": 11
+        "text_ocr_original": "theri papæ epistola ad Lucium. Fagani et Duviani res gestæ"
       },
       {
         "line_id": "p0019_body_l0012",
@@ -209,9 +209,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 12,
         "text_gold": "in insula Avaloniæ. Antiquitatis ecclesiæ Glastoniensis assertio:",
-        "text_ocr_original": "in insula Avaloniæ. Antiquitatis ecclesiæ Glastoniensis assertio:",
-        "seq": 12
+        "text_ocr_original": "in insula Avaloniæ. Antiquitatis ecclesiæ Glastoniensis assertio:"
       },
       {
         "line_id": "p0019_body_l0013",
@@ -225,9 +225,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 13,
         "text_gold": "et nova ab Ina et Dunstano facta restauratio. Privilegia varia",
-        "text_ocr_original": "et nova ab Ina et Dunstano facta restauratio. Privilegia varia",
-        "seq": 13
+        "text_ocr_original": "et nova ab Ina et Dunstano facta restauratio. Privilegia varia"
       },
       {
         "line_id": "p0019_body_l0014",
@@ -241,9 +241,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 14,
         "text_gold": "a Saxonicis regibus eidem concessa. Arthuri donatio, et se-",
-        "text_ocr_original": "a Saxonicis regibus eidem concessa. Arthuri donatio, et se-",
-        "seq": 14
+        "text_ocr_original": "a Saxonicis regibus eidem concessa. Arthuri donatio, et se-"
       },
       {
         "line_id": "p0019_body_l0015",
@@ -257,9 +257,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 15,
         "text_gold": "pulchri inventio. Henrici II. et Edvardi III. diplomata. Pos-",
-        "text_ocr_original": "pulchri inventio. Henrici II. et Edvardi III. diplomata. Pos-",
-        "seq": 15
+        "text_ocr_original": "pulchri inventio. Henrici II. et Edvardi III. diplomata. Pos-"
       },
       {
         "line_id": "p0019_body_l0016",
@@ -273,9 +273,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 16,
         "text_gold": "sessiones et libertates ecclesiis a Lucio tributæ. Wintoniensis",
-        "text_ocr_original": "sessiones et libertates ecclesiis a Lucio tributæ. Wintoniensis",
-        "seq": 16
+        "text_ocr_original": "sessiones et libertates ecclesiis a Lucio tributæ. Wintoniensis"
       },
       {
         "line_id": "p0019_body_l0017",
@@ -289,9 +289,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 17,
         "text_gold": "ecclesiæ antiquitates. Fundatio ecclesiæ S. Petri Westmonas-",
-        "text_ocr_original": "ecclesiæ antiquitates. Fundatio ecclesiæ S. Petri Westmonas-",
-        "seq": 17
+        "text_ocr_original": "ecclesiæ antiquitates. Fundatio ecclesiæ S. Petri Westmonas-"
       },
       {
         "line_id": "p0019_body_l0018",
@@ -305,9 +305,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 18,
         "text_gold": "teriensis, B. Mariæ Doverensis, et S. Martini Cantuariensis.",
-        "text_ocr_original": "teriensis, B. Mariæ Doverensis, et S. Martini Cantuariensis.",
-        "seq": 18
+        "text_ocr_original": "teriensis, B. Mariæ Doverensis, et S. Martini Cantuariensis."
       },
       {
         "line_id": "p0019_body_l0019",
@@ -321,9 +321,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 19,
         "text_gold": "De Cantabrigiensi et Bannochorensi gymnasio: et Lucii regis",
-        "text_ocr_original": "De Cantabrigiensi et Bannochorensi gymnasio: et Lucii regis",
-        "seq": 19
+        "text_ocr_original": "De Cantabrigiensi et Bannochorensi gymnasio: et Lucii regis"
       },
       {
         "line_id": "p0019_body_l0020",
@@ -337,9 +337,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 20,
         "text_gold": "exitu . . . . . . . . . . . . . . . 126",
-        "text_ocr_original": "exitu . . . . . . . . . . . . . . . 126",
-        "seq": 20
+        "text_ocr_original": "exitu . . . . . . . . . . . . . . . 126"
       },
       {
         "line_id": "p0019_body_l0021",
@@ -353,9 +353,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 21,
         "text_gold": "CAPUT VII.",
-        "text_ocr_original": "CAPUT VII.",
-        "seq": 21
+        "text_ocr_original": "CAPUT VII."
       },
       {
         "line_id": "p0019_body_l0022",
@@ -369,9 +369,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 22,
         "text_gold": "De fide a Britannis usque ad Diocletiani tempora conservata: cum",
-        "text_ocr_original": "De fide a Britannis usque ad Diocletiani tempora conservata: cum",
-        "seq": 22
+        "text_ocr_original": "De fide a Britannis usque ad Diocletiani tempora conservata: cum"
       },
       {
         "line_id": "p0019_body_l0023",
@@ -385,9 +385,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 23,
         "text_gold": "Origenis et Tertulliani ea de re testimonio. De Mellone Bri-",
-        "text_ocr_original": "Origenis et Tertulliani ea de re testimonio. De Mellone Bri-",
-        "seq": 23
+        "text_ocr_original": "Origenis et Tertulliani ea de re testimonio. De Mellone Bri-"
       },
       {
         "line_id": "p0019_body_l0024",
@@ -401,9 +401,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 24,
         "text_gold": "tanno, Rothomagensium præsule. De sævissima hic a Maxi-",
-        "text_ocr_original": "tanno, Rothomagensium præsule. De sævissima hic a Maxi-",
-        "seq": 24
+        "text_ocr_original": "tanno, Rothomagensium præsule. De sævissima hic a Maxi-"
       },
       {
         "line_id": "p0019_body_l0025",
@@ -417,9 +417,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 25,
         "text_gold": "miano Herculio excitata persecutione; et passis in ea Albano,",
-        "text_ocr_original": "miano Herculio excitata persecutione; et passis in ea Albano,",
-        "seq": 25
+        "text_ocr_original": "miano Herculio excitata persecutione; et passis in ea Albano,"
       },
       {
         "line_id": "p0019_body_l0026",
@@ -433,9 +433,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 26,
         "text_gold": "Amphibalo, Julio, Aarone, Socrate, Stephano, Augulio, et aliis",
-        "text_ocr_original": "Amphibalo, Julio, Aarone, Socrate, Stephano, Augulio, et aliis",
-        "seq": 26
+        "text_ocr_original": "Amphibalo, Julio, Aarone, Socrate, Stephano, Augulio, et aliis"
       },
       {
         "line_id": "p0019_body_l0027",
@@ -449,9 +449,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 27,
         "text_gold": "innumeris. De pace Britannicis ecclesiis, altero post cœptam",
-        "text_ocr_original": "innumeris. De pace Britannicis ecclesiis, altero post cœptam",
-        "seq": 27
+        "text_ocr_original": "innumeris. De pace Britannicis ecclesiis, altero post cœptam"
       },
       {
         "line_id": "p0019_body_l0028",
@@ -465,9 +465,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 28,
         "text_gold": "persecutionem anno, a Constantio Chloro Augusti Constantini",
-        "text_ocr_original": "persecutionem anno, a Constantio Chloro Augusti Constantini",
-        "seq": 28
+        "text_ocr_original": "persecutionem anno, a Constantio Chloro Augusti Constantini"
       },
       {
         "line_id": "p0019_body_l0029",
@@ -481,9 +481,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 29,
         "text_gold": "magni patre restituta . . . . . . . . . . 170",
-        "text_ocr_original": "magni patre restituta . . . . . . . . . . 170",
-        "seq": 29
+        "text_ocr_original": "magni patre restituta . . . . . . . . . . 170"
       },
       {
         "line_id": "p0019_body_l0030",
@@ -497,9 +497,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 30,
         "text_gold": "CAPUT VIII.",
-        "text_ocr_original": "CAPUT VIII.",
-        "seq": 30
+        "text_ocr_original": "CAPUT VIII."
       },
       {
         "line_id": "p0019_body_l0031",
@@ -513,9 +513,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 31,
         "text_gold": "De patria Constantini Magni, et matris ejus Helenæ, variæ et dis-",
-        "text_ocr_original": "De patria Constantini Magni, et matris ejus Helenæ, variæ et dis-",
-        "seq": 31
+        "text_ocr_original": "De patria Constantini Magni, et matris ejus Helenæ, variæ et dis-"
       },
       {
         "line_id": "p0019_body_l0032",
@@ -529,9 +529,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 32,
         "text_gold": "crepantes authorum sententiæ: quam alii Britanniam, alii Gal-",
-        "text_ocr_original": "crepantes authorum sententiæ: quam alii Britanniam, alii Gal-",
-        "seq": 32
+        "text_ocr_original": "crepantes authorum sententiæ: quam alii Britanniam, alii Gal-"
       },
       {
         "line_id": "p0019_body_l0033",
@@ -545,9 +545,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 33,
         "text_gold": "liam, alii Bithyniam, nonnulli etiam Daciam fuisse volunt:",
-        "text_ocr_original": "liam, alii Bithyniam, nonnulli etiam Daciam fuisse volunt:",
-        "seq": 33
+        "text_ocr_original": "liam, alii Bithyniam, nonnulli etiam Daciam fuisse volunt:"
       },
       {
         "line_id": "p0019_body_l0034",
@@ -561,9 +561,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 34,
         "text_gold": "Guilielmi Camdeni et Justi Lipsii de Britannica Constantini",
-        "text_ocr_original": "Guilielmi Camdeni et Justi Lipsii de Britannica Constantini",
-        "seq": 34
+        "text_ocr_original": "Guilielmi Camdeni et Justi Lipsii de Britannica Constantini"
       },
       {
         "line_id": "p0019_body_l0035",
@@ -577,9 +577,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 35,
         "text_gold": "origine amica concertatio. De pace Ecclesiæ reddita: deque",
-        "text_ocr_original": "origine amica concertatio. De pace Ecclesiæ reddita: deque",
-        "seq": 35
+        "text_ocr_original": "origine amica concertatio. De pace Ecclesiæ reddita: deque"
       },
       {
         "line_id": "p0019_body_l0036",
@@ -593,9 +593,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 36,
         "text_gold": "basilica S. Albani quam Verolamii, et S. Amphibali quam Win-",
-        "text_ocr_original": "basilica S. Albani quam Verolamii, et S. Amphibali quam Win-",
-        "seq": 36
+        "text_ocr_original": "basilica S. Albani quam Verolamii, et S. Amphibali quam Win-"
       },
       {
         "line_id": "p0019_body_l0037",
@@ -609,9 +609,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 37,
         "text_gold": "toniæ tunc constructam aiunt. De Britannicis episcopis qui",
-        "text_ocr_original": "toniæ tunc constructam aiunt. De Britannicis episcopis qui",
-        "seq": 37
+        "text_ocr_original": "toniæ tunc constructam aiunt. De Britannicis episcopis qui"
       },
       {
         "line_id": "p0019_body_l0038",
@@ -625,9 +625,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 38,
         "text_gold": "concilio Arelatensi interfuerunt; et Britannorum cum patribus",
-        "text_ocr_original": "concilio Arelatensi interfuerunt; et Britannorum cum patribus",
-        "seq": 38
+        "text_ocr_original": "concilio Arelatensi interfuerunt; et Britannorum cum patribus"
       },
       {
         "line_id": "p0019_body_l0039",
@@ -641,9 +641,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 39,
         "text_gold": "Nicænis in Paschatis observatione et Arianæ hæreseos condem-",
-        "text_ocr_original": "Nicænis in Paschatis observatione et Arianæ hæreseos condem-",
-        "seq": 39
+        "text_ocr_original": "Nicænis in Paschatis observatione et Arianæ hæreseos condem-"
       }
     ],
     "catchword": [],
@@ -659,12 +659,13 @@
         "region": "header",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "vi CONTENTS.",
-        "text_ocr_original": "vi CONTENTS.",
-        "seq": 1
+        "text_ocr_original": "vi CONTENTS."
       }
     ],
     "marginalia": []
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
+  "printed_page_num": "vi"
 }

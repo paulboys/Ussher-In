@@ -1,0 +1,114 @@
+{"segment_id": "seg_p0046_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 21, "errors": []}
+{"segment_id": "seg_p0046_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 39, "errors": []}
+{"segment_id": "seg_p0046_s0003", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 27, "errors": [{"span": "having prefaced a preface", "category": "fluency/register", "severity": "minor", "note": "The phrase is tautological and awkward; 'præmissa præfatione' would be better rendered as 'having prefixed a preface' or 'with a preface addressed to'."}]}
+{"segment_id": "seg_p0046_s0004", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 219, "errors": [{"span": "went into the region of the Franks and converted many to the faith and baptized them.", "category": "accuracy/omission", "severity": "minor", "note": "The translation omits 'gratia prædicandi' (for the sake of preaching / to preach)."}]}
+{"segment_id": "seg_p0047_s0001", "n_errors": 1, "mqm_penalty": 5, "src_tokens": 40, "errors": [{"span": "each granted them one portion of land", "category": "accuracy/mistranslation", "severity": "major", "note": "'unicuique eorum' means 'to each of them' (the recipients), whereas the English implies that each king made a grant."}]}
+{"segment_id": "seg_p0047_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 31, "errors": []}
+{"segment_id": "seg_p0047_s0003", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 112, "errors": [{"span": "I know", "category": "accuracy/mistranslation", "severity": "minor", "note": "The Latin 'cognoscimus' is first-person plural ('we know'), but is translated here as first-person singular."}]}
+{"segment_id": "seg_p0047_fn_001", "n_errors": 1, "mqm_penalty": 5, "src_tokens": 1, "errors": [{"span": ": a variant reading for brevi, “by charter.”", "category": "accuracy/addition", "severity": "major", "note": "The English adds an explanatory note about a variant reading that is not present in the Latin source text."}]}
+{"segment_id": "seg_p0048_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 126, "errors": []}
+{"segment_id": "seg_p0048_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 275, "errors": []}
+{"segment_id": "seg_p0048_fn_001", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 37, "errors": [{"span": "Ecclesiastical History of the Gauls", "category": "accuracy/mistranslation", "severity": "minor", "note": "'eccles. Gallican. hist.' abbreviates 'Ecclesiæ Gallicanæ Historia' (History of the Gallican Church), not 'Historia Ecclesiastica Gallorum' (Ecclesiastical History of the Gauls)."}]}
+{"segment_id": "seg_p0049_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 96, "errors": []}
+{"segment_id": "seg_p0049_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 3, "errors": []}
+{"segment_id": "seg_p0049_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 20, "errors": []}
+{"segment_id": "seg_p0049_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 35, "errors": []}
+{"segment_id": "seg_p0049_fn_004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 3, "errors": []}
+{"segment_id": "seg_p0050_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 48, "errors": []}
+{"segment_id": "seg_p0050_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 12, "errors": []}
+{"segment_id": "seg_p0050_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 18, "errors": []}
+{"segment_id": "seg_p0050_s0004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 11, "errors": []}
+{"segment_id": "seg_p0050_s0005", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 14, "errors": []}
+{"segment_id": "seg_p0050_s0006", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 13, "errors": []}
+{"segment_id": "seg_p0050_s0007", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 12, "errors": []}
+{"segment_id": "seg_p0050_s0008", "n_errors": 2, "mqm_penalty": 2, "src_tokens": 236, "errors": [{"span": "I read", "category": "accuracy/mistranslation", "severity": "minor", "note": "'legimus' is first-person plural ('we read'), not singular."}, {"span": "Josephes", "category": "named-entity", "severity": "minor", "note": "The Latin has 'Josepho' (Josephus/Joseph) here, though it later uses 'Josephe' (Josephes); the translation harmonizes them, but strictly alters the first name."}]}
+{"segment_id": "seg_p0050_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 8, "errors": []}
+{"segment_id": "seg_p0050_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 8, "errors": []}
+{"segment_id": "seg_p0050_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 15, "errors": []}
+{"segment_id": "seg_p0051_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 188, "errors": []}
+{"segment_id": "seg_p0051_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0052_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 137, "errors": []}
+{"segment_id": "seg_p0052_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 97, "errors": []}
+{"segment_id": "seg_p0052_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 10, "errors": []}
+{"segment_id": "seg_p0052_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 10, "errors": []}
+{"segment_id": "seg_p0052_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 14, "errors": []}
+{"segment_id": "seg_p0052_fn_004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 8, "errors": []}
+{"segment_id": "seg_p0053_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 165, "errors": []}
+{"segment_id": "seg_p0053_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 236, "errors": []}
+{"segment_id": "seg_p0053_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 4, "errors": []}
+{"segment_id": "seg_p0053_fn_004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 4, "errors": []}
+{"segment_id": "seg_p0053_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 16, "errors": []}
+{"segment_id": "seg_p0054_s0001", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 152, "errors": [{"span": "raised up by the font of baptism", "category": "accuracy/mistranslation", "severity": "minor", "note": "The ablative 'fonte' here indicates separation; the idiom 'baptismi fonte sublatus' means 'raised/lifted from the baptismal font' (i.e., baptized), not raised up 'by' it as an agent."}]}
+{"segment_id": "seg_p0054_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 10, "errors": []}
+{"segment_id": "seg_p0054_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 5, "errors": []}
+{"segment_id": "seg_p0055_s0001", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 62, "errors": [{"span": "was thereafter nowhere seen", "category": "accuracy/omission", "severity": "minor", "note": "The translation omits 'taliter ut' (in such a way that / so that), turning a result clause into a simple statement."}]}
+{"segment_id": "seg_p0055_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 257, "errors": []}
+{"segment_id": "seg_p0055_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 10, "errors": []}
+{"segment_id": "seg_p0056_s0001", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 213, "errors": [{"span": "somewhat", "category": "accuracy/mistranslation", "severity": "minor", "note": "The Latin 'parumper' means 'for a short time' or 'briefly', rather than 'somewhat' (which would be 'aliquantum', as used earlier in the text)."}]}
+{"segment_id": "seg_p0056_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 14, "errors": []}
+{"segment_id": "seg_p0056_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 1, "errors": []}
+{"segment_id": "seg_p0056_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 25, "errors": []}
+{"segment_id": "seg_p0057_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 19, "errors": []}
+{"segment_id": "seg_p0057_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 128, "errors": []}
+{"segment_id": "seg_p0057_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 3, "errors": []}
+{"segment_id": "seg_p0057_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 4, "errors": []}
+{"segment_id": "seg_p0057_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 4, "errors": []}
+{"segment_id": "seg_p0057_fn_004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 5, "errors": []}
+{"segment_id": "seg_p0057_fn_005", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0057_fn_006", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 3, "errors": []}
+{"segment_id": "seg_p0057_fn_007", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 9, "errors": []}
+{"segment_id": "seg_p0058_s0001", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 16, "errors": [{"span": "whom he says lived", "category": "fluency/grammar", "severity": "minor", "note": "Grammatical error: 'whom' is incorrectly used as the subject of 'lived'. It should be 'who he says lived' or 'whom he says to have lived'."}]}
+{"segment_id": "seg_p0058_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 102, "errors": []}
+{"segment_id": "seg_p0058_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 89, "errors": []}
+{"segment_id": "seg_p0058_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 100, "errors": []}
+{"segment_id": "seg_p0058_fn_002", "n_errors": 2, "mqm_penalty": 2, "src_tokens": 43, "errors": [{"span": "in the manuscript library", "category": "accuracy/mistranslation", "severity": "minor", "note": "'MS.' (manuscripto) indicates the text is found 'in a manuscript of the library', rather than referring to a 'manuscript library'."}, {"span": "in the Cottonian manuscript library", "category": "accuracy/mistranslation", "severity": "minor", "note": "Similarly, 'in MS. bibliotheca Cottoniana' means 'in a manuscript of the Cottonian library'."}]}
+{"segment_id": "seg_p0058_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 2, "errors": []}
+{"segment_id": "seg_p0058_fn_004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 2, "errors": []}
+{"segment_id": "seg_p0058_fn_005", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 2, "errors": []}
+{"segment_id": "seg_p0058_fn_006", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 2, "errors": []}
+{"segment_id": "seg_p0058_fn_007", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 4, "errors": []}
+{"segment_id": "seg_p0059_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 252, "errors": []}
+{"segment_id": "seg_p0059_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 4, "errors": []}
+{"segment_id": "seg_p0059_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 21, "errors": []}
+{"segment_id": "seg_p0059_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 11, "errors": []}
+{"segment_id": "seg_p0060_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0060_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 129, "errors": []}
+{"segment_id": "seg_p0060_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 16, "errors": []}
+{"segment_id": "seg_p0060_s0004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 75, "errors": []}
+{"segment_id": "seg_p0060_s0005", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 122, "errors": []}
+{"segment_id": "seg_p0061_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 66, "errors": []}
+{"segment_id": "seg_p0061_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 94, "errors": []}
+{"segment_id": "seg_p0061_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 140, "errors": []}
+{"segment_id": "seg_p0061_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 11, "errors": []}
+{"segment_id": "seg_p0062_s0001", "n_errors": 2, "mqm_penalty": 2, "src_tokens": 72, "errors": [{"span": "in a tomb", "category": "accuracy/addition", "severity": "minor", "note": "The Latin 'muro' simply means 'wall' (enclosed in a wall / walled up); the specific reference to a tomb is added."}, {"span": "iron mouth", "category": "accuracy/mistranslation", "severity": "minor", "note": "The Latin idiom 'ferrei oris' (from 'os, oris', meaning face or mouth) means 'brazen-faced' or 'impudent'; 'iron mouth' is overly literal and obscures the meaning."}]}
+{"segment_id": "seg_p0062_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 52, "errors": []}
+{"segment_id": "seg_p0062_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 185, "errors": []}
+{"segment_id": "seg_p0062_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 25, "errors": []}
+{"segment_id": "seg_p0062_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0062_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0062_fn_004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 8, "errors": []}
+{"segment_id": "seg_p0063_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 62, "errors": []}
+{"segment_id": "seg_p0063_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 72, "errors": []}
+{"segment_id": "seg_p0063_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 43, "errors": []}
+{"segment_id": "seg_p0063_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0064_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 194, "errors": []}
+{"segment_id": "seg_p0064_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 59, "errors": []}
+{"segment_id": "seg_p0064_fn_002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 5, "errors": []}
+{"segment_id": "seg_p0064_fn_003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0065_s0001", "n_errors": 1, "mqm_penalty": 5, "src_tokens": 42, "errors": [{"span": "written in Saxon and in Latin, published", "category": "accuracy/mistranslation", "severity": "major", "note": "The Latin 'Saxonice scriptus, ac Latine... editus' means 'written in Saxon, and published in Latin', whereas the translation incorrectly groups 'in Latin' with 'written'."}]}
+{"segment_id": "seg_p0065_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 38, "errors": []}
+{"segment_id": "seg_p0065_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 191, "errors": []}
+{"segment_id": "seg_p0065_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 27, "errors": []}
+{"segment_id": "seg_p0065_fn_002", "n_errors": 1, "mqm_penalty": 5, "src_tokens": 8, "errors": [{"span": "part 1", "category": "accuracy/addition", "severity": "major", "note": "The number '1' is added in the English; the Latin only has 'part.' without a number."}]}
+{"segment_id": "seg_p0066_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 2, "errors": []}
+{"segment_id": "seg_p0066_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 3, "errors": []}
+{"segment_id": "seg_p0066_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 30, "errors": []}
+{"segment_id": "seg_p0066_s0004", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 8, "errors": []}
+{"segment_id": "seg_p0066_s0005", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 53, "errors": []}
+{"segment_id": "seg_p0066_s0006", "n_errors": 1, "mqm_penalty": 1, "src_tokens": 47, "errors": [{"span": "the sharp hill", "category": "named-entity", "severity": "minor", "note": "'monti acuto' refers to the place Montacute (in Somerset, near Hamden-hill), rather than being a descriptive phrase 'the sharp hill'."}]}
+{"segment_id": "seg_p0066_s0007", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 183, "errors": []}
+{"segment_id": "seg_p0066_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 11, "errors": []}
+{"segment_id": "seg_p0067_s0001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 7, "errors": []}
+{"segment_id": "seg_p0067_s0002", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 27, "errors": []}
+{"segment_id": "seg_p0067_s0003", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 145, "errors": []}
+{"segment_id": "seg_p0067_fn_001", "n_errors": 0, "mqm_penalty": 0, "src_tokens": 6, "errors": []}

@@ -46,12 +46,79 @@ if str(_HERE) not in sys.path:
 from provider_config import default_config                      # noqa: E402
 from translation_adapters import (                              # noqa: E402
     AnthropicTranslationAdapter,
+    GeminiTranslationAdapter,
+    OpenAITranslationAdapter,
     TranslationError,
 )
 import translation_prompts_ussher_v5 as _v5                    # noqa: E402
+import translation_prompts_v0 as _v0                           # noqa: E402
+import translation_prompts as _v1                              # noqa: E402
+import translation_prompts_v2 as _v2                           # noqa: E402
+import translation_prompts_v3 as _v3                           # noqa: E402
+import translation_prompts_v4 as _v4                           # noqa: E402
 from translation_prompts import _build_marker_lookup           # noqa: E402
+
+# Prompt-version dispatch for A/B runs. All modules expose the same public
+# surface (TRANSLATOR_BRIEF, HARD_RULES, LEXICON_*, contains_greek), enforced
+# by tests/test_prompt_versions.py. ``_PROMPT`` is the module the sentence
+# builder reads; it defaults to ussher_v5 (the production prompt) and is
+# repointed by --prompt-version in main() before any translation runs.
+_PROMPT_VERSIONS = {
+    "v0": _v0, "v1": _v1, "v2": _v2, "v3": _v3, "v4": _v4, "ussher_v5": _v5,
+}
+_PROMPT = _v5
+
+# --- Optional glossary injection (A/B: validate-only vs inject-into-prompt) ---
+# When --inject-glossary is set, the per-page-relevant controlled-glossary
+# rules (only the terms whose Latin pattern matches THIS page) are appended to
+# the prompt as terminology constraints. Default OFF: the production design
+# uses the glossary as a POST-HOC validator, never in the prompt. This flag
+# exists to A/B-test that choice directly.
+_GLOSSARY_PATH = _HERE / "glossary_ussher.jsonl"
+_INJECT_GLOSSARY = False
+_GLOSSARY_ENTRIES: list[dict] | None = None
+
+
+def _load_glossary_entries() -> list[dict]:
+    """Glossary entries with an approved/banned list and a compiled pattern."""
+    entries: list[dict] = []
+    for line in _GLOSSARY_PATH.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        e = json.loads(line)
+        if not e.get("latin_pattern") or not (e.get("approved") or e.get("banned")):
+            continue
+        try:
+            e["_re"] = re.compile(e["latin_pattern"], re.IGNORECASE)
+        except re.error:
+            continue
+        entries.append(e)
+    return entries
+
+
+def _glossary_block_for_page(latin: str) -> str | None:
+    """Format the terminology constraints for the glossary terms that occur on
+    this page (matched against its Latin). Returns None if none match."""
+    if not _GLOSSARY_ENTRIES:
+        return None
+    lines: list[str] = []
+    for e in _GLOSSARY_ENTRIES:
+        if not e["_re"].search(latin or ""):
+            continue
+        parts: list[str] = []
+        if e.get("approved"):
+            parts.append("use " + " / ".join(f'"{a}"' for a in e["approved"]))
+        if e.get("banned"):
+            parts.append("never " + " / ".join(f'"{b}"' for b in e["banned"]))
+        lines.append(f"- {e['term']}: " + "; ".join(parts))
+    if not lines:
+        return None
+    return ("Controlled terminology for this page (settled scholarly renderings "
+            "— follow these exactly):\n\n" + "\n".join(lines))
 from sentence_segment import (                                  # noqa: E402
     SentenceUnit,
+    find_unlocked_lines,
     group_lines_into_sentences,
     group_pages_into_sentences,
     load_page_body,
@@ -123,6 +190,25 @@ def find_seam_clashes(
         })
         if owners:
             out.append((u.sentence_id, owners))
+    return out
+
+
+def describe_unlocked(part: str, unlocked: Sequence[dict],
+                      page_of: dict[str, str]) -> list[str]:
+    """One report line per skipped body line, plus any footnote anchored on
+    it (``extract_units`` drops those footnotes too)."""
+    out: list[str] = []
+    for ln in unlocked:
+        lid = ln.get("line_id", "")
+        text = (ln.get("text_gold") or ln.get("text_ocr_original") or "").strip()
+        out.append(f"  {lid}  [{ln.get('review_status', 'draft')}]  {text[:70]}")
+        path = _resolve_page_path(part, page_of.get(lid, ""))
+        if path is None or not path.exists():
+            continue
+        for fn in load_phase3b_page(path).get("footnotes", []) or []:
+            if fn.get("body_line_id") == lid:
+                out.append(f"      footnote {fn.get('footnote_id')} is anchored "
+                           f"here and would be skipped too")
     return out
 
 
@@ -201,7 +287,7 @@ def build_sentence_prompt(
     combined = " ".join(
         u.latin_text for u in sentences
     ) + " " + " ".join(_fn_latin(fn) for fn in footnotes)
-    greek_present = _v5.contains_greek(combined)
+    greek_present = _PROMPT.contains_greek(combined)
 
     include_latin = lexicon_profile in ("auto", "latin_only", "latin_greek")
     include_greek = greek_present if lexicon_profile == "auto" else (
@@ -210,9 +296,9 @@ def build_sentence_prompt(
 
     lexicon_parts: list[str] = []
     if include_latin:
-        lexicon_parts.append(_v5.LEXICON_LATIN_HINTS)
+        lexicon_parts.append(_PROMPT.LEXICON_LATIN_HINTS)
     if include_greek:
-        lexicon_parts.append(_v5.LEXICON_GREEK_HINTS)
+        lexicon_parts.append(_PROMPT.LEXICON_GREEK_HINTS)
 
     # Sentence block
     body_block_lines: list[str] = []
@@ -238,10 +324,14 @@ def build_sentence_prompt(
     ids_str = ", ".join(all_ids)
 
     sections: list[str] = [
-        _v5.TRANSLATOR_BRIEF,
+        _PROMPT.TRANSLATOR_BRIEF,
         f"Page identifier: {page_id}",
-        _v5.HARD_RULES,
+        _PROMPT.HARD_RULES,
     ]
+    if _INJECT_GLOSSARY:
+        gblock = _glossary_block_for_page(combined)
+        if gblock:
+            sections.append(gblock)
     if lexicon_parts:
         sections.append("Lexicon hints:\n\n" + "\n\n".join(lexicon_parts))
     sections.append(
@@ -391,7 +481,7 @@ def translate_page(
     page_id: str,
     *,
     part: str,
-    adapter: AnthropicTranslationAdapter | None,
+    adapter: "AnthropicTranslationAdapter | GeminiTranslationAdapter | None",
     existing: dict[str, dict],
     lexicon_profile: str,
     extra_context: str | None,
@@ -564,7 +654,27 @@ def _build_parser() -> argparse.ArgumentParser:
     p.add_argument("--extra-context", type=Path, default=None)
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--force", action="store_true")
+    p.add_argument(
+        "--allow-unlocked", action="store_true",
+        help="Translate even if some body lines with text are not locked. "
+             "Those lines are left out of the translation. By default the run "
+             "stops and lists them.",
+    )
     p.add_argument("--timeout-seconds", type=float, default=None)
+    p.add_argument(
+        "--prompt-version", choices=sorted(_PROMPT_VERSIONS), default="ussher_v5",
+        help="Which translation-prompt module supplies the rules/brief/lexicon "
+             "(default ussher_v5, the production prompt). Use 'v0' for the "
+             "frozen pre-refinement prompt in an A/B run; pair with "
+             "--output-name so artifacts never mix.",
+    )
+    p.add_argument(
+        "--inject-glossary", action="store_true",
+        help="Append the per-page-relevant controlled-glossary rules to the "
+             "prompt as terminology constraints (A/B test of inject-into-prompt "
+             "vs the default post-hoc-validation design). Pair with "
+             "--output-name so artifacts never mix.",
+    )
     p.add_argument(
         "--cross-page", action="store_true",
         help="Group sentences across page seams so a sentence that straddles "
@@ -581,6 +691,18 @@ def _build_parser() -> argparse.ArgumentParser:
              "--output-name so artifacts never mix).",
     )
     p.add_argument(
+        "--provider", default="anthropic", choices=["anthropic", "gemini", "openai"],
+        help="Translation backend. 'anthropic' (default) shells out to the "
+             "Claude Code CLI; 'gemini' calls the Gemini generateContent REST "
+             "API directly (cross-provider A/B). For gemini, --model defaults "
+             "to the configured gemini model and --temperature applies.",
+    )
+    p.add_argument(
+        "--temperature", type=float, default=0.2,
+        help="Sampling temperature for --provider gemini only (the Claude CLI "
+             "exposes no temperature). Default 0.2.",
+    )
+    p.add_argument(
         "--output-name", default=None,
         help="Override the output JSONL filename under "
              "03_segmented_text/<part>/. Defaults to segments_sentences.jsonl "
@@ -592,6 +714,16 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: Sequence[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
 
+    # Select the prompt version for this run (default ussher_v5). Repointing
+    # the module-level _PROMPT is what makes the sentence builder emit a
+    # different version's rules/brief without touching its call sites.
+    global _PROMPT, _INJECT_GLOSSARY, _GLOSSARY_ENTRIES
+    _PROMPT = _PROMPT_VERSIONS[args.prompt_version]
+    _INJECT_GLOSSARY = args.inject_glossary
+    if _INJECT_GLOSSARY:
+        _GLOSSARY_ENTRIES = _load_glossary_entries()
+        print(f"glossary injection ON: {len(_GLOSSARY_ENTRIES)} injectable terms")
+
     # Resolve the output artifact name (cross-page goes to its own file).
     global _OUTPUT_NAME
     if args.output_name:
@@ -599,8 +731,19 @@ def main(argv: Sequence[str] | None = None) -> int:
     elif args.cross_page:
         _OUTPUT_NAME = "segments_sentences_xpage.jsonl"
 
-    config = default_config()
-    provider = config.translation_provider()
+    if args.provider == "openai":
+        # OpenAI calls the Responses API directly; needs the layered config (.env).
+        from provider_config import load_config
+        provider = load_config().get("openai")
+    elif args.provider == "gemini":
+        # Gemini calls the REST API directly, which needs the api_key — so load
+        # the layered config (.env), not the key-less default_config the CLI
+        # path uses.
+        from provider_config import load_config
+        provider = load_config().get("gemini")
+    else:
+        config = default_config()
+        provider = config.translation_provider()
     if args.timeout_seconds is not None:
         provider = replace(provider, timeout_seconds=float(args.timeout_seconds))
     if args.model:
@@ -610,9 +753,14 @@ def main(argv: Sequence[str] | None = None) -> int:
         # producing model in translation_history.
         provider = replace(provider, model=args.model)
 
-    adapter: AnthropicTranslationAdapter | None = None
+    adapter: AnthropicTranslationAdapter | GeminiTranslationAdapter | None = None
     if not args.dry_run:
-        adapter = AnthropicTranslationAdapter(provider)
+        if args.provider == "openai":
+            adapter = OpenAITranslationAdapter(provider)
+        elif args.provider == "gemini":
+            adapter = GeminiTranslationAdapter(provider, temperature=args.temperature)
+        else:
+            adapter = AnthropicTranslationAdapter(provider)
 
     extra_context: str | None = None
     if args.extra_context is not None:
@@ -628,12 +776,34 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     page_ids = list(_iter_page_ids(args.part, args.start_page, args.end_page))
 
+    # Segmentation takes locked lines only, so a line left in draft would
+    # vanish from the translation without any sign. Refuse, before any model
+    # call, unless the omission is asked for.
+    checked = [(pid, load_page_body(args.part, pid)) for pid in page_ids]
+    unlocked = find_unlocked_lines(checked)
+    if unlocked:
+        page_of = {ln.get("line_id", ""): pid
+                   for pid, body in checked for ln in body}
+        report = chr(10).join(describe_unlocked(args.part, unlocked, page_of))
+        if not args.allow_unlocked:
+            print(
+                f"ERROR: {len(unlocked)} body line(s) with text are not locked "
+                "and would be left out of the translation:",
+                report,
+                "Check each against the scan and lock it in the annotator, "
+                "or pass --allow-unlocked to skip it on purpose.",
+                sep=chr(10), file=sys.stderr,
+            )
+            return 2
+        print(f"WARN: skipping {len(unlocked)} unlocked line(s):", report,
+              sep=chr(10), file=sys.stderr)
+
     # Cross-page mode: segment the whole range once, then group the resulting
     # sentence units by their home page so each page's translate_page call gets
     # exactly the units that begin on it (some carrying next-page lines).
     sentences_by_home: dict[str, list[SentenceUnit]] | None = None
     if args.cross_page:
-        loaded = [(pid, load_page_body(args.part, pid)) for pid in page_ids]
+        loaded = checked
         # Range-wide marker lookup: a cross-page sentence may carry markers
         # whose footnotes live on the continuation page, so the lookup must
         # cover every page in the range, not just the home page.
@@ -670,9 +840,13 @@ def main(argv: Sequence[str] | None = None) -> int:
         "start_page": args.start_page,
         "end_page": args.end_page,
         "model": model,
+        "provider": args.provider,
+        "temperature": (args.temperature if args.provider == "gemini" else None),
+        "prompt_version": args.prompt_version,
         "dry_run": args.dry_run,
         "force": args.force,
         "cross_page": args.cross_page,
+        "skipped_unlocked_lines": [ln.get("line_id") for ln in unlocked],
         "output": str(_output_path(args.part)),
         "pages": [],
     }

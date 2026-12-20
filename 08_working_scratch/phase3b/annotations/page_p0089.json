@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0089",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0089_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Jul. Capitolin. in Pertinace.",
-      "text_ocr_original": "Jul. Capitolin. in Pertinace.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jul. Capitolin. in Pertinace."
     },
     {
       "body_line_id": "p0089_body_l0010",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0089",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0089_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Hect. Boeth. Scot. hist. lib. 5.",
-      "text_ocr_original": "Hect. Boeth. Scot. hist. lib. 5.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Hect. Boeth. Scot. hist. lib. 5."
     },
     {
       "body_line_id": "p0089_body_l0012",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0089",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0089_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Balæus, centur. 1. cap. 29.",
-      "text_ocr_original": "Balæus, centur. 1. cap. 29.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Balæus, centur. 1. cap. 29."
     },
     {
       "body_line_id": "p0089_body_l0029",
@@ -63,20 +63,24 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0089",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0089_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Person. de Angl. convers. part. 1. cap. 4. sec. 2.",
-      "text_ocr_original": "Person. de Angl. convers. part. 1. cap. 4. sec. 2.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Person. de Angl. convers. part. 1. cap. 4. sec. 2."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-20T22:29:07+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter IV OCR review 2026-12-19: straight quotes made curly at l.2, l.3, l.5, l.10, l.12, l.13, l.22, l.32",
     "ocr_confidence_avg": 99.73,
     "ocr_confidence_min": 98,
     "ocr_engine": "gemini",
@@ -86,15 +90,25 @@
     ],
     "ocr_page_summary": "Page features a header with folio and chapter title. The main body contains printed Latin text with several superscript footnote anchors. Footnotes corresponding to the anchors are printed at the bottom of the page, organized in two columns but represented sequentially here.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0089",
   "page_num": 89,
   "part": "part1",
+  "printed_page_num": "68",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -104,13 +118,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "Romæ, ubi multi nobiles cum conjugibus et liberis bapti-",
         "text_ocr_original": "Romæ, ubi multi nobiles cum conjugibus et liberis bapti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -120,13 +143,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
-        "text_gold": "zati sunt.\"",
+        "text_gold": "zati sunt.”",
         "text_ocr_original": "zati sunt.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -136,13 +168,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "Illud vero plane ridiculum est, comperisse Lucium \"ex",
+        "text_gold": "Illud vero plane ridiculum est, comperisse Lucium “ex",
         "text_ocr_original": "Illud vero plane ridiculum est, comperisse Lucium \"ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -152,13 +193,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "legatis Cæsaris, senatores etiam aliquos Christianos factos",
         "text_ocr_original": "legatis Cæsaris, senatores etiam aliquos Christianos factos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -168,13 +218,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "esse, et inter alios Pertinacem quendam atque Trebellium.\"",
+        "text_gold": "esse, et inter alios Pertinacem quendam atque Trebellium.”",
         "text_ocr_original": "esse, et inter alios Pertinacem quendam atque Trebellium.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -184,20 +243,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "Neque enim alius fuit Pertinax iste, quam ille ipse qui",
         "text_ocr_original": "Neque enim alius fuit Pertinax iste, quam ille ipse qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0007",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 22,
             "footnote_id": "p0089_fn_001",
-            "char_offset": 22
+            "number": 1
           }
         ],
         "notes": "",
@@ -206,13 +274,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "sub Commodo legationem obiit in Britannia, eique postea",
         "text_ocr_original": "sub Commodo legationem obiit in Britannia, eique postea"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -222,13 +299,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "in imperio successit: quem Christianum factum fuisse",
         "text_ocr_original": "in imperio successit: quem Christianum factum fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -238,20 +324,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "nunc primum audimus. Sed ita res se habet. Legerat",
         "text_ocr_original": "nunc primum audimus. Sed ita res se habet. Legerat"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 34,
             "footnote_id": "p0089_fn_002",
-            "char_offset": 34
+            "number": 2
           }
         ],
         "notes": "",
@@ -260,13 +355,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "in Hectore Boethio Balæus, \"Lucium de Christianorum",
+        "text_gold": "in Hectore Boethio Balæus, “Lucium de Christianorum",
         "text_ocr_original": "in Hectore Boethio Balæus, \"Lucium de Christianorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -276,20 +380,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "pietate et miraculis, a Romanis in Britannia sub Trebellio",
         "text_ocr_original": "pietate et miraculis, a Romanis in Britannia sub Trebellio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 51,
             "footnote_id": "p0089_fn_003",
-            "char_offset": 51
+            "number": 3
           }
         ],
         "notes": "",
@@ -298,13 +411,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
-        "text_gold": "et Pertinace merentibus, permulta audisse.\" Id ille hunc",
+        "text_gold": "et Pertinace merentibus, permulta audisse.” Id ille hunc",
         "text_ocr_original": "et Pertinace merentibus, permulta audisse.\" Id ille hunc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -314,13 +436,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "in modum amplificat: \"Erat Lucius aliquantulum, ut",
+        "text_gold": "in modum amplificat: “Erat Lucius aliquantulum, ut",
         "text_ocr_original": "in modum amplificat: \"Erat Lucius aliquantulum, ut"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -330,13 +461,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "apparet, in Christo paupere cum Judæis scandalizatus.",
         "text_ocr_original": "apparet, in Christo paupere cum Judæis scandalizatus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -346,13 +486,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "Nam licet a centum et amplius annis propagata fuisset per",
         "text_ocr_original": "Nam licet a centum et amplius annis propagata fuisset per"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -362,13 +511,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Britanniam Christiana religio, ei nihilominus debito vide-",
         "text_ocr_original": "Britanniam Christiana religio, ei nihilominus debito vide-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -378,13 +536,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "batur carere splendore, quod illucusque administrata fu-",
         "text_ocr_original": "batur carere splendore, quod illucusque administrata fu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -394,13 +561,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "isset per solos pauperes, abjectos et simplices homines,",
         "text_ocr_original": "isset per solos pauperes, abjectos et simplices homines,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -410,13 +586,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "saltem non fulcita Romana authoritate. Quum audisset",
         "text_ocr_original": "saltem non fulcita Romana authoritate. Quum audisset"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -426,13 +611,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "igitur per Cæsaris legatos Trebellium et Pertinacem, Ro-",
         "text_ocr_original": "igitur per Cæsaris legatos Trebellium et Pertinacem, Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -442,13 +636,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "manorum illustres aliquot, acquiescente persecutione, illam",
         "text_ocr_original": "manorum illustres aliquot, acquiescente persecutione, illam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -458,13 +661,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
-        "text_gold": "admisisse; cogitabat aliquanto rem esse digniorem.\" Ista",
+        "text_gold": "admisisse; cogitabat aliquanto rem esse digniorem.” Ista",
         "text_ocr_original": "admisisse; cogitabat aliquanto rem esse digniorem.\" Ista"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -474,13 +686,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "negligentius Magdeburgensis historiæ collectores percur-",
         "text_ocr_original": "negligentius Magdeburgensis historiæ collectores percur-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -490,13 +711,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "rentes, ipsos legatos pro illustribus illis Romanis acce-",
         "text_ocr_original": "rentes, ipsos legatos pro illustribus illis Romanis acce-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -506,13 +736,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "perunt, a quibus religionem Christianam susceptam fuisse,",
         "text_ocr_original": "perunt, a quibus religionem Christianam susceptam fuisse,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -522,13 +761,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "Lucium per Cæsaris legatos audivisse voluit Balæus.",
         "text_ocr_original": "Lucium per Cæsaris legatos audivisse voluit Balæus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -538,13 +786,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Atque hæc vera origo est jocularis hujus fabellæ; quam",
         "text_ocr_original": "Atque hæc vera origo est jocularis hujus fabellæ; quam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -554,20 +811,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "velut oraculum quoddam ex Baronii tripode obtrudit nobis",
         "text_ocr_original": "velut oraculum quoddam ex Baronii tripode obtrudit nobis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 8,
             "footnote_id": "p0089_fn_004",
-            "char_offset": 8
+            "number": 4
           }
         ],
         "notes": "",
@@ -576,13 +842,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "Robertus Personius.",
         "text_ocr_original": "Robertus Personius."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -592,13 +867,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "Quid vero Lucium potissimum impulerit, ut Roma",
         "text_ocr_original": "Quid vero Lucium potissimum impulerit, ut Roma"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -608,13 +892,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "doctores fidei arcesseret, apud antiquiores non invenio.",
         "text_ocr_original": "doctores fidei arcesseret, apud antiquiores non invenio."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -624,13 +917,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
-        "text_gold": "In libro tantum Abingdoniensi lego; \"Lucium audita",
+        "text_gold": "In libro tantum Abingdoniensi lego; “Lucium audita",
         "text_ocr_original": "In libro tantum Abingdoniensi lego; \"Lucium audita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -640,13 +942,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "fama et sanctitate prædicatorum in civitate Romana tunc",
         "text_ocr_original": "fama et sanctitate prædicatorum in civitate Romana tunc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -656,13 +967,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "temporis degentium, nuncios suos cum literis suis paten-",
         "text_ocr_original": "temporis degentium, nuncios suos cum literis suis paten-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0089_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -672,7 +992,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
         "text_gold": "tibus ad venerabilem papam Eleutherium destinavisse",
@@ -690,7 +1010,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0089",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "68 BRITANNICARUM ECCLESIARUM CAP. IV.",
@@ -760,6 +1080,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "68"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

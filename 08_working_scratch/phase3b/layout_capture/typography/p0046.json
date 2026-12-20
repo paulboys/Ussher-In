@@ -1,0 +1,301 @@
+{
+  "page_id": "p0046",
+  "model": "gemini-3.1-pro-preview",
+  "page_note": "No significant differences found.",
+  "items": [
+    {
+      "id": "p0046_body_l0001",
+      "kind": "body",
+      "text": "CAP. II."
+    },
+    {
+      "id": "p0046_body_l0002",
+      "kind": "body",
+      "text": "De duodecim Philippi discipulis, et Josepho Arimathæensi, Glastoniensium mo-"
+    },
+    {
+      "id": "p0046_body_l0003",
+      "kind": "body",
+      "text": "nachorum traditiones; veterum nominibus fucatæ, et in Europæorum gene-"
+    },
+    {
+      "id": "p0046_body_l0004",
+      "kind": "body",
+      "text": "ralibus conciliis venditatæ."
+    },
+    {
+      "id": "p0046_body_l0005",
+      "kind": "body",
+      "text": "AD Glastoniensium monachorum, de Josepho Arima-"
+    },
+    {
+      "id": "p0046_body_l0006",
+      "kind": "body",
+      "text": "thæensi et ejus sociis, traditiones nunc venio: quas etsi"
+    },
+    {
+      "id": "p0046_body_l0007",
+      "kind": "body",
+      "text": "Normannorum adventu antiquiores non existimem, et pos-"
+    },
+    {
+      "id": "p0046_body_l0008",
+      "kind": "body",
+      "text": "teriorum temporum superstitionem plane redoleant; tamen"
+    },
+    {
+      "id": "p0046_body_l0009",
+      "kind": "body",
+      "text": "qualescunque sunt, ex Guilielmi Malmesburiensis de an-"
+    },
+    {
+      "id": "p0046_body_l0010",
+      "kind": "body",
+      "text": "tiquitate Glastoniensis ecclesiæ libello exhibere visum est."
+    },
+    {
+      "id": "p0046_body_l0011",
+      "kind": "body",
+      "text": "Sic igitur ille, præmissa præfatione ad Henricum Blesen-"
+    },
+    {
+      "id": "p0046_body_l0012",
+      "kind": "body",
+      "text": "sem, Henrici I. regis ex Adela sorore nepotem, Wintoni-"
+    },
+    {
+      "id": "p0046_body_l0013",
+      "kind": "body",
+      "text": "ensem tum episcopum et Glastoniensem abbatem, archæ-"
+    },
+    {
+      "id": "p0046_body_l0014",
+      "kind": "body",
+      "text": "ologiam suam ab apostolicis exorditur temporibus."
+    },
+    {
+      "id": "p0046_body_l0015",
+      "kind": "body",
+      "text": "\" Post Dominicæ resurrectionis gloriam, ascensionisque"
+    },
+    {
+      "id": "p0046_body_l0016",
+      "kind": "body",
+      "text": "triumphum, ac Spiritus paracliti de supernis missionem"
+    },
+    {
+      "id": "p0046_body_l0017",
+      "kind": "body",
+      "text": "(qui discipulorum corda temporalis pœnæ adhuc formidine"
+    },
+    {
+      "id": "p0046_body_l0018",
+      "kind": "body",
+      "text": "trepidantia replevit, scientiam omnium linguarum tribuendo)"
+    },
+    {
+      "id": "p0046_body_l0019",
+      "kind": "body",
+      "text": "erant omnes credentes simul cum mulieribus, et Maria matre"
+    },
+    {
+      "id": "p0046_body_l0020",
+      "kind": "body",
+      "text": "Jesu, ut Lucas narrat evangelista: et verbum Dei disse-"
+    },
+    {
+      "id": "p0046_body_l0021",
+      "kind": "body",
+      "text": "minabatur, crescebatque numerus credentium quotidie;"
+    },
+    {
+      "id": "p0046_body_l0022",
+      "kind": "body",
+      "text": "eratque omnibus cor unum et anima una. Invidiæ ergo"
+    },
+    {
+      "id": "p0046_body_l0023",
+      "kind": "body",
+      "text": "facibus accensi sacerdotes Judæorum cum Pharisæis et"
+    },
+    {
+      "id": "p0046_body_l0024",
+      "kind": "body",
+      "text": "Scribis, concitaverunt persecutionem in Ecclesia, interfi-"
+    },
+    {
+      "id": "p0046_body_l0025",
+      "kind": "body",
+      "text": "ciendo protomartyrem Stephanum, et fere a finibus suis"
+    },
+    {
+      "id": "p0046_body_l0026",
+      "kind": "body",
+      "text": "omnes procul pellentes. Hac igitur persecutionis procella"
+    },
+    {
+      "id": "p0046_body_l0027",
+      "kind": "body",
+      "text": "sæviente, dispersi credentes petierunt diversa regna terra-"
+    },
+    {
+      "id": "p0046_body_l0028",
+      "kind": "body",
+      "text": "rum a Domino sibi delegata, verbum salutis gentibus pro-"
+    },
+    {
+      "id": "p0046_body_l0029",
+      "kind": "body",
+      "text": "pinando. Sanctus autem Philippus, ut testatur Frecul-"
+    }
+  ],
+  "result": {
+    "p0046_body_l0001": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0002": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0003": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0004": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0005": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": [
+        "AD"
+      ]
+    },
+    "p0046_body_l0006": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0007": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0008": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0009": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0010": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0011": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0012": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0013": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0014": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0015": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0016": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0017": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0018": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0019": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0020": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0021": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0022": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0023": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0024": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0025": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0026": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0027": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0028": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    },
+    "p0046_body_l0029": {
+      "punct_diffs": [],
+      "italic_spans": [],
+      "smallcaps_spans": []
+    }
+  }
+}

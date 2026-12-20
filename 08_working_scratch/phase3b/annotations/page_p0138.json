@@ -5,24 +5,22 @@
       "body_line_id": "p0138_body_l0010",
       "footnote_id": "p0138_fn_001",
       "kind": "citation",
-      "marker_id": "1",
+      "marker_id": "s",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'93' as in 1687 ed. p.49 (PDF 70); 1639 ed. p.92 (PDF 121) has pag. 92.",
       "page_id": "p0138",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
-      "source_marginalia_line_ids": [
-        "p0138_marginalia_l0001"
-      ],
-      "source_region": "marginalia",
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
       "text_gold": "Vid. Jac. Sirmondi adventoriam; de ecclesiis suburbicar. cap. 4. pag. 93.",
-      "text_ocr_original": "Vid. Jac. Sirmondi adventoriam; de ecclesiis suburbicar. cap. 4. pag. 93.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": ""
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V edition comparison 2026-12-19: fn s: '93' as in 1687 ed. p.49 (PDF 70); 1639 ed. p.92 (PDF 121) has pag. 92.",
     "ocr_confidence_avg": 99.83,
     "ocr_confidence_min": 96,
     "ocr_engine": "gemini",
@@ -32,15 +30,25 @@
     ],
     "ocr_page_summary": "Standard early-modern scholarly edition page. Contains Latin and polytonic Greek. There is one footnote linked to the body text. Long 'ſ' is not used, indicating a somewhat later print date or modernized setting, but æ and œ are present. Following strict rules, I have transcribed as printed.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0138",
   "page_num": 138,
   "part": "part1",
+  "printed_page_num": "117",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -50,13 +58,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "mani imperii πολιτεία, quinque hic numeratas fuisse pro-",
         "text_ocr_original": "mani imperii πολιτεία, quinque hic numeratas fuisse pro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -66,13 +83,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "vincias: quinque metropolitanos, atque eorum cuique duo-",
         "text_ocr_original": "vincias: quinque metropolitanos, atque eorum cuique duo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -82,13 +108,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "decim subditos suffraganeos, inde eruit. Integrum illius",
         "text_ocr_original": "decim subditos suffraganeos, inde eruit. Integrum illius"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -98,13 +133,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "locum placet hic subjicere.",
         "text_ocr_original": "locum placet hic subjicere."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -114,13 +158,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "“Ad instantiam Lucii regis Britonum missi sunt ab",
         "text_ocr_original": "“Ad instantiam Lucii regis Britonum missi sunt ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -130,13 +183,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "Eleutherio papa, qui quasi quartus decimus fuit a beato",
         "text_ocr_original": "Eleutherio papa, qui quasi quartus decimus fuit a beato"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -146,13 +208,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "Petro, duo nobiles prædicatores in Britanniam majorem,",
         "text_ocr_original": "Petro, duo nobiles prædicatores in Britanniam majorem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -162,13 +233,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "Faganus scilicet et Duvianus: qui fidem Christi per uni-",
         "text_ocr_original": "Faganus scilicet et Duvianus: qui fidem Christi per uni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -178,20 +258,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "versam insulam a mari usque ad mare plantaverunt; et,",
         "text_ocr_original": "versam insulam a mari usque ad mare plantaverunt; et,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 5,
             "footnote_id": "p0138_fn_001",
-            "char_offset": 5
+            "number": 1
           }
         ],
         "notes": "",
@@ -200,13 +289,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "juxta provinciarum numerum quas tempore gentilitatis",
         "text_ocr_original": "juxta provinciarum numerum quas tempore gentilitatis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -216,13 +314,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "habuerat insula, quinque metropoles, singulas duodecim",
         "text_ocr_original": "habuerat insula, quinque metropoles, singulas duodecim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -232,13 +339,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "urbes, sicut olim habuerat, et suffraganeas totidem ha-",
         "text_ocr_original": "urbes, sicut olim habuerat, et suffraganeas totidem ha-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -248,13 +364,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "bentes ecclesias, ordine et numero competenti distinxe-",
         "text_ocr_original": "bentes ecclesias, ordine et numero competenti distinxe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -264,13 +389,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "runt. Juxta tomum enim Anacleti papæ, sicut in ponti-",
         "text_ocr_original": "runt. Juxta tomum enim Anacleti papæ, sicut in ponti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -280,13 +414,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "ficalibus Romanorum gestis et imperialibus continetur,",
         "text_ocr_original": "ficalibus Romanorum gestis et imperialibus continetur,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -296,13 +439,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "directum Galliarum episcopis; juxta statum Gentilium",
         "text_ocr_original": "directum Galliarum episcopis; juxta statum Gentilium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -312,13 +464,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "ante Christi adventum, Britannia habuit provincias numero",
         "text_ocr_original": "ante Christi adventum, Britannia habuit provincias numero"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -328,13 +489,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "quinque: Britanniam primam, Britanniam secundam, Fla-",
         "text_ocr_original": "quinque: Britanniam primam, Britanniam secundam, Fla-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -344,13 +514,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "viam, Maximiam, Valentiam. Prima dicta est occidentalis",
         "text_ocr_original": "viam, Maximiam, Valentiam. Prima dicta est occidentalis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -360,13 +539,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "pars insulæ: quia primum in illa Britones, Bruto et Co-",
         "text_ocr_original": "pars insulæ: quia primum in illa Britones, Bruto et Co-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -376,13 +564,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "rineo ducibus, applicuerunt; eaque primo a Corineo et",
         "text_ocr_original": "rineo ducibus, applicuerunt; eaque primo a Corineo et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -392,13 +589,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "suis occupata est et inhabitata. Britannia secunda, Can-",
         "text_ocr_original": "suis occupata est et inhabitata. Britannia secunda, Can-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -408,13 +614,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "tium: quod secundo a Bruto et suis fuit inhabitata. Tertia",
         "text_ocr_original": "tium: quod secundo a Bruto et suis fuit inhabitata. Tertia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -424,13 +639,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "Flavia, hoc est, flava; quæ dicitur et Mercia, quasi mercibus",
         "text_ocr_original": "Flavia, hoc est, flava; quæ dicitur et Mercia, quasi mercibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -440,13 +664,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "abundans: cujus caput est Londinum. Quarta Maximia, id",
         "text_ocr_original": "abundans: cujus caput est Londinum. Quarta Maximia, id"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -456,13 +689,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "est, Eboraca; ab imperatore Maximio dicta. Quinta Valen-",
         "text_ocr_original": "est, Eboraca; ab imperatore Maximio dicta. Quinta Valen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -472,13 +714,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "tia, ab imperatore Valente nuncupata. Albania, quæ nunc",
         "text_ocr_original": "tia, ab imperatore Valente nuncupata. Albania, quæ nunc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -488,13 +739,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "abusive scilicet Scotia dicitur. Sicque ordinatum a viris",
         "text_ocr_original": "abusive scilicet Scotia dicitur. Sicque ordinatum a viris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -504,13 +764,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "sanctis prædictis duobus fuerat, ut in occidentali insulæ",
         "text_ocr_original": "sanctis prædictis duobus fuerat, ut in occidentali insulæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -520,13 +789,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "parte, quæ et nunc adulterino vocabulo Wallia dicitur;",
         "text_ocr_original": "parte, quæ et nunc adulterino vocabulo Wallia dicitur;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -536,13 +814,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "proprie vero Cambria, a Cambro Bruti filio dicta, urbs",
         "text_ocr_original": "proprie vero Cambria, a Cambro Bruti filio dicta, urbs"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -552,13 +839,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "Legionum metropolis foret, XII. suffraganeos habens.",
         "text_ocr_original": "Legionum metropolis foret, XII. suffraganeos habens."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -568,13 +864,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "Dorobernia, quæ nunc Cantuaria dicitur, a Dur Britan-",
         "text_ocr_original": "Dorobernia, quæ nunc Cantuaria dicitur, a Dur Britan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -584,13 +889,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "nico, quod est aqua, quoniam aquis abundat, sic nuncu-",
         "text_ocr_original": "nico, quod est aqua, quoniam aquis abundat, sic nuncu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -600,13 +914,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
         "text_gold": "pata, metropolis ab australi Thamisiæ fluvii parte, XII.",
         "text_ocr_original": "pata, metropolis ab australi Thamisiæ fluvii parte, XII."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -616,13 +939,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 36,
         "text_gold": "suffraganeos habens. Eboraca, quæ nunc Eboracum di-",
         "text_ocr_original": "suffraganeos habens. Eboraca, quæ nunc Eboracum di-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0037",
         "marker_id": "",
         "markers": [],
@@ -632,13 +964,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 37,
         "text_gold": "citur, XII. suffraganeos habens. Et urbs quæ nunc",
         "text_ocr_original": "citur, XII. suffraganeos habens. Et urbs quæ nunc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0138_body_l0038",
         "marker_id": "",
         "markers": [],
@@ -648,7 +989,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 38,
         "text_gold": "Sancti Andreæ forsan dicitur, totidem suffraganeos ha-",
@@ -666,7 +1007,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0138",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 117",
@@ -691,6 +1032,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "117"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }
