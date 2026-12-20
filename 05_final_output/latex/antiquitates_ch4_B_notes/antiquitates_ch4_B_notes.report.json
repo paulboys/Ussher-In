@@ -1,0 +1,367 @@
+{
+  "warnings": [],
+  "split_spreads": [
+    "p0085 -> part 2",
+    "p0086 -> part 2",
+    "p0087 -> part 2",
+    "p0089 -> part 2",
+    "p0090 -> part 2",
+    "p0092 -> part 2",
+    "p0095 -> part 2"
+  ],
+  "normalisations": [],
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "translator_notes_file": "04_translation_work\\ab\\antiquitates_ch4\\reconciled\\translator_notes_final_candidate.jsonl",
+  "layout_markup_used": {
+    "confirmed": 0,
+    "proposed": 28
+  },
+  "derived_page_labels": [],
+  "anchor_split_sentences": [
+    "seg_p0086_s0001 -> 2 parts"
+  ],
+  "translator_notes": {
+    "printed": 54,
+    "numbered": [
+      {
+        "number": 1,
+        "segment_id": "seg_p0085_s0001",
+        "anchor": "Eleutherus",
+        "note": "The name is kept here as *Eleutherus*, but could equally be given as *Eleutherius*; the forms *Eluanum*, *Medwinum*, *Fagano* and *Derwiano* likewise keep their Latin stems. Only *Timotheo* is rendered by the familiar anglicized *Timothy*, and Aaron (Latin *Aarone*) is given in its standard English form."
+      },
+      {
+        "number": 2,
+        "segment_id": "seg_p0085_s0002",
+        "anchor": "by what authorities",
+        "note": "*Authoribus* can mean either the written “authors” Ussher is about to cite or the “authorities” (persons of influence) at whose prompting Lucius acted. “By what authorities” is a deliberate choice, rather than narrowing the sense to those who urged him on."
+      },
+      {
+        "number": 3,
+        "segment_id": "seg_p0085_s0003",
+        "anchor": "the faith and catholic baptism",
+        "note": "*Catholico* is ablative singular and agrees in form with the nearer noun *baptismo*, *fide* being feminine. An adjective standing with two nouns of different gender may take the form of the nearer while applying to both, so it may qualify *fide* as well; the English here follows the nearer noun."
+      },
+      {
+        "number": 4,
+        "segment_id": "seg_p0086_fn_001",
+        "anchor": "Another reading: impetrat",
+        "note": "*al.* here flags a variant reading: other manuscripts of Bede's Chronicle read *impetrat* ('he obtains'), the reading adopted in the modern standard text, while Ado of Vienne's Chronicle reads *petiit* ('he asked')."
+      },
+      {
+        "number": 5,
+        "segment_id": "seg_p0086_s0001",
+        "anchor": "from the provinces",
+        "note": "*e provinciis* goes with *abolenda*: the superstition is to be abolished out of the provinces, that is, expelled rather than regulated."
+      },
+      {
+        "number": 6,
+        "segment_id": "seg_p0087_fn_002",
+        "anchor": "Harpsfeld",
+        "note": "The name is printed *Harpsfeld* exactly as it stands in the Latin; the author is commonly known under the form \"Harpsfield,\" but the spelling of the source is kept. The remainder expands the abbreviated title *histor. ecclesiast. prim. sex centur.*"
+      },
+      {
+        "number": 7,
+        "segment_id": "seg_p0087_s0002",
+        "anchor": "are held to have been handed down",
+        "note": "Here *haberi*, the passive infinitive of *habere* in its sense \"to be reckoned, held, considered,\" governs the participle *prodita*; the English keeps this \"are held\" nuance rather than flattening the phrase into a simple \"were handed down,\" since the point is precisely the cardinal's claim about how the matter is regarded."
+      },
+      {
+        "number": 8,
+        "segment_id": "seg_p0088_s0001",
+        "anchor": "peace took hold of all the Churches",
+        "note": "Both *pacem* and *omnes Ecclesias* stand in the accusative within the clause governed by *occupavisse*, so the direction is not grammatically fixed; sense makes *pacem* the subject—peace seizing the Churches throughout the world—rather than the Churches as possessors of a peace, and the English is rendered accordingly."
+      },
+      {
+        "number": 9,
+        "segment_id": "seg_p0088_fn_002",
+        "anchor": "Bergomensis",
+        "note": "The Latin abbreviation *Bergom.* is expanded to *Bergomensis*, the byname (\"of Bergamo\") by which the chronicle's compiler is cited; here it stands as the author's name rather than as a mere place."
+      },
+      {
+        "number": 10,
+        "segment_id": "seg_p0088_s0002",
+        "anchor": "Jacobus Philippus Bergomensis",
+        "note": "The author's name is kept in its Latin form; *Bergomensi* is the adjective “of Bergamo,” the city with which this writer is conventionally identified, retained here rather than Englished."
+      },
+      {
+        "number": 11,
+        "segment_id": "seg_p0089_fn_001",
+        "anchor": "Life of Pertinax",
+        "note": "The Latin *in Pertinace* is an abbreviated citation, literally \"in Pertinax,\" naming the biography by its subject; the English supplies \"Life of\" to identify the work in full."
+      },
+      {
+        "number": 12,
+        "segment_id": "seg_p0089_fn_002",
+        "anchor": "History of the Scots",
+        "note": "The abbreviation *Scot.* expands to the genitive plural *Scotorum*, \"of the Scots\" — a people, not the country; hence \"History of the Scots\" rather than a \"Scottish\" or \"Scotland\" rendering, which would blur that the title names the nation's inhabitants."
+      },
+      {
+        "number": 13,
+        "segment_id": "seg_p0089_s0002",
+        "anchor": "along with the Jews",
+        "note": "The Latin *cum Judæis scandalizatus* is here taken as accompaniment, \"along with the Jews\" — that is, taking offence together with them. The alternative reads *cum* as resemblance, \"like the Jews.\""
+      },
+      {
+        "number": 14,
+        "segment_id": "seg_p0089_s0003",
+        "anchor": "Caesar's legates, Trebellius and Pertinax",
+        "note": "The accusatives *Trebellium et Pertinacem* stand in apposition to *legatos*, marking these two as Caesar's legates; the subject of *admisisse* is a separate group, *Romanorum illustres aliquot*, the illustrious Romans who embraced the faith. Collapsing the two — taking the legates for the Romans — is precisely the misreading the passage goes on to charge against the Magdeburg compilers."
+      },
+      {
+        "number": 15,
+        "segment_id": "seg_p0089_fn_004",
+        "anchor": "Persons",
+        "note": "*Person.* abbreviates the name of the author Robert Persons; *de Angl. convers.* abbreviates *de Anglorum conversione*, rendered as the English title."
+      },
+      {
+        "number": 16,
+        "segment_id": "seg_p0089_s0004",
+        "anchor": "Robert Persons",
+        "note": "The Latin Latinizes the name as *Robertus Personius*; the English prints the standard modern form of the surname, \"Persons.\""
+      },
+      {
+        "number": 17,
+        "segment_id": "seg_p0089_s0006",
+        "anchor": "earnestly entreating",
+        "note": "The Latin *attentius* is a comparative ('more earnestly'); the English renders it plainly as \"earnestly,\" so the comparative force is not shown, whereas *devotissime* ('most devoutly') keeps its superlative force."
+      },
+      {
+        "number": 18,
+        "segment_id": "seg_p0090_s0001",
+        "anchor": "after death was restored to life",
+        "note": "*Vita … functum* normally means \"dead.\" Here the context requires the opposite, \"having life after death.\" The odd phrasing is likely a play on *defunctum*, helped by the leonine rhyme."
+      },
+      {
+        "number": 19,
+        "segment_id": "seg_p0090_s0002",
+        "anchor": "the fathers who made many gods",
+        "note": "The relative *Qui* is masculine plural nominative, so it attaches to *patrum* (the fathers) and not to the feminine *traditiones* (traditions); the fathers, not their traditions, are those \"who made many gods.\""
+      },
+      {
+        "number": 20,
+        "segment_id": "seg_p0090_s0003",
+        "anchor": "empty answers in them to its own adherents",
+        "note": "*respondet* means \"answers, responds\"—the oracular voice of the demon speaking *in illis*, through the wooden idols; *Vana* (\"empty things\") is its object, here \"empty answers.\" *suis membris* is a dative, \"to its own members,\" taken as \"to its own adherents,\" those belonging to the demon."
+      },
+      {
+        "number": 21,
+        "segment_id": "seg_p0090_s0004",
+        "anchor": "union with Christ",
+        "note": "The genitive *Christi* with *unio* could in principle mean the union Christ himself possesses, but it is taken here as an objective genitive, \"union with Christ.\" The following simile, in which we are joined as members to Christ as their head (*tanquam Membra suo capiti*), confirms this sense."
+      },
+      {
+        "number": 22,
+        "segment_id": "seg_p0090_s0005",
+        "anchor": "the pope gave thanks to his God",
+        "note": "The Latin has only a participle, *gratias agens*, whose subject (the pope, as *Deo suo* shows) is not the subject of any main verb: *placuit* that follows is impersonal. The construction is anacoluthic, a common looseness in medieval Latin. In the modern edition of the *Liber Landavensis* text the clause stands as a sentence on its own, ending at *festinabat*. The translation supplies a finite verb."
+      },
+      {
+        "number": 23,
+        "segment_id": "seg_p0091_fn_001",
+        "anchor": "century 1",
+        "note": "The abbreviation *centur.* expands to \"century\" (Latin *centuria*), the division by which Bale grouped British writers in hundreds, not a book; *cap. 27, 28* lists two separate chapters."
+      },
+      {
+        "number": 24,
+        "segment_id": "seg_p0091_s0001",
+        "anchor": "Elvan Avalonius and Medwin Belgius",
+        "note": "The genitives *Avalonii* and *Belgii* are the Latinized surnames Avalonius and Belgius, not place-names: a place-name would take the form *Avaloniae* (as printed just below in *quod Avaloniae... plantaverit*). Hence these are personal surnames, and *Belgii* does not mean “of Belgium.”"
+      },
+      {
+        "number": 25,
+        "segment_id": "seg_p0091_s0002",
+        "anchor": "surname Elvanus Avallonius",
+        "note": "The verb *cognominat* takes two accusatives, *Elvanum* and *Avallonium*: it gives the one man Elvanus the byname \"Avallonius,\" and does not name two people. *Avallonium* is here a plain epithet, so it is printed without quotation marks."
+      },
+      {
+        "number": 26,
+        "segment_id": "seg_p0092_s0001",
+        "anchor": "at Granta or Cambridge",
+        "note": "The Latin sets *Grantæ* and *Cantabrigiæ* side by side as two names for the one place, and elsewhere uses each singly (*Grantæ*, *Cantabrigiæ*); the edition keeps both forms as written rather than levelling them to a single \"Cambridge.\""
+      },
+      {
+        "number": 27,
+        "segment_id": "seg_p0092_s0002",
+        "anchor": "under Hadrian’s rule",
+        "note": "The editions of 1639 (p. 51) and 1687 (p. 28) have *Hadriano enim imperante*, \"for under Hadrian's rule\": the words of Eusebius are given as proof of the sentence before. Elrington leaves out *enim*."
+      },
+      {
+        "number": 28,
+        "segment_id": "seg_p0092_s0002",
+        "anchor": "of all others",
+        "note": "Ussher's Latin set beside the Greek reads *aliorum omnium* (\"of all others\") and supplies no equivalent for the Greek ἀοίκων (\"homeless\"); so no separate class of homeless peoples appears here."
+      },
+      {
+        "number": 29,
+        "segment_id": "seg_p0093_s0001",
+        "anchor": "they remained",
+        "note": "The subject of *permansisse* is the neuter plural *præcepta Christi*, so \"they\" means the precepts of Christ, not the Britons. The verb is Gildas's own (*permansere*, *De Excidio* 9). Ussher puts it into indirect speech after *asserit*, which is why it stands outside the quotation marks while the quoted words in between are Gildas's exact text."
+      },
+      {
+        "number": 30,
+        "segment_id": "seg_p0094_fn_002",
+        "anchor": "generation 6",
+        "note": "Latin *generat.* abbreviates *generatio*: Nauclerus's chronicle is divided into numbered *generationes* (\"generations\"), so this is a structural reference to the sixth such division of the work, not a span of years or descent."
+      },
+      {
+        "number": 31,
+        "segment_id": "seg_p0093_s0002",
+        "anchor": "the church of Chur",
+        "note": "*Curiensi* is the adjective of *Curia*, the Latin name for the Swiss town of Chur (Coire); it is rendered here by that town's modern name rather than transliterated."
+      },
+      {
+        "number": 32,
+        "segment_id": "seg_p0094_s0001",
+        "anchor": "Eleutherius the pope",
+        "note": "The quoted martyrology reads *Eleutherii papæ* (Eleutherius), whereas Ussher's own prose just above writes *Eleutherum* (Eleutherus); both spellings of the pope's name are kept here, following the Latin exactly outside and inside the quotation."
+      },
+      {
+        "number": 33,
+        "segment_id": "seg_p0094_fn_003",
+        "anchor": "Demochares",
+        "note": "The Latin gives only the abbreviated form *Demochar.*, here expanded to the author's name *Demochares*; the title *de Missa* carries no quotation marks in the Latin and is left unmarked accordingly."
+      },
+      {
+        "number": 34,
+        "segment_id": "seg_p0094_s0002",
+        "anchor": "is recorded to have been baptized",
+        "note": "In the Latin printed here the quotation closes after *ab hoc Marcello*. The editions of 1639 (p. 53) and 1687 (p. 29) also set *baptizatus* in italics, as a word of the source. Only \"or Marcellinus, bishop of Tongeren as well as of Trier\" and \"is recorded\" are Ussher's."
+      },
+      {
+        "number": 35,
+        "segment_id": "seg_p0095_s0001",
+        "anchor": "Dinan and Fagan and Aaron",
+        "note": "These names stand uninflected here, whereas the later quotations decline the same missionaries (*Faganum et Dimianum*, *Fagano et Damiano*); the English preserves each source's own form, so one pair of preachers recurs under varying spellings across the authorities Ussher cites."
+      },
+      {
+        "number": 36,
+        "segment_id": "seg_p0095_s0001",
+        "anchor": "namely Faganus and Damianus",
+        "note": "The 1639 edition (p. 53) has *Fuganum* here; Elrington follows that of 1687 (p. 29). *Fuganus* is one of the forms that Ussher lists below."
+      },
+      {
+        "number": 37,
+        "segment_id": "seg_p0095_s0002",
+        "anchor": "the seventh of the Kalends of June",
+        "note": "The Latin *ad VII. Kalendas Junii* keeps the Roman dating formula, which the English preserves literally as the seventh of the Kalends of June rather than converting it to a modern calendar date."
+      },
+      {
+        "number": 38,
+        "segment_id": "seg_p0095_s0002",
+        "anchor": "John Gerbrand of Leiden",
+        "note": "The Latin has *Gerbandus*, a misprint for *Gerbrandus* already in the 1687 edition (p. 29); that of 1639 does not name him here. His book is cited in chapter III, for the same place, as the Belgic Chronicle."
+      },
+      {
+        "number": 39,
+        "segment_id": "seg_p0095_s0003",
+        "anchor": "attributed to Blessed Patrick",
+        "note": "The abbreviation *B.* stands for *Beatus*, 'Blessed,' and is kept distinct here from *charta sancti Patricii*, 'the charter of Saint Patrick,' earlier in the passage. The English preserves this deliberate difference between *sanctus* ('Saint') and *beatus* ('Blessed') rather than levelling both to 'Saint.'"
+      },
+      {
+        "number": 40,
+        "segment_id": "seg_p0096_fn_001",
+        "anchor": "envoys",
+        "note": "Here the Latin *oratoribus* denotes not public speakers but the king's diplomatic representatives at the council; \"envoys\" conveys this sense, whereas \"orators\" would read as misleadingly archaic."
+      },
+      {
+        "number": 41,
+        "segment_id": "seg_p0096_fn_002",
+        "anchor": "[calls them]",
+        "note": "The accusatives *Fugatium et Damianum* have no finite verb in the Latin; they depend on an unexpressed verb of naming. The words in brackets are an editorial supply, not present in the Latin."
+      },
+      {
+        "number": 42,
+        "segment_id": "seg_p0096_fn_003",
+        "anchor": "Blessed Mary",
+        "note": "The abbreviated *B.* stands for *Beatæ* ('Blessed'), hence 'Blessed Mary'; it does not stand for *Sanctæ*, which would give 'St. Mary'."
+      },
+      {
+        "number": 43,
+        "segment_id": "seg_p0096_s0001",
+        "anchor": "was so named",
+        "note": "The verb *nuncupatum fuisse* means \"to have been called by this name\", referring back to Dwywan/Duvianus just discussed; \"so\" marks that reference. Without it, \"named\" could be mistaken for \"appointed\", a sense the Latin does not carry here."
+      },
+      {
+        "number": 44,
+        "segment_id": "seg_p0096_s0001",
+        "anchor": "having investigated the matter more diligently, I found it to be false",
+        "note": "The speaker here (\"I found\", *comperi*) is Ussher, not his editor Elrington. In the main text of the 1639 edition (pp. 54–55) Ussher offers two names, Dwywan or *Derwianus*, and says that a parish church in Somerset dedicated to this man's memory still keeps the second. In the additions and corrections at the end of the same edition (pp. 976–977) he replaced that passage with the one translated here: on closer inquiry, church and village are named after the British St. Decuman, not, as Stow had persuaded him, after St. Deruvian. He also doubts Harpsfield's report of a church in Wales, which was hearsay. Elrington (pp. 75–76) prints this corrected text. The 1687 edition (p. 30) kept the older claim and supported it with Stow and Harpsfield, though its margin identifies the Somerset church as St. Decuman's."
+      },
+      {
+        "number": 45,
+        "segment_id": "seg_p0097_fn_002",
+        "anchor": "Ecclesiastical History of England",
+        "note": "The abbreviations expand to *Historia ecclesiastica Anglicana*. The adjective *Anglican.* is territorial (\"of England\"), not the ethnic *gentis Anglorum* (\"of the English people\"); it names the realm, not the race."
+      },
+      {
+        "number": 46,
+        "segment_id": "seg_p0097_s0001",
+        "anchor": "a great many gods",
+        "note": "*plurimorum* is the superlative of *multus*, meaning \"very many\" or \"a great many,\" not simply \"many\"; the English keeps this intensive force, marking that the temples honoured an abundance of pagan gods now rededicated to the one God."
+      },
+      {
+        "number": 47,
+        "segment_id": "seg_p0098_fn_001",
+        "anchor": "in large part",
+        "note": "*Magna ex parte* is taken adverbially (\"in large part\"), describing how Britain began to profess the faith, rather than as a partitive of *Britannia* (\"a large part of Britain\"); the word order and *profiteri cœpit* favour the adverbial reading."
+      },
+      {
+        "number": 48,
+        "segment_id": "seg_p0097_s0002",
+        "anchor": "had been driven out",
+        "note": "*Diis gentilium expulsis et superstitionibus multis* is an ablative absolute, a self-contained passive construction; hence \"had been driven out,\" rather than an active \"driving out\" with those who baptized as the agents."
+      },
+      {
+        "number": 49,
+        "segment_id": "seg_p0098_s0001",
+        "anchor": "the water of the sacred stream",
+        "note": "*Gurgitis* here denotes a flood or flowing water, not a still vessel, so *sacri gurgitis unda* is given as \"the water of the sacred stream\"; \"font\" is defensible in the baptismal sense but would narrow that image."
+      },
+      {
+        "number": 50,
+        "segment_id": "seg_p0098_s0002",
+        "anchor": "the true washing",
+        "note": "*Lavacrum* is a bath or washing, here the cleansing of baptism; the English accordingly renders it as 'washing' rather than as a vessel such as a laver or font."
+      },
+      {
+        "number": 51,
+        "segment_id": "seg_p0098_s0003",
+        "anchor": "orders the distinct cities",
+        "note": "*urbes* is rendered literally as \"cities\"; though the context is ecclesiastical, the Latin has no word for \"sees.\" Likewise *distinctas* means simply \"distinct, separate,\" and carries no sense of cities arranged in grades or ranks."
+      },
+      {
+        "number": 52,
+        "segment_id": "seg_p0098_s0004",
+        "anchor": "Eleutherus",
+        "note": "The Latin prints the clipped form *Eleuther*; the English gives the regular Latin nominative \"Eleutherus.\" Likewise the names *Faganum et Diwanum*, accusative objects of *misit* (\"sent\"), appear in their nominative citation forms, since English does not mark case."
+      },
+      {
+        "number": 53,
+        "segment_id": "seg_p0098_s0006",
+        "anchor": "of the blessed Nativity",
+        "note": "*beati Partus* is a genitive dating formula, literally \"of the blessed Birth\"; \"of\" renders the case directly, whereas \"from\" or \"after\" would read into it a relation the Latin states only by implication. *Partus* here means the Nativity."
+      },
+      {
+        "number": 54,
+        "segment_id": "seg_p0099_s0002",
+        "anchor": "from the temples of the gods",
+        "note": "The preposition *de* in *de templis Deorum statuerunt ecclesias* is rendered literally (\"from the temples of the gods they established churches\"). The Latin leaves open whether the old temples were physically converted into churches or whether churches were simply founded in their place."
+      }
+    ]
+  },
+  "pages": 15,
+  "spreads": 22,
+  "source": "segments_sentences_xpage_reconciled_ch4.jsonl",
+  "cpl": 66,
+  "capacity": 40.0,
+  "compile": {
+    "compiled": true,
+    "pages": 54,
+    "spread_pages": 44,
+    "spread_pages_expected": 44,
+    "page_check": "ok",
+    "overfull_hbox": 9,
+    "missing_glyphs": [],
+    "undefined_refs": 0
+  }
+}

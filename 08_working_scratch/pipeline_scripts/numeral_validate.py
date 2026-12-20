@@ -24,6 +24,30 @@ Roman numerals length>=2 only: ``I`` collides with the English pronoun.
 The narrow loss (citations of ``cap. I``) is worth the false-positive
 suppression; ordinal stems still catch ``primum``.
 
+More sense-collision guards (same spirit as the "non" trap; each dominated by
+a non-numeral sense in this genre):
+  * ``secundum`` — the preposition "according to" (``secundum quod ...``), not
+    the ordinal 2. Skipped (``_ORDINAL_STOPWORDS``).
+  * ``primas`` — "primas, primatis" = primate/chief (noun), not "first". Skipped.
+  * ``una`` — overwhelmingly the adverb "together" (``una cum``, ``una sunt
+    collectae``), not the cardinal "one". Skipped (``_CARDINAL_STOPWORDS``).
+
+Latin compounds (``latin_compounds``): the Latin often spells out components the
+English contracts. Additive ``secundo et octogesimo`` (2+80) = 82, ``viginti
+tres`` = 23; multiplicative ``bis sex`` (2*6) = 12. When the English renders the
+TOTAL, the components are forgiven rather than each flagged as missing.
+
+Ranges (English side): "sec. 49, 50, 51, 52" in the Latin is correctly rendered
+"sections 49–52" by some models; a numeric range X–Y (span-capped) is expanded to
+cover every integer between its endpoints, so the interior values do not flag.
+
+Known limitation: large numbers built with "hundred"/"thousand" are not fully
+parsed on either side. ``mille ... et centum annos`` ("eleven hundred years")
+and ``centum et quatuor millibus`` ("one hundred and four thousand") therefore
+raise flags even when the English is correct — an English-extraction gap, not a
+model error. Left for human adjudication rather than a fragile large-number
+parser tuned on the evaluation chapter.
+
 Output
 ------
 Per-flag JSON lines, schema parallel to ``glossary_validate.py``:
@@ -77,11 +101,51 @@ _LATIN_ORDINAL_STEMS: list[tuple[str, int]] = [
     (r"decim",   10),
     (r"undecim", 11),
     (r"duodecim",12),
+    # Tens and hundreds ordinals — needed so citation dates like "secundo et
+    # octogesimo" (82nd) decompose into 2 + 80, which the compound handler then
+    # recognises as 82 when the English contracts it.
+    (r"vigesim", 20), (r"vicesim", 20),
+    (r"trigesim", 30), (r"tricesim", 30),
+    (r"quadragesim", 40),
+    (r"quinquagesim", 50),
+    (r"sexagesim", 60),
+    (r"septuagesim", 70),
+    (r"octogesim", 80),
+    (r"nonagesim", 90),
+    (r"centesim", 100),
 ]
 _LATIN_ORDINAL_RE = [
     (re.compile(rf"\b({stem}{_ORD_END})\b", re.IGNORECASE), val)
     for stem, val in _LATIN_ORDINAL_STEMS
 ]
+
+# Surface forms that match an ordinal stem+ending but are overwhelmingly NOT
+# numerals in this corpus. "secundum" is the very common preposition ("according
+# to", "secundum quod ...") whose accusative collides with the ordinal secundus;
+# the preposition dominates, so we skip the bare "-um" form. (Recall cost: a rare
+# "librum secundum" = "the second book"; citations use "secundo"/Roman anyway.)
+# Mirrors the existing "non" (=not) vs "nonus" (=ninth) guard.
+_ORDINAL_STOPWORDS = {
+    "secundum",  # preposition "according to"
+    "primas",    # "primas, primatis" = primate/chief (noun), not "first" (acc. pl.)
+}
+
+# Cardinal surface forms dominated by a non-numeral sense in this genre.
+# "una" is overwhelmingly the adverb "together" (una sunt collectae, una cum);
+# the counting sense "one" (fem.) is rare and low-stakes for value 1.
+_CARDINAL_STOPWORDS = {"una"}
+
+# Adverbial multipliers: "bis sex" = 2*6 = 12. Only consulted when a numeral
+# follows immediately, so a stray "ter" elsewhere never triggers a false total.
+_MULTIPLIER = {
+    "bis": 2, "ter": 3, "quater": 4,
+    "quinquies": 5, "sexies": 6, "septies": 7,
+    "octies": 8, "novies": 9, "decies": 10,
+}
+_MULT_RE = re.compile(
+    r"\b(" + "|".join(sorted(_MULTIPLIER, key=len, reverse=True)) + r")\b",
+    re.IGNORECASE,
+)
 
 # Cardinal Latin numbers. Multiple inflected forms per lemma; uncommon in
 # this corpus (citations use Arabic/Roman) but cheap to cover.
@@ -145,10 +209,61 @@ def extract_latin_numerals(text: str) -> list[tuple[int, str]]:
             found.append((v, m.group(0)))
     for rx, val in _LATIN_ORDINAL_RE:
         for m in rx.finditer(text):
+            if m.group(1).lower() in _ORDINAL_STOPWORDS:
+                continue
             found.append((val, m.group(1)))
     for m in _LATIN_CARDINAL_RE.finditer(text):
+        if m.group(1).lower() in _CARDINAL_STOPWORDS:
+            continue
         found.append((_LATIN_CARDINALS[m.group(1).lower()], m.group(1)))
     return found
+
+
+def _numerals_with_pos(text: str) -> list[tuple[int, int, int]]:
+    """Extracted numerals as (start, end, value), position-sorted, for compound
+    detection. Applies the same secundum stopword guard as extraction."""
+    items: list[tuple[int, int, int]] = []
+    for m in _DIGIT_RE.finditer(text):
+        items.append((m.start(), m.end(), int(m.group(1))))
+    for m in _ROMAN_RE.finditer(text):
+        v = roman_to_int(m.group(0))
+        if v is not None:
+            items.append((m.start(), m.end(), v))
+    for rx, val in _LATIN_ORDINAL_RE:
+        for m in rx.finditer(text):
+            if m.group(1).lower() in _ORDINAL_STOPWORDS:
+                continue
+            items.append((m.start(), m.end(), val))
+    for m in _LATIN_CARDINAL_RE.finditer(text):
+        if m.group(1).lower() in _CARDINAL_STOPWORDS:
+            continue
+        items.append((m.start(), m.end(), _LATIN_CARDINALS[m.group(1).lower()]))
+    items.sort()
+    return items
+
+
+def latin_compounds(text: str) -> list[tuple[int, list[int]]]:
+    """Return (total, [component values]) for Latin compound numerals.
+
+    Additive: two adjacent numerals joined only by whitespace or "et/ac/atque"
+    ("secundo et octogesimo" = 2 + 80 = 82; "viginti tres" = 23). Multiplicative:
+    an adverbial multiplier immediately before a numeral ("bis sex" = 12). These
+    are the forms where the Latin spells out components the English contracts to a
+    single number, which would otherwise flag each component as "missing".
+    """
+    out: list[tuple[int, list[int]]] = []
+    items = _numerals_with_pos(text)
+    for a, b in zip(items, items[1:]):
+        gap = text[a[1]:b[0]]
+        if re.fullmatch(r"\s*(?:et|ac|atque)?\s*", gap, re.IGNORECASE):
+            out.append((a[2] + b[2], [a[2], b[2]]))
+    for m in _MULT_RE.finditer(text):
+        mult = _MULTIPLIER[m.group(1).lower()]
+        for start, _end, val in items:
+            if start >= m.end() and re.fullmatch(r"\s*", text[m.end():start]):
+                out.append((mult * val, [val]))
+                break
+    return out
 
 
 # ---------- English number extraction ----------
@@ -212,6 +327,15 @@ def extract_english_numerals(text: str) -> set[int]:
         v = roman_to_int(m.group(0))
         if v is not None:
             values.add(v)
+
+    # Numeric ranges: "sections 49-52", "pp. 317-318" cover every integer between
+    # the endpoints. The Latin often ENUMERATES (49, 50, 51, 52) what the English
+    # CONTRACTS to a range, which would otherwise flag the interior values as
+    # missing. Span-capped so a pathological "1-1000" cannot flood the set.
+    for m in re.finditer(r"\b(\d+)\s*[-–—]\s*(\d+)\b", work):
+        a, b = int(m.group(1)), int(m.group(2))
+        if a < b and b - a <= 60:
+            values.update(range(a, b + 1))
 
     # Compounds first. Add the SUM and both COMPONENTS — Latin often
     # expresses 23 as "viginti et tres" (two discrete values 20 + 3),
@@ -371,9 +495,17 @@ def validate(segments_path: Path, *,
             continue
         win_en = window_english(seg)
         en_values = extract_english_numerals(win_en)
+        # Latin compounds the English may contract: if the Latin spells "secundo
+        # et octogesimo" (2+80) or "bis sex" (2*6) and the English renders the
+        # total (82 / 12), forgive the components so they don't flag as missing.
+        forgiven: set[int] = set()
+        for total, comps in latin_compounds(seg["latin"]):
+            if total in en_values:
+                forgiven.add(total)
+                forgiven.update(comps)
         seen_pairs: set[tuple[int, str]] = set()
         for value, token in latin_nums:
-            if value in en_values:
+            if value in en_values or value in forgiven:
                 continue
             # Translator preserved the Latin token verbatim (proper name
             # like "Secundus of Abula", or untranslated technical term).

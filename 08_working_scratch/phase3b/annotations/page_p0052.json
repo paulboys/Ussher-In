@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "l",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'Molorio' is as printed (Malorius at l.12). 1687 and Ussher's additions to 1639 (p.973) have 'Malorio', so 'Molorio' is Elrington's misprint.",
       "page_id": "p0052",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "m",
       "marker_number": 2,
-      "notes": "",
+      "notes": "1687 ed. p.10 (PDF 31) has 989, as in Elrington; the 1639 additions (p.973) have 980. Forcadel was not consulted.",
       "page_id": "p0052",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -43,7 +43,7 @@
       "kind": "citation",
       "marker_id": "n",
       "marker_number": 3,
-      "notes": "",
+      "notes": "Long s made plain s, as printed.",
       "page_id": "p0052",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -52,7 +52,7 @@
         "p0052_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Id. ibid. pag. 1002. Vid. Jacob. Valdesium, de dignitate Hispaniæ, cap. 16. ſec. 12.",
+      "text_gold": "Id. ibid. pag. 1002. Vid. Jacob. Valdesium, de dignitate Hispaniæ, cap. 16. sec. 12.",
       "text_ocr_original": "Id. ibid. pag. 1002. Vid. Jacob. Valdeſium, de dignitate Hiſpaniæ, cap."
     },
     {
@@ -61,7 +61,7 @@
       "kind": "citation",
       "marker_id": "o",
       "marker_number": 4,
-      "notes": "",
+      "notes": "Long s made plain s, as printed.",
       "page_id": "p0052",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -70,13 +70,17 @@
         "p0052_marginalia_l0005"
       ],
       "source_region": "marginalia",
-      "text_gold": "Ex Joſepho, lib. 8. Antiquit. Judaic. cap. 2.",
+      "text_gold": "Ex Josepho, lib. 8. Antiquit. Judaic. cap. 2.",
       "text_ocr_original": "Ex Joſepho, lib. 8. Antiquit. Judaic. cap. 2."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:23:09+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.8: Long s made plain s, as printed. 'inveniri' is as printed; 1639 ed. p.17 (PDF 46) has invenire.; l.12: 'Malorius' is as printed; 1639 ed. p.17 (PDF 46) has Mailorius.; l.15: Long s made plain s, as printed.; l.16: Long s made plain s, as printed.; fn l: 'Molorio' is as printed (Malorius at l.12).; fn n: Long s made plain s, as printed.; fn o: Long s made plain s, as printed.; joined letters (ﬁ, ﬀ, ﬃ) made plain at l.16, l.23 Chapter II edition comparison 2026-12-19: l.8: 1639 ed. p.17 (PDF 46) has 'invenire non potui' ('I could not find'), the regular Latin; 'inveniri' is already in 1687 ed. p.9 (PDF 30). l.14: The text from 'partem enim pretiosissimi' to p53 l.9 'construxerunt' is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.973, PDF 1006) and in 1687 ed. p.9 (PDF 30). It replaces this sentence in 1639 ed. p.18 (PDF 47): 'Pretiosissimum enim illum sanguinem, quem in Cruce effudit Servator noster, nescio ubi repositum, Arthurem invenisse fingit; additis aliis non minus prodigiosis narrationibus, quarum meminisse piget pudetque.' fn l: 1687 and Ussher's additions to 1639 (p.973) have 'Malorio', so 'Molorio' is Elrington's misprint. fn m: 1687 ed. p.10 (PDF 31) has 989, as in Elrington; the 1639 additions (p.973) have 980. Forcadel was not consulted.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -96,6 +100,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -112,6 +125,15 @@
         "text_ocr_original": "dicitur ſcutella lata, et aliquantulum profunda, in qua"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -128,6 +150,15 @@
         "text_ocr_original": "pretioſæ dapes cum ſuo jure divitibus ſolent apponi, gra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -144,6 +175,15 @@
         "text_ocr_original": "datim unus morſellus poſt alium in diverſis ordinibus; et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -160,6 +200,15 @@
         "text_ocr_original": "dicitur vulgari nomine Graal, quia grata et acceptabilis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -176,6 +225,15 @@
         "text_ocr_original": "eſt, in ea comedenti, tum propter continens, quia forte"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -192,6 +250,15 @@
         "text_ocr_original": "argentea eſt, vel de alia pretioſa materia; tum propter"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -208,10 +275,19 @@
         "text_ocr_original": "contentum, id eſt, ordinem multiplicem dapum pretioſa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0008",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Long s made plain s, as printed. 'inveniri' is as printed; 1639 ed. p.17 (PDF 46) has invenire. 1639 ed. p.17 (PDF 46) has 'invenire non potui' ('I could not find'), the regular Latin; 'inveniri' is already in 1687 ed. p.9 (PDF 30).",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -220,10 +296,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
-        "text_gold": "rum. Hanc hiſtoriam Latine scriptam inveniri non potui:",
+        "text_gold": "rum. Hanc historiam Latine scriptam inveniri non potui:",
         "text_ocr_original": "rum. Hanc hiſtoriam Latine ſcriptam inveniri non potui:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -240,6 +325,15 @@
         "text_ocr_original": "ſed tantum Gallice ſcripta habetur a quibuſdam proce-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -256,6 +350,15 @@
         "text_ocr_original": "ribus, nec facile (ut aiunt) inveniri poteſt.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -272,10 +375,19 @@
         "text_ocr_original": "Multa vero inde in fabuloſa regis Arthuri acta, lingua"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0012",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Malorius' is as printed; 1639 ed. p.17 (PDF 46) has Mailorius.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -288,6 +400,15 @@
         "text_ocr_original": "Anglicana a ſe edita, tranſtulit Thomas Malorius: qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -304,16 +425,25 @@
         "text_ocr_original": "Sangreal vocem hic uſurpat, ad ſanguinis realis notionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 26,
             "footnote_id": "p0052_fn_001",
-            "char_offset": 26
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "The text from 'partem enim pretiosissimi' to p53 l.9 'construxerunt' is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.973, PDF 1006) and in 1687 ed. p.9 (PDF 30). It replaces this sentence in 1639 ed. p.18 (PDF 47): 'Pretiosissimum enim illum sanguinem, quem in Cruce effudit Servator noster, nescio ubi repositum, Arthurem invenisse fingit; additis aliis non minus prodigiosis narrationibus, quarum meminisse piget pudetque.'",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -326,10 +456,19 @@
         "text_ocr_original": "proxime accedentem; partem enim pretioſiſſimi ſangui-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0015",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Long s made plain s, as printed.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -338,14 +477,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "nis Servatoris nostri repoſitum hic fuisse fingit: sive in",
+        "text_gold": "nis Servatoris nostri repositum hic fuisse fingit: sive in",
         "text_ocr_original": "nis Servatoris noſtri repoſitum hic fuiſſe fingit: ſive in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0016",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Long s made plain s, as printed.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -354,17 +502,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "cruce eﬀusi, sive ex suprema Chriſti cœna reservati: de",
+        "text_gold": "cruce effusi, sive ex suprema Christi cœna reservati: de",
         "text_ocr_original": "cruce eﬀuſi, ſive ex ſuprema Chriſti cœna reſervati: de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 36,
             "footnote_id": "p0052_fn_002",
-            "char_offset": 36
+            "number": 2
           }
         ],
         "notes": "",
@@ -380,6 +537,15 @@
         "text_ocr_original": "qua Stephanus Forcatulus: “ Britanni ſacræ illius cœnæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -396,6 +562,15 @@
         "text_ocr_original": "pignus ac teſtimonium ſecum attuliſſe Joſephum comme-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -412,6 +587,15 @@
         "text_ocr_original": "morant: nempe catinum ſanctiſſimis convivis appoſitum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -428,6 +612,15 @@
         "text_ocr_original": "diutiſſime in magna ceremonia, tanquam pignus quoddam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -444,6 +637,15 @@
         "text_ocr_original": "ſecuritatis Britannicæ; non aliter atque Trojanum Palla-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -460,6 +662,15 @@
         "text_ocr_original": "dium.” Hæc ille: de aucta etiam a Joſepho vetere magia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -472,17 +683,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
-        "text_gold": "Britannica eﬀatum non minus a ratione quam a religione",
+        "text_gold": "Britannica effatum non minus a ratione quam a religione",
         "text_ocr_original": "Britannica eﬀatum non minus a ratione quam a religione"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0024",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 33,
             "footnote_id": "p0052_fn_003",
-            "char_offset": 33
+            "number": 3
           }
         ],
         "notes": "",
@@ -498,6 +718,15 @@
         "text_ocr_original": "remotum poſtea adjiciens: “ Auxit prodigioſos ritus Jo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -510,10 +739,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "sephus Arimathæus, advena Britanniæ plauſsbilis; qui de",
+        "text_gold": "sephus Arimathæus, advena Britanniæ plausibilis; qui de",
         "text_ocr_original": "ſephus Arimathæus, advena Britanniæ plauſibilis; qui de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -530,13 +768,22 @@
         "text_ocr_original": "Solomonis fonte artem hauſerat. Fuit namque hic ſapiens"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 57,
             "footnote_id": "p0052_fn_004",
-            "char_offset": 57
+            "number": 4
           }
         ],
         "notes": "",
@@ -552,6 +799,15 @@
         "text_ocr_original": "rex imbutus divinitus ſecretiore ſapientia: incantationes"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -568,6 +824,15 @@
         "text_ocr_original": "compoſuit, quibus morbi pellerentur, et dæmones fuga-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -584,6 +849,15 @@
         "text_ocr_original": "rentur, non redituri.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -600,6 +874,15 @@
         "text_ocr_original": "De duodecim diſcipulis a B. Philippo in Britanniam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -616,6 +899,15 @@
         "text_ocr_original": "miſſis, Malmeſburienſis quidam monachus in eulogii ſui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -632,6 +924,15 @@
         "text_ocr_original": "libro ſecundo hunc in modum meminit: “ Anno Incarna-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0052_body_l0033",
         "marker_id": "",
         "markers": [],

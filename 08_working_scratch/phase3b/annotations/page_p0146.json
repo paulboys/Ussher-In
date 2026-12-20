@@ -7,17 +7,21 @@
       "kind": "citation",
       "marker_id": "u",
       "marker_number": 1,
-      "notes": "",
+      "notes": "1639 ed. p.100 (PDF 129) cites only Jewel. The last part, from 'tom. 3. conciliorum' on (with Blondel), is not in 1687 ed. p.53 (PDF 74) either. Ussher's additions at the end of the 1639 edition, p.979 (PDF 1012), have the references to Antonius Augustinus and Blondel, keyed to the margin of p.99.",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
-        "p0146_marginalia_l0001"
+        "p0146_marginalia_l0001",
+        "p0146_marginalia_l0002",
+        "p0146_marginalia_l0003",
+        "p0146_marginalia_l0004",
+        "p0146_marginalia_l0005"
       ],
       "source_region": "marginalia",
-      "text_gold": "Juel. defens. apol. part. 2. cap. 4. divis. 2. Vid. Franciscum Vilierium",
-      "text_ocr_original": "Juel. defens. apol. part. 2. cap. 4. divis. 2. Vid. Franciscum Vilierium",
-      "reviewer": "Paul Boys"
+      "text_gold": "Juel. defens. apol. part. 2. cap. 4. divis. 2. Vid. Franciscum Vilierium\n(sive Hotomannum) de statu primitivæ ecclesiæ contra Remundum Rufum. Et\nAntonii Augustini notas in Hadriani I. papæ canones 72. cap. 23. tom. 3. con-\ncilior. part. 1. sec. 1. pag. 445. edit. Colon. ann. 1618. et Davidis Blondelli cen-\nsuram epist. 1. Clementis a pag. 52. ad 55.",
+      "text_ocr_original": "Juel. defens. apol. part. 2. cap. 4. divis. 2. Vid. Franciscum Vilierium\n(sive Hotomannum) de statu primitivæ ecclesiæ contra Remundum Rufum. Et\nAntonii Augustini notas in Hadriani I. papæ canones 72. cap. 23. tom. 3. con-\ncilior. part. 1. sec. 1. pag. 445. edit. Colon. ann. 1618. et Davidis Blondelli cen-\nsuram epist. 1. Clementis a pag. 52. ad 55."
     },
     {
       "body_line_id": "p0146_body_l0011",
@@ -27,15 +31,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0146_marginalia_l0006"
       ],
       "source_region": "marginalia",
       "text_gold": "Pseudo-Clement. epist. 1.",
-      "text_ocr_original": "Pseudo-Clement. epist. 1.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Pseudo-Clement. epist. 1."
     },
     {
       "body_line_id": "p0146_body_l0016",
@@ -45,15 +49,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0146_marginalia_l0007"
       ],
       "source_region": "marginalia",
       "text_gold": "Leon. IX. epist. 4.",
-      "text_ocr_original": "Leon. IX. epist. 4.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Leon. IX. epist. 4."
     },
     {
       "body_line_id": "p0146_body_l0016",
@@ -61,17 +65,18 @@
       "kind": "citation",
       "marker_id": "y",
       "marker_number": 4,
-      "notes": "",
+      "notes": "The references to Otho of Freising and John of Salisbury are in 1687 ed. p.53 (PDF 74) but not in 1639 ed. p.100 (PDF 129).",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
-        "p0146_marginalia_l0008"
+        "p0146_marginalia_l0008",
+        "p0146_marginalia_l0009"
       ],
       "source_region": "marginalia",
-      "text_gold": "Decret. distinct. 21. in ipso initio. Otho Frisingensis, lib. 3. cap. 2. Vid.",
-      "text_ocr_original": "Decret. distinct. 21. in ipso initio. Otho Frisingensis, lib. 3. cap. 2. Vid.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Decret. distinct. 21. in ipso initio. Otho Frisingensis, lib. 3. cap. 2. Vid.\nJo. Sarisbur. supra, pag. 93.",
+      "text_ocr_original": "Decret. distinct. 21. in ipso initio. Otho Frisingensis, lib. 3. cap. 2. Vid.\nJo. Sarisbur. supra, pag. 93."
     },
     {
       "body_line_id": "p0146_body_l0017",
@@ -81,15 +86,15 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0146_marginalia_l0010"
       ],
       "source_region": "marginalia",
       "text_gold": "Sentent. lib. 4. distinct. 24.",
-      "text_ocr_original": "Sentent. lib. 4. distinct. 24.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Sentent. lib. 4. distinct. 24."
     },
     {
       "body_line_id": "p0146_body_l0017",
@@ -99,15 +104,15 @@
       "marker_number": 6,
       "notes": "",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0146_marginalia_l0011"
       ],
       "source_region": "marginalia",
       "text_gold": "Durand. Rational. lib. 2. cap. 1. num. 21, 22.",
-      "text_ocr_original": "Durand. Rational. lib. 2. cap. 1. num. 21, 22.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Durand. Rational. lib. 2. cap. 1. num. 21, 22."
     },
     {
       "body_line_id": "p0146_body_l0018",
@@ -117,15 +122,15 @@
       "marker_number": 7,
       "notes": "",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 7,
       "source_marginalia_line_ids": [
         "p0146_marginalia_l0012"
       ],
       "source_region": "marginalia",
       "text_gold": "Fenestel. de potestatib. Roman. lib. 1. cap. 5.",
-      "text_ocr_original": "Fenestel. de potestatib. Roman. lib. 1. cap. 5.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Fenestel. de potestatib. Roman. lib. 1. cap. 5."
     },
     {
       "body_line_id": "p0146_body_l0019",
@@ -135,110 +140,20 @@
       "marker_number": 8,
       "notes": "",
       "page_id": "p0146",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 8,
       "source_marginalia_line_ids": [
         "p0146_marginalia_l0013"
       ],
       "source_region": "marginalia",
       "text_gold": "Polydor. de inventor. rerum, lib. 4. cap. 12.",
-      "text_ocr_original": "Polydor. de inventor. rerum, lib. 4. cap. 12.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0146_fn_009",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 9,
-      "notes": "",
-      "page_id": "p0146",
-      "review_status": "draft",
-      "seq": 9,
-      "source_marginalia_line_ids": [
-        "p0146_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "(sive Hotomannum) de statu primitivæ ecclesiæ contra Remundum Rufum. Et",
-      "text_ocr_original": "(sive Hotomannum) de statu primitivæ ecclesiæ contra Remundum Rufum. Et",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0146_fn_010",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 10,
-      "notes": "",
-      "page_id": "p0146",
-      "review_status": "draft",
-      "seq": 10,
-      "source_marginalia_line_ids": [
-        "p0146_marginalia_l0003"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Antonii Augustini notas in Hadriani I. papæ canones 72. cap. 23. tom. 3. con-",
-      "text_ocr_original": "Antonii Augustini notas in Hadriani I. papæ canones 72. cap. 23. tom. 3. con-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0146_fn_011",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 11,
-      "notes": "",
-      "page_id": "p0146",
-      "review_status": "draft",
-      "seq": 11,
-      "source_marginalia_line_ids": [
-        "p0146_marginalia_l0004"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "cilior. part. 1. sec. 1. pag. 445. edit. Colon. ann. 1618. et Davidis Blondelli cen-",
-      "text_ocr_original": "cilior. part. 1. sec. 1. pag. 445. edit. Colon. ann. 1618. et Davidis Blondelli cen-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0146_fn_012",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 12,
-      "notes": "",
-      "page_id": "p0146",
-      "review_status": "draft",
-      "seq": 12,
-      "source_marginalia_line_ids": [
-        "p0146_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "suram epist. 1. Clementis a pag. 52. ad 55.",
-      "text_ocr_original": "suram epist. 1. Clementis a pag. 52. ad 55.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0146_fn_013",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 13,
-      "notes": "",
-      "page_id": "p0146",
-      "review_status": "draft",
-      "seq": 13,
-      "source_marginalia_line_ids": [
-        "p0146_marginalia_l0009"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Jo. Sarisbur. supra, pag. 93.",
-      "text_ocr_original": "Jo. Sarisbur. supra, pag. 93.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Polydor. de inventor. rerum, lib. 4. cap. 12."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V edition comparison 2026-12-19: fn u: 1639 ed. p.100 (PDF 129) cites only Jewel. The last part, from 'tom. 3. conciliorum' on (with Blondel), is not in 1687 ed. p.53 (PDF 74) either. Ussher's additions at the end of the 1639 edition, p.979 (PDF 1012), have the references to Antonius Augustinus and Blondel, keyed to the margin of p.99. fn y: The references to Otho of Freising and John of Salisbury are in 1687 ed. p.53 (PDF 74) but not in 1639 ed. p.100 (PDF 129).",
     "ocr_confidence_avg": 97.43,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -248,15 +163,25 @@
     ],
     "ocr_page_summary": "Page 125, early-modern scholarly edition in Latin, with footnotes matching lowercase letter superscripts in text.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0146",
   "page_num": 146,
   "part": "part1",
+  "printed_page_num": "125",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -266,13 +191,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "plurimos haberent flamines; nos vero aliquot comitatibus",
         "text_ocr_original": "plurimos haberent flamines; nos vero aliquot comitatibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -282,13 +216,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
-        "text_gold": "non raro unum duntaxat præfecerimus episcopum.\"",
+        "text_gold": "non raro unum duntaxat præfecerimus episcopum.”",
         "text_ocr_original": "non raro unum duntaxat præfecerimus episcopum.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -298,13 +241,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "Archiflaminum vero, ad quorum rationem archiepiscopi",
         "text_ocr_original": "Archiflaminum vero, ad quorum rationem archiepiscopi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -314,13 +266,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "nostri dicuntur constituti, ne nomen quidem apud ullum",
         "text_ocr_original": "nostri dicuntur constituti, ne nomen quidem apud ullum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -330,20 +291,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "antiquum et probatæ fidei scriptorem uspiam occurrere;",
         "text_ocr_original": "antiquum et probatæ fidei scriptorem uspiam occurrere;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 13,
             "footnote_id": "p0146_fn_001",
-            "char_offset": 13
+            "number": 1
           }
         ],
         "notes": "",
@@ -352,13 +322,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "in defensione apologiæ Ecclesiæ Anglicanæ ante illum",
         "text_ocr_original": "in defensione apologiæ Ecclesiæ Anglicanæ ante illum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -368,13 +347,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "monuit gemma illa theologorum, Johannes Juellus Saris-",
         "text_ocr_original": "monuit gemma illa theologorum, Johannes Juellus Saris-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -384,13 +372,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "buriensis episcopus. Primus enim commenti hujus archi-",
         "text_ocr_original": "buriensis episcopus. Primus enim commenti hujus archi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -400,13 +397,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "tectus Isidorus Mercator fuit: qui, Clementis ad Jacobum",
         "text_ocr_original": "tectus Isidorus Mercator fuit: qui, Clementis ad Jacobum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -416,20 +422,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "fratrem Domini scribentis persona assumpta, Petrum præ-",
         "text_ocr_original": "fratrem Domini scribentis persona assumpta, Petrum præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 19,
             "footnote_id": "p0146_fn_002",
-            "char_offset": 19
+            "number": 2
           }
         ],
         "notes": "",
@@ -438,13 +453,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "cepisse fingit, \"in illis civitatibus in quibus olim apud",
+        "text_gold": "cepisse fingit, “ in illis civitatibus in quibus olim apud",
         "text_ocr_original": "cepisse fingit, \"in illis civitatibus in quibus olim apud"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -454,13 +478,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Ethnicos primi flamines eorum atque primi legis doctores",
         "text_ocr_original": "Ethnicos primi flamines eorum atque primi legis doctores"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -470,13 +503,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "erant, episcoporum primates poni vel patriarchas; in illis",
         "text_ocr_original": "erant, episcoporum primates poni vel patriarchas; in illis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -486,13 +528,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "autem civitatibus in quibus dudum apud prædictos erant",
         "text_ocr_original": "autem civitatibus in quibus dudum apud prædictos erant"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -502,25 +553,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "archiflamines, archiepiscopos institui;\" neque, ex alio",
+        "text_gold": "archiflamines, archiepiscopos institui;” neque, ex alio",
         "text_ocr_original": "archiflamines, archiepiscopos institui;\" neque, ex alio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 29,
             "footnote_id": "p0146_fn_003",
-            "char_offset": 29
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 40,
             "footnote_id": "p0146_fn_004",
-            "char_offset": 40
+            "number": 4
           }
         ],
         "notes": "",
@@ -529,25 +589,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "fonte sunt hausta, quæ Leo IX. Gratianus, Petrus",
         "text_ocr_original": "fonte sunt hausta, quæ Leo IX. Gratianus, Petrus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 9,
             "footnote_id": "p0146_fn_005",
-            "char_offset": 9
+            "number": 5
           },
           {
-            "number": 6,
+            "char_offset": 30,
             "footnote_id": "p0146_fn_006",
-            "char_offset": 30
+            "number": 6
           }
         ],
         "notes": "",
@@ -556,20 +625,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Lombardus, Guilielmus Durandus, Andreas Dominicus",
         "text_ocr_original": "Lombardus, Guilielmus Durandus, Andreas Dominicus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 19,
             "footnote_id": "p0146_fn_007",
-            "char_offset": 19
+            "number": 7
           }
         ],
         "notes": "",
@@ -578,20 +656,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "Floccus Florentinus (qui falso L. Fenestellæ nomine cir-",
         "text_ocr_original": "Floccus Florentinus (qui falso L. Fenestellæ nomine cir-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 30,
             "footnote_id": "p0146_fn_008",
-            "char_offset": 30
+            "number": 8
           }
         ],
         "notes": "",
@@ -600,13 +687,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "cumfertur) Polydorus Vergilius, et reliqui recentiores hac",
         "text_ocr_original": "cumfertur) Polydorus Vergilius, et reliqui recentiores hac"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -616,13 +712,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "de re commemorant. Et de hierarchiæ ecclesiasticæ con-",
         "text_ocr_original": "de re commemorant. Et de hierarchiæ ecclesiasticæ con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0146_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -632,7 +737,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "stitutione ista dixisse sufficiat.",
@@ -650,7 +755,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0146",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 125",
@@ -855,6 +960,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "125"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

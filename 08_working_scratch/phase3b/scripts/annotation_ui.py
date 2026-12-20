@@ -34,6 +34,9 @@ ALLOWED_EDITIONS = USSHER_EDITIONS | WHITAKER_EDITIONS | ANNALS_EDITIONS
 # ``01_raw_ocr_output/<edition>/`` directory) rather than in the flat
 # top-level Ussher namespace.
 SUBFOLDERED_EDITIONS = WHITAKER_EDITIONS | ANNALS_EDITIONS
+# Part 2 (Elrington & Todd vol. VI) has the same edition as Part 1 but its own
+# PDF page numbers, so its pages live in ``annotations/part2/``.
+PART2_CORPUS = "part2"
 SCHEMA_REGIONS = ("header", "body", "marginalia", "catchword")
 
 app = Flask(__name__, template_folder=str(TEMPLATE_DIR), static_folder=str(STATIC_DIR))
@@ -49,16 +52,23 @@ formatter = logging.Formatter("%(asctime)s - %(levelname)s - %(message)s")
 file_handler.setFormatter(formatter)
 logger.addHandler(file_handler)
 
-def _corpus_subdir(edition: str | None) -> str:
-    """Return the annotations subdirectory name for a given edition.
+def _corpus_for(edition: str | None, part: str | None) -> str | None:
+    """Storage key for a page: ``part2`` for Britannicarum Part 2, else the edition."""
+    if part == PART2_CORPUS and edition not in SUBFOLDERED_EDITIONS:
+        return PART2_CORPUS
+    return edition
 
-    Britannicarum Ussher editions live in the flat top-level
-    ``annotations/`` dir for backward compatibility. Whitaker editions
+
+def _corpus_subdir(edition: str | None) -> str:
+    """Return the annotations subdirectory name for a storage key (see ``_corpus_for``).
+
+    Britannicarum Part 1 lives in the flat top-level ``annotations/`` dir
+    for backward compatibility; Part 2 lives in ``annotations/part2/``. Whitaker editions
     and Annals editions are namespaced one level deeper so their JSONs
     are completely separate, e.g. ``annotations/whitaker_english/``,
     ``annotations/annals_latin/``.
     """
-    if edition in SUBFOLDERED_EDITIONS:
+    if edition in SUBFOLDERED_EDITIONS or edition == PART2_CORPUS:
         return edition
     return ""
 
@@ -117,16 +127,15 @@ def _annotation_path(page_id: str, edition: str | None = None) -> Path:
 
 
 def _edition_from_request() -> str | None:
-    """Extract a validated edition value from the request query string.
+    """Extract the storage key (edition, or ``part2``) from the request query string.
 
     Returns ``None`` when no edition query param is present or when it
     falls outside ``ALLOWED_EDITIONS`` (treat invalid values as Ussher
     so existing flat-path URLs keep working).
     """
     value = request.args.get("edition", default="", type=str).strip()
-    if value and value in ALLOWED_EDITIONS:
-        return value
-    return None
+    part = request.args.get("part", default="", type=str).strip()
+    return _corpus_for(value if value in ALLOWED_EDITIONS else None, part)
 
 
 def _read_payload(path: Path) -> dict:
@@ -142,6 +151,11 @@ def _write_payload_atomic(path: Path, payload: dict) -> None:
         handle.write("\n")
         temp_name = handle.name
     Path(temp_name).replace(path)
+
+
+def _pdf_basename(value) -> str:
+    """File name of a recorded source_pdf ("00_source_pdf/X.pdf", "C:\\...\\X.pdf" -> "X.pdf")."""
+    return re.split(r"[\\/]", str(value or "").strip())[-1]
 
 
 def _resolve_source_pdf(payload: dict) -> tuple[Path, str]:
@@ -274,14 +288,38 @@ def _validate_payload(payload: dict) -> list[str]:
     return errors
 
 
+def _lock_warnings(payload: dict) -> list[str]:
+    """Items left unlocked on a page that is marked locked.
+
+    Translation takes locked body lines only, so one left in draft is lost
+    from the English without any other sign. A warning, never a refusal.
+    """
+    meta = payload.get("meta") or {}
+    if meta.get("review_status") != "locked":
+        return []
+    items = [(line.get("line_id"), line)
+             for line in (payload.get("regions") or {}).get("body", [])
+             if isinstance(line, dict)]
+    items += [(fn.get("footnote_id"), fn) for fn in _footnotes(payload)]
+    out: list[str] = []
+    for item_id, item in items:
+        text = str(item.get("text_gold") or item.get("text_ocr_original") or "")
+        status = item.get("review_status", "draft")
+        if text.strip() and status != "locked":
+            out.append(f"{item_id} is {status}")
+    return out
+
+
 # ---------------------------------------------------------------------------
 # Edit log: append per-save diffs to a sidecar JSONL for prompt refinement.
 # ---------------------------------------------------------------------------
 
 # Fields we track per line/footnote/page-meta when computing the diff.
-_LINE_DIFF_FIELDS = ("text_gold", "marker_id", "notes", "review_status")
+_LINE_DIFF_FIELDS = ("text_gold", "marker_id", "notes", "review_status", "layout", "layout_status")
 _FOOTNOTE_DIFF_FIELDS = (
     "text_gold",
+    "text_ocr_original",
+    "source_marginalia_line_ids",
     "kind",
     "marker_number",
     "body_line_id",
@@ -493,15 +531,99 @@ def api_save_page(page_id: str):
         logger.warning(f"Error reading existing payload for page_id: {page_id}. Error: {e}")
         existing = {}
 
+    # Part 1 and other PDFs without their own folder share one set of
+    # page_pNNNN.json names. Never let a page from one PDF overwrite another's.
+    existing_pdf = _pdf_basename(existing.get("source_pdf"))
+    incoming_pdf = _pdf_basename(incoming.get("source_pdf"))
+    if existing_pdf and incoming_pdf and existing_pdf != incoming_pdf:
+        message = (
+            f"page_{page_id}.json belongs to {existing_pdf}; refusing to overwrite "
+            f"it with a page from {incoming_pdf}."
+        )
+        logger.error(message)
+        return jsonify({"ok": False, "errors": [message]}), 409
+
     edits = _diff_payloads(existing, incoming)
     _append_edit_log(page_id, edits, edition)
     logger.info(f"Recorded {len(edits)} edits for page_id: {page_id}")
 
     _write_payload_atomic(path, incoming)
     logger.info(f"Successfully saved payload for page_id: {page_id}")
+    warnings = _lock_warnings(incoming)
+    if warnings:
+        logger.warning(f"page_id: {page_id} is locked but has unlocked items: {warnings}")
     return jsonify(
-        {"ok": True, "meta": incoming.get("meta", {}), "edits_recorded": len(edits)}
+        {"ok": True, "meta": incoming.get("meta", {}), "edits_recorded": len(edits),
+         "warnings": warnings}
     )
+
+
+
+# ---------------------------------------------------------------------------
+# Brace diagrams (phase3b/diagrams/diagram_*.json; see pipeline_scripts/diagram_io.py)
+# ---------------------------------------------------------------------------
+
+DIAGRAMS_DIR = PHASE3B_ROOT / "diagrams"
+
+
+def _diagram_files() -> dict:
+    """diagram_id -> file path."""
+    out = {}
+    if DIAGRAMS_DIR.is_dir():
+        for p in sorted(DIAGRAMS_DIR.glob("diagram_*.json")):
+            try:
+                out[json.loads(p.read_text(encoding="utf-8"))["diagram_id"]] = p
+            except Exception as e:  # a corrupt file must not break the page
+                logger.error(f"Unreadable diagram file {p}: {e}")
+    return out
+
+
+def _diagram_io():
+    if str(PIPELINE_SCRIPTS_DIR) not in sys.path:
+        sys.path.insert(0, str(PIPELINE_SCRIPTS_DIR))
+    import diagram_io
+    return diagram_io
+
+
+@app.get("/api/diagrams/<page_id>")
+def api_diagrams_for_page(page_id: str):
+    if not re.fullmatch(r"p\d{4}", page_id):
+        abort(400)
+    part = request.args.get("part", default="part1", type=str).strip() or "part1"
+    docs = []
+    for p in _diagram_files().values():
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        # Page ids repeat across parts; a diagram without "part" is Part 1's.
+        if page_id in doc.get("pages", []) and doc.get("part", "part1") == part:
+            docs.append(doc)
+    return jsonify({"diagrams": docs})
+
+
+@app.post("/api/diagram/<diagram_id>")
+def api_save_diagram(diagram_id: str):
+    files = _diagram_files()
+    path = files.get(diagram_id)
+    if path is None:
+        abort(404)
+    incoming = request.get_json(silent=True)
+    dio = _diagram_io()
+    old = json.loads(path.read_text(encoding="utf-8"))
+    errors = dio.validate_edit(incoming, old)
+    if errors:
+        return jsonify({"ok": False, "errors": errors}), 400
+    reviewer = str(request.args.get("reviewer") or "Paul Boys")
+    ts = _dt.datetime.now(_dt.timezone.utc).isoformat()
+    edits = dio.diff_diagrams(old, incoming, reviewer=reviewer, ts=ts)
+    if edits:
+        log = path.with_suffix(".edits.jsonl")
+        with log.open("a", encoding="utf-8") as fh:
+            for e in edits:
+                fh.write(json.dumps(e, ensure_ascii=False) + "\n")
+        tmp = path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(incoming, ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp.replace(path)
+    logger.info(f"Saved diagram {diagram_id}: {len(edits)} edits")
+    return jsonify({"ok": True, "edits_recorded": len(edits)})
 
 
 @app.get("/pdf/<page_id>")
@@ -636,7 +758,7 @@ def _run_ocr_job(
 ) -> None:
     pilot_dir = PILOT_OCR_DIR / part
     pilot_json = pilot_dir / f"{part}_pilot_ocr.json"
-    target_annotation = _annotation_path(page_id, edition)
+    target_annotation = _annotation_path(page_id, _corpus_for(edition, part))
 
     try:
         _job_set(job_id, state="running", message="Rendering and calling Gemini...")
@@ -778,7 +900,21 @@ def api_ocr_start():
         return jsonify({"ok": False, "error": f"PDF not found: {pdf_name}"}), 404
 
     page_id = f"p{page_num:04d}"
-    target = _annotation_path(page_id, edition)
+    target = _annotation_path(page_id, _corpus_for(edition, part))
+    if target.exists():
+        # A file of the same name from another PDF must not be replaced,
+        # even with overwrite.
+        try:
+            existing_pdf = _pdf_basename(_read_payload(target).get("source_pdf"))
+        except Exception:
+            existing_pdf = ""
+        if existing_pdf and existing_pdf != pdf_name:
+            message = (
+                f"{target.name} belongs to {existing_pdf}. OCR of {pdf_name} "
+                f"p.{page_num} would overwrite it, so it was not started."
+            )
+            logger.error(message)
+            return jsonify({"ok": False, "error": message, "page_id": page_id}), 409
     if target.exists() and not overwrite:
         return (
             jsonify(

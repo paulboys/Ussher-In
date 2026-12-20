@@ -40,7 +40,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:16:51+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: header: Stray mark after the page number removed.; straight quotes made curly at l.5, l.9, l.15, l.17, l.18, l.20, l.27 Chapter I edition comparison 2026-12-19: l.36: The sentence 'Patrem vero Lini ... asserit' (to p43 l.1) is in 1687 ed. p.5 (PDF 26) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
     "ocr_confidence_avg": 98.97,
     "ocr_confidence_min": 98,
     "ocr_engine": "gemini",
@@ -56,9 +60,19 @@
   "page_id": "p0042",
   "page_num": 42,
   "part": "part1",
+  "printed_page_num": "21",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -75,6 +89,15 @@
         "text_ocr_original": "et sævissimorum hominum. A quibus aliquando quidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -91,6 +114,15 @@
         "text_ocr_original": "verberibus affectus, aliquando etiam per forum tractus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -107,6 +139,15 @@
         "text_ocr_original": "multis persuasit ut Christo se adjungerent. Unde et ec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -123,6 +164,15 @@
         "text_ocr_original": "clesiis constitutis, et presbyteris et diaconis in ea ordinatis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -135,10 +185,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "vitam consummavit.\"",
+        "text_gold": "vitam consummavit.”",
         "text_ocr_original": "vitam consummavit.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -155,6 +214,15 @@
         "text_ocr_original": "Similiter et apud Dorotheum in synopsi, Aristobulum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -171,6 +239,15 @@
         "text_ocr_original": "episcopum Britanniæ factum fuisse legimus : et in frag-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -187,6 +264,15 @@
         "text_ocr_original": "mento, quod Helecæ Cæsaraugustani episcopi nomine ha-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -199,10 +285,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
-        "text_gold": "betur editum : \" Britannis celebris est memoria multorum",
+        "text_gold": "betur editum : “ Britannis celebris est memoria multorum",
         "text_ocr_original": "betur editum : \" Britannis celebris est memoria multorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -219,6 +314,15 @@
         "text_ocr_original": "martyrum, præcipue S. Aristobuli unius de LXXII. disci-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -235,6 +339,15 @@
         "text_ocr_original": "pulis, qui dictus est etiam Zebedæus (Pater Jacobi, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -251,6 +364,15 @@
         "text_ocr_original": "Joannis martyris, Mariæ Salome) qui cum Petro Romam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -267,6 +389,15 @@
         "text_ocr_original": "petivit. Inde relictis domesticis suis, missus in Angliam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -283,6 +414,15 @@
         "text_ocr_original": "episcopus, occubuit martyr in secundo anno imperatoris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -295,10 +435,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "Neronis sævissimi.\" Ita enim pagina 108. editionis Cæ-",
+        "text_gold": "Neronis sævissimi.” Ita enim pagina 108. editionis Cæ-",
         "text_ocr_original": "Neronis sævissimi.\" Ita enim pagina 108. editionis Cæ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -315,6 +464,15 @@
         "text_ocr_original": "saraugustanæ habetur. Verum quæ parenthesi inclusi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -327,10 +485,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "mus, sic sunt corrigenda : \" Pater Jacobi et Joannis, ma-",
+        "text_gold": "mus, sic sunt corrigenda : “ Pater Jacobi et Joannis, ma-",
         "text_ocr_original": "mus, sic sunt corrigenda : \" Pater Jacobi et Joannis, ma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -343,10 +510,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "ritus Mariæ Salomes.\" In sequente enim pagina, Concor-",
+        "text_gold": "ritus Mariæ Salomes.” In sequente enim pagina, Concor-",
         "text_ocr_original": "ritus Mariæ Salomes.\" In sequente enim pagina, Concor-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -363,6 +539,15 @@
         "text_ocr_original": "dia Petri apostoli uxor, Aristobuli et Salomes filia fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -375,10 +560,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "perhibetur. \" S. Petrus,\" inquit author, \" in honore habe-",
+        "text_gold": "perhibetur. “ S. Petrus,” inquit author, “ in honore habe-",
         "text_ocr_original": "perhibetur. \" S. Petrus,\" inquit author, \" in honore habe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -395,6 +589,15 @@
         "text_ocr_original": "tur in Hispaniis, et ejus uxor Concordia passa Romæ sub"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -411,6 +614,15 @@
         "text_ocr_original": "Nerone, non multo prius quam ipse pateretur. Fuit hæc,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -427,6 +639,15 @@
         "text_ocr_original": "ut docet M. Maximus in commentariis ad epistolam S."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -443,6 +664,15 @@
         "text_ocr_original": "Petri, filia Aristobuli vel Zebedæi, et Salomes; socrus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -459,6 +689,15 @@
         "text_ocr_original": "etiam Andreæ, qui duxit alteram sororem Concordiæ, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -475,6 +714,15 @@
         "text_ocr_original": "Jacobi et Joannis. Fuit autem Aristobulus cognomento"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -487,10 +735,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "Zebedæus, frater Barnabæ apostoli Domini.\" Hæc ille :",
+        "text_gold": "Zebedæus, frater Barnabæ apostoli Domini.” Hæc ille :",
         "text_ocr_original": "Zebedæus, frater Barnabæ apostoli Domini.\" Hæc ille :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -507,6 +764,15 @@
         "text_ocr_original": "cui de Petro, ducente in uxorem filiam Aristobuli, fratris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -523,6 +789,15 @@
         "text_ocr_original": "Barnabæ apostoli, astipulantur etiam Græci apud Meta-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -539,6 +814,15 @@
         "text_ocr_original": "phrastam in commentario de Petro et Paulo, et in Menæis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -555,13 +839,22 @@
         "text_ocr_original": "ad XXIX. Junii diem."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 19,
             "footnote_id": "p0042_fn_001",
-            "char_offset": 19
+            "number": 1
           }
         ],
         "notes": "",
@@ -577,6 +870,15 @@
         "text_ocr_original": "In fine posterioris ad Timotheum epistolæ, commemo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -593,6 +895,15 @@
         "text_ocr_original": "rantur simul ab apostolo Pudens, et Linus, et Claudia."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -609,13 +920,22 @@
         "text_ocr_original": "Linum, primum Ecclesiæ Romanæ episcopum a Paulo or-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0035",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 52,
             "footnote_id": "p0042_fn_002",
-            "char_offset": 52
+            "number": 2
           }
         ],
         "notes": "",
@@ -631,10 +951,19 @@
         "text_ocr_original": "dinatum, Claudiæ filium fuisse innuit Pseudo-Clemens."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0042_body_l0036",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The sentence 'Patrem vero Lini ... asserit' (to p43 l.1) is in 1687 ed. p.5 (PDF 26) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -652,7 +981,7 @@
       {
         "line_id": "p0042_header_l0001",
         "marker_id": "",
-        "notes": "",
+        "notes": "Stray mark after the page number removed.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -661,7 +990,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "CAP. I. ANTIQUITATES. 21.",
+        "text_gold": "CAP. I. ANTIQUITATES. 21",
         "text_ocr_original": "CAP. I. ANTIQUITATES. 21."
       }
     ],

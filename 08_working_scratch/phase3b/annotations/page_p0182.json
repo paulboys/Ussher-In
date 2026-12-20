@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0182",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0182_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Post. cap. XVII.",
-      "text_ocr_original": "Post. cap. XVII.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Post. cap. XVII."
     },
     {
       "body_line_id": "p0182_body_l0018",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0182",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0182_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Bed. histor. lib. 2. cap. 2.",
-      "text_ocr_original": "Bed. histor. lib. 2. cap. 2.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Bed. histor. lib. 2. cap. 2."
     }
   ],
   "meta": {
@@ -50,15 +50,25 @@
     ],
     "ocr_page_summary": "Standard layout with header, body, two footnotes at the bottom, and a catchword or volume/signature marks. The text is in Latin. Footnotes are indicated by superscript letters.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0182",
   "page_num": 182,
   "part": "part1",
+  "printed_page_num": "161",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -68,13 +78,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "a Lucii regis tempore trecentos circiter et quinquaginta",
         "text_ocr_original": "a Lucii regis tempore trecentos circiter et quinquaginta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -84,13 +103,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "duraverat annos, in monachorum sub apostolici ordinis",
         "text_ocr_original": "duraverat annos, in monachorum sub apostolici ordinis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -100,13 +128,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "titulo cœnobium permutavit, ex illius præposito anno",
         "text_ocr_original": "titulo cœnobium permutavit, ex illius præposito anno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -116,13 +153,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "Christi DXXX. primus abbas effectus.\" Atqui Congellus,",
+        "text_gold": "Christi DXXX. primus abbas effectus.” Atqui Congellus,",
         "text_ocr_original": "Christi DXXX. primus abbas effectus.\" Atqui Congellus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -132,13 +178,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "sive Comgallus, Hibernus fuit non Britannus; et Bango-",
         "text_ocr_original": "sive Comgallus, Hibernus fuit non Britannus; et Bango-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -148,13 +203,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "rense cœnobium ab ipso institutum, non illud in Britannia,",
         "text_ocr_original": "rense cœnobium ab ipso institutum, non illud in Britannia,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -164,20 +228,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "sed alterum in Ultonia juxta sinum Fergusianæ Petræ po-",
         "text_ocr_original": "sed alterum in Ultonia juxta sinum Fergusianæ Petræ po-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 23,
             "footnote_id": "p0182_fn_001",
-            "char_offset": 23
+            "number": 1
           }
         ],
         "notes": "",
@@ -186,13 +259,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "situm: de quo, suo loco.",
         "text_ocr_original": "situm: de quo, suo loco."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -202,13 +284,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Neque minori etiam errore, Bangorense hoc monaste-",
         "text_ocr_original": "Neque minori etiam errore, Bangorense hoc monaste-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -218,13 +309,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "rium in Flintensi agro situm cum sede episcopali Ban-",
         "text_ocr_original": "rium in Flintensi agro situm cum sede episcopali Ban-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -234,13 +334,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "gorensi in Arvonia ad Menaium fretum constituta confudit",
         "text_ocr_original": "gorensi in Arvonia ad Menaium fretum constituta confudit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -250,13 +359,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Guilielmus Malmesburiensis. Sub finem enim libri quarti",
         "text_ocr_original": "Guilielmus Malmesburiensis. Sub finem enim libri quarti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -266,13 +384,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "de gestis pontificum, Hervæum primum Eliensium epis-",
         "text_ocr_original": "de gestis pontificum, Hervæum primum Eliensium epis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -282,13 +409,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "copum, causatum quod sibi et Wallensibus non conveni-",
         "text_ocr_original": "copum, causatum quod sibi et Wallensibus non conveni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -298,13 +434,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "ret, spe majorum divitiarum sedem Bancorensem dimi-",
         "text_ocr_original": "ret, spe majorum divitiarum sedem Bancorensem dimi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -314,13 +459,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "sisse docens, subjicit: \" Est enim Bancor in ipsis Wallis",
+        "text_gold": "sisse docens, subjicit: “ Est enim Bancor in ipsis Wallis",
         "text_ocr_original": "sisse docens, subjicit: \" Est enim Bancor in ipsis Wallis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -330,20 +484,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "monasterium quondam nobile, et tot habitatoribus plenum",
         "text_ocr_original": "monasterium quondam nobile, et tot habitatoribus plenum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 14,
             "footnote_id": "p0182_fn_002",
-            "char_offset": 14
+            "number": 2
           }
         ],
         "notes": "",
@@ -352,13 +515,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "ut, sicut Beda refert, si in septem partes divideretur, non",
         "text_ocr_original": "ut, sicut Beda refert, si in septem partes divideretur, non"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -368,13 +540,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "minus quæque portio quam trecentos homines haberet:",
         "text_ocr_original": "minus quæque portio quam trecentos homines haberet:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -384,13 +565,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "sunt certe adhuc ibi tot semiruti parietes ecclesiarum,",
         "text_ocr_original": "sunt certe adhuc ibi tot semiruti parietes ecclesiarum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -400,13 +590,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
-        "text_gold": "tantæ turbæ ruinarum quantæ vix alibi.\" Et libro primo",
+        "text_gold": "tantæ turbæ ruinarum quantæ vix alibi.” Et libro primo",
         "text_ocr_original": "tantæ turbæ ruinarum quantæ vix alibi.\" Et libro primo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -416,13 +615,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "de regum gestis, capite tertio, Ethelfridi Northanhumbro-",
         "text_ocr_original": "de regum gestis, capite tertio, Ethelfridi Northanhumbro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -432,13 +640,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
-        "text_gold": "rum regis res enarrans: \" Testis,\" inquit, \" est Legionum ci-",
+        "text_gold": "rum regis res enarrans: “ Testis,” inquit, “ est Legionum ci-",
         "text_ocr_original": "rum regis res enarrans: \" Testis,\" inquit, \" est Legionum ci-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -448,13 +665,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "vitas, quæ nunc simpliciter Cestra vocatur, quæque ad id",
         "text_ocr_original": "vitas, quæ nunc simpliciter Cestra vocatur, quæque ad id"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -464,13 +690,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "temporis a Britannis possessa, contumacis in regem populi",
         "text_ocr_original": "temporis a Britannis possessa, contumacis in regem populi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -480,13 +715,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "alebat superbiam: ad cujus oppugnationem cum inten-",
         "text_ocr_original": "alebat superbiam: ad cujus oppugnationem cum inten-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -496,13 +740,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "disset animum, oppidani qui omnia perpeti quam obsi-",
         "text_ocr_original": "disset animum, oppidani qui omnia perpeti quam obsi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -512,13 +765,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "dionem mallent, simul et numero confisi, effuse in bellum",
         "text_ocr_original": "dionem mallent, simul et numero confisi, effuse in bellum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -528,13 +790,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "ruunt; quos ille insidiis exceptos fudit fugavitque prius",
         "text_ocr_original": "ruunt; quos ille insidiis exceptos fudit fugavitque prius"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -544,13 +815,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "in monachos debacchatus, qui pro salute exercitus suppli-",
         "text_ocr_original": "in monachos debacchatus, qui pro salute exercitus suppli-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -560,13 +840,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "caturi frequentes convenerant. Quorum incredibilem",
         "text_ocr_original": "caturi frequentes convenerant. Quorum incredibilem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -576,13 +865,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "nostra ætate numerum fuisse indicio sunt in vicino cœnobio",
         "text_ocr_original": "nostra ætate numerum fuisse indicio sunt in vicino cœnobio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -592,13 +890,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "tot semiruti parietes ecclesiarum, tot anfractus porti-",
         "text_ocr_original": "tot semiruti parietes ecclesiarum, tot anfractus porti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -608,13 +915,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "cuum, tanta turba ruderum, quantum vix alibi cernas.",
         "text_ocr_original": "cuum, tanta turba ruderum, quantum vix alibi cernas."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -624,13 +940,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
         "text_gold": "Vocatur locus ille Banchor, tunc monachorum famosum",
         "text_ocr_original": "Vocatur locus ille Banchor, tunc monachorum famosum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0182_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -640,10 +965,10 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 36,
-        "text_gold": "receptaculum, nunc mutatus in episcopatum.\" Sed rectius",
+        "text_gold": "receptaculum, nunc mutatus in episcopatum.” Sed rectius",
         "text_ocr_original": "receptaculum, nunc mutatus in episcopatum.\" Sed rectius"
       }
     ],
@@ -674,41 +999,11 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0182",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "CAP. VI.",
+        "text_gold": "CAP. VI. ANTIQUITATES. 161",
         "text_ocr_original": "CAP. VI."
-      },
-      {
-        "line_id": "p0182_header_l0002",
-        "marker_id": "",
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0182",
-        "region": "header",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 2,
-        "text_gold": "ANTIQUITATES.",
-        "text_ocr_original": "ANTIQUITATES."
-      },
-      {
-        "line_id": "p0182_header_l0003",
-        "marker_id": "",
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0182",
-        "region": "header",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 3,
-        "text_gold": "161",
-        "text_ocr_original": "161"
       }
     ],
     "marginalia": [

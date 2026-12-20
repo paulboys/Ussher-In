@@ -52,7 +52,7 @@
         "p0080_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "“ Nam ut historiæ testantur, erat prima provinciarum quæ amplexa est ﬁdem Christi.” Polus in oratione ad R. Philippum et Mariam, in comitiis Anglicanis, ann. 1555.",
+      "text_gold": "“ Nam ut historiæ testantur, erat prima provinciarum quæ amplexa est fidem Christi.” Polus in oratione ad R. Philippum et Mariam, in comitiis Anglicanis, ann. 1555.",
       "text_ocr_original": "“ Nam ut historiæ testantur, erat prima provinciarum quæ amplexa est ﬁdem"
     },
     {
@@ -61,7 +61,7 @@
       "kind": "citation",
       "marker_id": "y",
       "marker_number": 4,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.22 (PDF 43) but not in the 1639 edition or its additions.",
       "page_id": "p0080",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -70,13 +70,17 @@
         "p0080_marginalia_l0006"
       ],
       "source_region": "marginalia",
-      "text_gold": "Johannes de Janua in Catholic. voc. Brito. “ Nota quod Britanni quandoque dicuntur Anglici, sed cum adjuncto, ut ﬂavi Britanni, et raro sine adjuncto. Et quandoque dicitur quædam insula ultra Britanniam : Et prope illi Britanni, qui eandem inhabitant. Sed qui nobis sunt contigui proprie sunt Britones.”",
+      "text_gold": "Johannes de Janua in Catholic. voc. Brito. “ Nota quod Britanni quandoque dicuntur Anglici, sed cum adjuncto, ut flavi Britanni, et raro sine adjuncto. Et quandoque dicitur quædam insula ultra Britanniam : Et prope illi Britanni, qui eandem inhabitant. Sed qui nobis sunt contigui proprie sunt Britones.”",
       "text_ocr_original": "Johannes de Janua in Catholic. voc. Brito. “ Nota quod Britanni quan-"
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:10:42+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: paragraph start removed at l.21; joined letters (ﬁ, ﬀ, ﬃ) made plain at l.12, fn x, fn y Chapter III edition comparison 2026-12-19: l.18: 1639 ed. p.40 (PDF 69) prints 'nam diu posteà,' directly before the verses, with Scaliger's name only in the margin; 1687 ed. p.22 (PDF 43) has the name as a heading over the verses. So 'diu postea' ('long afterwards') goes with the conquest told in the verses. Elrington has moved the name into the sentence. fn y: This note is in 1687 ed. p.22 (PDF 43) but not in the 1639 edition or its additions.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -96,23 +100,32 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 17,
             "footnote_id": "p0080_fn_001",
-            "char_offset": 17
+            "number": 1
           },
           {
-            "number": 2,
+            "char_offset": 34,
             "footnote_id": "p0080_fn_002",
-            "char_offset": 34
+            "number": 2
           },
           {
-            "number": 3,
+            "char_offset": 55,
             "footnote_id": "p0080_fn_003",
-            "char_offset": 55
+            "number": 3
           }
         ],
         "notes": "",
@@ -128,6 +141,15 @@
         "text_ocr_original": "lydorus Vergilius, Georgius Lilius, et Reginaldus Polus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -144,6 +166,15 @@
         "text_ocr_original": "cardinalis. Quod etiam a nostris anno MCCCCXXXIV."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -160,6 +191,15 @@
         "text_ocr_original": "in concilio Basileensi, legatis regis Castellæ ita objectum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -176,6 +216,15 @@
         "text_ocr_original": "invenio: “ Ante quemcunque regem Castellanorum multi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -192,6 +241,15 @@
         "text_ocr_original": "reges Angliæ sive Britanniæ baptizati sunt, sacrosanctam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -208,6 +266,15 @@
         "text_ocr_original": "recognoscentes Ecclesiam. Unde quasi in primis cuna-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -224,6 +291,15 @@
         "text_ocr_original": "bulis fidei, Lucius rex Britannorum audita sola fidei fama,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -240,6 +316,15 @@
         "text_ocr_original": "non vocatus, non alicujus prædicatione inductus, misit suas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -256,6 +341,15 @@
         "text_ocr_original": "epistolas ad papam.” Frivolum vero est, quod contra"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -272,6 +366,15 @@
         "text_ocr_original": "opponit Alphonsus Garsias regis Castellani orator, “ hoc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -288,6 +391,15 @@
         "text_ocr_original": "posse intelligi de alia Britannia quæ est citra mare :” et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -300,17 +412,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
-        "text_gold": "ratio quam aﬀert, adhuc futilior: “ Nam ut habetur in",
+        "text_gold": "ratio quam affert, adhuc futilior: “ Nam ut habetur in",
         "text_ocr_original": "ratio quam aﬀert, adhuc futilior: “ Nam ut habetur in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 10,
             "footnote_id": "p0080_fn_004",
-            "char_offset": 10
+            "number": 4
           }
         ],
         "notes": "",
@@ -326,6 +447,15 @@
         "text_ocr_original": "Catholicon,” inquit, “ quando dicimus Britanniam sine"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -342,6 +472,15 @@
         "text_ocr_original": "alia adjectione, intelligitur de Britannia citramarina, ubi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -358,6 +497,15 @@
         "text_ocr_original": "forte tunc erant reges.” Si enim per Britanniam citra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -374,6 +522,15 @@
         "text_ocr_original": "marinam, Armoricam intelligat, quæ Francis Britannia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -390,10 +547,19 @@
         "text_ocr_original": "cismarina appellatur: ea certe Lucii temporibus Britannia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0018",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.40 (PDF 69) prints 'nam diu posteà,' directly before the verses, with Scaliger's name only in the margin; 1687 ed. p.22 (PDF 43) has the name as a heading over the verses. So 'diu postea' ('long afterwards') goes with the conquest told in the verses. Elrington has moved the name into the sentence.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -406,6 +572,15 @@
         "text_ocr_original": "dicta non fuit. Nam diu postea Julius Scaligerus"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -422,6 +597,15 @@
         "text_ocr_original": "Vicit Aremoricas animosa Britannia gentes,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -438,6 +622,15 @@
         "text_ocr_original": "Et dedit imposito nomina prisca jugo."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -454,6 +647,15 @@
         "text_ocr_original": "Et post acceptum ab Armoricis illud nomen, si quis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -470,6 +672,15 @@
         "text_ocr_original": "Bedam et alios gentis nostræ historicos legens, quoties-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -486,6 +697,15 @@
         "text_ocr_original": "cunque Britanniam sine alia adjectione nominatam inve-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -502,6 +722,15 @@
         "text_ocr_original": "nerit, Britanniam Armoricanam intelligendam existimet:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -518,6 +747,15 @@
         "text_ocr_original": "næ ille dignus sit qui ad Anticyras relegetur. Mitto quæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -534,6 +772,15 @@
         "text_ocr_original": "de sedibus episcopalibus et archiepiscopalibus in majore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -543,13 +790,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0080",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Britannia a Lucio constitutis, nostri produnt annales : alia",
         "text_ocr_original": "Britannia a Lucio constitutis, nostri produnt annales : alia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -566,6 +822,15 @@
         "text_ocr_original": "enim gravior de Lucii regno adhuc movetur quæstio;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -582,6 +847,15 @@
         "text_ocr_original": "totamne insulam, an partem ejus aliquam illud compre-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0080_body_l0030",
         "marker_id": "",
         "markers": [],

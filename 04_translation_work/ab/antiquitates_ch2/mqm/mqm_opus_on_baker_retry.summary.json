@@ -1,0 +1,27 @@
+{
+  "label": "opus-judges-baker-retry",
+  "judge_provider": "anthropic",
+  "judge_model": "claude-opus-4-8",
+  "segments_file": "..\\..\\04_translation_work\\ab\\antiquitates_ch2\\mqm\\baker_retry.jsonl",
+  "units_scored": 14,
+  "mean_score_0_100": 84.07,
+  "total_issues": 24,
+  "mqm_penalty_per_100_src_tokens": 7.835,
+  "by_severity": {
+    "critical": 1,
+    "minor": 16,
+    "major": 7
+  },
+  "by_dimension": {
+    "Accuracy": 20,
+    "Fluency": 3,
+    "Terminology": 1
+  },
+  "classification_distribution": {
+    "6-understandable but flawed": 5,
+    "10-perfect": 2,
+    "9-excellent": 3,
+    "8-very good": 3,
+    "7-good": 1
+  }
+}

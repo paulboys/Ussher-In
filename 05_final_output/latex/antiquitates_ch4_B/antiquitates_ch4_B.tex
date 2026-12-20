@@ -1,0 +1,404 @@
+\documentclass[11pt,twoside,openany]{book}
+\usepackage[paperwidth=6.14in,paperheight=9.21in,inner=0.85in,outer=0.65in,top=0.8in,bottom=0.95in]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+\setotherlanguage{latin}
+\setotherlanguage[variant=polytonic]{greek}
+\setmainfont{Libertinus Serif}
+\newfontfamily\greekfont[Script=Greek]{Libertinus Serif}
+\newfontfamily\insularfont{Junicode}
+\newcommand{\insular}[1]{{\insularfont #1}}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\textsc{\leftmark}}
+\fancyhead[RO]{\small\textsc{\rightmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+
+\raggedbottom
+\newcommand{\gr}[1]{\textgreek{#1}}
+\makeatletter
+% footnote with the PRINT's own letter (never auto-numbered)
+\newcommand{\fnx}[2]{{\protected@xdef\@thefnmark{#1}\@footnotemark\@footnotetext{#2}}}
+% print verse: lines start 2em in, both margins indented; a line too long for the measure
+% wraps with a deep 3em hang (never mistaken for a deliberately indented line); no hyphens
+\newenvironment{usverse}{\let\\\@centercr\list{}{\itemsep\z@\itemindent -3em%
+  \listparindent\itemindent\rightmargin 2em\leftmargin 5em\topsep 0.5\baselineskip}%
+  \item\relax\small\hyphenpenalty\@M\exhyphenpenalty\@M}{\endlist}
+\makeatother
+% continuation note on the Latin page: small italic, then one blank line before the body text
+\newcommand{\cue}[1]{{\footnotesize\emph{#1}\par}\vspace{\baselineskip}}
+% parity: Latin on even (verso) pages, English on odd (recto) pages
+\newcommand{\startverso}{\clearpage\ifodd\value{page}\mbox{}\thispagestyle{empty}\clearpage\fi}
+\newcommand{\startrecto}{\clearpage\ifodd\value{page}\else\mbox{}\thispagestyle{empty}\clearpage\fi}
+\begin{document}
+\frontmatter
+\pagestyle{empty}
+\begin{titlepage}
+\centering\vspace*{0.2\textheight}
+{\Large\textsc{Britannicarum Ecclesiarum Antiquitates}\par}
+\vspace{1.2em}{\large Chapter IV\par}
+\vspace{1.2em}{\small Three-model reconciled translation\par}
+\end{titlepage}
+\mainmatter
+\pagestyle{fancy}
+% ---- p0085 p. 64 ----
+\startverso
+\label{firstspread}
+\markboth{Antiquitates}{p. 64}
+\begin{otherlanguage}{latin}
+{\centering\large CAP. IV.\par}\medskip
+
+
+{\small\noindent\hangindent=1.5em\hangafter=1 De literis, quæ a rege Lucio, per legatos Eluanum et Medwinum, ad Eleutherum Romanum episcopum missæ fuisse dicuntur. De doctoribus Cantabrigiensibus, nec non Timotheo, Fagano, Derwiano et Aarone, qui fidem tum Britannis feruntur prædicavisse.\par}\medskip
+
+
+DE Lucii regno satis jam dictum : quibus authoribus et quibus rationibus adductus, Christo nomen dederit, jam porro disquiramus. Et ex Ninio quidem audivimus, baptismum eum suscepisse, “ missa legatione ab imperatoribus Romanorum et a papa Romano.” Fabius Questor Ethelwerdus, libro primo annalium, ea de re ita scribit.
+\end{otherlanguage}
+\startrecto
+{\centering\large CHAPTER IV.\par}\medskip
+
+
+{\small\noindent\hangindent=1.5em\hangafter=1 On the letters which are said to have been sent by King Lucius, through the ambassadors Eluanus and Medwinus, to Eleutherus, the Roman bishop. On the Cambridge doctors, as well as Timothy, Faganus, Derwianus, and Aaron, who are reported to have preached the faith to the Britons at that time.\par}\medskip
+
+
+Enough has now been said about the reign of Lucius; let us now proceed to inquire by what authorities and by what reasons he was led to give his name to Christ. And from Nennius we have indeed heard that he received baptism, “an embassy having been sent by the emperors of the Romans and by the Roman pope.” Fabius Quaestor Ethelwerd, in the first book of his annals, writes thus on the matter.
+
+% ---- p0085 p. 64, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 64, cont.}
+\begin{otherlanguage}{latin}
+\noindent “Idem beatissimus Christi famulus Eleuther per nuntium et literas Lucium adiit insulæ regem, ammonens eum de fide et baptismo Catholico, qui tum Britanniæ rex potestate pollebat : qui etiam concessit verisimili ratione Christianum se esse futurum; quod et perfecit.” Ubi a Romano episcopo consilium hoc primo profectum fuisse innuitur: cum antiquiores authores, quod a legatis regis Anglorum in Basileensi concilio propositum est, potius confirment ; Lucium, “ audita sola fidei fama, non vocatum, non alicujus prædicatione inductum, misisse suas epistolas ad papam.” Ita author libri pontificalis (ab aliis Damasus, ab aliis Hieronymus perperam existimatus) in vita Eleutheri: “Hic accepit epistolam a Lucio Britannico rege, ut Christianus efficeretur per ejus mandatum.” Idem iisdem fere verbis, non solum a Luithprando Ticinensi et Abbone Floriacensi in vitis pontificum, sed etiam a Beda et Adone Viennensi in martyrologiis suis, ad VIII. Kalendas Junii, repetitum est. Similiter etiam in ejusdem Bedæ et Adonis chronicis, et annalibus Anglo-Saxonice conscriptis, legitur: “ Lucius Britanniæ rex, missa ad Eleutherum Romæ episcopum epistola, ut Christianus efficiatur obsecrat\fnx{a}{al. impetrat. Ado petiit.}.” Et apud Johannem Fordonum, in Scotichronico: “Lucius\fnx{b}{Scotichronic. lib. 2. cap. 30.} rex Britonum, ut fertur, ad papam Eleutherum epistolam misit; obsecrans ut per ejus mandatum Christianus efficeretur.” Et apud Gotcelinum Bertinianum, in majore historia vitæ Augustini, “Rex\fnx{c}{Vitæ August. cap. 32.} Brittonum Lucius sanctum Eleutherium, tunc temporis papam, per epistolam suppliciter expetiit, et gratanter obtinuit; quatenus fideles doctores destinaret, qui se ac gentem suam in Christo regenerarent.
+\end{otherlanguage}
+\startrecto
+\noindent “This same most blessed servant of Christ, Eleutherius, approached Lucius, king of the island, by messenger and letter, admonishing him concerning the faith and catholic baptism—Lucius, who then held sway as king of Britain by his power; and he agreed, on plausible grounds, that he would become a Christian, which he also accomplished.” Here it is intimated that this counsel first proceeded from the Roman bishop, whereas the more ancient authorities rather confirm what was proposed by the legates of the king of the English at the Council of Basel—namely, that Lucius, “having heard only the report of the faith, neither summoned nor induced by anyone’s preaching, sent his letters to the pope.” So the author of the Liber Pontificalis (wrongly thought by some to be Damasus, by others Jerome), in the life of Eleutherius: “He received a letter from Lucius, the British king, asking that he might be made a Christian by his command.” The same thing, in almost the same words, is repeated not only by Liutprand of Ticino and Abbo of Fleury in their lives of the popes, but also by Bede and Ado of Vienne in their martyrologies, at the eighth of the Kalends of June. Similarly, in the chronicles of the same Bede and Ado, and in the annals written in Anglo-Saxon, one reads: “Lucius, king of Britain, having sent a letter to Eleutherius, bishop of Rome, entreats that he may be made a Christian\fnx{a}{Another reading: impetrat. Ado: petiit.}.” And in John of Fordun, in the Scotichronicon: “Lucius\fnx{b}{Scotichronicon, book 2, chapter 30.}, king of the Britons, as is reported, sent a letter to Pope Eleutherius, entreating that by his command he might be made a Christian.” And in Goscelin of Saint-Bertin, in the greater history of the life of Augustine: “The king\fnx{c}{Life of Augustine, chapter 32.} of the Britons, Lucius, humbly besought the holy Eleutherius, then pope, by letter, and gratefully obtained his request: that he should send faithful teachers to regenerate him and his people in Christ.”
+
+% ---- p0086 p. 65 ----
+\startverso
+\markboth{Antiquitates}{p. 65}
+\cue{The first 10 lines of p. 65 in the 1847 edition complete a sentence that begins on p. 64. The whole sentence is printed with p. 64, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Quid Lucium ad hoc permoverit, varie refertur a recentioribus. Collector Britannicarum antiquitatum, quas evulgandas curavit Matthæus Parkerus Cantuariensis archiepiscopus, “hujus temporibus, edicto Romano de abolenda Druydum superstitione e provinciis cautum” fuisse asserit; indeque “cœpisse eum de religione et vero Dei cultu, cujus perstudiosus fuit, inprimis deliberare.” Sed edictum ejusmodi a Romanis eo tempore fuisse promulgatum, nullus author confirmat. Thomas Rudburnus senior, in chronico minore, et historiolæ Wintoniensis Ecclesiæ collector, hanc tantummodo occasionem commemorant; quod “famam Christianitatis audisset Lucius:” et author historiæ archiepiscoporum Eboracensium (circa annum MCCCCLX. scriptæ) quod “audisset cæteras nationes fidem Christi suscepisse:” Chronicon Giseburnense; quod “audisset de miraculis Domini nostri Jesu Christi, et de prædicatione apostolorum:” Johannes Castorius et chronica Britonum abbreviata similiter; quod “audisset de apostolis Jesu Christi, et de eorum miraculis:” Radulphus Niger, in chronico; “Vates quidam paganus in Britannia Dominicam nativitatem prædixerat; unde rex Lucius Romam pro orthodoxæ fidei doctoribus misit:” Galfridus Monemuthensis\fnx{d}{Historiæ Britannicæ lib. 2. cap. 1.}, “Serenaverunt mentem ejus miracula quæ tyrones Christi per diversas nationes faciebant: unde in amorem veræ fidei anhelans, piæ petitionis effectum consecutus est.” Quo referendum celebre illud, quod nuperrime tum contigerat, de pluvia in bello Marcomannico Christianorum precibus impetrata miraculum : de quo in apologetico suo Tertullianus ; “ Literæ\fnx{e}{Tertul. Apol. advers. gent. cap. 5. Euseb. lib. 5. hist. eccles. cap. 5. Oros. lib. 7. cap. 15.} Marci Aurelii gravissimi imperatoris requirantur, quibus illam Germanicam sitim, Christianorum militum precationibus impetrato imbri, discussam contestatur : qui sicut palam ab ejusmodi hominibus (Christianis sc.) pœnam dimovit ; ita alio modo palam dispersit, adjecta etiam accusatoribus damnatione, et quidem tetriore.” Ut non male conjecerit Nicolaus\fnx{f}{Harpsfeld. histor. ecclesiast. prim. sex centur. cap. 3.}
+\end{otherlanguage}
+\startrecto
+What moved Lucius to this is variously reported by more recent writers. The compiler of the British antiquities which Matthew Parker, archbishop of Canterbury, saw published asserts that “in his times provision had been made by a Roman edict for abolishing the superstition of the Druids from the provinces,” and that “from this he began above all to deliberate upon religion and the true worship of God, of which he was most studious.” But no author confirms that an edict of this kind was promulgated by the Romans at that time. Thomas Rudborne the elder, in his lesser chronicle, and the compiler of the little history of the Church of Winchester record only this occasion—that “Lucius had heard the fame of Christianity”; the author of the history of the archbishops of York (written around the year 1460), that “he had heard that the other nations had received the faith of Christ”; the Guisborough Chronicle, that “he had heard of the miracles of our Lord Jesus Christ and of the preaching of the apostles”; John Castorius and the abridged chronicle of the Britons likewise, that “he had heard of the apostles of Jesus Christ and of their miracles”; Ralph Niger, in his chronicle: “A certain pagan seer in Britain had foretold the Lord’s nativity, and so king Lucius sent to Rome for teachers of the orthodox faith”; Geoffrey of Monmouth\fnx{d}{Geoffrey of Monmouth, History of the Kings of Britain, book 2, chapter 1.}: “The miracles which the young soldiers of Christ were performing among the various nations brought calm to his mind, and so, yearning with love for the true faith, he obtained the fulfilment of his devout petition.” To this must be referred that famous miracle of the rain obtained by the prayers of the Christians in the Marcomannic War, which had occurred only very recently at that time, concerning which Tertullian in his Apology writes: “Let the letters\fnx{e}{Tertullian, Apology against the Pagans, chapter 5. Eusebius, Ecclesiastical History, book 5, chapter 5. Orosius, book 7, chapter 15.} of Marcus Aurelius, that most grave emperor, be sought out, in which he testifies that that German drought was dispelled by rain obtained through the prayers of Christian soldiers; he who, just as he openly removed the penalty from men of this kind (that is, the Christians), so in another way openly dispersed the charge against them, even adding condemnation to their accusers, and indeed a more hideous one.” So that Nicholas\fnx{f}{Harpsfeld, Ecclesiastical History of the First Six Centuries, chapter 3.}
+
+% ---- p0086 p. 65, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 65, cont.}
+\begin{otherlanguage}{latin}
+\noindent Harpsfeldius, has Marci literas Lucium fortasse movisse : licet rescriptum ad quod ille nos remittit, cum Justini martyris operibus excusum, doctiorum\fnx{g}{Jos. Scalig. Animadvers. in Euseb. chronic. num. 2189. Cl. Salmas. not. in Julii Capitolini Marcum.} calculo sublestæ fidei censeatur.
+\end{otherlanguage}
+\startrecto
+\noindent Harpsfield has conjectured, with reason, that perhaps these letters of Marcus moved Lucius—although the rescript to which he refers us, printed with the works of Justin Martyr, is judged by the reckoning of the more learned\fnx{g}{Joseph Scaliger, Animadversions on the Chronicle of Eusebius, no. 2189. Claudius Salmasius, notes on Julius Capitolinus’s “Marcus.”} to be of untrustworthy authenticity.
+
+% ---- p0087 p. 66 ----
+\startverso
+\markboth{Antiquitates}{p. 66}
+\cue{The first 13 lines of p. 66 in the 1847 edition complete a sentence that begins on p. 65. The whole sentence is printed with p. 65, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Cæsar Baronius, in\fnx{h}{Baron. Annal. tom. 2. an. 183. sec. 4.} Lucii actis nescio quibus hujus rei narrationem invenisse se ait, paulo fusius in hunc modum explicatam. “ Lucius nunquam se Christianæ religioni infensum exhibuit hostemve; sed quod Christianorum miracula simul et vitæ integritatem admiraretur, in eosdem propensior videbatur : amplexusque fuisset jam ante Christianam religionem, nisi avita velut nexibus obligatus esset superstitione, nisi etiam conspexisset Christianos ab Ethnicis ipsis ut infames vilesque haberi, a Romanis ipsis apud quos summa rerum esse videbatur, et gladio et injuriis assiduo lacerari. Comperit tamen postea, novitque ex legatis Cæsaris, senatores etiam aliquos Christianos factos esse, et inter alios Pertinacem quendam atque Trebellium: imperatoremque ipsum Marcum Aurelium, victoria eorum precibus obtenta, benigne habuisse Christianos.”
+\end{otherlanguage}
+\startrecto
+Caesar Baronius says that he found a narrative of this matter in\fnx{h}{Baronius, *Annals*, volume 2, year 183, section 4.} some Acts of Lucius or other, set out somewhat more fully in this manner: “Lucius never showed himself hostile to the Christian religion or its enemy; but because he admired both the miracles of the Christians and the integrity of their life, he seemed rather well-disposed toward them; and he would have embraced the Christian religion even earlier, had he not been bound, as if by fetters, by his ancestral superstition, and had he not also observed that the Christians were held to be infamous and vile even by the pagans themselves, and were continually torn by the sword and by injuries at the hands of the very Romans among whom the supreme power seemed to reside. Afterward, however, he learned, and came to know from the emperor’s legates, that even some senators had become Christians, and among others a certain Pertinax and Trebellius; and that the emperor himself, Marcus Aurelius, having obtained a victory through their prayers, had treated the Christians kindly.”
+
+% ---- p0087 p. 66, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 66, cont.}
+\begin{otherlanguage}{latin}
+Sed fallit nos cardinalis, cum “ hæc ex vetustioribus monumentis de Lucio prodita haberi” pronuntiat. Neque enim ex aliis hausta ista sunt fontibus, quam Magdeburgensium nostrorum Centuriis\fnx{i}{Centur. 2. cap. 2. col. 8.}, in quibus eandem rem, verbis aliis et quidem plenioribus, hoc modo enarratam invenimus; “ Non erat omnino iniquus Lucius Christianorum religioni, statim initio sui imperii. Movebatur enim nonnihil miraculis illustribus, quæ a Christianis in testimonium et ornamentum suæ doctrinæ passim edebantur : ut Gildas Albanius in libro de victoria Aurelii Ambrosii refert. Verum ne prorsus ei assentiretur, retrahebatur avita sua religione, quæ erat ethnica. Altissime enim hærent, difficillimeque ex animo ejiciuntur, quæ in teneris annis nobis instillata sunt. Ad quod accedit, quod natura nostra per se proclivior sit ad superstitiones, quam ad veram Dei doctrinam, quæ apparet rationi absurdissima. Offendebatur etiam externa specie Christianorum, quod videret homines viles et abjectos Christianam religionem profiteri. Præcipue vero spectabat Romanos, et ipsum adeo imperatorem : sicut homines mundani plerunque potentes spectare, eorumque exemplum sequi solent. Posteaquam igitur comperit ex legatis Cæsaris, præpotentes atque illustres quosdam ex Romanis, Trebellium nempe et Pertinacem, aliosque nonnullos Christianæ religioni accessisse ; imo etiam ipsum imperatorem Christianis æquum factum, miraculosa pluvia a Christianis impetrata permotum : cœpit ipse quoque Christianorum doctrinam attentius et plenius cognoscere.” Hæc ibi.
+\end{otherlanguage}
+\startrecto
+But the cardinal deceives us when he declares that “these things are held to have been handed down concerning Lucius from older monuments.” For these things were drawn from no other sources than the Centuries\fnx{i}{Century 2, chapter 2, column 8.} of our Magdeburg scholars, in which I find the same matter related in other and indeed fuller words, in this manner: “Lucius was not altogether hostile to the religion of the Christians, right at the beginning of his reign. For he was somewhat moved by the illustrious miracles which were everywhere performed by the Christians as a testimony and ornament of their doctrine: as Gildas Albanius records in his book On the Victory of Aurelius Ambrosius. But lest he should entirely assent to it, he was held back by his ancestral religion, which was pagan. For those things which are instilled in us in our tender years cling most deeply and are most difficult to cast out of the mind. To this is added that our nature is in itself more inclined to superstitions than to the true doctrine of God, which appears most absurd to reason. He was also offended by the outward appearance of the Christians, because he saw that vile and abject men professed the Christian religion. But he especially looked to the Romans, and even to the emperor himself: just as worldly men usually look to the powerful and are accustomed to follow their example. Therefore, after he discovered from the emperor’s legates that certain very powerful and illustrious men among the Romans, namely Trebellius and Pertinax, and some others, had acceded to the Christian religion; and indeed that the emperor himself had become favorable to the Christians, moved by a miraculous rain obtained by the Christians: he himself also began to investigate the doctrine of the Christians more attentively and fully.” These things are found there.
+
+% ---- p0088 p. 67 ----
+\startverso
+\markboth{Antiquitates}{p. 67}
+\cue{The first 24 lines of p. 67 in the 1847 edition complete a sentence that begins on p. 66. The whole sentence is printed with p. 66, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Et hoc quidem nos Baronio non inviti concedimus, quod Eusebii\fnx{k}{Euseb. lib. 5. histor. ecclesiast. cap. 21.} authoritate confirmatur, Commodo imperium gubernante, pacem omnes Ecclesias in toto terrarum orbe occupavisse ; et evangelium ita propagatum esse, ut “ Romæ complures, et genere illustres et rerum affluentia admodum locupletati, una cum omni familia et cognatione sua, se ad suam ipsorum salutem amplexandam reciperent.” Sed hoc post susceptum a Lucio baptismum contigisse defendimus: quod etiam a Jacobo\fnx{l}{Bergom. supplem. chronic. lib. 8.} Philippo Bergomensi his verbis notatum observavimus. “ Lucio baptizato, data est quasi ubique pax Ecclesiis, et nomen Christi mirum in modum excrescere cœpit, et quam maxime Romæ, ubi multi nobiles cum conjugibus et liberis baptizati sunt.”
+\end{otherlanguage}
+\startrecto
+And this indeed we not unwillingly concede to Baronius, which is confirmed by the authority of Eusebius\fnx{k}{Eusebius, Ecclesiastical History, book 5, chapter 21.}, that while Commodus governed the empire peace took hold of all the Churches throughout the whole world, and that the gospel was so widely propagated that “at Rome many persons, both illustrious by birth and greatly enriched with abundance of wealth, together with all their household and kindred, betook themselves to embracing their own salvation.” But I maintain that this happened after Lucius had received baptism—a point which I have also found noted in these words by Jacobus\fnx{l}{Bergomensis, Supplementum Chronicarum, book 8.} Philippus Bergomensis: “When Lucius had been baptized, peace was given to the Churches almost everywhere, and the name of Christ began to increase in a wonderful manner, and most of all at Rome, where many nobles were baptized along with their wives and children.”
+
+% ---- p0089 p. 68 ----
+\startverso
+\markboth{Antiquitates}{p. 68}
+\cue{The first 2 lines of p. 68 in the 1847 edition complete a sentence that begins on p. 67. The whole sentence is printed with p. 67, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Illud vero plane ridiculum est, comperisse Lucium “ex legatis Cæsaris, senatores etiam aliquos Christianos factos esse, et inter alios Pertinacem quendam atque Trebellium.” Neque enim alius fuit Pertinax iste, quam ille ipse qui sub Commodo legationem\fnx{m}{Jul. Capitolin. in Pertinace.} obiit in Britannia, eique postea in imperio successit: quem Christianum factum fuisse nunc primum audimus. Sed ita res se habet. Legerat in Hectore Boethio Balæus, “Lucium\fnx{n}{Hect. Boeth. Scot. hist. lib. 5.} de Christianorum pietate et miraculis, a Romanis in Britannia sub Trebellio et Pertinace merentibus, permulta audisse.” Id ille\fnx{o}{Balæus, centur. 1. cap. 29.} hunc in modum amplificat: “Erat Lucius aliquantulum, ut apparet, in Christo paupere cum Judæis scandalizatus. Nam licet a centum et amplius annis propagata fuisset per Britanniam Christiana religio, ei nihilominus debito videbatur carere splendore, quod illucusque administrata fuisset per solos pauperes, abjectos et simplices homines, saltem non fulcita Romana authoritate. Quum audisset igitur per Cæsaris legatos Trebellium et Pertinacem, Romanorum illustres aliquot, acquiescente persecutione, illam admisisse; cogitabat aliquanto rem esse digniorem.” Ista negligentius Magdeburgensis historiæ collectores percurrentes, ipsos legatos pro illustribus illis Romanis acceperunt, a quibus religionem Christianam susceptam fuisse, Lucium per Cæsaris legatos audivisse voluit Balæus. Atque hæc vera origo est jocularis hujus fabellæ; quam velut oraculum quoddam ex Baronii tripode obtrudit nobis Robertus\fnx{p}{Person. de Angl. convers. part. 1. cap. 4. sec. 2.} Personius.
+
+Quid vero Lucium potissimum impulerit, ut Roma doctores fidei arcesseret, apud antiquiores non invenio.
+\end{otherlanguage}
+\startrecto
+But it is plainly ridiculous that Lucius learned “from the legates of Caesar, that even some senators had been made Christians, and among others a certain Pertinax and Trebellius.” For this Pertinax was none other than the very man who discharged the legateship\fnx{m}{Julius Capitolinus, Life of Pertinax.} in Britain under Commodus and afterwards succeeded him in the empire — and we now hear for the first time that he had become a Christian. But the matter stands thus. Bale had read in Hector Boethius that “Lucius\fnx{n}{Hector Boethius, Scotorum Historia (History of the Scots), book 5.} had heard a great deal about the piety and miracles of the Christians, from the Romans serving in Britain under Trebellius and Pertinax.” Bale\fnx{o}{Bale, century 1, chapter 29.} amplifies this in the following manner: “Lucius, as it appears, was somewhat scandalized, along with the Jews, at Christ in his poverty. For although the Christian religion had been propagated throughout Britain for a hundred years and more, it nevertheless seemed to him to lack its due splendour, because up to that point it had been administered solely by poor, lowly, and simple men, or at least had not been supported by Roman authority. When, therefore, he heard through Caesar’s legates, Trebellius and Pertinax, that several illustrious Romans had embraced it after the persecution had subsided, he thought the matter somewhat more worthy.” The compilers of the Magdeburg history, reading this rather carelessly, took the legates themselves to be those illustrious Romans whose acceptance of the Christian religion, according to Bale, Lucius had heard about through Caesar’s legates. And this is the true origin of this comical little fable, which Robert\fnx{p}{Persons, “On the Conversion of England,” part 1, chapter 4, section 2.} Persons thrusts upon us as if it were some oracle from the tripod of Baronius.
+
+But what chiefly impelled Lucius to summon teachers of the faith from Rome, I do not find among the older writers.
+
+% ---- p0089 p. 68, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 68, cont.}
+\begin{otherlanguage}{latin}
+\noindent In libro tantum Abingdoniensi lego; “Lucium audita fama et sanctitate prædicatorum in civitate Romana tunc temporis degentium, nuncios suos cum literis suis patentibus ad venerabilem papam Eleutherium destinavisse quantocius: rogantem devotissime et supplicantem attentius, quatenus per mandatum et voluntatem ejus Christianus efficeretur.” Et quanta necessitudine cum urbe Romana provinciales Britanni conjuncti fuerint, quæque commercia utrinque intercesserint, nemo ignorat: ut ad primatum Romani pontificis hic recurrere nihil necesse sit. Literarum vero illarum patentium, ut sui seculi more appellat Abindoniensis monachus, quis tenor fuerit; ex poeta Britannico, cui Gildæ nomen est impositum, si placet, accipe, de Lucio sic canente.
+\end{otherlanguage}
+\startrecto
+\noindent Only in the Abingdon book do I read that “Lucius, having heard of the fame and sanctity of the preachers then dwelling in the city of Rome, sent his messengers with his letters patent to the venerable pope Eleutherius as quickly as possible, most devoutly asking and earnestly entreating that by his command and will he might be made a Christian.” And no one is unaware of how close a bond united the provincial Britons with the city of Rome, and what mutual dealings passed between the two sides — so that there is no need here to have recourse to the primacy of the Roman pontiff. As for the tenor of those letters patent — as the Abingdon monk calls them, after the fashion of his own age — receive it, if you please, from the British poet on whom the name of Gildas has been imposed, who sings of Lucius thus:
+
+% ---- p0090 p. 69 ----
+\startverso
+\markboth{Antiquitates}{p. 69}
+\cue{The first 10 lines of p. 69 in the 1847 edition complete a sentence that begins on p. 68. The whole sentence is printed with p. 68, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+\begin{usverse}
+Qui simul audierat Christi vulgasse clientes\\
+Verbum incarnatum, regem de virgine natum\\
+In cruce defunctum, vita post funera functum:\\
+Scribit Eleutherio dictamina talia papæ.\\
+\hspace*{1.5em}Ecce, pater, patrum me turbant traditiones\\
+Qui plures fecere Deos, pluresque penates,\\
+Quique Creatori res præposuere creatas.\\
+Idola plena dolo reor esse: potentia cœli\\
+Non est in lignis, dæmon respondet in illis\\
+Vana suis membris. Deus extat trinus et unus,\\
+A quo, per quem, in quo sunt omnia: gloria, virtus,\\
+Laus et honor sit ei soli per secula cuncta.\\
+Uniat ergo Deo Christi nos unio, tanquam\\
+Membra suo capiti: sacri baptismatis unda\\
+Postulo mundari, conformarique creatum\\
+Plasma Creatori. Male pars connectitur omnis\\
+A toto diversa suo. Te deprecor ergo\\
+Ut mittas aliquos in Christi lege peritos\\
+Ad partes nostras; qui me populumque Britannum\\
+Informent, mundentque sacri baptismate fontis.
+\end{usverse}
+\end{otherlanguage}
+\startrecto
+\begin{usverse}
+He, as soon as he had heard that Christ’s followers had proclaimed\\
+the incarnate Word — a king born of a virgin,\\
+who died upon the cross and after death was restored to life —\\
+wrote the following dispatch to Pope Eleutherius.\\
+\hspace*{1.5em}Behold, father, the traditions of the fathers trouble me —\\
+the fathers who made many gods and many household deities,\\
+and who set created things before the Creator.\\
+I hold the idols to be full of deceit: the power of heaven\\
+is not in blocks of wood; a demon gives empty answers in them\\
+to its own adherents. God exists, three and one,\\
+from whom, through whom, and in whom are all things: to him alone be glory, power,\\
+praise, and honor through all the ages.\\
+May the union with Christ therefore unite us to God,\\
+as members to their head: I ask to be cleansed by the water of holy baptism,\\
+and that the created creature be conformed to its Creator.\\
+Every part set apart from its whole is ill-joined.\\
+I beg you, therefore,\\
+to send to our regions some men skilled in the law of Christ,\\
+who may instruct me and the British people,\\
+and cleanse us with the baptism of the sacred font.
+\end{usverse}
+
+% ---- p0090 p. 69, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 69, cont.}
+\begin{otherlanguage}{latin}
+Receptis his literis, papam gratias agentem, præ gaudio cecinisse canticum angelicum, Gloria in excelsis Deo; scribit Radulphus de Baldoc Londinensis episcopus, et Giseburnensis chronici author. De legatis etiam, per quos missæ sunt literæ, in libello antiquo: De primo statu Landavensis Ecclesiæ ita legimus: “Anno ab incarnatione Domini CLVI. Lucius Britannorum rex, ad Eleutherum duodecimum apostolicæ sedis papam, legatos suos, scilicet Eluanum et Medwinum misit, implorans ut juxta ejus admonitionem Christianus fieret: quod ab eo impetravit. Nam gratias agens Deo suo, quod cum illa gens a primo regionis inhabitatore Bruto gentilis fuerat, tam ardenter ad fidem Christi festinabat; consilio seniorum urbis Romæ placuit eosdem legatos baptizari, et Catholica fide suscepta ordinari, Eluanum in episcopum, Medwinum autem in doctorem. Et propter eloquentiam et scientiam quam in sacris habebant scripturis, prædicatores ad Lucium in Britanniam reversi sunt: quorum sancta prædicatione Lucius et totius Britanniæ primates baptismum susceperunt, et secundum jussum beati Eleutherii papæ ecclesiasticum ordinem constituit, episcopos ordinavit, et bene vivendi normam docuit.” Eadem habent in vita S. Dubricii, Johannes Tinmuthensis et Johannes Capgravius: nisi quod illud de Bruto ac nonnulla alia minoris momenti omittant; et postremam periodum pluraliter proponant hunc in modum; “Lucius et totius Britanniæ primates baptismum susceperunt, episcopos ordinarunt, et bene vivendi normam docuerunt.”
+\end{otherlanguage}
+\startrecto
+Ralph de Baldock, bishop of London, and the author of the Guisborough chronicle, write that, when these letters were received, the pope, giving thanks, for joy sang the angelic hymn, Gloria in excelsis Deo. Concerning the legates too, through whom the letters were sent, we read as follows in an old treatise, On the First State of the Church of Llandaff: “In the year 156 from the Lord’s incarnation, Lucius, king of the Britons, sent his legates — namely Elvanus and Medwinus — to Eleutherius, the twelfth pope of the apostolic see, imploring that, in accordance with his admonition, he might become a Christian; which he obtained from him. For the pope gave thanks to his God that, although that people had been heathen since Brutus, the first inhabitant of the region, it was nonetheless hastening so ardently to the faith of Christ; and so, by the counsel of the elders of the city of Rome, it was resolved that these same legates should be baptized and, having received the catholic faith, be ordained — Elvanus as bishop, and Medwinus as teacher. And on account of the eloquence and knowledge they possessed in the sacred Scriptures, they returned as preachers to Lucius in Britain; by whose holy preaching Lucius and the leading men of all Britain received baptism, and, according to the command of blessed Pope Eleutherius, he established the ecclesiastical order, ordained bishops, and taught the rule of good living.” John of Tynemouth and John Capgrave have the same account in the Life of St. Dubricius, except that they omit the point about Brutus and some other matters of lesser moment, and set out the last sentence in the plural, in this manner: “Lucius and the leading men of all Britain received baptism, ordained bishops, and taught the rule of good living.”
+
+% ---- p0091 p. 70 ----
+\startverso
+\markboth{Antiquitates}{p. 70}
+\cue{The first 17 lines of p. 70 in the 1847 edition complete a sentence that begins on p. 69. The whole sentence is printed with p. 69, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Johannes\fnx{q}{Bal. centur. 1. cap. 27, 28.} Balæus, quem hic secuti sunt complures alii, et inter eos Harpsfeldius quoque et Pitsius, legatis istis cognomenta apponit, Eluano quidem Avalonii, Medwino Belgii: quod “ex paludoso discipulorum collegio, quod Avaloniæ Josephus Arimathæensis plantaverit,” utrumque processisse existimet; Avalonia vero, sive Glastonia, in Wellensium agro sita sit, quem olim Belgæ incolebant. Thomas Dempsterus\fnx{r}{Dempster. Histor. ecclesiast. Scotor. lib. 5. num. 490.} Elvanum quidem Avallonium cognominat, sed Scotum tamen fuisse sibi persuadet: imo et “primum fuisse qui ad res Scoticas illustrandas accesserit, ejusque fidem Veremundum et alios vetustissimos annalium Scoticorum authores impensius extulisse;” atque scripsisse illum “veteri lingua Scotica, hoc est, (ut ipse quoque agnoscit) Hibernica, historiam Scotiæ libro uno, et descriptionem Scotiæ libro altero;” mira quidlibet fingendi assumpta sibi licentia, affirmare non erubescit. Johannes Caius\fnx{s}{Cai. de antiquit. Cantabrig. lib. 1. pag. 77.} doctores istos Cantabrigienses fuisse conjicit, ex commentitio quodam regis Arthuri diplomate, in quo “rex Britanniæ Lucius Christianitatem amplexus esse dicitur, prædicatione doctorum Cantabrigiæ;” et ex Burtonensibus annalibus, in quibus scriptum esse notat.
+\end{otherlanguage}
+\startrecto
+John\fnx{q}{Bale, century 1, chapters 27, 28.} Bale, whom many others have followed here, including Harpsfield and Pits, gives these envoys surnames, calling Elvan Avalonius and Medwin Belgius, because he thinks that both came “from the marshy college of disciples which Joseph of Arimathea planted at Avalon,” and that Avalon, or Glastonbury, lies in the territory of Wells, which the Belgae formerly inhabited. Thomas Dempster\fnx{r}{Dempster, Ecclesiastical History of the Scots, book 5, no. 490.} does indeed surname Elvanus Avallonius, yet persuades himself that he was nonetheless a Scot; indeed, assuming to himself a remarkable license to invent whatever he pleases, he does not blush to affirm that he was “the first to undertake the illustration of Scottish affairs, and that Veremundus and the other most ancient authors of the Scottish annals extolled his credibility quite lavishly,” and that he wrote “in the old Scottish tongue — that is (as he himself also acknowledges) Irish — a history of Scotland in one book, and a description of Scotland in another.” John Caius\fnx{s}{Caius, On the Antiquity of Cambridge, book 1, p. 77.} conjectures that those teachers were men of Cambridge, on the basis of a certain fabricated charter of King Arthur, in which “Lucius, king of Britain, is said to have embraced Christianity through the preaching of the teachers of Cambridge;” and of the Burton annals, in which he notes that the following is written:
+
+% ---- p0092 p. 71 ----
+\startverso
+\markboth{Antiquitates}{p. 71}
+\cue{The first line of p. 71 in the 1847 edition completes a sentence that begins on p. 70. The whole sentence is printed with p. 70, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+\noindent “Anno Domini CXLI. hic baptizati sunt novem ex doctoribus et scholaribus Cantabrigiæ.” Unde colligit, “fuisse gymnasium Cantabrigiæ ante Lucii tempora, et receptum evangelium ante Lucii regnum, etsi non publice.” Guilielmus Harrisonus\fnx{t}{Harrison. descript. Britan. lib. 1. cap. 9.} ex iisdem annalibus narrat, “anno gratiæ CXLI. tempore Hadriani imperatoris, novem scholares sive clericos Grantæ baptizatos esse in Britannia, et evangelium ibidem prædicavisse.” Atqui, annus CXLI. non in Hadriani, sed in Antonini Pii imperium incidit: et illis temporibus gymnasium aliquod Grantæ aut Cantabrigiæ extitisse somnium est, quod viris eruditis miror placere potuisse. In Burtonensibus vero annalibus id tantum legimus: “Anno CLXXXVIII. Eleutherus papa; a quo Lucius Britannorum rex per epistolam Christianum se fieri impetravit; et mox effectum piæ petitionis consecutus est.” Sed in codice MS. quem in collegii S. Benedicti bibliotheca habent Cantabrigienses, ab alio notula est apposita, quæ “anno Domini CXXXVII.” hoc factum fuisse monet: adjectis quoque ab eadem manu duabus annotatiunculis sequentibus: “Anno CXXXVII. hic primo venit Christianitas in Britanniam; anno CXLI. hic baptizati sunt novem ex doctoribus et scholaribus Cantabrigiæ.” Ut etiam ex ipsius annalium interpolatoris mente, non ante, sed sub Lucii regno Cantabrigienses isti baptismum susceperint.
+\end{otherlanguage}
+\startrecto
+\noindent “In the year of our Lord 141, nine of the doctors and scholars of Cambridge were baptized here.” From which he infers, “that there was a school at Cambridge before the times of Lucius, and that the gospel was received before the reign of Lucius, although not publicly.” William Harrison\fnx{t}{Harrison, *Description of Britain*, book 1, chapter 9.} relates from the same annals, “in the year of grace 141, in the time of the emperor Hadrian, nine scholars or clerics of Granta were baptized in Britain, and preached the gospel there.” But the year 141 falls not in the reign of Hadrian, but of Antoninus Pius: and that any school existed at Granta or Cambridge in those times is a dream, which I am surprised could have pleased learned men. But in the Burton annals we read only this: “In the year 188, Pope Eleutherus; from whom Lucius king of the Britons obtained by letter that he should be made a Christian; and soon attained the effect of his pious petition.” But in the manuscript codex which the Cambridge men have in the library of St. Benedict’s College, a small note is added by another hand, which advises that this was done “in the year of our Lord 137”: with the two following short notes also added by the same hand: “In the year 137, Christianity first came here into Britain; in the year 141, nine of the doctors and scholars of Cambridge were baptized here.” So that even on the very understanding of the interpolator of the annals himself, those Cambridge men received baptism not before, but under the reign of Lucius.
+
+% ---- p0092 p. 71, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 71, cont.}
+\begin{otherlanguage}{latin}
+Nec tamen idcirco vel Hadriani vel Antonini temporibus rem Christianam, ut in reliquo ita etiam in Britannico nostro orbe, incrementa cepisse negaverim. Hadriano imperante, “Ecclesias\fnx{u}{\gr{Ἤδη δὲ λαμπροτάτων δίκην φωστήρων τῶν ἀνὰ τὴν οἰκουμένην ἀποσ}-
+\gr{τιλβουσῶν ἐκκλησιῶν, ἀκμαζούσης τε εἰς ἅπαν τὸ τῶν ἀνθρώπων γένος}
+\gr{τῆς εἰς τὸν σωτῆρα καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν πίστεως}. Euseb.
+lib. 4. histor. eccles. cap. 7.} tanquam clarissima quædam lumina suum splendorem per totum orbem terrarum diffudisse, et fidem in Servatorem ac Dominum nostrum Jesum Christum in universo hominum genere magnopere viguisse,” confirmat Eusebius. Addit Ruffinus\fnx{w}{Ruffin. ecclesiast. hist. lib. 4. cap. 8.}, “ad Romanos et Græcos, ad Scythas ac Barbaros, et ad ipsas pene in ultimis orbis partibus reconditas nationes, in tantum felicem Christianorum famam pervectam esse; ut omne hominum genus, legibus et superstitionibus patriis derelictis se ad fidem Christi converteret, omnisque barbaries genuina feritate deposita ad Jesum concurreret.” Sub Antonino autem hoc ipso argumento adversus Tryphonem Judæum ita pugnat Justinus martyr: “ \gr{Οὐδὲ νῦν ἀπὸ ἀνατολῶν ἡλίου ἕως δυσμῶν ἐστὶν ὑμῶν τὸ γένος, ἀλλ᾽ ἐστὶ τὰ ἔθνη ἐν οἷς οὐδέπω οὐδεὶς ὑμῶν τοῦ γένους ᾤκησεν· Οὐδὲ ἓν γὰρ ὅλως ἐστὶ τὸ γένος ἀνθρώπων, εἴτε βαρβάρων, εἴτε Ἑλλήνων, εἴτε ἁπλῶς ᾡτινιοῦν ὀνόματι προσαγορευομένων, ἢ ἁμαξοβίων ἢ ἀοίκων καλουμένων, ἢ ἐν σκηναῖς κτηνοτρόφων ὀικούντων, ἐν οἷς μὴ διὰ του ὀνόματος τοῦ σταυρωθέντος Ἰησοῦ εὐχαὶ καὶ εὐχαριστίαι τῷ Πατρὶ καὶ ποιητῇ τῶν ὅλων γίνονται}. Ne nunc quidem, ab oriente sole ad occasum usque gens vestra est: sed sunt gentes quædam ubi nondum vestri generis quisquam habitavit. Atqui ne unum quidem est genus mortalium, sive barbarorum sive Græcorum, seu etiam aliorum omnium, quocunque appellentur nomine, ne eorum quidem qui pro domibus plaustris utuntur ac tentoriis, agentes vitam pastoriciam; inter quos per nomen crucifixi Jesu, supplicationes et gratiarum actiones Patri et fabricatori rerum omnium non fiant.”
+\end{otherlanguage}
+\startrecto
+Nevertheless I would not on that account deny that the Christian cause gained ground in the times of either Hadrian or Antoninus, in our British world as well as in the rest. Eusebius confirms that, under Hadrian’s rule, “the Churches\fnx{u}{\gr{Ἤδη δὲ λαμπροτάτων δίκην φωστήρων τῶν ἀνὰ τὴν οἰκουμένην ἀποστιλβουσῶν ἐκκλησιῶν, ἀκμαζούσης τε εἰς ἅπαν τὸ τῶν ἀνθρώπων γένος τῆς εἰς τὸν σωτῆρα καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν πίστεως}. [And now, with the churches throughout the inhabited world shining like the most brilliant luminaries, and with faith in our Saviour and Lord Jesus Christ flourishing among the whole human race…] Eusebius, Ecclesiastical History, book 4, chapter 7.}, like certain most brilliant lights, spread their splendor throughout the whole world, and that faith in our Savior and Lord Jesus Christ flourished greatly among the entire human race.” Rufinus\fnx{w}{Rufinus, Ecclesiastical History, book 4, chapter 8.} adds “that the happy renown of the Christians was carried so far—to the Romans and Greeks, to the Scythians and barbarians, and to the very nations hidden away in the almost remotest parts of the world—that the whole human race, abandoning their ancestral laws and superstitions, turned to the faith of Christ, and all barbarism, laying aside its native ferocity, ran together to Jesus.” And under Antoninus, Justin Martyr contends against Trypho the Jew by this very argument, as follows: “\gr{Οὐδὲ νῦν ἀπὸ ἀνατολῶν ἡλίου ἕως δυσμῶν ἐστὶν ὑμῶν τὸ γένος, ἀλλ᾽ ἐστὶ τὰ ἔθνη ἐν οἷς οὐδέπω οὐδεὶς ὑμῶν τοῦ γένους ᾤκησεν· Οὐδὲ ἓν γὰρ ὅλως ἐστὶ τὸ γένος ἀνθρώπων, εἴτε βαρβάρων, εἴτε Ἑλλήνων, εἴτε ἁπλῶς ᾡτινιοῦν ὀνόματι προσαγορευομένων, ἢ ἁμαξοβίων ἢ ἀοίκων καλουμένων, ἢ ἐν σκηναῖς κτηνοτρόφων ὀικούντων, ἐν οἷς μὴ διὰ του ὀνόματος τοῦ σταυρωθέντος Ἰησοῦ εὐχαὶ καὶ εὐχαριστίαι τῷ Πατρὶ καὶ ποιητῇ τῶν ὅλων γίνονται}. [Not even now does your race extend from the rising of the sun to its setting; but there are certain nations where no one of your race has yet dwelt. And yet there is not even a single race of mortals—whether of barbarians or of Greeks, or even of all others, by whatever name they are called, nor even of those who use wagons and tents for their homes, leading a pastoral life—among whom prayers and thanksgivings are not offered to the Father and maker of all things through the name of the crucified Jesus.]”
+
+% ---- p0093 p. 72 ----
+\startverso
+\markboth{Antiquitates}{p. 72}
+\cue{The first 24 lines of p. 72 in the 1847 edition complete a sentence that begins on p. 71. The whole sentence is printed with p. 71, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+\noindent Gildas denique licet in primo exortu evangelii præcepta Christi a Britannis, suis tepide suscepta esse affirmet; “ apud quosdam tamen integre, et alios minus usque ad persecutionem Diocletiani,” permansisse asserit: ne quis ante Lucii conversionem, religionem Christianam ab apostolis et eorum discipulis huc inductam, interiisse et extinctam fuisse existimet.
+
+Publice vero primum sub Lucio et Eleuthero receptum hic fuisse evangelium, consentiens nostrorum historicorum est sententia. Et quidem ad opus hoc perficiendum, ipsum quoque Eleutherum in Britanniam venisse, in historia Timothei scriptum esse referunt Magdeburgenses\fnx{x}{Magdeburg. centur. 2. cap. 2. col. 8, 9.} historici: qui mihi tamen illud, non ex historia aliqua Timothei, sed ex verbis Naucleri minus recte perceptis hausisse videntur. Ille enim hanc Lucii et Eleutheri historiam pertractans, verba illa subjicit, quæ de Timotheo isto agentes superius\fnx{y}{Vid. supr. cap. 3. pag. 49.} apposuimus. “Invenio\fnx{z}{Naucler. chronograph. volum. 2. generat. 6.} tamen in legenda sancti Timothei apostoli, quod venerit in Britanniam, et Lucium ejus gentis regem cum tota insula ad fidem Christi converterit. Et illud magis concordat legendæ sancti Lucii, quæ habetur in ecclesia Curiensi.”
+\end{otherlanguage}
+\startrecto
+\noindent Finally, although Gildas affirms that at the first dawn of the gospel the precepts of Christ were received lukewarmly by his own Britons, he asserts that they remained “among some, however, wholly, and among others less, until the persecution of Diocletian”: lest anyone should think that, before the conversion of Lucius, the Christian religion introduced here by the apostles and their disciples had perished and been extinguished.
+
+But that the gospel was first publicly received here under Lucius and Eleutherus is the unanimous opinion of our historians. And indeed, the Magdeburg\fnx{x}{Magdeburg Centuries, century 2, chapter 2, columns 8, 9.} historians report that it is written in the history of Timothy that Eleutherus himself also came to Britain to accomplish this work. They, however, seem to me to have drawn this not from any history of Timothy, but from the words of Nauclerus imperfectly understood. For he, treating this history of Lucius and Eleutherus, appends those words which I have set down above\fnx{y}{See above, chapter 3, page 49.} when discussing that Timothy. “I find\fnx{z}{Nauclerus, Chronographia, volume 2, generation 6.} however in the legend of the apostle Saint Timothy, that he came to Britain, and converted Lucius, the king of that people, along with the whole island, to the faith of Christ. And this agrees better with the legend of Saint Lucius, which is kept in the church of Chur.”
+
+% ---- p0094 p. 73 ----
+\startverso
+\markboth{Antiquitates}{p. 73}
+\cue{The first 8 lines of p. 73 in the 1847 edition complete a sentence that begins on p. 72. The whole sentence is printed with p. 72, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+\noindent Ubi Timotheum, non Eleutherum in Britanniam venisse significare voluit Nauclerus: quod Curiensis ecclesiæ annalibus magis convenit, in quibus Lucius Timothei discipulus statuitur. “Hic beati Timothei D. Pauli discipuli instructione ad fidem religionemque Christi inductus est: ut videas quam mature illud regnum ad Christum concesserit.” inquit Petrus Cratepolius, in libello de sanctis Germaniæ, et author antiquior, Notkerus Balbulus, in martyrologio, ad VIII. Kalend. Junii: “Romæ, Eleutherii papæ, qui sedit in episcopatu annis quindecim, et accepit epistolas a Lucio Britannorum rege, ut per ejus mandatum fieret Christianus. Quod et factum refertur per Timotheum virum sanctum.” Sed quisnam ille Timotheus fuerit, Notkerus non explicat: an diaconus, cujus memoriam in Britannia ad XII. Kalendas Junii celebrari, idem author est; an vero presbyter, cujus ipse ad XII. Kalendas Julii ita meminit: “Romæ depositio beati Novati, fratris Timothei presbyteri; qui a beatis apostolis eruditi sunt:” de quo in superioribus satis multa diximus. Marcellum, qui ab anno salutis CXCI. usque ad CCXX. Tungrorum episcopus fuisse dicitur, “Lucium\fnx{a}{Demochar. de Missa, tom. 2. cap. 37.} Britanniæ principem tota cum gente prædicatione sua permovisse,” in Tungrensium episcoporum indiculo refert Antonius Monchiacenus Demochares. De eodem Marcello, ex chronicis Tungrensium, similia refert Nussiensis monachus in magno chronico Belgico a Johanne Pistorio edito: “Iste prædicavit ultra mare: et obtinuit ut Lucius rex Britanniæ mandarit Eleutherio papæ, quod cum gente sua vellet baptisari. Ex eo tempore proventus ecclesiarum Tungrensium putatur provenisse ex Anglia.” In Trevirensium vero archiepiscoporum catalogo, quem Petrus Cratepolius concinnavit, idem “ Lucius Britanniæ rex, sancti Timothei apostoli Pauli discipuli eruditione ad religionem Christi inductus; et jam factus Christianus, ab hoc Marcello,” sive Marcellino, Tungrorum æque ac Trevirorum episcopo, baptizatus fuisse scribitur.
+\end{otherlanguage}
+\startrecto
+\noindent Here Nauclerus meant to indicate that it was Timothy, not Eleutherus, who came to Britain — which agrees better with the annals of the church of Chur, in which Lucius is set down as a disciple of Timothy. “He was brought to the faith and religion of Christ by the instruction of blessed Timothy, the disciple of St. Paul: so that you may see how early that kingdom went over to Christ,” says Peter Cratepolius, in his tract on the saints of Germany; and an older author, Notker Balbulus, in his martyrology, at the eighth of the Kalends of June (25 May): “At Rome, of Eleutherius the pope, who sat in the episcopate fifteen years, and received letters from Lucius, king of the Britons, that by his command he might become a Christian. And this is reported to have been accomplished through Timothy, a holy man.” But just who that Timothy was, Notker does not explain: whether the deacon, whose memory the same author attests is celebrated in Britain at the twelfth of the Kalends of June (21 May); or indeed the presbyter, whom he himself mentions thus at the twelfth of the Kalends of July (20 June): “At Rome, the deposition of blessed Novatus, brother of Timothy the presbyter; who were taught by the blessed apostles” — concerning whom I have said a good deal above. Antonius Monchiacenus Demochares reports, in his short list of the bishops of Tongeren, that Marcellus, who is said to have been bishop of Tongeren from the year of salvation 191 up to 220, “moved Lucius\fnx{a}{Demochares, On the Mass, volume 2, chapter 37.}, prince of Britain, together with his whole people, by his preaching.” Concerning the same Marcellus, drawing on the chronicles of Tongeren, the monk of Neuss reports similar things in the Great Belgic Chronicle edited by Johannes Pistorius: “He preached beyond the sea, and brought it about that Lucius, king of Britain, sent word to Pope Eleutherius that he, together with his people, wished to be baptized. From that time the revenues of the churches of Tongeren are thought to have come from England.” But in the catalogue of the archbishops of Trier, which Petrus Cratepolius compiled, the same “Lucius, king of Britain, led to the religion of Christ by the instruction of Saint Timothy, a disciple of the apostle Paul; and already made a Christian, by this Marcellus,” or Marcellinus, bishop of Tongeren as well as of Trier, is recorded to have been baptized.
+
+% ---- p0095 p. 74 ----
+\startverso
+\markboth{Antiquitates}{p. 74}
+\cue{The first 8 lines of p. 74 in the 1847 edition complete a sentence that begins on p. 73. The whole sentence is printed with p. 73, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Radulphus Niger in chronico\fnx{b}{Rad. Nig. chron. ann. Mund. 5358.}, ait Eleutherium “ misisse prædicatores in Angliam, Dinan et Fagan atque Aaron, petente rege Britonum Lucio.” Johannes Castorius, et chronica Britonum abbreviata; “ Papam misisse in Britanniam duos religiosos doctores, Faganum et Dimianum (sive Dumianum) et plures alios.” In magna etiam Wintoniensis ecclesiæ tabula, ex Gilda, Beda et Moracio refertur; “ a Fagano et Damiano pontificibus, doctoribus et monachis, qui missi erant a Romano sanctissimo patriarcha Eleutherio in totius Albionis provinciam, regem illius prænominatum Lucium cum tota sibi subjecta familia baptismatis unda salutifera aspersum esse.” Petrus Equilinus\fnx{c}{Petr. de Natalib. lib. 5. cap. 46.} in sanctorum catalogo, ait “ Papam misisse duos religiosos viros, videlicet Faganum et Damianum; qui regem prædictum et populum converterunt.” Novum quoque martyrologium Romanum; (in aliis enim martyrologiis, quæ bene multa tum impressa tum manuscripta consului, illud non invenio :) ad VII. Kalendas Junii, in Eleuthero horum memoriam ita celebrat. “ Sanctos Damianum et Fugatium in Britanniam misit; qui Lucium regem una cum uxore ac toto fere populo baptizarunt:” vel, ut Petri Galesinii editio habet: “ Britanniam insulam, Lucii regis rogatu, per Fugatium et Damianum legatos, fidei sacris instituit.” Et istis duobus opus hoc attribuunt etiam Johannes Gerbandus Leydensis\fnx{d}{Chronic. Holland. lib. 2. cap. 1.}, Platina, Philippus Bergomensis, Sabellicus, Nauclerus, Hector Boethius, Polydorus Vergilius, Johannes Lelandus, Nicolaus Harpsfeldius, et alii recentiores.
+\end{otherlanguage}
+\startrecto
+Ralph Niger, in his chronicle\fnx{b}{Ralph Niger, Chronicle, year of the world 5358.}, says that Eleutherius “sent preachers into England—Dinan and Fagan and Aaron—at the request of Lucius, king of the Britons.” John Castorius, and the abridged chronicle of the Britons, say “that the Pope sent into Britain two religious teachers, Faganus and Dimianus (or Dumianus) and several others.” Likewise, in the great tablet of the church of Winchester, it is reported from Gildas, Bede, and Moracius “that by Faganus and Damianus—bishops, teachers, and monks who had been sent by the most holy Roman patriarch Eleutherius into the province of all Albion—the aforesaid king of that land, Lucius, together with the whole household subject to him, was sprinkled with the saving water of baptism.” Peter of Equilio\fnx{c}{Peter de Natalibus, book 5, chapter 46.}, in his catalogue of the saints, says “that the Pope sent two religious men, namely Faganus and Damianus, who converted the aforesaid king and people.” The new Roman martyrology too (for in other martyrologies, a good many of which I have consulted, both printed and manuscript, I do not find it) at the seventh of the Kalends of June, under Eleutherius, celebrates their memory thus: “He sent Saints Damianus and Fugatius into Britain, who baptized King Lucius together with his wife and almost the whole people”; or, as the edition of Pietro Galesini has it: “At the request of King Lucius, he instructed the island of Britain in the sacred rites of the faith through the legates Fugatius and Damianus.” And this work is likewise attributed to these two by John Gerbrand of Leiden\fnx{d}{Chronicle of Holland, book 2, chapter 1.}, Platina, Philippus of Bergamo, Sabellicus, Nauclerus, Hector Boece, Polydore Vergil, John Leland, Nicholas Harpsfield, and other more recent writers.
+
+% ---- p0095 p. 74, cont. ----
+\startverso
+\markboth{Antiquitates}{p. 74, cont.}
+\begin{otherlanguage}{latin}
+Guilielmus Malmesburiensis, in libro de antiquitate Glastoniensis monasterii: “ Venerunt Eleutherio mittente prædicatores Britanniam duo viri sanctissimi, Phaganus videlicet atque Deruvianus; prout charta sancti Patricii gestaque Britannorum testantur.” Et ita quidem in epistola B. Patricio attributa appellantur isti: sicut etiam in magna Glastoniensis ecclesiæ tabula, et Glastoniensis monasterii libris a Johanne Tinmuthensi et Jo. Capgravio in vita B. Patricii citatis. In gestis vero Britannorum a Galfrido Monemuthensi editis, quem etiam sequuntur Rogerus de Wendover, Ponticus Virunnius, et alii: “ Faganus\fnx{e}{Fugianus et Damianus ab oratoribus regis Angliæ in concilio Basiliensi appellantur.} et Duuianus, (sive Dwianus)” nominantur. “ Dwywan et Fagan” vocat vetus chronicon, lingua Cambro-Britannica conscriptum: “ Dunyanum et Figinum,” Petrus de Langetofte, in chronico Britanniæ quod carmine Gallico exaravit: “ Fagan et Diman,” Robertus Glocestrensis in historia regum Angliæ Henrici III. temporibus edita: “ Dunian et Fagan episcopos,” Lazimonus in historia Britonum quæ antiquissima lingua Anglicana scripta legitur: “ Euganum\fnx{f}{Fugatium et Damianum Robertus Antissioderensis monachus, fol. 39. b.} et Dumanum flamines,” chronicon S. Martini de Dover: “ Fagatium et Dumianum (vel Dunmanum) presbyteros,” Thomas Rudburnus senior in minore chronico.
+\end{otherlanguage}
+\startrecto
+William of Malmesbury, in his book on the antiquity of Glastonbury monastery: “At the sending of Eleutherius there came into Britain as preachers two most holy men, namely Phaganus and Deruvianus, as the charter of Saint Patrick and the deeds of the Britons attest.” And they are indeed so named in the epistle attributed to Blessed Patrick, as also in the great tablet of the church of Glastonbury and in the books of Glastonbury monastery cited by John of Tynemouth and John Capgrave in the life of Blessed Patrick. But in the deeds of the Britons published by Geoffrey of Monmouth—whom Roger of Wendover, Ponticus Virunnius, and others also follow—they are named “Faganus\fnx{e}{They are called Fugianus and Damianus by the envoys of the king of England at the Council of Basel.} and Duuianus (or Dwianus).” An old chronicle written in the Cambro-British tongue calls them “Dwywan and Fagan”; “Dunyanus and Figinus,” Peter de Langtoft, in the chronicle of Britain which he composed in French verse; “Fagan and Diman,” Robert of Gloucester in his history of the kings of England published in the time of Henry III; “the bishops Dunian and Fagan,” Layamon in his history of the Britons, which is read as written in the most ancient English tongue; “the flamens Euganus\fnx{f}{Robert, monk of Auxerre, [calls them] Fugatius and Damianus, fol. 39. b.} and Dumanus,” the chronicle of St Martin of Dover; “the presbyters Fagatius and Dumianus (or Dunmanus),” Thomas Rudborne the elder in his lesser chronicle.
+
+% ---- p0096 p. 75 ----
+\startverso
+\markboth{Antiquitates}{p. 75}
+\cue{The first 21 lines of p. 75 in the 1847 edition complete a sentence that begins on p. 74. The whole sentence is printed with p. 74, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Nos alterum, (quem ab aliis Fugatium, Fagatium, Fagaunum, Foganum, Fuganum, Euganum, Figinum appellatum invenimus) plurimorum authorum consensum secuti, Faganum\fnx{g}{In chartis abbatiæ B. Mariæ juxta Dublin, an. 1312. conspicitur sigillum
+Radulphi de sancto Fagano.} nominamus: alterum vero (quem, majori adhuc varietate, Damianum, Dumianum, Dunanum, Dumanum, Duuianum, Divianum, Dunianum, Dimianum, Diwanum, Dimanum, Diunamum, Divinianum, et Donatianum\fnx{h}{Baron. ann. 185. sec. 4.} etiam vocatum comperimus) Britannica nomenclatura Dwywan sive Duvianum appellandum censemus, quomodo et Wintoniensem quendam episcopum Arthuri regis temporibus nuncupatum fuisse Britannica\fnx{i}{Galfrid. Monemuth. lib. 9. cap. 15.} refert historia. Quod enim Johannes Stowæus in Anglicis suis annalibus mihi persuaserat apud Somersettenses in decanatu de Dunstor ecclesiam parochialem adhuc manere S. Deruviani nomine insignitam: re diligentius exquisita falsum esse comperi; atque a S. Decumano Britanno, cujus apud Johannem Tinmuthensem et Capgravium vita extat, et ædem illam, et ad quem ea spectat viculum\fnx{k}{S. Decombes.}, communem appellationem accepisse. Nec quod audivisse se scribit Nicolaus\fnx{l}{Histor. ecclesiast. Anglican. lib. 1. cap. 3.} Harpsfeldius, in Cambria quoque extare templum Fugacii et Damiani memoriæ dicatum majorem fidem mereri arbitror.
+\end{otherlanguage}
+\startrecto
+Following the consensus of most authors, I name the one Faganus\fnx{g}{In the charters of the abbey of Blessed Mary near Dublin, in the year 1312, the seal of Ralph of St. Fagan is seen.} (whom I find called by others Fugatius, Fagatius, Fagaunus, Foganus, Fuganus, Euganus, Figinus); but the other (whom I find called, with even greater variety, Damianus, Dumianus, Dunanus, Dumanus, Duuianus, Divianus, Dunianus, Dimianus, Diwanus, Dimanus, Diunamus, Divinianus, and even Donatianus\fnx{h}{Baronius, Annals, year 185, section 4.}) I consider should be called by the British nomenclature Dwywan or Duvianus, just as the British\fnx{i}{Geoffrey of Monmouth, book 9, chapter 15.} history records that a certain bishop of Winchester was so named in the time of King Arthur. For as to what John Stow had persuaded me in his English annals, that a parish church still remains in Somerset in the deanery of Dunstor distinguished by the name of St. Deruvianus: having investigated the matter more diligently, I found it to be false, and that both that church and the village\fnx{k}{S. Decombes.} to which it belongs received their common name from the British St. Decumanus, whose life is extant in John of Tynemouth and Capgrave. Nor do I think that what Nicholas\fnx{l}{“Ecclesiastical History of England”, book 1, chapter 3.} Harpsfield writes he had heard, that there is also a church in Wales dedicated to the memory of Fugacius and Damianus, deserves greater credit.
+
+% ---- p0097 p. 76 ----
+\startverso
+\markboth{Antiquitates}{p. 76}
+\cue{The first 11 lines of p. 76 in the 1847 edition complete a sentence that begins on p. 75. The whole sentence is printed with p. 75, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+Res ab his in Britannia gestas, Galfridus\fnx{m}{Histor. Britan. lib. 2. cap. 1.} Monemuthensis sic exposuit. “ Beatus pontifex comperta regis devotione, duos religiosissimos doctores Faganum et Duvianum ad illum misit: qui verbi Dei incarnationem prædicantes, ipsum baptismate sacro abluerunt et ad Christum converterunt. Nec mora, concurrentes undique nationum populi, regis exemplum insequuntur; eodemque lavacro mundati cœlesti regno restituuntur. Beati igitur doctores cum per totam fere insulam paganismum delevissent; templa quæ in honore plurimorum Deorum fundata fuerant, uni Deo ejusque sanctis dedicaverunt, diversisque cœtibus ordinatorum repleverunt.” Galfridum hic præter alios sequitur Rogerus de Wendover, ut Rogerum Matthæus uterque Parisiensis et Westmonasteriensis; in quibus tamen illud concoquere non possumus; quod “ concurrerint ad baptismum nationes diversæ, regis exemplum sequentes, ita ut in brevi nullus infidelis remaneret:” et quod dicti “ Doctores per totam Britanniam paganismum deleverint:” quanquam id ipsum longe ante a Ninio Britanno traditum ostenderimus; “ Lucium\fnx{n}{Supra, pag. 53.} Britannicum regem, cum omnibus regulis totius Britannicæ gentis, baptismum suscepisse.”
+
+Similiter historiæ archiepiscoporum Eboracensium author: “ Lucius\fnx{o}{Petrus Merssæus Cratepolius, in Trevirensium archiepiscoporum catalogo,
+de Lucio. “Ejus opera Britannia magna ex parte fidem Christi profiteri cœpit.”} cum universis regulis Britanniæ fidem Christi suscepit et baptismi sacramentum, per ministerium doctorum venerabilium Fagani et Dimiani.” Ponticus Virunnius, historiæ Britannicæ libro quarto: “Lucium baptizarunt, et omnes gentes Britanniæ: et diversis cœtibus ordinatorum insulam replevere, Diis gentilium expulsis et superstitionibus multis.” Hector Boethius, Scotorum historiæ libro quinto: “ Regem cum tota domo et populo pene universo baptismatis sacramento insigniverunt.”
+\end{otherlanguage}
+\startrecto
+Geoffrey\fnx{m}{Geoffrey of Monmouth, History of the Kings of Britain, book 2, chapter 1.} of Monmouth set forth the deeds done by these men in Britain as follows: “The blessed pontiff, having learned of the king’s devotion, sent to him two most religious teachers, Faganus and Duvianus, who, preaching the incarnation of the Word of God, washed him in holy baptism and converted him to Christ. Without delay, the peoples of the nations, flocking together from every side, followed the king’s example; and, cleansed by the same washing, they were restored to the heavenly kingdom. The blessed teachers, therefore, when they had destroyed paganism throughout almost the whole island, dedicated to the one God and his saints the temples that had been founded in honour of a great many gods, and filled them with various companies of ordained men.” Here Roger of Wendover follows Geoffrey above others, as both Matthews—of Paris and of Westminster—follow Roger; yet in them I cannot accept this: that “diverse nations flocked to baptism, following the king’s example, so that in a short time no unbeliever remained,” and that the said “teachers destroyed paganism throughout all Britain”—although I have shown that this very thing was recorded long before by Nennius the Briton, namely that “Lucius\fnx{n}{Above, p. 53.}, the British king, together with all the petty kings of the whole British people, received baptism.”
+
+Similarly the author of the “History of the Archbishops of York”: “Lucius\fnx{o}{Petrus Merssæus Cratepolius, in the catalogue of the archbishops of Trier, concerning Lucius: “By his effort, Britain in large part began to profess the faith of Christ.”}, together with all the petty kings of Britain, received the faith of Christ and the sacrament of baptism, through the ministry of the venerable teachers Faganus and Dimianus.” Ponticus Virunnius, in the fourth book of his “British History”: “They baptized Lucius, and all the peoples of Britain; and they filled the island with various companies of ordained men, once the gods of the gentiles and many superstitions had been driven out.” Hector Boece, in the fifth book of his “History of the Scots”: “They marked the king, together with his whole household and almost the entire people, with the sacrament of baptism.”
+
+% ---- p0098 p. 77 ----
+\startverso
+\markboth{Antiquitates}{p. 77}
+\cue{The first 9 lines of p. 77 in the 1847 edition complete a sentence that begins on p. 76. The whole sentence is printed with p. 76, on the preceding spread.}
+
+\begin{otherlanguage}{latin}
+\noindent Pseudo-Gildas poeta:
+\begin{usverse}
+Namque duos misit Præsul sanctissimus illuc\\
+Doctores fidei; qui sacri gurgitis unda\\
+Devotum mundent regem, regisque ministros.\\
+Exemplo verboque vocant ad præmia vitæ\\
+Totius regni populum; verique lavacri\\
+Unda purificant: et fana profana Deorum\\
+Sancta Deo sanctisque dicant; traduntque probatis\\
+Illa colenda viris, Christumque fidemque professis.
+\end{usverse}
+
+
+\noindent Brevius in libri argumento tota res hoc disticho comprehenditur:
+\begin{usverse}
+Lucius in Christum credit, Christoque dicatas\\
+Ecclesias dotat, distinctas ordinat urbes.
+\end{usverse}
+
+
+\noindent Et in prosaica Galfridi epitome: “ Lucius baptisma sacrum recepit una cum suis subditis; quo facto templa idolorum soli Deo viventi dedicavit, ea ampliando ut decebat.” Radulphus de Diceto: “ Eleuther ergo misit Faganum et Diwanum, qui regem Lucium baptizaverunt, templa etiam quæ in honore plurimorum Deorum fundata erant, uni Deo dedicaverunt.” Johannes de Garlandia, libro quarto de triumphis Ecclesiæ:
+\begin{usverse}
+Lucius accivit rex ad baptisma Britannos\\
+\hspace*{1.5em}Primitus, et patrios fecit abire Deos.\\
+Regis Eleutherio festinat epistola papæ,\\
+\hspace*{1.5em}Ut legatus ei dogmata sacra ferat.\\
+Anno centeno nonagenoque beati\\
+\hspace*{1.5em}Partus, templa Dei per sua regna novat.
+\end{usverse}
+\end{otherlanguage}
+\startrecto
+\noindent The poet Pseudo-Gildas:
+\begin{usverse}
+For the most holy prelate sent there\\
+two teachers of the faith, to cleanse with the water of the sacred stream\\
+the devout king and the king’s ministers.\\
+By example and word they call the people of the whole kingdom to the rewards of life,\\
+and purify them with the water of the true washing;\\
+and they dedicate the profane shrines of the gods\\
+as holy to God and to the saints, and hand them over to be tended by approved men\\
+who have professed Christ and the faith.
+\end{usverse}
+
+
+\noindent More briefly, in the argument of the book the whole matter is comprised in this distich:
+\begin{usverse}
+Lucius believes in Christ, and endows the churches dedicated to Christ,\\
+and orders the distinct cities.
+\end{usverse}
+
+
+\noindent And in Geoffrey’s prose epitome: “Lucius received holy baptism together with his subjects; and when this was done, he dedicated the temples of the idols to the one living God, enlarging them as was fitting.” Ralph de Diceto: “Eleutherus therefore sent Faganus and Diwanus, who baptized King Lucius, and also dedicated to the one God the temples that had been founded in honour of a great many gods.” John of Garland, in book four of “On the Triumphs of the Church”:
+\begin{usverse}
+King Lucius first summoned the Britons to baptism,\\
+\hspace*{1.5em}and made the ancestral gods depart.\\
+The king’s letter hastens to Pope Eleutherius,\\
+\hspace*{1.5em}that a legate might bring him the sacred doctrines.\\
+In the one hundred and ninetieth year of the blessed Nativity,\\
+\hspace*{1.5em}he renews the temples of God throughout his realms.
+\end{usverse}
+
+% ---- p0099 p. 78 ----
+\startverso
+\markboth{Antiquitates}{p. 78}
+\begin{otherlanguage}{latin}
+\noindent Prænominatos etiam antistites “in cathedralibus ecclesiis monachos cœlesti conversatione præditos introduxisse,” ex Girardo Cornubiensi de gestis Britonum libro primo capitulo octavo refert Wintoniensis ecclesiæ historiola. Johannes Castorius sive Fiber, et chronica Britonum abbreviata, “in urbe Trinovantum (Londinensi sc.) baptizatum esse regem” tradunt, et “totam familiam suam, et postea majorem partem regni.” Et “de templis Deorum (inquit Fiber) statuerunt ecclesias unius Dei, id est, Jesu Christi: statuerunt etiam episcopos et presbyteros per omnes partes Britanniæ.”
+\end{otherlanguage}
+\startrecto
+\noindent The short history of the church of Winchester also records, from Girard of Cornwall’s “On the Deeds of the Britons,” book 1, chapter 8, that the aforementioned bishops “introduced into the cathedral churches monks endowed with a heavenly way of life.” John Castorius, or Fiber, and the abridged chronicle of the Britons record that “the king was baptized in the city of Trinovantum (that is, London),” and “his whole household, and afterwards the greater part of the kingdom.” And “from the temples of the gods (says Fiber) they established churches of the one God, that is, of Jesus Christ: they also appointed bishops and presbyters throughout all parts of Britain.”
+
+\label{lastspread}
+\clearpage
+\end{document}

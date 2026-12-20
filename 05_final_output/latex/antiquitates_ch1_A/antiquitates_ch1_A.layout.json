@@ -1,0 +1,6 @@
+{
+  "_about": "Human decisions for this build, applied by export_latex_facing.py on every rebuild. quote_ok: sentences where the English legitimately has fewer double quotation marks than the Latin, so the build does not warn.",
+  "quote_ok": {
+    "seg_p0032_s0003": "2026-11-14: Latin has two separate quotations around 'inquiebat olim impius Porphyrius' (Neque enim Britannia ...,\" ... \"et Scoticae gentes ...\"); the English reorders the clause and merges them into one quotation, so no mark is missing."
+  }
+}

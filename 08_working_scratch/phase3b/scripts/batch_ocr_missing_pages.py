@@ -71,20 +71,25 @@ class BatchConfig:
     log_dir: Path = DEFAULT_LOG_DIR
 
 
-def corpus_subdir(edition: str | None) -> str:
+def corpus_subdir(edition: str | None, part: str | None = None) -> str:
     """Return the annotation subdirectory for an edition.
 
     This mirrors ``annotation_ui.py``: Whitaker and Annals are namespaced
-    under ``annotations/<edition>/``; Ussher editions stay in the flat
-    ``annotations/`` directory for backward compatibility.
+    under ``annotations/<edition>/`` and Ussher Part 2 under
+    ``annotations/part2/``; Part 1 stays in the flat ``annotations/``
+    directory for backward compatibility.
     """
     if edition in SUBFOLDERED_EDITIONS:
         return str(edition)
-    return ""
+    return "part2" if part == "part2" else ""
 
 
-def annotations_dir_for(edition: str, annotations_root: Path = ANNOTATIONS_DIR) -> Path:
-    subdir = corpus_subdir(edition)
+def annotations_dir_for(
+    edition: str,
+    annotations_root: Path = ANNOTATIONS_DIR,
+    part: str | None = None,
+) -> Path:
+    subdir = corpus_subdir(edition, part)
     return annotations_root / subdir if subdir else annotations_root
 
 
@@ -98,8 +103,9 @@ def annotation_path_for(
     page_num: int,
     edition: str,
     annotations_root: Path = ANNOTATIONS_DIR,
+    part: str | None = None,
 ) -> Path:
-    return annotations_dir_for(edition, annotations_root) / f"page_{page_id_for(page_num)}.json"
+    return annotations_dir_for(edition, annotations_root, part) / f"page_{page_id_for(page_num)}.json"
 
 
 def resolve_part(edition: str, requested_part: str | None) -> str:
@@ -118,6 +124,7 @@ def build_page_jobs(
     end_page: int,
     annotations_root: Path = ANNOTATIONS_DIR,
     overwrite: bool = False,
+    part: str | None = None,
 ) -> list[PageJob]:
     if edition not in ALLOWED_EDITIONS:
         raise ValueError(f"unknown edition: {edition}")
@@ -128,7 +135,7 @@ def build_page_jobs(
 
     jobs: list[PageJob] = []
     for page_num in range(start_page, end_page + 1):
-        target = annotation_path_for(page_num, edition, annotations_root)
+        target = annotation_path_for(page_num, edition, annotations_root, part)
         exists = target.exists()
         should_run = overwrite or not exists
         reason = "overwrite requested" if overwrite and exists else "missing"
@@ -268,6 +275,7 @@ def run_batch(
         end_page=config.end_page,
         annotations_root=config.annotations_dir,
         overwrite=config.overwrite,
+        part=config.part,
     )
     log_path = _make_log_path(config)
     counts = {"run": 0, "done": 0, "skipped": 0, "error": 0}

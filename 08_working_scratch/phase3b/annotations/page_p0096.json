@@ -7,17 +7,17 @@
       "kind": "citation",
       "marker_id": "e",
       "marker_number": 1,
-      "notes": "",
+      "notes": "Notes e, f and g are in 1687 ed. p.29 (PDF 50) and p.30, but not in the 1639 edition or its additions. In 1687 notes e and f stand in the margin without a mark in the text; the places of their letters are Elrington's.",
       "page_id": "p0096",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0096_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Fugianus et Damianus ab oratoribus regis Angliæ in concilio Basiliensi ap-",
-      "text_ocr_original": "Fugianus et Damianus ab oratoribus regis Angliæ in concilio Basiliensi ap-",
-      "reviewer": "Paul Boys"
+      "text_gold": "Fugianus et Damianus ab oratoribus regis Angliæ in concilio Basiliensi appellantur.",
+      "text_ocr_original": "Fugianus et Damianus ab oratoribus regis Angliæ in concilio Basiliensi ap-"
     },
     {
       "body_line_id": "p0096_body_l0018",
@@ -25,17 +25,17 @@
       "kind": "citation",
       "marker_id": "f",
       "marker_number": 2,
-      "notes": "",
+      "notes": "'Antissioderensis' is as printed; 1687 ed. p.29 (PDF 50) has Antissiodorensis.",
       "page_id": "p0096",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0096_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Fugatium et Damianum Robertus Antissioderensis monachus, fol. 39. b.",
-      "text_ocr_original": "Fugatium et Damianum Robertus Antissioderensis monachus, fol. 39. b.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Fugatium et Damianum Robertus Antissioderensis monachus, fol. 39. b."
     },
     {
       "body_line_id": "p0096_body_l0025",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0096",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0096_marginalia_l0004"
       ],
       "source_region": "marginalia",
-      "text_gold": "In chartis abbatiæ B. Mariæ juxta Dublin, an. 1312. conspicitur sigillum",
-      "text_ocr_original": "In chartis abbatiæ B. Mariæ juxta Dublin, an. 1312. conspicitur sigillum",
-      "reviewer": "Paul Boys"
+      "text_gold": "In chartis abbatiæ B. Mariæ juxta Dublin, an. 1312. conspicitur sigillum\nRadulphi de sancto Fagano.\n",
+      "text_ocr_original": "In chartis abbatiæ B. Mariæ juxta Dublin, an. 1312. conspicitur sigillum"
     },
     {
       "body_line_id": "p0096_body_l0028",
@@ -61,17 +61,17 @@
       "kind": "citation",
       "marker_id": "h",
       "marker_number": 4,
-      "notes": "",
+      "notes": "'185' is as printed, and so 1687 ed. p.30 (PDF 51); 1639 ed. p.54 (PDF 83) has an. 183.",
       "page_id": "p0096",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0096_marginalia_l0006"
       ],
       "source_region": "marginalia",
       "text_gold": "Baron. ann. 185. sec. 4.",
-      "text_ocr_original": "Baron. ann. 185. sec. 4.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Baron. ann. 185. sec. 4."
     },
     {
       "body_line_id": "p0096_body_l0032",
@@ -81,56 +81,24 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0096",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0096_marginalia_l0007"
       ],
       "source_region": "marginalia",
       "text_gold": "Galfrid. Monemuth. lib. 9. cap. 15.",
-      "text_ocr_original": "Galfrid. Monemuth. lib. 9. cap. 15.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0096_fn_006",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 6,
-      "notes": "",
-      "page_id": "p0096",
-      "review_status": "draft",
-      "seq": 6,
-      "source_marginalia_line_ids": [
-        "p0096_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "pellantur.",
-      "text_ocr_original": "pellantur.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0096_fn_007",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 7,
-      "notes": "",
-      "page_id": "p0096",
-      "review_status": "draft",
-      "seq": 7,
-      "source_marginalia_line_ids": [
-        "p0096_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Radulphi de sancto Fagano.",
-      "text_ocr_original": "Radulphi de sancto Fagano.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Galfrid. Monemuth. lib. 9. cap. 15."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-20T22:30:50+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter IV OCR review 2026-12-19: l.30: From here to p97 l.11 the earlier editions differ. 1639 ed. p.54 (PDF 83) has 'vel ... Dwywan appellandum censemus, vel nomine a vetustioribus authoribus usurpato, Derwianum; quod etiam adhuc retinet ecclesia parochialis in Somersettensi agro hujus memoriæ dedicata'. 1687 ed. p.30 (PDF 51) says much the same and quotes Stow in English, but its margin identifies the church as St Decuman's. In Elrington's text Ussher withdraws the claim about the Somerset church (p97 l.1-8). That text, nearly word for word, is in Ussher's additions at the end of the 1639 edition, pp.976-977 (PDF 1009-1010). He withdrew the claim there himself; 1687 kept the older wording.; fn f: 'Antissioderensis' is as printed; 1687 ed. p.29 (PDF 50) has Antissiodorensis.; fn h: '185' is as printed, and so 1687 ed. p.30 (PDF 51); 1639 ed. p.54 (PDF 83) has an. 183. Chapter IV edition comparison 2026-12-19: l.10: 1639 ed. p.54 (PDF 83) and 1687 ed. p.29 (PDF 50) have 'Duuianus' too. fn e: Notes e, f and g are in 1687 ed. p.29 (PDF 50) and p.30, but not in the 1639 edition or its additions. In 1687 notes e and f stand in the margin without a mark in the text; the places of their letters are Elrington's.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -140,15 +108,25 @@
     ],
     "ocr_page_summary": "Body text with footnotes.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0096",
   "page_num": 96,
   "part": "part1",
+  "printed_page_num": "75",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -158,13 +136,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "Glastoniensis monasterii: “ Venerunt Eleutherio mittente",
         "text_ocr_original": "Glastoniensis monasterii: “ Venerunt Eleutherio mittente"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -174,13 +161,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "prædicatores Britanniam duo viri sanctissimi, Phaganus",
         "text_ocr_original": "prædicatores Britanniam duo viri sanctissimi, Phaganus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -190,13 +186,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "videlicet atque Deruvianus; prout charta sancti Patricii",
         "text_ocr_original": "videlicet atque Deruvianus; prout charta sancti Patricii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -206,13 +211,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "gestaque Britannorum testantur.” Et ita quidem in epis-",
         "text_ocr_original": "gestaque Britannorum testantur.” Et ita quidem in epis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -222,13 +236,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "tola B. Patricio attributa appellantur isti: sicut etiam in",
         "text_ocr_original": "tola B. Patricio attributa appellantur isti: sicut etiam in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -238,13 +261,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "magna Glastoniensis ecclesiæ tabula, et Glastoniensis monas-",
         "text_ocr_original": "magna Glastoniensis ecclesiæ tabula, et Glastoniensis monas-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -254,13 +286,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "terii libris a Johanne Tinmuthensi et Jo. Capgravio in vita",
         "text_ocr_original": "terii libris a Johanne Tinmuthensi et Jo. Capgravio in vita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -270,13 +311,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "B. Patricii citatis. In gestis vero Britannorum a Galfrido",
         "text_ocr_original": "B. Patricii citatis. In gestis vero Britannorum a Galfrido"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -286,35 +336,53 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Monemuthensi editis, quem etiam sequuntur Rogerus de",
         "text_ocr_original": "Monemuthensi editis, quem etiam sequuntur Rogerus de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 48,
             "footnote_id": "p0096_fn_001",
-            "char_offset": 48
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "1639 ed. p.54 (PDF 83) and 1687 ed. p.29 (PDF 50) have 'Duuianus' too.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "Wendover, Ponticus Virunnius, et alii: “ Faganus et Duui-",
         "text_ocr_original": "Wendover, Ponticus Virunnius, et alii: “ Faganus et Duui-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -324,13 +392,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "anus, (sive Dwianus)” nominantur. “ Dwywan et Fagan”",
         "text_ocr_original": "anus, (sive Dwianus)” nominantur. “ Dwywan et Fagan”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -340,13 +417,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
-        "text_gold": "vocat vetus chronicon, linguâ Cambro-Britannica conscrip-",
+        "text_gold": "vocat vetus chronicon, lingua Cambro-Britannica conscrip-",
         "text_ocr_original": "vocat vetus chronicon, linguâ Cambro-Britannica conscrip-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -356,13 +442,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "tum: “ Dunyanum et Figinum,” Petrus de Langetofte, in",
         "text_ocr_original": "tum: “ Dunyanum et Figinum,” Petrus de Langetofte, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -372,13 +467,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "chronico Britanniæ quod carmine Gallico exaravit: “ Fagan",
         "text_ocr_original": "chronico Britanniæ quod carmine Gallico exaravit: “ Fagan"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -388,13 +492,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "et Diman,” Robertus Glocestrensis in historia regum An-",
         "text_ocr_original": "et Diman,” Robertus Glocestrensis in historia regum An-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -404,13 +517,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "gliæ Henrici III. temporibus edita: “ Dunian et Fagan epis-",
         "text_ocr_original": "gliæ Henrici III. temporibus edita: “ Dunian et Fagan epis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -420,20 +542,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "copos,” Lazimonus in historia Britonum quæ antiquissima",
         "text_ocr_original": "copos,” Lazimonus in historia Britonum quæ antiquissima"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 43,
             "footnote_id": "p0096_fn_002",
-            "char_offset": 43
+            "number": 2
           }
         ],
         "notes": "",
@@ -442,13 +573,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "lingua Anglicana scripta legitur: “ Euganum et Duma-",
         "text_ocr_original": "lingua Anglicana scripta legitur: “ Euganum et Duma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -458,13 +598,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "num flamines,” chronicon S. Martini de Dover: “ Faga-",
         "text_ocr_original": "num flamines,” chronicon S. Martini de Dover: “ Faga-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -474,13 +623,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "tium et Dumianum (vel Dunmanum) presbyteros,” Thomas",
         "text_ocr_original": "tium et Dumianum (vel Dunmanum) presbyteros,” Thomas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -490,13 +648,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Rudburnus senior in minore chronico.",
         "text_ocr_original": "Rudburnus senior in minore chronico."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -506,13 +673,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "Nos alterum, (quem ab aliis Fugatium, Fagatium, Fa-",
         "text_ocr_original": "Nos alterum, (quem ab aliis Fugatium, Fagatium, Fa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -522,13 +698,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "gaunum, Foganum, Fuganum, Euganum, Figinum appel-",
         "text_ocr_original": "gaunum, Foganum, Fuganum, Euganum, Figinum appel-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -538,20 +723,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "latum invenimus) plurimorum authorum consensum secuti,",
         "text_ocr_original": "latum invenimus) plurimorum authorum consensum secuti,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 7,
             "footnote_id": "p0096_fn_003",
-            "char_offset": 7
+            "number": 3
           }
         ],
         "notes": "",
@@ -560,13 +754,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "Faganum nominamus: alterum vero (quem, majori adhuc",
         "text_ocr_original": "Faganum nominamus: alterum vero (quem, majori adhuc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -576,13 +779,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "varietate, Damianum, Dumianum, Dunanum, Dumanum,",
         "text_ocr_original": "varietate, Damianum, Dumianum, Dunanum, Dumanum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -592,20 +804,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Duuianum, Divianum, Dunianum, Dimianum, Diwanum,",
         "text_ocr_original": "Duuianum, Divianum, Dunianum, Dimianum, Diwanum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0028",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 44,
             "footnote_id": "p0096_fn_004",
-            "char_offset": 44
+            "number": 4
           }
         ],
         "notes": "",
@@ -614,13 +835,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "Dimanum, Diunamum, Divinianum, et Donatianum",
         "text_ocr_original": "Dimanum, Diunamum, Divinianum, et Donatianum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -630,29 +860,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "etiam vocatum comperimus) Britannica nomenclatura",
         "text_ocr_original": "etiam vocatum comperimus) Britannica nomenclatura"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0030",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "From here to p97 l.11 the earlier editions differ. 1639 ed. p.54 (PDF 83) has 'vel ... Dwywan appellandum censemus, vel nomine a vetustioribus authoribus usurpato, Derwianum; quod etiam adhuc retinet ecclesia parochialis in Somersettensi agro hujus memoriæ dedicata'. 1687 ed. p.30 (PDF 51) says much the same and quotes Stow in English, but its margin identifies the church as St Decuman's. In Elrington's text Ussher withdraws the claim about the Somerset church (p97 l.1-8). That text, nearly word for word, is in Ussher's additions at the end of the 1639 edition, pp.976-977 (PDF 1009-1010). He withdrew the claim there himself; 1687 kept the older wording.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "Dwywan sive Duvianum appellandum censemus, quo-",
         "text_ocr_original": "Dwywan sive Duvianum appellandum censemus, quo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -662,20 +910,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "modo et Wintoniensem quendam episcopum Arthuri",
         "text_ocr_original": "modo et Wintoniensem quendam episcopum Arthuri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0096_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 45,
             "footnote_id": "p0096_fn_005",
-            "char_offset": 45
+            "number": 5
           }
         ],
         "notes": "",
@@ -684,7 +941,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "regis temporibus nuncupatum fuisse Britannica refert",
@@ -702,7 +959,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0096",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. IV. ANTIQUITATES. 75",
@@ -817,6 +1074,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "75"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -11,29 +11,29 @@
       "page_id": "p0032",
       "review_status": "locked",
       "reviewer": "Paul Boys",
+      "seq": 1,
       "source_marginalia_line_ids": [
         "p0032_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Act. cap. 17. ver. 30.",
-      "text_ocr_original": "Act. cap. 17. ver. 30. ^b Ephes. cap. 2. ver. 12.",
-      "seq": 1
+      "text_ocr_original": "Act. cap. 17. ver. 30. ^b Ephes. cap. 2. ver. 12."
     },
     {
-      "footnote_id": "p0032_fn_006",
-      "page_id": "p0032",
-      "marker_number": 2,
-      "marker_id": "b",
       "body_line_id": "p0032_body_l0011",
-      "text_gold": "Ephes. cap. 2. ver. 12.",
-      "text_ocr_original": "",
+      "footnote_id": "p0032_fn_006",
       "kind": "citation",
-      "source_region": "manual",
-      "source_marginalia_line_ids": [],
+      "marker_id": "b",
+      "marker_number": 2,
+      "notes": "1639 ed. p.1 (PDF 30) and 1687 ed. p.1 (PDF 22) both have 2.21; Elrington's 2.12 is the verse quoted.",
+      "page_id": "p0032",
       "review_status": "locked",
-      "notes": "",
       "reviewer": "Paul Boys",
-      "seq": 2
+      "seq": 2,
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
+      "text_gold": "Ephes. cap. 2. ver. 12.",
+      "text_ocr_original": ""
     },
     {
       "body_line_id": "p0032_body_l0015",
@@ -45,13 +45,13 @@
       "page_id": "p0032",
       "review_status": "locked",
       "reviewer": "Paul Boys",
+      "seq": 3,
       "source_marginalia_line_ids": [
         "p0032_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Apud Hieronymum ad Ctesiphontem advers. Pelag.",
-      "text_ocr_original": "Apud Hieronymum ad Ctesiphontem advers. Pelag.",
-      "seq": 3
+      "text_ocr_original": "Apud Hieronymum ad Ctesiphontem advers. Pelag."
     },
     {
       "body_line_id": "p0032_body_l0018",
@@ -59,37 +59,41 @@
       "kind": "citation",
       "marker_id": "d",
       "marker_number": 4,
-      "notes": "",
+      "notes": "'part. 23' is as printed; 1639 ed. p.1 (PDF 30) and 1687 ed. p.1 (PDF 22) have 'pag. 23', a page number.",
       "page_id": "p0032",
       "review_status": "locked",
       "reviewer": "Paul Boys",
+      "seq": 4,
       "source_marginalia_line_ids": [
         "p0032_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Camden. Britann. pag. 47, 48. edit. Londini ann. 1607. Fr. Godwin. de convers. Britann. cap. 3. part. 23. apud quem Origenes pro Tertulliano est reponendus.",
-      "text_ocr_original": "Camden. Britann. pag. 47, 48. edit. Londini ann. 1607. Fr. Godwin. de",
-      "seq": 4
+      "text_ocr_original": "Camden. Britann. pag. 47, 48. edit. Londini ann. 1607. Fr. Godwin. de"
     },
     {
-      "footnote_id": "p0032_fn_007",
-      "page_id": "p0032",
-      "marker_number": 5,
       "body_line_id": "",
-      "text_gold": "",
-      "text_ocr_original": "",
+      "footnote_id": "p0032_fn_007",
       "kind": "citation",
-      "source_region": "manual",
-      "source_marginalia_line_ids": [],
-      "review_status": "draft",
+      "marker_number": 5,
       "notes": "",
+      "page_id": "p0032",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
-      "seq": 5
+      "seq": 5,
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
+      "text_gold": "",
+      "text_ocr_original": ""
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:18:39+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I edition comparison 2026-12-19: fn b: 1639 ed. p.1 (PDF 30) and 1687 ed. p.1 (PDF 22) both have 2.21; Elrington's 2.12 is the verse quoted. fn d: 'part. 23' is as printed; 1639 ed. p.1 (PDF 30) and 1687 ed. p.1 (PDF 22) have 'pag. 23', a page number.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -108,6 +112,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -119,11 +132,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "BRITANNICARUM ECCLESIARUM",
-        "text_ocr_original": "BRITANNICARUM ECCLESIARUM",
-        "seq": 1
+        "text_ocr_original": "BRITANNICARUM ECCLESIARUM"
       },
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -135,11 +157,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "ANTIQUITATES.",
-        "text_ocr_original": "ANTIQUITATES.",
-        "seq": 2
+        "text_ocr_original": "ANTIQUITATES."
       },
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -151,11 +182,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 3,
         "text_gold": "CAPUT I.",
-        "text_ocr_original": "CAPUT I.",
-        "seq": 3
+        "text_ocr_original": "CAPUT I."
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -167,11 +207,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 4,
         "text_gold": "Britanni ante acceptam fidem Christianam idololatræ. De apostolis, qui in Bri-",
-        "text_ocr_original": "Britanni ante acceptam fidem Christianam idololatræ. De apostolis, qui in Bri-",
-        "seq": 4
+        "text_ocr_original": "Britanni ante acceptam fidem Christianam idololatræ. De apostolis, qui in Bri-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -183,11 +232,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 5,
         "text_gold": "tannicis insulis evangelium primi prædicasse dicuntur : Jacobo Zebedæi,",
-        "text_ocr_original": "tannicis insulis evangelium primi prædicasse dicuntur : Jacobo Zebedæi,",
-        "seq": 5
+        "text_ocr_original": "tannicis insulis evangelium primi prædicasse dicuntur : Jacobo Zebedæi,"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -199,11 +257,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 6,
         "text_gold": "Simone Zelota, Simone Petro, et B. Paulo. De Aristobulo item, et Claudia",
-        "text_ocr_original": "Simone Zelota, Simone Petro, et B. Paulo. De Aristobulo item, et Claudia",
-        "seq": 6
+        "text_ocr_original": "Simone Zelota, Simone Petro, et B. Paulo. De Aristobulo item, et Claudia"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -215,18 +282,27 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 7,
         "text_gold": "Britanna.",
-        "text_ocr_original": "Britanna.",
-        "seq": 7
+        "text_ocr_original": "Britanna."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 24,
             "footnote_id": "p0032_fn_001",
-            "char_offset": 24
+            "number": 1
           }
         ],
         "notes": "",
@@ -237,11 +313,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 8,
         "text_gold": "PRISCÆ illius ignorantiæ temporibus, quæ salutarem",
-        "text_ocr_original": "PRISCÆ illius ignorantiæ temporibus, quæ salutarem",
-        "seq": 8
+        "text_ocr_original": "PRISCÆ illius ignorantiæ temporibus, quæ salutarem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -253,11 +338,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 9,
         "text_gold": "Christi adventum præcesserunt, Britannos et Hibernos",
-        "text_ocr_original": "Christi adventum præcesserunt, Britannos et Hibernos",
-        "seq": 9
+        "text_ocr_original": "Christi adventum præcesserunt, Britannos et Hibernos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -269,18 +363,27 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 10,
         "text_gold": "nostros communem reliquarum gentium sortem subiisse,",
-        "text_ocr_original": "nostros communem reliquarum gentium sortem subisse,",
-        "seq": 10
+        "text_ocr_original": "nostros communem reliquarum gentium sortem subisse,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 15,
             "footnote_id": "p0032_fn_006",
-            "char_offset": 15
+            "number": 2
           }
         ],
         "notes": "Ephes. cap. 2. ver. 12.^b Ephes. cap. 2. ver. 12.",
@@ -291,11 +394,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 11,
         "text_gold": "id est, “fuisse absque Christo, alienos a republica Is-",
-        "text_ocr_original": "id est, “fuisse absque Christo, alienos a republica Is-",
-        "seq": 11
+        "text_ocr_original": "id est, “fuisse absque Christo, alienos a republica Is-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -307,11 +419,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 12,
         "text_gold": "raelis, et extraneos quod ad fœdera promissionis attinet,",
-        "text_ocr_original": "raelis, et extraneos quod ad fœdera promissionis attinet,",
-        "seq": 12
+        "text_ocr_original": "raelis, et extraneos quod ad fœdera promissionis attinet,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -323,11 +444,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 13,
         "text_gold": "spem non habentes, et sine Deo in mundo:” non est quod",
-        "text_ocr_original": "spem non habentes, et sine Deo in mundo:” non est quod",
-        "seq": 13
+        "text_ocr_original": "spem non habentes, et sine Deo in mundo:” non est quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -339,18 +469,27 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 14,
         "text_gold": "quisquam dubitet. “Neque enim Britannia fertilis pro-",
-        "text_ocr_original": "quisquam dubitet. “Neque enim Britannia fertilis pro-",
-        "seq": 14
+        "text_ocr_original": "quisquam dubitet. “Neque enim Britannia fertilis pro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 52,
             "footnote_id": "p0032_fn_002",
-            "char_offset": 52
+            "number": 3
           }
         ],
         "notes": "",
@@ -361,11 +500,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 15,
         "text_gold": "vincia tyrannorum,” inquiebat olim impius Porphyrius,",
-        "text_ocr_original": "vincia tyrannorum,” inquiebat olim impius Porphyrius,",
-        "seq": 15
+        "text_ocr_original": "vincia tyrannorum,” inquiebat olim impius Porphyrius,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -377,11 +525,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 16,
         "text_gold": "“et Scoticæ gentes omnesque usque ad oceanum per",
-        "text_ocr_original": "“et Scoticæ gentes omnesque usque ad oceanum per",
-        "seq": 16
+        "text_ocr_original": "“et Scoticæ gentes omnesque usque ad oceanum per"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -393,18 +550,27 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 17,
         "text_gold": "circuitum barbaræ nationes Moysen prophetasque cogno-",
-        "text_ocr_original": "circuitum barbaræ nationes Moysen prophetasque cogno-",
-        "seq": 17
+        "text_ocr_original": "circuitum barbaræ nationes Moysen prophetasque cogno-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 35,
             "footnote_id": "p0032_fn_003",
-            "char_offset": 35
+            "number": 4
           }
         ],
         "notes": "",
@@ -415,11 +581,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 18,
         "text_gold": "verant.” Neque minus falluntur viri docti, qui Britannos",
-        "text_ocr_original": "verant.” Neque minus falluntur viri docti, qui Britannos",
-        "seq": 18
+        "text_ocr_original": "verant.” Neque minus falluntur viri docti, qui Britannos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -431,11 +606,20 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 19,
         "text_gold": "a Druydibus suis in unius Dei cultu semper institutos",
-        "text_ocr_original": "a Druydibus suis in unius Dei cultu semper institutos",
-        "seq": 19
+        "text_ocr_original": "a Druydibus suis in unius Dei cultu semper institutos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0032_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -447,24 +631,24 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 20,
         "text_gold": "fuisse tradunt, quam nugatus est Postellus, quum ab He-",
-        "text_ocr_original": "fuisse tradunt, quam nugatus est Postellus, quum ab He-",
-        "seq": 20
+        "text_ocr_original": "fuisse tradunt, quam nugatus est Postellus, quum ab He-"
       }
     ],
     "catchword": [],
     "header": [
       {
+        "line_id": "p0032_header_l0001",
+        "marker_id": "",
+        "notes": "",
         "page_id": "p0032",
         "region": "header",
-        "line_id": "p0032_header_l0001",
-        "text_gold": "",
-        "text_ocr_original": "",
-        "marker_id": "",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
-        "notes": "",
-        "seq": 1
+        "seq": 1,
+        "text_gold": "",
+        "text_ocr_original": ""
       }
     ],
     "marginalia": [
@@ -479,9 +663,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "Act. cap. 17. ver. 30. ^b Ephes. cap. 2. ver. 12.",
-        "text_ocr_original": "Act. cap. 17. ver. 30. ^b Ephes. cap. 2. ver. 12.",
-        "seq": 1
+        "text_ocr_original": "Act. cap. 17. ver. 30. ^b Ephes. cap. 2. ver. 12."
       },
       {
         "line_id": "p0032_marginalia_l0002",
@@ -494,9 +678,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "Apud Hieronymum ad Ctesiphontem advers. Pelag.",
-        "text_ocr_original": "Apud Hieronymum ad Ctesiphontem advers. Pelag.",
-        "seq": 2
+        "text_ocr_original": "Apud Hieronymum ad Ctesiphontem advers. Pelag."
       },
       {
         "line_id": "p0032_marginalia_l0003",
@@ -509,9 +693,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 3,
         "text_gold": "Camden. Britann. pag. 47, 48. edit. Londini ann. 1607. Fr. Godwin. de",
-        "text_ocr_original": "Camden. Britann. pag. 47, 48. edit. Londini ann. 1607. Fr. Godwin. de",
-        "seq": 3
+        "text_ocr_original": "Camden. Britann. pag. 47, 48. edit. Londini ann. 1607. Fr. Godwin. de"
       },
       {
         "line_id": "p0032_marginalia_l0004",
@@ -524,9 +708,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 4,
         "text_gold": "convers. Britann. cap. 3. part. 23. apud quem Origenes pro Tertulliano est",
-        "text_ocr_original": "convers. Britann. cap. 3. part. 23. apud quem Origenes pro Tertulliano est",
-        "seq": 4
+        "text_ocr_original": "convers. Britann. cap. 3. part. 23. apud quem Origenes pro Tertulliano est"
       },
       {
         "line_id": "p0032_marginalia_l0005",
@@ -539,9 +723,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 5,
         "text_gold": "reponendus.",
-        "text_ocr_original": "reponendus.",
-        "seq": 5
+        "text_ocr_original": "reponendus."
       }
     ]
   },

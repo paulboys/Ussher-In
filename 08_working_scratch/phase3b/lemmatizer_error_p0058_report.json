@@ -1,0 +1,23 @@
+{
+  "page": "p0058",
+  "lemmatizer": "CLTK LatinBackoffLemmatizer (cltk 1.5.0, lat_models_cltk)",
+  "error_criterion": "content: norm(cltk)!=norm(gold); proper: that OR a self-return (echo=no real entry). norm = lower, strip trailing digit, ae/oe + diacritic fold, j->i, v->u",
+  "content": {
+    "tokens": 102,
+    "token_errors": 29,
+    "token_error_rate": 0.2843,
+    "types": 99,
+    "type_errors": 28,
+    "type_error_rate": 0.2828
+  },
+  "proper": {
+    "tokens": 13,
+    "token_errors": 13,
+    "token_error_rate": 1.0,
+    "types": 12,
+    "type_errors": 12,
+    "type_error_rate": 1.0
+  },
+  "n_function_excluded": 55,
+  "n_fragment_excluded": 1
+}

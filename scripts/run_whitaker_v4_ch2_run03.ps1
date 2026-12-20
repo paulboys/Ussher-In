@@ -1,8 +1,8 @@
 $ErrorActionPreference = "Stop"
 
 $RepoRoot = Split-Path -Parent $PSScriptRoot
-$Python = "C:\Users\User\miniforge3\envs\ussher\python.exe"
-$ClaudeBin = "C:\Users\User\.local\bin"
+$Python = $(if ($env:USSHERIN_PYTHON) { $env:USSHERIN_PYTHON } else { "python" })  # set USSHERIN_PYTHON to override
+$ClaudeBin = Join-Path $env:USERPROFILE ".local\bin"
 $RunDir = Join-Path $RepoRoot "04_translation_work\ab\p0032_p0035\whitaker_v4\whitaker_v4_ch2_run03"
 $SchedulerLogDir = Join-Path $RunDir ".scheduler"
 
@@ -13,7 +13,7 @@ $StdoutPath = Join-Path $SchedulerLogDir "run03_$Stamp.stdout.log"
 $StderrPath = Join-Path $SchedulerLogDir "run03_$Stamp.stderr.log"
 $SummaryPath = Join-Path $SchedulerLogDir "run03_$Stamp.summary.json"
 
-$env:PATH = "$ClaudeBin;C:\Users\User\miniforge3\envs\ussher;C:\Users\User\miniforge3\envs\ussher\Scripts;$env:PATH"
+$env:PATH = "$ClaudeBin;$env:PATH"  # run from the activated ussher conda env
 
 $Args = @(
     "08_working_scratch\pipeline_scripts\translate_segments.py",

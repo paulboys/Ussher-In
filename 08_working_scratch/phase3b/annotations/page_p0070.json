@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "i",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'Λαοδικίας Σωρίας' is as printed (usual forms Λαοδικείας Συρίας); 1687 ed. p.17 (PDF 38) has the same. The end of this note, from 'Et Arnoldum Mermannium', is in 1687 ed. p.17 (PDF 38) but not in the 1639 edition or its additions. There (1639 ed. p.30 (PDF 59)) the note ends 'Guil. Eisengreyn. Centenar. 2. part. 4. distinct. 7. & Petrum Merssæum Cratepolium, in Treverensium archiepiscoporum Catalogo, num. 20.'",
       "page_id": "p0070",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -38,20 +38,20 @@
       "text_ocr_original": "Act. cap. 13. ver. 1. l Mark. cap. 15. ver. 21."
     },
     {
-      "footnote_id": "p0070_fn_014",
-      "page_id": "p0070",
-      "marker_number": 3,
-      "marker_id": "l",
       "body_line_id": "p0070_body_l0005",
-      "text_gold": "Mark. cap. 15. ver. 21.",
-      "text_ocr_original": "",
+      "footnote_id": "p0070_fn_014",
       "kind": "citation",
-      "source_region": "manual",
-      "source_marginalia_line_ids": [],
-      "review_status": "locked",
+      "marker_id": "l",
+      "marker_number": 3,
       "notes": "",
+      "page_id": "p0070",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
-      "reviewer": "Paul Boys"
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
+      "text_gold": "Mark. cap. 15. ver. 21.",
+      "text_ocr_original": ""
     },
     {
       "body_line_id": "p0070_body_l0007",
@@ -72,20 +72,20 @@
       "text_ocr_original": "Jo. Aventin. annal. Boior. lib. 2. n Rom. cap. 16. cap. 21."
     },
     {
-      "footnote_id": "p0070_fn_015",
-      "page_id": "p0070",
-      "marker_number": 5,
-      "marker_id": "n",
       "body_line_id": "p0070_body_l0008",
-      "text_gold": "Rom. cap. 16. cap. 21.",
-      "text_ocr_original": "",
+      "footnote_id": "p0070_fn_015",
       "kind": "citation",
-      "source_region": "manual",
-      "source_marginalia_line_ids": [],
+      "marker_id": "n",
+      "marker_number": 5,
+      "notes": "'cap. 21.' is as printed, apparently for 'ver. 21.'; 1639 ed. p.31 (PDF 60) and 1687 ed. p.17 (PDF 38) have 'Rom. 16. 21.' The Epistle to the Romans has only 16 chapters, so 'cap. 21' cannot be a chapter. 1639 ed. p.31 (PDF 60) and 1687 ed. p.17 (PDF 38) have 'Rom. 16. 21.', chapter 16, verse 21, where Paul names Lucius among his kinsmen.",
+      "page_id": "p0070",
       "review_status": "locked",
-      "notes": "",
+      "reviewer": "Paul Boys",
       "seq": 5,
-      "reviewer": "Paul Boys"
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
+      "text_gold": "Rom. cap. 16. cap. 21.",
+      "text_ocr_original": ""
     },
     {
       "body_line_id": "p0070_body_l0012",
@@ -180,7 +180,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:07:54+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.5: OCR 'I.ucium'; scan Lucium (broken L).; l.10: OCR 'Petru: n'; scan Petrum (broken m).; l.12: OCR 'Sigisınundus'; scan Sigismundus.; l.20: OCR 'Decenı-'; scan Decem- (Decembris).; fn i: 'Λαοδικίας Σωρίας' is as printed (usual forms Λαοδικείας Συρίας); 1687 ed. p.17 (PDF 38) has the same.; fn n: 'cap. 21.' is as printed, apparently for 'ver. 21.'; 1639 ed. p.31 (PDF 60) and 1687 ed. p.17 (PDF 38) have 'Rom. 16. 21.' l.10: 1687 ed. p.17 (PDF 38) has 'Petrum & Paulum'; the Meisterlinus passage is not in 1639 ed. p.31 (PDF 60). Ussher's additions at the end of the 1639 edition, p.975 (PDF 1008), have it. Chapter III edition comparison 2026-12-19: fn i: The end of this note, from 'Et Arnoldum Mermannium', is in 1687 ed. p.17 (PDF 38) but not in the 1639 edition or its additions. There (1639 ed. p.30 (PDF 59)) the note ends 'Guil. Eisengreyn. Centenar. 2. part. 4. distinct. 7. & Petrum Merssæum Cratepolium, in Treverensium archiepiscoporum Catalogo, num. 20.' l.9: The Meisterlinus passage (l.9-13), with note o, is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.17 (PDF 38). fn n: The Epistle to the Romans has only 16 chapters, so 'cap. 21' cannot be a chapter. 1639 ed. p.31 (PDF 60) and 1687 ed. p.17 (PDF 38) have 'Rom. 16. 21.', chapter 16, verse 21, where Paul names Lucius among his kinsmen.",
     "ocr_confidence_avg": 99.17,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -196,9 +200,19 @@
   "page_id": "p0070",
   "page_num": 70,
   "part": "part1",
+  "printed_page_num": "49",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -215,13 +229,22 @@
         "text_ocr_original": "Rhætis et Bavaris evangelium Lucius quidam primus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 31,
             "footnote_id": "p0070_fn_001",
-            "char_offset": 31
+            "number": 1
           }
         ],
         "notes": "",
@@ -237,6 +260,15 @@
         "text_ocr_original": "annuntiasse dicitur : quem alii Britannicum regem fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -253,13 +285,22 @@
         "text_ocr_original": "asserunt, alii negant; alii Lucium Cyrenæum fuisse pro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 35,
             "footnote_id": "p0070_fn_002",
-            "char_offset": 35
+            "number": 2
           }
         ],
         "notes": "",
@@ -275,16 +316,25 @@
         "text_ocr_original": "nuntiant, cujus apud Lucam in Actis fit mentio. Eun-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 48,
             "footnote_id": "p0070_fn_014",
-            "char_offset": 49
+            "number": 3
           }
         ],
-        "notes": "",
+        "notes": "OCR 'I.ucium'; scan Lucium (broken L).",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -293,10 +343,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "demque ipsum I.ucium Cyrenæum alii Simonis illius qui",
+        "text_gold": "demque ipsum Lucium Cyrenæum alii Simonis illius qui",
         "text_ocr_original": "demque ipsum I.ucium Cyrenæum alii Simonis illius qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -313,13 +372,22 @@
         "text_ocr_original": "Christo crucem portavit, filium, alii, in quibus est Aven-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0007",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 5,
             "footnote_id": "p0070_fn_003",
-            "char_offset": 5
+            "number": 4
           }
         ],
         "notes": "",
@@ -335,13 +403,22 @@
         "text_ocr_original": "tinus, Pauli commilitonem et cognatum (cujus ipse in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 19,
             "footnote_id": "p0070_fn_015",
-            "char_offset": 19
+            "number": 5
           }
         ],
         "notes": "",
@@ -357,10 +434,19 @@
         "text_ocr_original": "epistola ad Romanos meminit) fuisse censent: alii etiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0009",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The Meisterlinus passage (l.9-13), with note o, is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.17 (PDF 38).",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -373,10 +459,19 @@
         "text_ocr_original": "cum rege Britannico confundunt. “ Principes apostolici"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0010",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'Petru: n'; scan Petrum (broken m). 1687 ed. p.17 (PDF 38) has 'Petrum & Paulum'; the Meisterlinus passage is not in 1639 ed. p.31 (PDF 60). Ussher's additions at the end of the 1639 edition, p.975 (PDF 1008), have it.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -385,10 +480,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "senatus Petru: n et Paulum ex Roma unum misisse, qui",
+        "text_gold": "senatus Petrum et Paulum ex Roma unum misisse, qui",
         "text_ocr_original": "senatus Petru: n et Paulum ex Roma unum misisse, qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -405,16 +509,25 @@
         "text_ocr_original": "Lucium regem Britanniæ convertens, faceret regalem sa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 31,
             "footnote_id": "p0070_fn_004",
-            "char_offset": 32
+            "number": 6
           }
         ],
-        "notes": "",
+        "notes": "OCR 'Sigisınundus'; scan Sigismundus.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -423,10 +536,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
-        "text_gold": "cerdotem,” affirmat Sigisınundus Meisterlinus Augusta-",
+        "text_gold": "cerdotem,” affirmat Sigismundus Meisterlinus Augusta-",
         "text_ocr_original": "cerdotem,” affirmat Sigisınundus Meisterlinus Augusta-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -443,6 +565,15 @@
         "text_ocr_original": "nus. Nec desunt, qui Lucium hunc Britannicum a Ti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -459,13 +590,22 @@
         "text_ocr_original": "motheo S. Pauli discipulo baptizatum fuisse tradant. Ita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 26,
             "footnote_id": "p0070_fn_005",
-            "char_offset": 26
+            "number": 7
           }
         ],
         "notes": "",
@@ -481,6 +621,15 @@
         "text_ocr_original": "Petrus Equilinus: “ Lucius beatus confessor fuit rex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -497,6 +646,15 @@
         "text_ocr_original": "Britanniæ, baptizatus a Timotheo discipulo sancti Pauli."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -513,6 +671,15 @@
         "text_ocr_original": "Qui regno composito et bene ordinato, relictis omnibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -529,6 +696,15 @@
         "text_ocr_original": "secularibus pompis, multisque ad Deum conversis; veni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -545,10 +721,19 @@
         "text_ocr_original": "ens per Augustam in civitatem Curiæ, multis ad vitæ per-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0020",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'Decenı-'; scan Decem- (Decembris).",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -557,17 +742,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "fectionem exemplo et doctrinis inductis, die III. Decenı-",
+        "text_gold": "fectionem exemplo et doctrinis inductis, die III. Decem-",
         "text_ocr_original": "fectionem exemplo et doctrinis inductis, die III. Decenı-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0021",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 50,
             "footnote_id": "p0070_fn_006",
-            "char_offset": 50
+            "number": 8
           }
         ],
         "notes": "",
@@ -583,13 +777,22 @@
         "text_ocr_original": "bris in pace quievit: ut dicit frater Bartholemæus.” Et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 9,
+            "char_offset": 29,
             "footnote_id": "p0070_fn_007",
-            "char_offset": 29
+            "number": 9
           }
         ],
         "notes": "",
@@ -605,6 +808,15 @@
         "text_ocr_original": "Johannes Nauclerus: “ Invenio,” inquit, “ in legenda"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -621,6 +833,15 @@
         "text_ocr_original": "sancti Timothei apostoli, quod venerit in Britanniam,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -637,6 +858,15 @@
         "text_ocr_original": "et Lucium ejus gentis regem cum tota insula ad fidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -653,6 +883,15 @@
         "text_ocr_original": "Christi converterit. Et illud magis concordat legendæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -669,13 +908,22 @@
         "text_ocr_original": "sancti Lucii, quæ habetur in ecclesia Curiensi, ubi fuit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0070_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 10,
+            "char_offset": 42,
             "footnote_id": "p0070_fn_008",
-            "char_offset": 42
+            "number": 10
           }
         ],
         "notes": "",
@@ -923,6 +1171,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "49"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

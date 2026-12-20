@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:18:02+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.30: 'XXXI.' is as printed; 1639 ed. p.16 (PDF 45) has XXX.; paragraph start removed at l.16 Chapter II edition comparison 2026-12-19: l.20: 1639 ed. p.16 (PDF 45) has 'cæteri'; its errata correct this to 'ceteri', as in 1687 and Elrington. l.30: The 'XXX' of 1639 is a misprint: the 1639 list of errata (p.1191, PDF 1224) corrects it to XXXI, and 1687 ed. p.9 (PDF 30) has XXXI.",
     "ocr_confidence_avg": 99.87,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -78,6 +82,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -94,6 +107,15 @@
         "text_ocr_original": "visse Christum” legitur, in libello de festis apostolorum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -110,6 +132,15 @@
         "text_ocr_original": "qui in Hieronymiano martyrologio manuscripto habetur, ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -126,6 +157,15 @@
         "text_ocr_original": "quo pleraque omnia in librum suum de patribus novi Testa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -142,6 +182,15 @@
         "text_ocr_original": "menti transcripsit Isidorus: illa barbararum gentium oce-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -158,6 +207,15 @@
         "text_ocr_original": "ano conjunctarum mentio, Europæos Gallos, non Gallo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -174,6 +232,15 @@
         "text_ocr_original": "Græcos ab Isidoro intellectos esse satis evincit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -190,6 +257,15 @@
         "text_ocr_original": "Quod vero Josephi Arimathæensis opera in gentibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -206,6 +282,15 @@
         "text_ocr_original": "Britannicis ad fidem perducendis Philippus usus fuerit,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -222,6 +307,15 @@
         "text_ocr_original": "id totum ex Glastoniensium monachorum lacunis haustum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -238,13 +332,22 @@
         "text_ocr_original": "est: a quibus et barbari illi manarunt versiculi, ex chro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 49,
             "footnote_id": "p0050_fn_001",
-            "char_offset": 49
+            "number": 1
           }
         ],
         "notes": "",
@@ -260,6 +363,15 @@
         "text_ocr_original": "nicis quibusdam de rege Arvirago agentibus citati:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -276,6 +388,15 @@
         "text_ocr_original": "Intrat Avalloniam duodena caterva virorum;"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -292,6 +413,15 @@
         "text_ocr_original": "Flos Arimathææ Joseph est primus eorum."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -308,6 +438,15 @@
         "text_ocr_original": "Josephes ex Joseph genitus patrem comitatur;"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -324,13 +463,22 @@
         "text_ocr_original": "His aliisque decem jus Glastoniæ propriatur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 8,
             "footnote_id": "p0050_fn_002",
-            "char_offset": 8
+            "number": 2
           }
         ],
         "notes": "",
@@ -346,6 +494,15 @@
         "text_ocr_original": "Atque ex aliis, paris elegantiæ, isti:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -362,6 +519,15 @@
         "text_ocr_original": "Joseph cum sociis jussit transire Philippus"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -378,13 +544,22 @@
         "text_ocr_original": "Ad terram Britonum divinum promere verbum."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 4,
             "footnote_id": "p0050_fn_003",
-            "char_offset": 4
+            "number": 3
           }
         ],
         "notes": "",
@@ -400,10 +575,19 @@
         "text_ocr_original": "Fert hos camisia qui promissum tenuerunt:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0020",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.16 (PDF 45) has 'cæteri'; its errata correct this to 'ceteri', as in 1687 and Elrington.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -416,6 +600,15 @@
         "text_ocr_original": "Navigio ceteri terræ mox applicuerunt."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -432,6 +625,15 @@
         "text_ocr_original": "Regi consuluit Joseph tunc credere Christum:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -448,6 +650,15 @@
         "text_ocr_original": "Arviragus renuit rex hoc, nec credit in ipsum."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -464,6 +675,15 @@
         "text_ocr_original": "Glastoniæ bis sex hidas dedit Arviragus rex:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -480,6 +700,15 @@
         "text_ocr_original": "Joseph cum sociis jura reliquit eis."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -496,6 +725,15 @@
         "text_ocr_original": "Anno trigeno primo post vulnera Christi,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -512,6 +750,15 @@
         "text_ocr_original": "Ecclesiam virgis faciunt cum laudibus isti."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -528,6 +775,15 @@
         "text_ocr_original": "Habetur et hodie Welliæ in ædibus D. Thomæ Hugonis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -544,6 +800,15 @@
         "text_ocr_original": "equitis aurati, tabula ænea, columnæ Glastoniensis ec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -560,10 +825,19 @@
         "text_ocr_original": "clesiæ olim affixa: cui incisum legitur: “ Anno post"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0030",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'XXXI.' is as printed; 1639 ed. p.16 (PDF 45) has XXX. The 'XXX' of 1639 is a misprint: the 1639 list of errata (p.1191, PDF 1224) corrects it to XXXI, and 1687 ed. p.9 (PDF 30) has XXXI.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -576,6 +850,15 @@
         "text_ocr_original": "passionem Domini XXXI. duodecim sancti, ex quibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -592,6 +875,15 @@
         "text_ocr_original": "Joseph ab Arimathia primus erat, huc venerunt, qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -608,6 +900,15 @@
         "text_ocr_original": "Ecclesiam hujus regni primam in hoc loco construxerunt,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -624,6 +925,15 @@
         "text_ocr_original": "quam Christus in honorem suæ matris et locum pro eorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0050_body_l0034",
         "marker_id": "",
         "markers": [],

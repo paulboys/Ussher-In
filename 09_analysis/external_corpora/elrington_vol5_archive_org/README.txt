@@ -1,0 +1,1 @@
+OCR text of Elrington/Todd, Whole Works of Ussher vol. V (archive.org). Used 2026-11-15 to check for a bibliography of works cited and to read the Ctesiphon passages. Source: archive.org full text; not our OCR.

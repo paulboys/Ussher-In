@@ -1,0 +1,1306 @@
+{
+  "applied": true,
+  "pages": [
+    {
+      "page": "p0120",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0121",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0121_marginalia_l0004 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0122",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0127",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0129",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0131",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0133",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0134",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0136",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0137",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0140",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0141",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0142",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0143",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0144",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 2,
+      "flags": []
+    },
+    {
+      "page": "p0145",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0146",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0147",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0150",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0151",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0154",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0155",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0157",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0162",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0163",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0165",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0169",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0170",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0171",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0174",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: lklm"
+      ]
+    },
+    {
+      "page": "p0178",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0180",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0181",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0183",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0185",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0186",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 4,
+      "flags": []
+    },
+    {
+      "page": "p0194",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0195",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0196",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0198",
+      "merges": 0,
+      "signature": 1,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0200",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0201",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0203",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0215",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0226",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0229",
+      "merges": 7,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0231",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0233",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0234",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0237",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0237_marginalia_l0004 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0238",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0243",
+      "merges": 8,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0246",
+      "merges": 12,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0247",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 2,
+      "flags": []
+    },
+    {
+      "page": "p0248",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0253",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0259",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0260",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0262",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0263",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0264",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0265",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0266",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0266_marginalia_l0002 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0268",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0269",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0270",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0271",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0272",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0275",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0278",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0279",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0279_marginalia_l0001 (two notes on one OCR line?); left as is",
+        "inline ^x on p0279_marginalia_l0007 (two notes on one OCR line?); left as is",
+        "inline ^x on p0279_marginalia_l0012 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0280",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0284",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0285",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0286",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0290",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0294",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0295",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0304",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0307",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0310",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0312",
+      "merges": 0,
+      "signature": 1,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0313",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0314",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0315",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0315_marginalia_l0002 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0316",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0320",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0331",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0332",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0337",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0342",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: xzy"
+      ]
+    },
+    {
+      "page": "p0346",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0348",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: hkmnilo"
+      ]
+    },
+    {
+      "page": "p0356",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0357",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0367",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0369",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0370",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0371",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0372",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0374",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0378",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0379",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0380",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0381",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0382",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0383",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0384",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0390",
+      "merges": 4,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0396",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0397",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0399",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: bdfceg"
+      ]
+    },
+    {
+      "page": "p0401",
+      "merges": 5,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0401_marginalia_l0002 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0402",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0404",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0406",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0407",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0408",
+      "merges": 0,
+      "signature": 1,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0412",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0415",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0417",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0421",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0422",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0424",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0424_marginalia_l0004 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0427",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0431",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0432",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0434",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0441",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: acb"
+      ]
+    },
+    {
+      "page": "p0448",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0450",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0453",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0456",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: qsrt"
+      ]
+    },
+    {
+      "page": "p0458",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0459",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: bcdegifh"
+      ]
+    },
+    {
+      "page": "p0460",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: klnpmo"
+      ]
+    },
+    {
+      "page": "p0461",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: qsurt"
+      ]
+    },
+    {
+      "page": "p0462",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0465",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0470",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0471",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0472",
+      "merges": 6,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0473",
+      "merges": 7,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0474",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 3,
+      "flags": []
+    },
+    {
+      "page": "p0475",
+      "merges": 8,
+      "signature": 0,
+      "cross_page": 6,
+      "flags": []
+    },
+    {
+      "page": "p0479",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0480",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0481",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0484",
+      "merges": 15,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0486",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0487",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0488",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0492",
+      "merges": 3,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0493",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0498",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0500",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0500_marginalia_l0002 (two notes on one OCR line?); left as is",
+        "inline ^x on p0500_marginalia_l0004 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0502",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "inline ^x on p0502_marginalia_l0002 (two notes on one OCR line?); left as is"
+      ]
+    },
+    {
+      "page": "p0504",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0506",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0509",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0513",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0516",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0520",
+      "merges": 2,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0522",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0534",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: lnmo"
+      ]
+    },
+    {
+      "page": "p0536",
+      "merges": 2,
+      "signature": 1,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0539",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0540",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0544",
+      "merges": 1,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": []
+    },
+    {
+      "page": "p0558",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: abdce"
+      ]
+    },
+    {
+      "page": "p0562",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: yazbcdfeg"
+      ]
+    },
+    {
+      "page": "p0564",
+      "merges": 0,
+      "signature": 0,
+      "cross_page": 0,
+      "flags": [
+        "markers out of order: moqnp"
+      ]
+    }
+  ],
+  "cross_page": [
+    {
+      "from": "p0144",
+      "into": "p0143",
+      "note": "p0143_fn_003",
+      "prev_ends": "ertum fuisse diximus, provinciæ annotan-",
+      "continuation_starts": "tur “ in Britannia V. prima Britannia.” ",
+      "short_first_line": false
+    },
+    {
+      "from": "p0186",
+      "into": "p0185",
+      "note": "p0185_fn_005",
+      "prev_ends": "lustr. German. part. 1. Baron. notat. in",
+      "continuation_starts": "martyrolog. Roman. Decemb. 3. M. Velser.",
+      "short_first_line": false
+    },
+    {
+      "from": "p0247",
+      "into": "p0246",
+      "note": "p0246_fn_008",
+      "prev_ends": "lib. 11. tit. 6. de Metallariis. lib. 4.",
+      "continuation_starts": "cum procuratores. Ptol. lib. 3. cap. 9. ",
+      "short_first_line": false
+    },
+    {
+      "from": "p0474",
+      "into": "p0473",
+      "note": "p0473_fn_008",
+      "prev_ends": "b. 4. cap. 4.) Bradanforda juxta fluvium",
+      "continuation_starts": "Afene.” Id. lib. 2. cap. 7. Afrens sive ",
+      "short_first_line": false
+    },
+    {
+      "from": "p0475",
+      "into": "p0474",
+      "note": "p0474_fn_011",
+      "prev_ends": "inabantur in omni regione quæ ultra Hum-",
+      "continuation_starts": "brum est flumen, usque ad Scotiam. Malme",
+      "short_first_line": false
+    }
+  ],
+  "flags": [],
+  "totals": {
+    "merges": 354,
+    "signature": 4,
+    "cross_page": 17,
+    "pages_changed": 157,
+    "pages_flagged": 22
+  }
+}

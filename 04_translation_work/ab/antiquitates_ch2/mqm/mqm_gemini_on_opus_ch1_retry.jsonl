@@ -1,0 +1,40 @@
+{"segment_id": "seg_p0040_s0002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 75, "issues": []}
+{"segment_id": "seg_p0040_fn_001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 21, "issues": []}
+{"segment_id": "seg_p0040_fn_002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 6, "issues": []}
+{"segment_id": "seg_p0040_fn_003", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 4, "issues": []}
+{"segment_id": "seg_p0040_fn_004", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 18, "issues": []}
+{"segment_id": "seg_p0040_fn_005", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 7, "issues": []}
+{"segment_id": "seg_p0040_fn_006", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 4, "issues": []}
+{"segment_id": "seg_p0040_fn_007", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 5, "issues": []}
+{"segment_id": "seg_p0040_fn_008", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 27, "issues": []}
+{"segment_id": "seg_p0041_s0001", "score": 98.0, "classification": "9-excellent", "n_issues": 1, "mqm_penalty": 1, "src_tokens": 154, "issues": [{"severity": "minor", "dimension": "Accuracy", "error_type": "Mistranslation", "span": "in them", "description": "The Latin 'in ea' (and Greek 'ἐν αὐτῇ') is singular, likely referring back to the region ('regionem' / 'χώραν'), whereas the translation uses the plural 'in them', incorrectly agreeing with 'churches'."}]}
+{"segment_id": "seg_p0041_fn_001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 11, "issues": []}
+{"segment_id": "seg_p0041_fn_002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 31, "issues": []}
+{"segment_id": "seg_p0041_fn_003", "score": 85.0, "classification": "8-very good", "n_issues": 1, "mqm_penalty": 5, "src_tokens": 137, "issues": [{"severity": "major", "dimension": "Accuracy", "error_type": "Omission", "span": "[Having become a herald in the East and in the West, he won the illustrious renown of his faith, instructing the whole world in righteousness; and coming to the limits of the West and bearing witness before the rulers, he thus departed from the world].", "description": "The translation provides an English rendering of the Greek in brackets, but completely omits Ussher's own Latin translation of the quote ('In oriente ac occidente verbi præco factus... sic e mundo migravit') which is present in the source text."}]}
+{"segment_id": "seg_p0041_fn_004", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 5, "issues": []}
+{"segment_id": "seg_p0042_s0001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 204, "issues": []}
+{"segment_id": "seg_p0042_s0002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 15, "issues": []}
+{"segment_id": "seg_p0042_s0003", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 13, "issues": []}
+{"segment_id": "seg_p0042_s0004", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 38, "issues": []}
+{"segment_id": "seg_p0042_fn_001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 6, "issues": []}
+{"segment_id": "seg_p0042_fn_002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 6, "issues": []}
+{"segment_id": "seg_p0043_s0001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 11, "issues": []}
+{"segment_id": "seg_p0043_s0002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 13, "issues": []}
+{"segment_id": "seg_p0043_s0003", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 13, "issues": []}
+{"segment_id": "seg_p0043_s0004", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 19, "issues": []}
+{"segment_id": "seg_p0043_s0005", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 13, "issues": []}
+{"segment_id": "seg_p0043_s0006", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 13, "issues": []}
+{"segment_id": "seg_p0043_s0007", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 12, "issues": []}
+{"segment_id": "seg_p0043_s0008", "score": 85.0, "classification": "8-very good", "n_issues": 1, "mqm_penalty": 1, "src_tokens": 15, "issues": [{"severity": "minor", "dimension": "Accuracy", "error_type": "Mistranslation", "span": "grown old to her husband, then likewise not seem an old woman", "description": "The dative 'marito' should construe with 'videatur' ('not seem an old woman to her husband'), rather than with 'cum fuerit' ('grown old to her husband')."}]}
+{"segment_id": "seg_p0043_s0009", "score": 95.0, "classification": "9-excellent", "n_issues": 1, "mqm_penalty": 1, "src_tokens": 128, "issues": [{"severity": "minor", "dimension": "Accuracy", "error_type": "Entity", "span": "as Pudens", "description": "The Latin 'cum illo' refers to Plutarch ('is' earlier in the clause), noting that Claudia lived in the same century as Plutarch himself, rather than Pudens."}]}
+{"segment_id": "seg_p0043_fn_001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 5, "issues": []}
+{"segment_id": "seg_p0043_fn_005", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 5, "issues": []}
+{"segment_id": "seg_p0043_fn_002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 9, "issues": []}
+{"segment_id": "seg_p0043_fn_003", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 6, "issues": []}
+{"segment_id": "seg_p0043_fn_004", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 8, "issues": []}
+{"segment_id": "seg_p0044_s0001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 206, "issues": []}
+{"segment_id": "seg_p0044_fn_001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 5, "issues": []}
+{"segment_id": "seg_p0044_fn_002", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 20, "issues": []}
+{"segment_id": "seg_p0044_fn_003", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 41, "issues": []}
+{"segment_id": "seg_p0045_s0001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 40, "issues": []}
+{"segment_id": "seg_p0045_fn_001", "score": 100.0, "classification": "10-perfect", "n_issues": 0, "mqm_penalty": 0, "src_tokens": 5, "issues": []}

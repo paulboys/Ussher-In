@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0142",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0142_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Onuphr. descript. imperii Romani, lib. 3.",
-      "text_ocr_original": "Onuphr. descript. imperii Romani, lib. 3.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Onuphr. descript. imperii Romani, lib. 3."
     },
     {
       "body_line_id": "p0142_body_l0005",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0142",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0142_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Camden. in Britanniæ divisione, pag. 111.",
-      "text_ocr_original": "Camden. in Britanniæ divisione, pag. 111.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Camden. in Britanniæ divisione, pag. 111."
     },
     {
       "body_line_id": "p0142_body_l0008",
@@ -43,17 +43,17 @@
       "kind": "citation",
       "marker_id": "f",
       "marker_number": 3,
-      "notes": "",
+      "notes": "'28' as in 1687 ed. p.51 (PDF 72); 1639 ed. p.96 (PDF 125) has fol. 38.",
       "page_id": "p0142",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0142_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Lhuyd. fragment. Britann. descript. fol. 28.",
-      "text_ocr_original": "Lhuyd. fragment. Britann. descript. fol. 28.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Lhuyd. fragment. Britann. descript. fol. 28."
     },
     {
       "body_line_id": "p0142_body_l0009",
@@ -63,15 +63,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0142",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0142_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Jac. Sirmond. adventor. de regionib. suburbicar. cap. 4. pag. 38, 39.",
-      "text_ocr_original": "Jac. Sirmond. adventor. de regionib. suburbicar. cap. 4. pag. 38, 39.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jac. Sirmond. adventor. de regionib. suburbicar. cap. 4. pag. 38, 39."
     },
     {
       "body_line_id": "p0142_body_l0010",
@@ -79,17 +79,22 @@
       "kind": "citation",
       "marker_id": "h",
       "marker_number": 5,
-      "notes": "",
+      "notes": "The quotation from Berterius is in the body of 1687 ed. p.51 (PDF 72), in square brackets, and not in 1639 ed. p.96 (PDF 125). Elrington moved it to this note.",
       "page_id": "p0142",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
-        "p0142_marginalia_l0005"
+        "p0142_marginalia_l0005",
+        "p0142_marginalia_l0006",
+        "p0142_marginalia_l0007",
+        "p0142_marginalia_l0008",
+        "p0142_marginalia_l0009",
+        "p0142_marginalia_l0010"
       ],
       "source_region": "marginalia",
-      "text_gold": "Guid. Pancirol. commentar. in Notitiam imper. Occident. fol. 158. Vel",
-      "text_ocr_original": "Guid. Pancirol. commentar. in Notitiam imper. Occident. fol. 158. Vel",
-      "reviewer": "Paul Boys"
+      "text_gold": "Guid. Pancirol. commentar. in Notitiam imper. Occident. fol. 158. Vel\nValentiniano potius, ut Philippo Berterio visum est, Pithanon Diatrib. 1. cap.\n5. fin. ita scribente, “Si quis conjecturæ locus hoc mihi persuaderi sino, vix\nhonorem istum Valenti (in Valentiæ nomine) prius delatum quam Valentiniano,\na quo Flaviam provincia illa nomen accepit, et cujus auspiciis multa in Britanniis\nstrenue et feliciter gesta fuerant.”",
+      "text_ocr_original": "Guid. Pancirol. commentar. in Notitiam imper. Occident. fol. 158. Vel\nValentiniano potius, ut Philippo Berterio visum est, Pithanon Diatrib. 1. cap.\n5. fin. ita scribente, “Si quis conjecturæ locus hoc mihi persuaderi sino, vix\nhonorem istum Valenti (in Valentiæ nomine) prius delatum quam Valentiniano,\na quo Flaviam provincia illa nomen accepit, et cujus auspiciis multa in Britanniis\nstrenue et feliciter gesta fuerant.”"
     },
     {
       "body_line_id": "p0142_body_l0010",
@@ -97,112 +102,22 @@
       "kind": "citation",
       "marker_id": "i",
       "marker_number": 6,
-      "notes": "",
+      "notes": "The reference to Trebellius Pollio is in 1687 ed. p.51 (PDF 72) but not in 1639 ed. p.96 (PDF 125).",
       "page_id": "p0142",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0142_marginalia_l0011"
       ],
       "source_region": "marginalia",
       "text_gold": "Jo. Zonar. tom. 3. et inscript. veter. Vid. Treb. Pollion. in Claud.",
-      "text_ocr_original": "Jo. Zonar. tom. 3. et inscript. veter. Vid. Treb. Pollion. in Claud.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0142_fn_007",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 7,
-      "notes": "",
-      "page_id": "p0142",
-      "review_status": "draft",
-      "seq": 7,
-      "source_marginalia_line_ids": [
-        "p0142_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Valentiniano potius, ut Philippo Berterio visum est, Pithanon Diatrib. 1. cap.",
-      "text_ocr_original": "Valentiniano potius, ut Philippo Berterio visum est, Pithanon Diatrib. 1. cap.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0142_fn_008",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 8,
-      "notes": "",
-      "page_id": "p0142",
-      "review_status": "draft",
-      "seq": 8,
-      "source_marginalia_line_ids": [
-        "p0142_marginalia_l0007"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "5. fin. ita scribente, “Si quis conjecturæ locus hoc mihi persuaderi sino, vix",
-      "text_ocr_original": "5. fin. ita scribente, “Si quis conjecturæ locus hoc mihi persuaderi sino, vix",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0142_fn_009",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 9,
-      "notes": "",
-      "page_id": "p0142",
-      "review_status": "draft",
-      "seq": 9,
-      "source_marginalia_line_ids": [
-        "p0142_marginalia_l0008"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "honorem istum Valenti (in Valentiæ nomine) prius delatum quam Valentiniano,",
-      "text_ocr_original": "honorem istum Valenti (in Valentiæ nomine) prius delatum quam Valentiniano,",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0142_fn_010",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 10,
-      "notes": "",
-      "page_id": "p0142",
-      "review_status": "draft",
-      "seq": 10,
-      "source_marginalia_line_ids": [
-        "p0142_marginalia_l0009"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "a quo Flaviam provincia illa nomen accepit, et cujus auspiciis multa in Britanniis",
-      "text_ocr_original": "a quo Flaviam provincia illa nomen accepit, et cujus auspiciis multa in Britanniis",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0142_fn_011",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 11,
-      "notes": "",
-      "page_id": "p0142",
-      "review_status": "draft",
-      "seq": 11,
-      "source_marginalia_line_ids": [
-        "p0142_marginalia_l0010"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "strenue et feliciter gesta fuerant.”",
-      "text_ocr_original": "strenue et feliciter gesta fuerant.”",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jo. Zonar. tom. 3. et inscript. veter. Vid. Treb. Pollion. in Claud."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V edition comparison 2026-12-19: l.7: The comma after 'contra' is as printed (checked on the scan), but 1639 ed. p.96 (PDF 125) and 1687 ed. p.51 (PDF 72) have 'ut (contra omnium codicum fidem)'. The comma is misplaced in Elrington. fn f: '28' as in 1687 ed. p.51 (PDF 72); 1639 ed. p.96 (PDF 125) has fol. 38. fn h: The quotation from Berterius is in the body of 1687 ed. p.51 (PDF 72), in square brackets, and not in 1639 ed. p.96 (PDF 125). Elrington moved it to this note. fn i: The reference to Trebellius Pollio is in 1687 ed. p.51 (PDF 72) but not in 1639 ed. p.96 (PDF 125).",
     "ocr_confidence_avg": 95,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -212,15 +127,25 @@
     ],
     "ocr_page_summary": "Standard early-modern layout with chapter heading, body text, and footnotes at the bottom. Footnote markers are present.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0142",
   "page_num": 142,
   "part": "part1",
+  "printed_page_num": "121",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -230,13 +155,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "integro decem et octo provinciarum in Galliis simul et",
         "text_ocr_original": "integro decem et octo provinciarum in Galliis simul et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -246,20 +180,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "Britanniis apud eundem numero: neutiquam vero duas,",
         "text_ocr_original": "Britanniis apud eundem numero: neutiquam vero duas,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 34,
             "footnote_id": "p0142_fn_001",
-            "char_offset": 34
+            "number": 1
           }
         ],
         "notes": "",
@@ -268,13 +211,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "ut existimavit Onuphrius Panvinius, Britanniam primam",
         "text_ocr_original": "ut existimavit Onuphrius Panvinius, Britanniam primam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -284,20 +236,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "cum Maxima Cæsariensi maximo errore confundens, neque",
         "text_ocr_original": "cum Maxima Cæsariensi maximo errore confundens, neque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 27,
             "footnote_id": "p0142_fn_002",
-            "char_offset": 27
+            "number": 2
           }
         ],
         "notes": "",
@@ -306,13 +267,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "tres ut Guilielmus Camdenus, ex manuscripto cum Roma-",
         "text_ocr_original": "tres ut Guilielmus Camdenus, ex manuscripto cum Roma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -322,36 +292,54 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "na Angeli Tifernatis et primis Germanicis et Gallicis editio-",
         "text_ocr_original": "na Angeli Tifernatis et primis Germanicis et Gallicis editio-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0007",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The comma after 'contra' is as printed (checked on the scan), but 1639 ed. p.96 (PDF 125) and 1687 ed. p.51 (PDF 72) have 'ut (contra omnium codicum fidem)'. The comma is misplaced in Elrington.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "nibus hic consentiente, nedum quinque, ut contra, omnium",
         "text_ocr_original": "nibus hic consentiente, nedum quinque, ut contra, omnium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 32,
             "footnote_id": "p0142_fn_003",
-            "char_offset": 32
+            "number": 3
           }
         ],
         "notes": "",
@@ -360,20 +348,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "codicum fidem, Humfredus Lhuydus asseruit. Cumque",
         "text_ocr_original": "codicum fidem, Humfredus Lhuydus asseruit. Cumque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 23,
             "footnote_id": "p0142_fn_004",
-            "char_offset": 23
+            "number": 4
           }
         ],
         "notes": "",
@@ -382,25 +379,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "sub initia Valentiniani senioris Rufus scripserit: qui a",
         "text_ocr_original": "sub initia Valentiniani senioris Rufus scripserit: qui a"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 44,
             "footnote_id": "p0142_fn_005",
-            "char_offset": 44
+            "number": 5
           },
           {
-            "number": 6,
+            "char_offset": 56,
             "footnote_id": "p0142_fn_006",
-            "char_offset": 56
+            "number": 6
           }
         ],
         "notes": "",
@@ -409,13 +415,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "quantitate Maximam, ab ipso vero Constantino, qui Flavii",
         "text_ocr_original": "quantitate Maximam, ab ipso vero Constantino, qui Flavii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -425,13 +440,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "sibi prænomen ascivit, Flaviam nomen accepisse volunt,",
         "text_ocr_original": "sibi prænomen ascivit, Flaviam nomen accepisse volunt,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -441,13 +465,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "rectius existimasse sunt putandi; quam qui a tyranno",
         "text_ocr_original": "rectius existimasse sunt putandi; quam qui a tyranno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -457,13 +490,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "Maximo et Flavio Theodosio, post Valentiniani tempora",
         "text_ocr_original": "Maximo et Flavio Theodosio, post Valentiniani tempora"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -473,13 +515,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "imperium adeptis, appellationem illis fuisse impositam con-",
         "text_ocr_original": "imperium adeptis, appellationem illis fuisse impositam con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -489,13 +540,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "jecerunt.",
         "text_ocr_original": "jecerunt."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -505,13 +565,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Sub eodem vero Valentiniano, quinta demum Valentiæ",
         "text_ocr_original": "Sub eodem vero Valentiniano, quinta demum Valentiæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -521,13 +590,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "adjecta est provincia. Theodosius enim, Flavii Theodosii,",
         "text_ocr_original": "adjecta est provincia. Theodosius enim, Flavii Theodosii,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -537,13 +615,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "de quo diximus, pater, Pictis et Scotis fusis, “provinciam",
         "text_ocr_original": "de quo diximus, pater, Pictis et Scotis fusis, “provinciam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -553,13 +640,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "quæ in ditionem concesserat hostium ita reddidit statui",
         "text_ocr_original": "quæ in ditionem concesserat hostium ita reddidit statui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -569,13 +665,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "pristino, ut, eodem referente, et rectorem haberet legiti-",
         "text_ocr_original": "pristino, ut, eodem referente, et rectorem haberet legiti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -585,13 +690,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "mum, et VALENTIA deinde vocaretur arbitrio principis:”",
         "text_ocr_original": "mum, et VALENTIA deinde vocaretur arbitrio principis:”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -601,13 +715,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "quemadmodum in libro vigesimo et octavo testis est locu-",
         "text_ocr_original": "quemadmodum in libro vigesimo et octavo testis est locu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -617,13 +740,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "pletissimus Ammianus Marcellinus. Eam ab imperatore",
         "text_ocr_original": "pletissimus Ammianus Marcellinus. Eam ab imperatore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -633,13 +765,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "Valente, Valentiniani fratre, atque imperii consorte, longe",
         "text_ocr_original": "Valente, Valentiniani fratre, atque imperii consorte, longe"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -649,13 +790,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "utique post Anacleti et Eleutherii tempora, nuncupatam",
         "text_ocr_original": "utique post Anacleti et Eleutherii tempora, nuncupatam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -665,13 +815,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "affirmat Giraldus: eandemque facit cum hodierna Scotia:",
         "text_ocr_original": "affirmat Giraldus: eandemque facit cum hodierna Scotia:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -681,13 +840,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "licet inter Glottæ et Bodotriæ æstuaria, fretum videlicet",
         "text_ocr_original": "licet inter Glottæ et Bodotriæ æstuaria, fretum videlicet"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -697,13 +865,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "Dunbrittanicum et Edinburgicum, Romanarum provin-",
         "text_ocr_original": "Dunbrittanicum et Edinburgicum, Romanarum provin-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0142_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -713,7 +890,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "ciarum limites cohibendos esse constet. Mitto, quam",
@@ -731,7 +908,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0142",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 121",
@@ -906,6 +1083,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "121"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

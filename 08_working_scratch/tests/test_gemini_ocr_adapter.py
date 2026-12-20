@@ -200,3 +200,24 @@ def test_claude_provider_rejects_wrong_provider_name():
     provider = default_config().get("gemini")
     with pytest.raises(ValueError):
         ClaudeProvider(provider)
+
+
+def test_parse_accepts_reply_wrapped_in_a_list():
+    from ocr_adapters import _parse_gemini_payload
+
+    lines = [{"region": "header", "line_index": 0, "text": "CONTENTS.", "confidence": 1.0},
+             {"region": "body", "line_index": 1, "text": "Andreapolitanæ fundatione.", "confidence": 0.9}]
+    obj = {"page_summary": "note", "lines": lines}
+    expected = _parse_gemini_payload(json.dumps(obj))
+    assert _parse_gemini_payload(json.dumps([obj])) == expected
+    assert _parse_gemini_payload(json.dumps(lines)) == ("", expected[1])
+
+
+@pytest.mark.parametrize("bad", ["[]", "[1, 2]", '"text"', '[{"foo": 1}]',
+                                 '[{"lines": []}, {"lines": []}]'])
+def test_parse_still_rejects_unrecognised_roots_and_shows_them(bad):
+    from ocr_adapters import _parse_gemini_payload
+
+    with pytest.raises(GeminiOcrError) as err:
+        _parse_gemini_payload(bad)
+    assert bad in str(err.value)

@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "k",
       "marker_number": 2,
-      "notes": "",
+      "notes": "This note is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.19 (PDF 40).",
       "page_id": "p0074",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:08:50+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III edition comparison 2026-12-19: l.4: 1639 ed. p.34 (PDF 63) has 'Castoreus'; 1687 ed. p.19 (PDF 40) has 'Castorius', as in Elrington. fn k: This note is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.19 (PDF 40). l.13: 1639 p.34 (PDF 63) has 'factum'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'factam', as in 1687 and Elrington. l.18: 1639 ed. p.34 (PDF 63) has one copy here, 'vel ut habet antiquissimum exemplar Cottonianum'. The two copies without an author's name are in 1687 ed. p.19 (PDF 40).",
     "ocr_confidence_avg": 97.63,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -74,16 +78,26 @@
   "page_id": "p0074",
   "page_num": 74,
   "part": "part1",
+  "printed_page_num": "53",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 37,
             "footnote_id": "p0074_fn_001",
-            "char_offset": 37
+            "number": 1
           }
         ],
         "notes": "",
@@ -99,6 +113,15 @@
         "text_ocr_original": "test: si verum sit quod in Britannica historia est tradi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -115,6 +138,15 @@
         "text_ocr_original": "tum, eum “ ab hac migravisse vita anno ab incarnatione"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -131,10 +163,19 @@
         "text_ocr_original": "Domini centesimo quinquagesimo sexto.” Id enim post"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0004",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.34 (PDF 63) has 'Castoreus'; 1687 ed. p.19 (PDF 40) has 'Castorius', as in Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -147,13 +188,22 @@
         "text_ocr_original": "Galfridum Monemuthensem affirmant Johannes Castorius,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 27,
             "footnote_id": "p0074_fn_002",
-            "char_offset": 27
+            "number": 2
           }
         ],
         "notes": "",
@@ -169,6 +219,15 @@
         "text_ocr_original": "Thomas Harfeldius, Ponticus Virunnius, authores anna-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -185,6 +244,15 @@
         "text_ocr_original": "lium Wigorniensium, Halensium, et aliorum anonymorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -201,6 +269,15 @@
         "text_ocr_original": "complurium."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -217,6 +294,15 @@
         "text_ocr_original": "Sed non est dissimulandum, de tempore conversionis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -233,6 +319,15 @@
         "text_ocr_original": "Lucii miram reperiri inter scriptores discordiam. “ Centum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -249,13 +344,22 @@
         "text_ocr_original": "ferme annis a partu virginis,” eam contigisse pronuntiat"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 49,
             "footnote_id": "p0074_fn_003",
-            "char_offset": 49
+            "number": 3
           }
         ],
         "notes": "",
@@ -271,6 +375,15 @@
         "text_ocr_original": "Paulus Jovius in descriptione Britanniæ. Albertus Crant-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -287,10 +400,19 @@
         "text_ocr_original": "zius sub “ Alexandro primo ejus nominis summo pontifice”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0013",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 p.34 (PDF 63) has 'factum'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'factam', as in 1687 and Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -303,6 +425,15 @@
         "text_ocr_original": "factam esse notat: Ninius, sub antecessore illius Euaristo."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -319,6 +450,15 @@
         "text_ocr_original": "“ Anno,” inquit, “ Dominicæ incarnationis centesimo sex-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -335,6 +475,15 @@
         "text_ocr_original": "agesimo quarto Lucius Britannicus rex cum universis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -351,6 +500,15 @@
         "text_ocr_original": "regulis totius Britanniæ baptismum susceperunt; missa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -367,10 +525,19 @@
         "text_ocr_original": "legatione ab imperatoribus Romanorum, et a papa Romano"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0018",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.34 (PDF 63) has one copy here, 'vel ut habet antiquissimum exemplar Cottonianum'. The two copies without an author's name are in 1687 ed. p.19 (PDF 40).",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -383,6 +550,15 @@
         "text_ocr_original": "Euaristo.” Vel ut habetur in duobus bibliothecæ Cotto-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -399,6 +575,15 @@
         "text_ocr_original": "nianæ exemplaribus antiquissimis, quæ nullum tamen"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -415,6 +600,15 @@
         "text_ocr_original": "autoris nomen præferunt: “ Post centum et sexaginta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -431,6 +625,15 @@
         "text_ocr_original": "septem annos post adventum Christi, Lucius Britannicus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -447,6 +650,15 @@
         "text_ocr_original": "rex cum omnibus regulis totius Britannicæ gentis baptis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -463,6 +675,15 @@
         "text_ocr_original": "mum suscepit; missa legatione ab imperatore Romanorum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -479,6 +700,15 @@
         "text_ocr_original": "et a papa Romano Euaristo.” Quæ temporibus pessime"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -495,6 +725,15 @@
         "text_ocr_original": "divisa esse, nemo non videt. Euaristum enim undecimo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -511,6 +750,15 @@
         "text_ocr_original": "Trajani anno, qui fuit æræ Christianæ centesimo et octavo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -527,6 +775,15 @@
         "text_ocr_original": "Gallo et Bradua consulibus vivere desiisse, ex Eusebio et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -543,6 +800,15 @@
         "text_ocr_original": "libro pontificali constat: anno vero centesimo sexagesimo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -559,6 +825,15 @@
         "text_ocr_original": "quarto et centesimo sexagesimo septimo duo fratres"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -575,6 +850,15 @@
         "text_ocr_original": "Marcus et Lucius Aurelius simul Romanum imperium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -591,6 +875,15 @@
         "text_ocr_original": "administrarunt; sed episcopatum nondum adeptus est"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -607,6 +900,15 @@
         "text_ocr_original": "Eleutherius, sive (ut in vetustis codicibus rectius ap-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0074_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -719,6 +1021,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "53"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

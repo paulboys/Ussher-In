@@ -38,3 +38,4 @@
 {"ts": "2026-05-01T20:18:10.659647+00:00", "page_id": "p0019", "scope": "line", "target_id": "p0019_body_l0037", "field": "review_status", "before": "draft", "after": "locked", "reviewer": "Paul Boys"}
 {"ts": "2026-05-01T20:18:10.659647+00:00", "page_id": "p0019", "scope": "line", "target_id": "p0019_body_l0038", "field": "review_status", "before": "draft", "after": "locked", "reviewer": "Paul Boys"}
 {"ts": "2026-05-01T20:18:10.659647+00:00", "page_id": "p0019", "scope": "line", "target_id": "p0019_body_l0039", "field": "review_status", "before": "draft", "after": "locked", "reviewer": "Paul Boys"}
+{"ts": "2026-12-14T11:05:28.090800+00:00", "page_id": "p0019", "scope": "page", "target_id": "p0019", "field": "printed_page_num", "before": null, "after": "vi", "reviewer": "Paul Boys"}

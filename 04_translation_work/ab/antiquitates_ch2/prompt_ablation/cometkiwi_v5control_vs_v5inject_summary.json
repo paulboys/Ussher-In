@@ -1,0 +1,18 @@
+{
+  "n_segments": 115,
+  "n_scored": 115,
+  "n_errored": 0,
+  "v0_mean": 0.6495492484258569,
+  "v0_median": 0.6934407353401184,
+  "v1_mean": 0.6714526909848918,
+  "v1_median": 0.7119343280792236,
+  "mean_delta_v1_minus_v0": 0.021903442559034928,
+  "v1_segment_wins": 66,
+  "v0_segment_wins": 44,
+  "ties": 5,
+  "v1_win_rate": 0.5739130434782609,
+  "model": "Unbabel/wmt22-cometkiwi-da",
+  "reference_based": false,
+  "v0_path": "03_segmented_text\\part1\\segments_sentences_xpage_opus48.jsonl",
+  "v1_path": "03_segmented_text\\part1\\segments_sentences_xpage_v5inject_opus48.jsonl"
+}

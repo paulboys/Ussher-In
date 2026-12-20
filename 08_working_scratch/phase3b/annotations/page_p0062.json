@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "u",
       "marker_number": 1,
-      "notes": "",
+      "notes": "In 1687 ed. p.14 (PDF 35) the text has more on Dempster: 'qui anilem istam fabulam ex Petro de Natalibus lib. 7. Catalogi cap. 2. nobis hic objectat', then the words of Petrus: 'Hic post captum [a Tito] Hierusalem cum discipulis omni tempore vitæ suæ permansit; & in senectute bona in Domino quievit.' Elrington leaves this out. Ussher's additions to 1639 (p.975) name Petrus, 'lib. 4. Catalogi, ca. 2', without the quotation. They have Dempster p.27, as in Elrington; 1687 has p.2. Petrus de Natalibus was not consulted.",
       "page_id": "p0062",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -76,7 +76,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:25:56+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: straight quotes made curly at l.3, l.16 Chapter II edition comparison 2026-12-19: l.19: 'si Thomam Dempsterum exceperis', with note u, is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.14 (PDF 35). fn u: In 1687 ed. p.14 (PDF 35) the text has more on Dempster: 'qui anilem istam fabulam ex Petro de Natalibus lib. 7. Catalogi cap. 2. nobis hic objectat', then the words of Petrus: 'Hic post captum [a Tito] Hierusalem cum discipulis omni tempore vitæ suæ permansit; & in senectute bona in Domino quievit.' Elrington leaves this out. Ussher's additions to 1639 (p.975) name Petrus, 'lib. 4. Catalogi, ca. 2', without the quotation. They have Dempster p.27, as in Elrington; 1687 has p.2. Petrus de Natalibus was not consulted.",
     "ocr_confidence_avg": 95,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -92,9 +96,19 @@
   "page_id": "p0062",
   "page_num": 62,
   "part": "part1",
+  "printed_page_num": "41",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -111,6 +125,15 @@
         "text_ocr_original": "atque in medium produximus. Quibus jam addimus ora-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -127,6 +150,15 @@
         "text_ocr_original": "torum et legatorum regis Angliæ, in hac ipsa synodo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -139,10 +171,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "propositam assertionem. \"Certum est in Anglia reperiri",
+        "text_gold": "propositam assertionem. “Certum est in Anglia reperiri",
         "text_ocr_original": "propositam assertionem. \"Certum est in Anglia reperiri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -159,6 +200,15 @@
         "text_ocr_original": "in libris antiquissimis et archivis, præcipue in archivis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -175,6 +225,15 @@
         "text_ocr_original": "abbatiæ notabilis Glastonensis, diocesis Bathoniensis;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -191,6 +250,15 @@
         "text_ocr_original": "quod Joseph ab Arimathia cum duodecim sociis, aut ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -207,6 +275,15 @@
         "text_ocr_original": "persecutione Herodiana, vel præsidum Romanorum in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -223,6 +300,15 @@
         "text_ocr_original": "Judæa, ad Angliam vectus est. Ibidem, quæ de Christo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -239,6 +325,15 @@
         "text_ocr_original": "viderat et audierat prædicavit, et prædicando plures con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -255,6 +350,15 @@
         "text_ocr_original": "vertit; convertendo, multa et infinita sibi, ab illis quos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -271,6 +375,15 @@
         "text_ocr_original": "converterat ad fidem collata, conquæsivit; conquæsita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -287,6 +400,15 @@
         "text_ocr_original": "postea templo Christo per eum erecto reliquit: (et hoc,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -303,6 +425,15 @@
         "text_ocr_original": "tempore quo Petrus in Antiochia prædicavit fidem:) quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -319,6 +450,15 @@
         "text_ocr_original": "templum a Joseph erectum, in locum religiosum et abba-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -335,6 +475,15 @@
         "text_ocr_original": "tialem dignitatem translatum est, et laus Christi per nota-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -347,10 +496,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "bile monasterium præservatur ad præsens.\"",
+        "text_gold": "bile monasterium præservatur ad præsens.”",
         "text_ocr_original": "bile monasterium præservatur ad præsens.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -367,6 +525,15 @@
         "text_ocr_original": "Probabilitatem contrariam, quam secundo loco urget,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -383,16 +550,25 @@
         "text_ocr_original": "negamus omnino esse probabilem. Neque enim aliquem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 37,
             "footnote_id": "p0062_fn_001",
-            "char_offset": 37
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "'si Thomam Dempsterum exceperis', with note u, is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.14 (PDF 35).",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -405,6 +581,15 @@
         "text_ocr_original": "hodie, si Thomam Dempsterum exceperis, tam stulte"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -421,6 +606,15 @@
         "text_ocr_original": "credulum esse existimamus, cui absurdissimum illud com-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -437,13 +631,22 @@
         "text_ocr_original": "mentum, de Josepho muro incluso, probabile videri possit:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 50,
             "footnote_id": "p0062_fn_002",
-            "char_offset": 50
+            "number": 2
           }
         ],
         "notes": "",
@@ -459,6 +662,15 @@
         "text_ocr_original": "et de legendæ aureæ authore Jacobo de Voragine, ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -475,18 +687,27 @@
         "text_ocr_original": "cujus areolis fœtidi isti sanctorum flores sunt decerpti,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0024",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 32,
             "footnote_id": "p0062_fn_003",
-            "char_offset": 32
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 50,
             "footnote_id": "p0062_fn_004",
-            "char_offset": 50
+            "number": 4
           }
         ],
         "notes": "",
@@ -502,6 +723,15 @@
         "text_ocr_original": "in ipsa Hispania a Ludovico Vive et Melchiore Cano jam-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -518,6 +748,15 @@
         "text_ocr_original": "dudum lata est sententia; ferrei oris eum virum fuisse,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -534,6 +773,15 @@
         "text_ocr_original": "atque plumbei cordis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -550,6 +798,15 @@
         "text_ocr_original": "Tertium illud, quod totum Britanniæ regnum Josephi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -566,6 +823,15 @@
         "text_ocr_original": "ministerio fidem non susceperit; verum quidem est, sed"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -582,6 +848,15 @@
         "text_ocr_original": "ad rem non pertinet. Nam nec totum regnum Hispaniæ a"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -598,6 +873,15 @@
         "text_ocr_original": "Jacobo conversum fuisse ipsi Hispani dicent; nec integra"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -614,6 +898,15 @@
         "text_ocr_original": "regna ab ullo apostolorum Christiana facta esse constat:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -630,6 +923,15 @@
         "text_ocr_original": "et de antiquitate, non de universalitate susceptionis fidei"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -646,6 +948,15 @@
         "text_ocr_original": "instituta est quæstio."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0062_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -758,6 +1069,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "41"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

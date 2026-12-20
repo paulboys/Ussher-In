@@ -54,3 +54,53 @@ def test_page_num_and_latest_english():
     rec = {"translation_history": [{"english": "old"}, {"english": "new"}]}
     assert pm._latest_english(rec) == "new"
     assert pm._latest_english({"final_english": "fallback"}) == "fallback"
+
+
+# --- batched placement (one call per sentence) -------------------------------
+from place_markers import (  # noqa: E402
+    place_markers_batched, validate_batch_placement, DEFAULT_PLACEMENT_MODEL,
+)
+
+
+class _FakeAdapter:
+    def __init__(self, reply):
+        self.reply, self.calls = reply, 0
+
+    def complete_text_with_usage(self, prompt):
+        self.calls += 1
+        return self.reply, {"input_tokens": 10, "output_tokens": 5}
+
+
+def test_batched_single_call_places_all_markers():
+    ad = _FakeAdapter("Origen^a said that Jerome^b wrote.")
+    out, warns, usage = place_markers_batched(
+        english="Origen said that Jerome wrote.", latin_with_caret="x",
+        markers=[{"marker_id": "a"}, {"marker_id": "b"}], adapter=ad)
+    assert out == "Origen^a said that Jerome^b wrote."
+    assert ad.calls == 1 and not warns and usage["input_tokens"] == 10
+
+
+def test_batched_rejects_altered_text_returns_none_not_fallback():
+    ad = _FakeAdapter("Origen^a said that Jerome^b WROTE.")
+    out, warns, _ = place_markers_batched(
+        english="Origen said that Jerome wrote.", latin_with_caret="x",
+        markers=[{"marker_id": "a"}, {"marker_id": "b"}], adapter=ad)
+    assert out is None and warns  # untouched => retried on rerun
+
+
+def test_validate_batch_requires_each_token_once():
+    assert validate_batch_placement("A^a b^a", input_english="A b", marker_ids=["a"]) is None
+    assert validate_batch_placement("A b", input_english="A b", marker_ids=["a"]) is None
+
+
+def test_default_placement_model_is_not_fable():
+    assert "fable" not in DEFAULT_PLACEMENT_MODEL.lower()
+
+
+def test_batched_call_exception_returns_none_with_warning():
+    class Boom:
+        def complete_text_with_usage(self, prompt):
+            raise RuntimeError("usage limit")
+    out, warns, usage = place_markers_batched(
+        english="A b.", latin_with_caret="x", markers=[{"marker_id": "a"}], adapter=Boom())
+    assert out is None and usage is None and "usage limit" in warns[0]

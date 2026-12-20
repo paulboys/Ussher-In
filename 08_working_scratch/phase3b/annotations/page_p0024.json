@@ -10,14 +10,14 @@
       "notes": "",
       "page_id": "p0024",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
+      "seq": 1,
       "source_marginalia_line_ids": [
         "p0024_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Matth. cap. 13. ver. 47, 48.",
-      "text_ocr_original": "Matth. cap. 13. ver. 47, 48.",
-      "reviewer": "Paul Boys",
-      "seq": 1
+      "text_ocr_original": "Matth. cap. 13. ver. 47, 48."
     },
     {
       "body_line_id": "p0024_body_l0016",
@@ -28,14 +28,14 @@
       "notes": "",
       "page_id": "p0024",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
+      "seq": 2,
       "source_marginalia_line_ids": [
         "p0024_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Guil. Malmesbur. de gest. Reg. Anglor. lib. 5.",
-      "text_ocr_original": "Guil. Malmesbur. de gest. Reg. Anglor. lib. 5.",
-      "reviewer": "Paul Boys",
-      "seq": 2
+      "text_ocr_original": "Guil. Malmesbur. de gest. Reg. Anglor. lib. 5."
     }
   ],
   "meta": {
@@ -70,9 +70,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "At quum in fæcibus etiam istis aliquampiam de-",
-        "text_ocr_original": "At quum in fæcibus etiam istis aliquampiam de-",
-        "seq": 1
+        "text_ocr_original": "At quum in fæcibus etiam istis aliquampiam de-"
       },
       {
         "line_id": "p0024_body_l0002",
@@ -86,9 +86,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "mersam animadverterem veritatem, et in ipso ster-",
-        "text_ocr_original": "mersam animadverterem veritatem, et in ipso ster-",
-        "seq": 2
+        "text_ocr_original": "mersam animadverterem veritatem, et in ipso ster-"
       },
       {
         "line_id": "p0024_body_l0003",
@@ -102,9 +102,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 3,
         "text_gold": "quilinio gemmam offendi potuisse non desperarem :",
-        "text_ocr_original": "quilinio gemmam offendi potuisse non desperarem :",
-        "seq": 3
+        "text_ocr_original": "quilinio gemmam offendi potuisse non desperarem :"
       },
       {
         "line_id": "p0024_body_l0004",
@@ -118,9 +118,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 4,
         "text_gold": "purioris antiquitatis monumentis cum sequioris",
-        "text_ocr_original": "purioris antiquitatis monumentis cum sequioris",
-        "seq": 4
+        "text_ocr_original": "purioris antiquitatis monumentis cum sequioris"
       },
       {
         "line_id": "p0024_body_l0005",
@@ -134,9 +134,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 5,
         "text_gold": "ævi illis alteris diligenter comparatis, e fodina ista",
-        "text_ocr_original": "ævi illis alteris diligenter comparatis, e fodina ista",
-        "seq": 5
+        "text_ocr_original": "ævi illis alteris diligenter comparatis, e fodina ista"
       },
       {
         "line_id": "p0024_body_l0006",
@@ -150,9 +150,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 6,
         "text_gold": "præstantioris metalli ramenta aut stricturas aliquas",
-        "text_ocr_original": "præstantioris metalli ramenta aut stricturas aliquas",
-        "seq": 6
+        "text_ocr_original": "præstantioris metalli ramenta aut stricturas aliquas"
       },
       {
         "line_id": "p0024_body_l0007",
@@ -166,9 +166,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 7,
         "text_gold": "eruere conatus sum. Sic tamen, ut sagenæ evan-",
-        "text_ocr_original": "eruere conatus sum. Sic tamen, ut sagenæ evan-",
-        "seq": 7
+        "text_ocr_original": "eruere conatus sum. Sic tamen, ut sagenæ evan-"
       },
       {
         "line_id": "p0024_body_l0008",
@@ -182,18 +182,18 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 8,
         "text_gold": "gelicæ operam istam certo quodam consilio non",
-        "text_ocr_original": "gelicæ operam istam certo quodam consilio non",
-        "seq": 8
+        "text_ocr_original": "gelicæ operam istam certo quodam consilio non"
       },
       {
         "line_id": "p0024_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 36,
             "footnote_id": "p0024_fn_001",
-            "char_offset": 36
+            "number": 1
           }
         ],
         "notes": "",
@@ -204,9 +204,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 9,
         "text_gold": "absimilem esse voluerim, quæ “ jacta in mare res",
-        "text_ocr_original": "absimilem esse voluerim, quæ “ jacta in mare res",
-        "seq": 9
+        "text_ocr_original": "absimilem esse voluerim, quæ “ jacta in mare res"
       },
       {
         "line_id": "p0024_body_l0010",
@@ -220,9 +220,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 10,
         "text_gold": "cujusvis generis coegit: impletam vero subduxe-",
-        "text_ocr_original": "cujusvis generis coegit: impletam vero subduxe-",
-        "seq": 10
+        "text_ocr_original": "cujusvis generis coegit: impletam vero subduxe-"
       },
       {
         "line_id": "p0024_body_l0011",
@@ -236,9 +236,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 11,
         "text_gold": "runt in litus, et sedentes quæ bona erant in va-",
-        "text_ocr_original": "runt in litus, et sedentes quæ bona erant in va-",
-        "seq": 11
+        "text_ocr_original": "runt in litus, et sedentes quæ bona erant in va-"
       },
       {
         "line_id": "p0024_body_l0012",
@@ -252,9 +252,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 12,
         "text_gold": "sa collegerunt, quæ autem putria foras projece-",
-        "text_ocr_original": "sa collegerunt, quæ autem putria foras projece-",
-        "seq": 12
+        "text_ocr_original": "sa collegerunt, quæ autem putria foras projece-"
       },
       {
         "line_id": "p0024_body_l0013",
@@ -268,9 +268,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 13,
         "text_gold": "runt ;” ab æquo lectore nihil hic expectans aliud,",
-        "text_ocr_original": "runt ;” ab æquo lectore nihil hic expectans aliud,",
-        "seq": 13
+        "text_ocr_original": "runt ;” ab æquo lectore nihil hic expectans aliud,"
       },
       {
         "line_id": "p0024_body_l0014",
@@ -284,9 +284,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 14,
         "text_gold": "quam quod suo jure sibi deposcebat nostrorum",
-        "text_ocr_original": "quam quod suo jure sibi deposcebat nostrorum",
-        "seq": 14
+        "text_ocr_original": "quam quod suo jure sibi deposcebat nostrorum"
       },
       {
         "line_id": "p0024_body_l0015",
@@ -300,18 +300,18 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 15,
         "text_gold": "historicorum post Bedam præcipuus, Guilielmus",
-        "text_ocr_original": "historicorum post Bedam præcipuus, Guilielmus",
-        "seq": 15
+        "text_ocr_original": "historicorum post Bedam præcipuus, Guilielmus"
       },
       {
         "line_id": "p0024_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 37,
             "footnote_id": "p0024_fn_002",
-            "char_offset": 37
+            "number": 2
           }
         ],
         "notes": "",
@@ -322,9 +322,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 16,
         "text_gold": "Malmesburiensis bibliothecarius. “ Si quis post",
-        "text_ocr_original": "Malmesburiensis bibliothecarius. “ Si quis post",
-        "seq": 16
+        "text_ocr_original": "Malmesburiensis bibliothecarius. “ Si quis post"
       },
       {
         "line_id": "p0024_body_l0017",
@@ -338,9 +338,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 17,
         "text_gold": "me scribendi de talibus munus attentaverit; mihi",
-        "text_ocr_original": "me scribendi de talibus munus attentaverit; mihi",
-        "seq": 17
+        "text_ocr_original": "me scribendi de talibus munus attentaverit; mihi"
       },
       {
         "line_id": "p0024_body_l0018",
@@ -354,9 +354,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 18,
         "text_gold": "debeat collectionis gratiam, sibi habeat electionis",
-        "text_ocr_original": "debeat collectionis gratiam, sibi habeat electionis",
-        "seq": 18
+        "text_ocr_original": "debeat collectionis gratiam, sibi habeat electionis"
       },
       {
         "line_id": "p0024_body_l0019",
@@ -370,9 +370,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 19,
         "text_gold": "materiam.”",
-        "text_ocr_original": "materiam.”",
-        "seq": 19
+        "text_ocr_original": "materiam.”"
       },
       {
         "line_id": "p0024_body_l0020",
@@ -386,9 +386,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 20,
         "text_gold": "Hoc autem, crasso licet filo contextum, opus",
-        "text_ocr_original": "Hoc autem, crasso licet filo contextum, opus",
-        "seq": 20
+        "text_ocr_original": "Hoc autem, crasso licet filo contextum, opus"
       },
       {
         "line_id": "p0024_body_l0021",
@@ -402,9 +402,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 21,
         "text_gold": "tantæ majestatis patrocinio ut dicare auderem,",
-        "text_ocr_original": "tantæ majestatis patrocinio ut dicare auderem,",
-        "seq": 21
+        "text_ocr_original": "tantæ majestatis patrocinio ut dicare auderem,"
       },
       {
         "line_id": "p0024_body_l0022",
@@ -418,9 +418,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 22,
         "text_gold": "incitamenta habui neque pauca neque levia.",
-        "text_ocr_original": "incitamenta habui neque pauca neque levia.",
-        "seq": 22
+        "text_ocr_original": "incitamenta habui neque pauca neque levia."
       },
       {
         "line_id": "p0024_body_l0023",
@@ -434,9 +434,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 23,
         "text_gold": "Primum, argumenti genus ipsum, in Ecclesiarum",
-        "text_ocr_original": "Primum, argumenti genus ipsum, in Ecclesiarum",
-        "seq": 23
+        "text_ocr_original": "Primum, argumenti genus ipsum, in Ecclesiarum"
       },
       {
         "line_id": "p0024_body_l0024",
@@ -450,9 +450,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 24,
         "text_gold": "magnæ Britanniæ et Hiberniæ rebus explicandis",
-        "text_ocr_original": "magnæ Britanniæ et Hiberniæ rebus explicandis",
-        "seq": 24
+        "text_ocr_original": "magnæ Britanniæ et Hiberniæ rebus explicandis"
       },
       {
         "line_id": "p0024_body_l0025",
@@ -466,9 +466,9 @@
         "region": "body",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 25,
         "text_gold": "occupatum, cujus clientelæ committendum potius",
-        "text_ocr_original": "occupatum, cujus clientelæ committendum potius",
-        "seq": 25
+        "text_ocr_original": "occupatum, cujus clientelæ committendum potius"
       }
     ],
     "catchword": [
@@ -483,9 +483,9 @@
         "region": "catchword",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "B 2",
-        "text_ocr_original": "B 2",
-        "seq": 1
+        "text_ocr_original": "B 2"
       }
     ],
     "header": [
@@ -500,9 +500,9 @@
         "region": "header",
         "review_status": "locked",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "DEDICATORIA.   3",
-        "text_ocr_original": "DEDICATORIA.",
-        "seq": 1
+        "text_ocr_original": "DEDICATORIA."
       }
     ],
     "marginalia": [
@@ -517,9 +517,9 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 1,
         "text_gold": "Matth. cap. 13. ver. 47, 48.",
-        "text_ocr_original": "Matth. cap. 13. ver. 47, 48.",
-        "seq": 1
+        "text_ocr_original": "Matth. cap. 13. ver. 47, 48."
       },
       {
         "line_id": "p0024_marginalia_l0002",
@@ -532,11 +532,12 @@
         "region": "marginalia",
         "review_status": "draft",
         "reviewer": "Paul Boys",
+        "seq": 2,
         "text_gold": "Guil. Malmesbur. de gest. Reg. Anglor. lib. 5.",
-        "text_ocr_original": "Guil. Malmesbur. de gest. Reg. Anglor. lib. 5.",
-        "seq": 2
+        "text_ocr_original": "Guil. Malmesbur. de gest. Reg. Anglor. lib. 5."
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
+  "printed_page_num": "3"
 }

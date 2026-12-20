@@ -1,0 +1,27 @@
+{
+  "label": "gpt-judges-opus48",
+  "judge_provider": "openai",
+  "judge_model": "gpt-6.1-sol",
+  "segments_file": "03_segmented_text\\part1\\segments_sentences_xpage_opus48.jsonl",
+  "units_scored": 115,
+  "mean_score_0_100": 98.28,
+  "total_issues": 17,
+  "mqm_penalty_per_100_src_tokens": 0.846,
+  "by_severity": {
+    "minor": 8,
+    "major": 9
+  },
+  "by_dimension": {
+    "Style": 1,
+    "Accuracy": 14,
+    "Fluency": 1,
+    "Terminology": 1
+  },
+  "classification_distribution": {
+    "9-excellent": 25,
+    "10-perfect": 79,
+    "8-very good": 6,
+    "4-unreliable": 3,
+    "7-good": 2
+  }
+}

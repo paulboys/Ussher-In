@@ -1,3 +1,11 @@
+/* Old English letters as printed (insular letters, wynn, insular g, Tironian et). Other fonts
+   draw the Tironian et like a "7". Junicode is under the SIL Open Font License. */
+@font-face {
+  font-family: "Junicode Insular";
+  src: url("fonts/Junicode-Regular.otf") format("opentype");
+  unicode-range: U+01BF, U+1D79, U+204A, U+A779-A787;
+}
+
 :root {
   --bg: #f4efe4;
   --panel: #fffdf8;
@@ -9,7 +17,7 @@
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  font-family: "Source Serif 4", Georgia, serif;
+  font-family: "Junicode Insular", "Source Serif 4", Georgia, serif;
   color: var(--ink);
   background: radial-gradient(circle at 20% 10%, #fdf9ee 0%, var(--bg) 60%);
 }
@@ -328,6 +336,24 @@ input[type="text"], select, textarea {
 .sortable-chosen.footnote-card { box-shadow: 0 0 0 2px var(--accent, #b48a30); }
 
 .line-card-body { background: #fcfaf3; }
+
+/* Print layout row (capture_layout.py proposals, confirmed in the annotator). */
+.layout-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
+  margin-top: 4px; font-size: 0.78em; color: #555;
+}
+.layout-row select { font-size: 1em; padding: 0 2px; }
+.layout-row label { display: inline-flex; align-items: center; gap: 2px; }
+.layout-label { color: #888; }
+.layout-status { margin-left: auto; padding: 0 6px; border-radius: 8px; }
+.layout-status-proposed { background: #fde9c8; color: #8a5a00; }
+.layout-status-confirmed { background: #d9efd9; color: #2f6b2f; }
+.layout-status-none { color: #aaa; }
+.line-card-body.layout-verse { border-left: 4px solid #7a5cc2; }
+.line-card-body.layout-block_quote { border-left: 4px solid #3f86b8; }
+.line-card-body.layout-heading,
+.line-card-body.layout-argument { border-left: 4px solid #b8743f; }
+.line-card-body.layout-para { box-shadow: inset 0 3px 0 #b48a30; }
 .line-card-marginalia {
   background: #f3eedc;
   border-color: #c2b58f;
@@ -518,7 +544,7 @@ sup.marker-badge:hover {
 }
 
 .text-gold {
-  font-family: "Source Serif 4", Georgia, serif;
+  font-family: "Junicode Insular", "Source Serif 4", Georgia, serif;
   font-size: 0.95rem;
   resize: vertical;
 }
@@ -547,16 +573,9 @@ sup.marker-badge:hover {
 /* === Phase C redesign === */
 
 /* ---------------------------------------------------------------------------
- * Edition support: badge in meta card, blurb in OCR bar, chooser modal,
+ * Edition support: badge in meta card, chooser modal,
  * sticky footnote pane for the 1847 layout.
  * --------------------------------------------------------------------------- */
-.edition-blurb {
-  flex: 1 1 100%;
-  margin-top: 0.25rem;
-  font-size: 0.78rem;
-  color: #6b6052;
-  font-style: italic;
-}
 .edition-badge-row {
   display: inline-flex;
   align-items: center;
@@ -663,3 +682,28 @@ body.layout-1847 .marg-cell {
   cursor: pointer;
 }
 .primary-btn:hover { filter: brightness(1.05); }
+
+/* Unanchored footnote: merge into the note it continues. */
+.footnote-card .merge-row { margin-top: 4px; gap: 6px; }
+.footnote-card .merge-target { max-width: 60%; }
+.footnote-merge-btn { cursor: pointer; }
+
+/* Brace diagram editor */
+.diagram-section { border-left: 4px solid #6b7fd7; }
+.diagram-help { margin: 0 0 .6em; font-size: .85em; color: #555; }
+.dg { margin: .6em 0 1em; }
+.dg-title { font-weight: 600; margin-bottom: .4em; }
+.dg-row { display: flex; align-items: center; margin: .2em 0; }
+.dg-label { flex: 0 0 16em; padding-right: .5em; }
+.dg-kids { flex: 1; border-left: 2px solid #333; border-radius: .7em 0 0 .7em; padding-left: .6em; min-width: 0; }
+.dg-leaf-row { margin: .15em 0; }
+.dg-root > .dg-label, .dg-root.dg-leaf-row > .dg-leaf { font-weight: 600; }
+.dg-text { width: 100%; box-sizing: border-box; resize: vertical; font: inherit; padding: .2em .35em; }
+.dg-meta { display: flex; flex-wrap: wrap; gap: .25em; margin-top: .15em; }
+.dg-chip, .dg-act { font-size: .72em; border: 1px solid #aab; border-radius: 3px; background: #eef; padding: 0 .4em; cursor: pointer; }
+.dg-chip-other { background: #f4f4f4; color: #777; cursor: default; }
+.dg-act { background: #f6f6f6; }
+.dg-act-del { color: #a00; }
+.diagram-badge { margin-left: .5em; font-size: .72em; color: #34479e; border: 1px solid #6b7fd7; border-radius: 3px; padding: 0 .3em; }
+.line-card.in-diagram { box-shadow: inset 3px 0 0 #6b7fd7; }
+.line-card.flash { outline: 3px solid #f5b400; }

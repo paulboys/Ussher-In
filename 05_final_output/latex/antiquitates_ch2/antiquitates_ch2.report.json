@@ -1,0 +1,40 @@
+{
+  "warnings": [],
+  "split_spreads": [
+    "p0046 -> part 2",
+    "p0048 -> part 2",
+    "p0050 -> part 2",
+    "p0053 -> part 2",
+    "p0055 -> part 2",
+    "p0058 -> part 2",
+    "p0060 -> part 2",
+    "p0062 -> part 2",
+    "p0066 -> part 2"
+  ],
+  "normalisations": [],
+  "layout_file": "05_final_output\\latex\\antiquitates_ch2\\antiquitates_ch2.layout.json",
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "layout_markup_used": {
+    "confirmed": 0,
+    "proposed": 44
+  },
+  "derived_page_labels": [],
+  "kept_whole": [
+    "seg_p0048_s0002: 2026-11-13, Paul: the 4-line tail (from 'conjectura placet') fits with the rest of the sentence on the p. 27 cont. spread; the anchor split left a near-empty spread."
+  ],
+  "pages": 22,
+  "spreads": 31,
+  "source": "segments_sentences_xpage_reconciled_markers_slim.jsonl",
+  "cpl": 66,
+  "capacity": 40.0,
+  "compile": {
+    "compiled": true,
+    "pages": 65,
+    "spread_pages": 62,
+    "spread_pages_expected": 62,
+    "page_check": "ok",
+    "overfull_hbox": 2,
+    "missing_glyphs": [],
+    "undefined_refs": 0
+  }
+}

@@ -61,7 +61,7 @@
       "kind": "citation",
       "marker_id": "c",
       "marker_number": 4,
-      "notes": "",
+      "notes": "'583' is as printed; 1639 ed. p.5 (PDF 34) has 621. 1687 ed. p.3 (PDF 24) has 583, as in Elrington; 1639 p.5 has 621.",
       "page_id": "p0037",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -79,7 +79,7 @@
       "kind": "gloss",
       "marker_id": "d",
       "marker_number": 5,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.3 (PDF 24) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
       "page_id": "p0037",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -133,7 +133,7 @@
       "kind": "citation",
       "marker_id": "g",
       "marker_number": 8,
-      "notes": "",
+      "notes": "1639 ed. p.6 (PDF 35) and 1687 ed. p.3 (PDF 24) have '§. 1. 14.', without 'cap.'; probably sections 1 and 14. Baronius was not consulted.",
       "page_id": "p0037",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -148,7 +148,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:20:03+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: fn c: '583' is as printed; 1639 ed. p.5 (PDF 34) has 621.; l.22: 'collogio' is as printed; 1639 ed. p.5 (PDF 34) has the same. Chapter I edition comparison 2026-12-19: fn d: This note is in 1687 ed. p.3 (PDF 24) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14. fn c: 1687 ed. p.3 (PDF 24) has 583, as in Elrington; 1639 p.5 has 621. l.22: 1687 ed. p.3 (PDF 24) has 'collogio' too, as does 1639 p.5. It is not a regular Latin word; 'collegio' (company) or 'colloquio' (conversation) may be meant. Vincent of Beauvais was not consulted. l.29: 1639 ed. p.6 (PDF 35) has a comma after 'authores' ('& quos ipse Vincentius secutus est authores, Turpinus in vitâ Caroli Magni, & Calixtus II.'); 1687 ed. p.3 (PDF 24) has the full stop. With the comma, 'the authors whom Vincent followed' are Turpin and Calixtus, and it is they who report that these things happened in Galicia. fn g: 1639 ed. p.6 (PDF 35) and 1687 ed. p.3 (PDF 24) have '§. 1. 14.', without 'cap.'; probably sections 1 and 14. Baronius was not consulted.",
     "ocr_confidence_avg": 97.34,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -164,16 +168,26 @@
   "page_id": "p0037",
   "page_num": 37,
   "part": "part1",
+  "printed_page_num": "16",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 30,
             "footnote_id": "p0037_fn_001",
-            "char_offset": 30
+            "number": 1
           }
         ],
         "notes": "",
@@ -189,6 +203,15 @@
         "text_ocr_original": "tyrum, Arabice scripto, quidam referunt. Eundem “His-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -205,6 +228,15 @@
         "text_ocr_original": "paniæ et occidentalium locorum populis evangelium præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -221,6 +253,15 @@
         "text_ocr_original": "dicavisse, et in occasum mundi lucem prædicationis in-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -237,18 +278,27 @@
         "text_ocr_original": "fudisse” tradit etiam Isidorus in libro de patribus utrius-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0005",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 14,
             "footnote_id": "p0037_fn_002",
-            "char_offset": 14
+            "number": 2
           },
           {
-            "number": 3,
+            "char_offset": 52,
             "footnote_id": "p0037_fn_003",
-            "char_offset": 52
+            "number": 3
           }
         ],
         "notes": "",
@@ -264,13 +314,22 @@
         "text_ocr_original": "que Testamenti et eum secutus Freculphus Lexoviensis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 7,
             "footnote_id": "p0037_fn_004",
-            "char_offset": 7
+            "number": 4
           }
         ],
         "notes": "",
@@ -286,6 +345,15 @@
         "text_ocr_original": "“Primum omnium apostolorum prædicavisse in oris occi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -302,6 +370,15 @@
         "text_ocr_original": "dentalibus” asserit quoque author chronici, quod Maximi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -318,6 +395,15 @@
         "text_ocr_original": "Cæsaraugustani episcopi circumfertur nomine. Britannis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -334,6 +420,15 @@
         "text_ocr_original": "ille qui Flavii Lucii Dextri larvam induit, Hibernis Vin-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -350,6 +445,15 @@
         "text_ocr_original": "centius Bellovacensis prædicavisse illum affirmat. Sic"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -366,13 +470,22 @@
         "text_ocr_original": "enim prior in chronico, ad annum Christi XLI. “Rediens"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 53,
             "footnote_id": "p0037_fn_005",
-            "char_offset": 53
+            "number": 5
           }
         ],
         "notes": "",
@@ -388,6 +501,15 @@
         "text_ocr_original": "Jacobus Gallias invisit, ac Britannias, ac Venetiarum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -404,6 +526,15 @@
         "text_ocr_original": "oppida, ubi prædicat; ac Hierosolymam revertitur, de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -420,13 +551,22 @@
         "text_ocr_original": "rebus gravissimis consulturus beatam Virginem et Pe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 39,
             "footnote_id": "p0037_fn_006",
-            "char_offset": 39
+            "number": 6
           }
         ],
         "notes": "",
@@ -442,6 +582,15 @@
         "text_ocr_original": "trum.” Posterior, in speculo historiali, (in Basileensi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -458,6 +607,15 @@
         "text_ocr_original": "etiam concilio, ab Alphonso Garsia de sancta Maria, Cas-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -474,6 +632,15 @@
         "text_ocr_original": "tellani regis oratore, productus) ita: “Apostolis diversa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -490,6 +657,15 @@
         "text_ocr_original": "cosmi climata adeuntibus, nutu Dei Jacobus Hiberniæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -506,6 +682,15 @@
         "text_ocr_original": "oris appulsus, verbum Dei prædicavit intrepidus, ubi sep-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -522,6 +707,15 @@
         "text_ocr_original": "tem discipulos elegisse fertur: scilicet Torquatum, Secun-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -538,10 +732,19 @@
         "text_ocr_original": "dum, Indalecium, Tisephontem, Eufrasium, Cecilium,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0022",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'collogio' is as printed; 1639 ed. p.5 (PDF 34) has the same. 1687 ed. p.3 (PDF 24) has 'collogio' too, as does 1639 p.5. It is not a regular Latin word; 'collegio' (company) or 'colloquio' (conversation) may be meant. Vincent of Beauvais was not consulted.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -554,6 +757,15 @@
         "text_ocr_original": "Isichium, quorum collogio lolium extirparet, ac telluri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -570,6 +782,15 @@
         "text_ocr_original": "aridæ et diu sterili semina verbi Dei committeret. Cumque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -586,6 +807,15 @@
         "text_ocr_original": "dies immineret supremus, Hierosolymam cum eis perrexit,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -602,6 +832,15 @@
         "text_ocr_original": "ibique martyrium subiit.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -618,6 +857,15 @@
         "text_ocr_original": "Verum Jacobum ab Herode occisum, priusquam apos-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -634,18 +882,27 @@
         "text_ocr_original": "toli divisi essent in “diversa cosmi climata” (ut cum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0028",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 7,
             "footnote_id": "p0037_fn_007",
-            "char_offset": 7
+            "number": 7
           },
           {
-            "number": 8,
+            "char_offset": 43,
             "footnote_id": "p0037_fn_008",
-            "char_offset": 43
+            "number": 8
           }
         ],
         "notes": "",
@@ -661,10 +918,19 @@
         "text_ocr_original": "Turpino loquitur Vincentius) ostendunt alii: et quos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.6 (PDF 35) has a comma after 'authores' ('& quos ipse Vincentius secutus est authores, Turpinus in vitâ Caroli Magni, & Calixtus II.'); 1687 ed. p.3 (PDF 24) has the full stop. With the comma, 'the authors whom Vincent followed' are Turpin and Calixtus, and it is they who report that these things happened in Galicia.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -677,6 +943,15 @@
         "text_ocr_original": "ipse Vincentius secutus est authores. Turpinus in vita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -693,6 +968,15 @@
         "text_ocr_original": "Caroli Magni, et Calixtus II. in libro de miraculis S."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -709,6 +993,15 @@
         "text_ocr_original": "Jacobi apostoli, et translatione corporis ejus (si tamen idem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0037_body_l0032",
         "marker_id": "",
         "markers": [],

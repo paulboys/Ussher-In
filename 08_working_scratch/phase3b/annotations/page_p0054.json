@@ -40,7 +40,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:23:44+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II edition comparison 2026-12-19: l.21: 1687 ed. p.11 (PDF 32) puts '[Jo. Tinmuth.]' before the prologue and again before the epilogue (l.24), and 1687 ed. p.10 (PDF 31) puts '(& ejus exscriptor ... Angliæ,)' in brackets. Both texts are thus given to John of Tynemouth, not to Capgrave. 1639 ed. p.19 (PDF 48) has neither the label nor the brackets; Elrington leaves the label out. The works themselves were not consulted.",
     "ocr_confidence_avg": 99.25,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -60,6 +64,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -76,6 +89,15 @@
         "text_ocr_original": "Philippus apostolus regionem Franciæ cum suis discipulis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -92,6 +114,15 @@
         "text_ocr_original": "sortitus est: de quibus misit in Britanniam duodecim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -108,6 +139,15 @@
         "text_ocr_original": "(quorum primus erat Joseph ab Arimathia, qui et Domi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -124,6 +164,15 @@
         "text_ocr_original": "num sepelivit) anno ab incarnatione Domini sexagesimo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -140,6 +189,15 @@
         "text_ocr_original": "tertio, et ab assumptione sanctæ Mariæ quinto decimo :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -156,6 +214,15 @@
         "text_ocr_original": "quibus duodecim hidæ ab Arvirago paganicis erroribus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -172,6 +239,15 @@
         "text_ocr_original": "decepto concessæ erant. Qui ibidem Deo servientes, per"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -188,6 +264,15 @@
         "text_ocr_original": "Gabrielis archangeli admonitionem; ecclesiam in honore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -204,6 +289,15 @@
         "text_ocr_original": "sanctæ Dei genetricis Mariæ construxerant. Cumque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -220,6 +314,15 @@
         "text_ocr_original": "fidem Christi constanter prædicarent, rex barbarus cum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -236,6 +339,15 @@
         "text_ocr_original": "gente sua tam nova audiens et inconsueta, omnino prædi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -252,6 +364,15 @@
         "text_ocr_original": "cationi eorum consentire renuebat, nec paternas traditi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -268,6 +389,15 @@
         "text_ocr_original": "ones commutare volebat: quia tamen de longe venerant,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -284,6 +414,15 @@
         "text_ocr_original": "ad petitionem eorum quandam insulam sylvis paludibusque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -300,6 +439,15 @@
         "text_ocr_original": "circumdatam ad inhabitandum concessit. Erat enim portio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -316,6 +464,15 @@
         "text_ocr_original": "illa duodecim hidarum, et quandam capellam (ut præmit-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -332,6 +489,15 @@
         "text_ocr_original": "titur) ex virgis torquatis construxerunt anno post passio-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -348,13 +514,22 @@
         "text_ocr_original": "nem Domini XXXI.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 12,
             "footnote_id": "p0054_fn_001",
-            "char_offset": 12
+            "number": 1
           }
         ],
         "notes": "",
@@ -370,6 +545,15 @@
         "text_ocr_original": "Hæc Johannes Tinmuthensis, in sanctilogio Britanniæ,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -386,10 +570,19 @@
         "text_ocr_original": "et ejus exscriptor Johannes Capgravius in nova legenda"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0021",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.11 (PDF 32) puts '[Jo. Tinmuth.]' before the prologue and again before the epilogue (l.24), and 1687 ed. p.10 (PDF 31) puts '(& ejus exscriptor ... Angliæ,)' in brackets. Both texts are thus given to John of Tynemouth, not to Capgrave. 1639 ed. p.19 (PDF 48) has neither the label nor the brackets; Elrington leaves the label out. The works themselves were not consulted.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -402,6 +595,15 @@
         "text_ocr_original": "Angliæ, sed prudenter præmisso hoc prologo. “ Quæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -418,6 +620,15 @@
         "text_ocr_original": "inferius digesta sunt, apud Glastoniam ex libris monasterii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -434,6 +645,15 @@
         "text_ocr_original": "illius excerpsi: quæ si veritatem sapiant, lectoris arbitrio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -450,6 +670,15 @@
         "text_ocr_original": "relinquo.” Et hoc ad extremum subjecto epilogo. “ Ego"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -466,6 +695,15 @@
         "text_ocr_original": "vero in præscriptis et dubiis, et in sequentibus nonnullis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -482,6 +720,15 @@
         "text_ocr_original": "authoritatem discutiendi et definiendi mihi non præsumo:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -498,6 +745,15 @@
         "text_ocr_original": "sed tanquam relator simplex, quæ in diversis libris et locis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -514,6 +770,15 @@
         "text_ocr_original": "cum laboribus et difficultate sedulus indagator reperire"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -530,6 +795,15 @@
         "text_ocr_original": "potui, ardua peritis ventilanda relinquens, sine invidia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -546,6 +820,15 @@
         "text_ocr_original": "communico.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -562,6 +845,15 @@
         "text_ocr_original": "Polydorus Vergilius, vir naris emunctioris, sublatis cras-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -578,13 +870,22 @@
         "text_ocr_original": "sioribus illis monachorum fabulamentis, historiam hanc ita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 18,
             "footnote_id": "p0054_fn_002",
-            "char_offset": 18
+            "number": 2
           }
         ],
         "notes": "",
@@ -600,6 +901,15 @@
         "text_ocr_original": "proponit. “ Joseph ille, qui, teste Matthæo evangelista,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -616,6 +926,15 @@
         "text_ocr_original": "ab Arimathæa civitate oriundus, Christi corpus sepeliverat,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -632,6 +951,15 @@
         "text_ocr_original": "sive casu, sive consilio, ita volente Deo, cum non parvo comi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0054_body_l0036",
         "marker_id": "",
         "markers": [],

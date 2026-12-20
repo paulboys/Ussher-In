@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0135",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0135_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Bal. Scriptor. Britann. centur. 1. cap. 70.",
-      "text_ocr_original": "Bal. Scriptor. Britann. centur. 1. cap. 70.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Bal. Scriptor. Britann. centur. 1. cap. 70."
     },
     {
       "body_line_id": "p0135_body_l0012",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0135",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0135_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Edit. Londin. ann. 1572. pag. 11, 12.",
-      "text_ocr_original": "Edit. Londin. ann. 1572. pag. 11, 12.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Edit. Londin. ann. 1572. pag. 11, 12."
     },
     {
       "body_line_id": "p0135_body_l0016",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0135",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0135_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Camden. in Glocestershire, pag. 255.",
-      "text_ocr_original": "Camden. in Glocestershire, pag. 255.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Camden. in Glocestershire, pag. 255."
     },
     {
       "body_line_id": "p0135_body_l0022",
@@ -63,15 +63,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0135",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0135_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Girald. descript. Cambriæ, cap. 5.",
-      "text_ocr_original": "Girald. descript. Cambriæ, cap. 5.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Girald. descript. Cambriæ, cap. 5."
     },
     {
       "body_line_id": "p0135_body_l0022",
@@ -81,15 +81,15 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0135",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0135_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Jo. Tinmuthens. in vita Dubricii, et Iltuti.",
-      "text_ocr_original": "Jo. Tinmuthens. in vita Dubricii, et Iltuti.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jo. Tinmuthens. in vita Dubricii, et Iltuti."
     },
     {
       "body_line_id": "p0135_body_l0024",
@@ -99,20 +99,20 @@
       "marker_number": 6,
       "notes": "",
       "page_id": "p0135",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0135_marginalia_l0006"
       ],
       "source_region": "marginalia",
       "text_gold": "Girald. Itinerar. Cambr. lib. 2. cap. 4.",
-      "text_ocr_original": "Girald. Itinerar. Cambr. lib. 2. cap. 4.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Girald. Itinerar. Cambr. lib. 2. cap. 4."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: straight quotes made curly at l.1, l.2, l.10. Chapter V edition comparison 2026-12-19: l.29: Elrington's order (verse, then 'ut in vita Sulgeni') is that of 1639 ed. p.90 (PDF 119); 1687 ed. p.48 (PDF 69) puts 'ut in vitâ Sulgeni' before the verse.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -122,22 +122,32 @@
     ],
     "ocr_page_summary": "Header with page number, title, and chapter. Body text contains footnotes indicated by superscript letters in the body and corresponding letters at the start of footnote lines. The body text includes a brief poem section, indented. No catchword present.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0135",
   "page_num": 135,
   "part": "part1",
+  "printed_page_num": "114",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 44,
             "footnote_id": "p0135_fn_001",
-            "char_offset": 44
+            "number": 1
           }
         ],
         "notes": "",
@@ -146,13 +156,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "Diaria sua ille retulerit. \"Augustinus,\" ait Balæus,",
+        "text_gold": "Diaria sua ille retulerit. “Augustinus,” ait Balæus,",
         "text_ocr_original": "Diaria sua ille retulerit. \"Augustinus,\" ait Balæus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -162,13 +181,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
-        "text_gold": "\"in Wigorniensi provincia anno Domini DCII. synodum",
+        "text_gold": "“in Wigorniensi provincia anno Domini DCII. synodum",
         "text_ocr_original": "\"in Wigorniensi provincia anno Domini DCII. synodum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -178,13 +206,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "celebravit, in hunc finem, ut Britanniæ clerum Romanæ",
         "text_ocr_original": "celebravit, in hunc finem, ut Britanniæ clerum Romanæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -194,13 +231,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "ecclesiæ obsequentem haberet. Ad hanc synodum vo-",
         "text_ocr_original": "ecclesiæ obsequentem haberet. Ad hanc synodum vo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -210,13 +256,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "cati, venerunt Britannorum episcopi septem. Nam illis",
         "text_ocr_original": "cati, venerunt Britannorum episcopi septem. Nam illis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -226,13 +281,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "diebus sub Menevensi metropolitano, ad eum numerum,",
         "text_ocr_original": "diebus sub Menevensi metropolitano, ad eum numerum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -242,13 +306,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "Asiaticorum more, principales ecclesias cum ordinationi-",
         "text_ocr_original": "Asiaticorum more, principales ecclesias cum ordinationi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -258,13 +331,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "bus habebant : quarum tunc erant nomina : Henefortensis,",
         "text_ocr_original": "bus habebant : quarum tunc erant nomina : Henefortensis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -274,13 +356,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Tavensis, Paternensis, Banchorensis, Eluiensis, Wiccensis,",
         "text_ocr_original": "Tavensis, Paternensis, Banchorensis, Eluiensis, Wiccensis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -290,13 +381,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "ac Morganensis.\" Ita Balæus; atque eum hic secutus",
+        "text_gold": "ac Morganensis.” Ita Balæus; atque eum hic secutus",
         "text_ocr_original": "ac Morganensis.\" Ita Balæus; atque eum hic secutus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -306,20 +406,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "Matthæus Parkerus, vel Johannes Josselinus potius, in",
         "text_ocr_original": "Matthæus Parkerus, vel Johannes Josselinus potius, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 5,
             "footnote_id": "p0135_fn_002",
-            "char_offset": 5
+            "number": 2
           }
         ],
         "notes": "",
@@ -328,13 +437,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "libro de antiquitate Britannicæ ecclesiæ: licet apud eun-",
         "text_ocr_original": "libro de antiquitate Britannicæ ecclesiæ: licet apud eun-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -344,13 +462,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "dem, in vita Augustini, Uniacensis pro Wiccensi, et pro",
         "text_ocr_original": "dem, in vita Augustini, Uniacensis pro Wiccensi, et pro"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -360,13 +487,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "Eluiensi operarum incuria nomen irrepserit Cluiensis;",
         "text_ocr_original": "Eluiensi operarum incuria nomen irrepserit Cluiensis;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -376,20 +512,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "quo Glocestrensem episcopatum designatum fuisse, libra-",
         "text_ocr_original": "quo Glocestrensem episcopatum designatum fuisse, libra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0016",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 42,
             "footnote_id": "p0135_fn_003",
-            "char_offset": 42
+            "number": 3
           }
         ],
         "notes": "",
@@ -398,13 +543,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "rii errore hoc minus animadverso, Camdenus opinatus",
         "text_ocr_original": "rii errore hoc minus animadverso, Camdenus opinatus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -414,13 +568,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "est.",
         "text_ocr_original": "est."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -430,13 +593,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "Ex septem illis a Balæo commemoratis episcopalibus",
         "text_ocr_original": "Ex septem illis a Balæo commemoratis episcopalibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -446,13 +618,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "sedibus, prima Henefortensis eadem est cum Hereford-",
         "text_ocr_original": "sedibus, prima Henefortensis eadem est cum Hereford-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -462,13 +643,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "ensi; quæ Britannis Henford, id est, vetus via, dicitur.",
         "text_ocr_original": "ensi; quæ Britannis Henford, id est, vetus via, dicitur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -478,25 +668,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Secunda Tavensis eadem cum Landavensi, ad Tavum",
         "text_ocr_original": "Secunda Tavensis eadem cum Landavensi, ad Tavum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 19,
             "footnote_id": "p0135_fn_004",
-            "char_offset": 19
+            "number": 4
           },
           {
-            "number": 5,
+            "char_offset": 50,
             "footnote_id": "p0135_fn_005",
-            "char_offset": 50
+            "number": 5
           }
         ],
         "notes": "",
@@ -505,13 +704,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "amnem sita, indeque nomen adepta: in qua Dubricius",
         "text_ocr_original": "amnem sita, indeque nomen adepta: in qua Dubricius"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -521,20 +729,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "sedisse dicitur. Tertia Paternensis est Lhan-padern-vaur",
         "text_ocr_original": "sedisse dicitur. Tertia Paternensis est Lhan-padern-vaur"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0024",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 52,
             "footnote_id": "p0135_fn_006",
-            "char_offset": 52
+            "number": 6
           }
         ],
         "notes": "",
@@ -543,13 +760,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "(quam ecclesiam Paterni magni interpretatur Giraldus) in",
         "text_ocr_original": "(quam ecclesiam Paterni magni interpretatur Giraldus) in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -559,13 +785,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "Cereticæ sive Cardiganiæ parte boreali: nam",
         "text_ocr_original": "Cereticæ sive Cardiganiæ parte boreali: nam"
       },
       {
+        "layout": {
+          "block": "block_quote",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -575,13 +810,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "Hujus ad Arctoas locus est, metropolis alta,",
         "text_ocr_original": "Hujus ad Arctoas locus est, metropolis alta,"
       },
       {
+        "layout": {
+          "block": "block_quote",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -591,13 +835,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Antistes sanctus quo duxit jure Paternus",
         "text_ocr_original": "Antistes sanctus quo duxit jure Paternus"
       },
       {
+        "layout": {
+          "block": "block_quote",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -607,29 +860,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "Egregiam vitam septenos terque per annos :",
         "text_ocr_original": "Egregiam vitam septenos terque per annos :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Elrington's order (verse, then 'ut in vita Sulgeni') is that of 1639 ed. p.90 (PDF 119); 1687 ed. p.48 (PDF 69) puts 'ut in vitâ Sulgeni' before the verse.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "ut in vita Sulgeni, qui hinc ortus est, cecinit filius ejus Johan-",
         "text_ocr_original": "ut in vita Sulgeni, qui hinc ortus est, cecinit filius ejus Johan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -639,13 +910,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "nes: ubi et Kinocum sive Cenaucum, Davidis Menevensis in",
         "text_ocr_original": "nes: ubi et Kinocum sive Cenaucum, Davidis Menevensis in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0135_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -655,7 +935,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "archiepiscopatu postea successorem, Arthuri regis tempori-",
@@ -673,7 +953,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0135",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "114 BRITANNICARUM ECCLESIARUM CAP. V.",
@@ -773,6 +1053,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "114"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

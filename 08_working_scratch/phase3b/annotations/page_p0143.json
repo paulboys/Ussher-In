@@ -9,15 +9,16 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0143",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
-        "p0143_marginalia_l0001"
+        "p0143_marginalia_l0001",
+        "p0143_marginalia_l0002"
       ],
       "source_region": "marginalia",
-      "text_gold": "Menevensis ; qui ann. 1115. obiit, postremus Britonum archiepiscopus. Vid.",
-      "text_ocr_original": "Menevensis ; qui ann. 1115. obiit, postremus Britonum archiepiscopus. Vid.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Menevensis ; qui ann. 1115. obiit, postremus Britonum archiepiscopus. Vid.\nHoveden. ad ann. 1115, et 1199.",
+      "text_ocr_original": "Menevensis ; qui ann. 1115. obiit, postremus Britonum archiepiscopus. Vid.\nHoveden. ad ann. 1115, et 1199."
     },
     {
       "body_line_id": "p0143_body_l0027",
@@ -27,15 +28,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0143",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0143_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Vid. supr. pag. 87.",
-      "text_ocr_original": "Vid. supr. pag. 87.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Vid. supr. pag. 87."
     },
     {
       "body_line_id": "p0143_body_l0033",
@@ -43,58 +44,25 @@
       "kind": "citation",
       "marker_id": "m",
       "marker_number": 3,
-      "notes": "",
+      "notes": "Continued from p0144 (auto-merged). 1639 ed. p.97 (PDF 126) and 1687 ed. p.52 (PDF 73) appear to have 3, with worn figures; p142 fn h cites chapter 5 of the same book for a different passage. The text from 'In primarum provinciarum' on is in 1687 but not in 1639.",
       "page_id": "p0143",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
-        "p0143_marginalia_l0004"
+        "p0143_marginalia_l0004",
+        "p0143_marginalia_l0005",
+        "p0144_marginalia_l0001",
+        "p0144_marginalia_l0002"
       ],
       "source_region": "marginalia",
-      "text_gold": "Philip. Berter. Pithanon, Diatrib. 1. cap. 3. fin. In primarum provincia-",
-      "text_ocr_original": "Philip. Berter. Pithanon, Diatrib. 1. cap. 3. fin. In primarum provincia-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0143_fn_004",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 4,
-      "notes": "",
-      "page_id": "p0143",
-      "review_status": "draft",
-      "seq": 4,
-      "source_marginalia_line_ids": [
-        "p0143_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Hoveden. ad ann. 1115, et 1199.",
-      "text_ocr_original": "Hoveden. ad ann. 1115, et 1199.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0143_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0143",
-      "review_status": "draft",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0143_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "rum indiculo, quem tomo Anacleti insertum fuisse diximus, provinciæ annotan-",
-      "text_ocr_original": "rum indiculo, quem tomo Anacleti insertum fuisse diximus, provinciæ annotan-",
-      "reviewer": "Paul Boys"
+      "text_gold": "Philip. Berter. Pithanon, Diatrib. 1. cap. 3. fin. In primarum provincia-\nrum indiculo, quem tomo Anacleti insertum fuisse diximus, provinciæ annotan-\ntur “ in Britannia V. prima Britannia.” Quo significatur, Britanniæ primæ me-\ntropolitam fuisse totius Britanniæ ἔξαρχον sive primatem.",
+      "text_ocr_original": "Philip. Berter. Pithanon, Diatrib. 1. cap. 3. fin. In primarum provincia-\nrum indiculo, quem tomo Anacleti insertum fuisse diximus, provinciæ annotan-\ntur “ in Britannia V. prima Britannia.” Quo significatur, Britanniæ primæ me-\ntropolitam fuisse totius Britanniæ ἔξαρχον sive primatem."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V edition comparison 2026-12-19: l.30: The words 'et Londinenses ipsi ... tradunt' (l.30-32) are in 1687 ed. p.52 (PDF 73) but not in 1639 ed. p.97 (PDF 126). fn m: 1639 ed. p.97 (PDF 126) and 1687 ed. p.52 (PDF 73) appear to have 3, with worn figures; p142 fn h cites chapter 5 of the same book for a different passage. The text from 'In primarum provinciarum' on is in 1687 but not in 1639.",
     "ocr_confidence_avg": 96.87,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -104,15 +72,25 @@
     ],
     "ocr_page_summary": "Standard early-modern layout with header, body, and three footnotes marked by small superscript letters.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0143",
   "page_num": 143,
   "part": "part1",
+  "printed_page_num": "122",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -122,13 +100,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "absonum illud sit, Romanis imperium hic obtinentibus,",
         "text_ocr_original": "absonum illud sit, Romanis imperium hic obtinentibus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -138,13 +125,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "“ fidem Christi per universam insulam a mari usque ad",
         "text_ocr_original": "“ fidem Christi per universam insulam a mari usque ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -154,13 +150,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "mare (sicut ille rem narrat) plantatam esse :” hoc tantum",
         "text_ocr_original": "mare (sicut ille rem narrat) plantatam esse :” hoc tantum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -170,13 +175,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "adjicio, ipsum Giraldum de harum rerum incertitudine, in",
         "text_ocr_original": "adjicio, ipsum Giraldum de harum rerum incertitudine, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -186,13 +200,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "tractatu retractationum ita lectorem suum postea com-",
         "text_ocr_original": "tractatu retractationum ita lectorem suum postea com-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -202,13 +225,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "monefecisse : “ In libello invectionum, ubi de ecclesias-",
         "text_ocr_original": "monefecisse : “ In libello invectionum, ubi de ecclesias-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -218,13 +250,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "tica chronographia tractatur, præter illa quæ ex tomis",
         "text_ocr_original": "tica chronographia tractatur, præter illa quæ ex tomis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -234,13 +275,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "Anacleti papæ et historiis Bedæ eliciuntur : cætera fere",
         "text_ocr_original": "Anacleti papæ et historiis Bedæ eliciuntur : cætera fere"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -250,13 +300,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "cuncta (veluti de enumeratione sedium episcopalium anti-",
         "text_ocr_original": "cuncta (veluti de enumeratione sedium episcopalium anti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -266,13 +325,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "quitus Menevensi ecclesiæ suffraganearum et subjecta-",
         "text_ocr_original": "quitus Menevensi ecclesiæ suffraganearum et subjecta-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -282,20 +350,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "rum, necnon de dignitate ejusdem ecclesiæ ac libertate",
         "text_ocr_original": "rum, necnon de dignitate ejusdem ecclesiæ ac libertate"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 25,
             "footnote_id": "p0143_fn_001",
-            "char_offset": 25
+            "number": 1
           }
         ],
         "notes": "",
@@ -304,13 +381,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "tempore Wilfridi episcopi : sicut et de sedibus metropo-",
         "text_ocr_original": "tempore Wilfridi episcopi : sicut et de sedibus metropo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -320,13 +406,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "liticis Britanniæ majoris per Faganum et Duvianum olim,",
         "text_ocr_original": "liticis Britanniæ majoris per Faganum et Duvianum olim,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -336,13 +431,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "longe scilicet ante adventum Saxonum in Britanniam dis-",
         "text_ocr_original": "longe scilicet ante adventum Saxonum in Britanniam dis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -352,13 +456,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "positis) magis famam publicam et opinionem, quam historiæ",
         "text_ocr_original": "positis) magis famam publicam et opinionem, quam historiæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -368,13 +481,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "cujuspiam certitudinem sunt secuta.”",
         "text_ocr_original": "cujuspiam certitudinem sunt secuta.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -384,13 +506,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Guilielmus Malmesburiensis in prologo libri primi de",
         "text_ocr_original": "Guilielmus Malmesburiensis in prologo libri primi de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -400,13 +531,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "gestis Anglorum pontificum, quum Cantuariensem archi-",
         "text_ocr_original": "gestis Anglorum pontificum, quum Cantuariensem archi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -416,13 +556,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "episcopum “ totius Angliæ primatem et patriarcham” esse",
         "text_ocr_original": "episcopum “ totius Angliæ primatem et patriarcham” esse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -432,13 +581,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "dixisset ; de antiquioribus Britonum temporibus deinde",
         "text_ocr_original": "dixisset ; de antiquioribus Britonum temporibus deinde"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -448,13 +606,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "subjicit : “ Cæterum ubi fuerit archiepiscopatus tempore",
         "text_ocr_original": "subjicit : “ Cæterum ubi fuerit archiepiscopatus tempore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -464,13 +631,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "Britonum, cognitio labat ; quia vetustas consumpsit nostri",
         "text_ocr_original": "Britonum, cognitio labat ; quia vetustas consumpsit nostri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -480,13 +656,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "seculi memoriam.” Ubi Britones olim suos habuisse ar-",
         "text_ocr_original": "seculi memoriam.” Ubi Britones olim suos habuisse ar-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -496,13 +681,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "chiepiscopos haudquaquam inficiatur : licet de sede",
         "text_ocr_original": "chiepiscopos haudquaquam inficiatur : licet de sede"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -512,13 +706,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "primi archiepiscopatus, sive patriarchatus, nihil se com-",
         "text_ocr_original": "primi archiepiscopatus, sive patriarchatus, nihil se com-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -528,20 +731,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "perti habuisse fateatur. Etsi enim hodie Londinum civi-",
         "text_ocr_original": "perti habuisse fateatur. Etsi enim hodie Londinum civi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 52,
             "footnote_id": "p0143_fn_002",
-            "char_offset": 52
+            "number": 2
           }
         ],
         "notes": "",
@@ -550,13 +762,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "tas sit totius regni Britannici nobilissima ; jamque olim",
         "text_ocr_original": "tas sit totius regni Britannici nobilissima ; jamque olim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -566,13 +787,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "ut vetus oppidum ab Ammiano Marcellino, ut “copia nego-",
         "text_ocr_original": "ut vetus oppidum ab Ammiano Marcellino, ut “copia nego-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -582,29 +812,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "tiatorum et commeatuum maxime celebre” a Cornelio Ta-",
         "text_ocr_original": "tiatorum et commeatuum maxime celebre” a Cornelio Ta-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0030",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The words 'et Londinenses ipsi ... tradunt' (l.30-32) are in 1687 ed. p.52 (PDF 73) but not in 1639 ed. p.97 (PDF 126).",
         "ocr_confidence": 0.97,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "cito laudatum fuerit ; et Londinenses ipsi primam ecclesiam",
         "text_ocr_original": "cito laudatum fuerit ; et Londinenses ipsi primam ecclesiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -614,13 +862,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "metropoliticam hujus regni a Lucio constitutam fuisse tra-",
         "text_ocr_original": "metropoliticam hujus regni a Lucio constitutam fuisse tra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -630,20 +887,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "dunt, antiquam tamen Britanniarum diœceseos metropolim",
         "text_ocr_original": "dunt, antiquam tamen Britanniarum diœceseos metropolim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0143_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 52,
             "footnote_id": "p0143_fn_003",
-            "char_offset": 52
+            "number": 3
           }
         ],
         "notes": "",
@@ -652,7 +918,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "Eboracum potius fuisse statuit doctissimus Berterius ; non",
@@ -670,7 +936,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0143",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "122 BRITANNICARUM ECCLESIARUM CAP. V.",
@@ -755,6 +1021,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "122"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -1,0 +1,16 @@
+{
+  "label": "gemini-judges-reconciled",
+  "judge_provider": "gemini",
+  "judge_model": "gemini-3.1-pro-preview",
+  "segments_file": "03_segmented_text\\part1\\segments_sentences_xpage_reconciled.jsonl",
+  "units_scored": 115,
+  "mean_score_0_100": 99.9,
+  "total_issues": 0,
+  "mqm_penalty_per_100_src_tokens": 0.0,
+  "by_severity": {},
+  "by_dimension": {},
+  "classification_distribution": {
+    "10-perfect": 112,
+    "9-excellent": 3
+  }
+}

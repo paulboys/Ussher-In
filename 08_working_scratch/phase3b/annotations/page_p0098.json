@@ -7,40 +7,26 @@
       "kind": "citation",
       "marker_id": "o",
       "marker_number": 1,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.30 (PDF 51) but not in 1639 ed. p.55 (PDF 84). 1687 ed. p.30 (PDF 51) has 'operâ', with the accent that marks the ablative: 'by his effort'. There the note stands in the margin without a mark in the text.",
       "page_id": "p0098",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0098_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Petrus Merssæus Cratepolius, in Trevirensium archiepiscoporum catalogo,",
+      "text_gold": "Petrus Merssæus Cratepolius, in Trevirensium archiepiscoporum catalogo,\nde Lucio. “Ejus opera Britannia magna ex parte fidem Christi profiteri cœpit.”",
       "text_ocr_original": "Petrus Merssæus Cratepolius, in Trevirensium archiepiscoporum catalogo,"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0098_fn_002",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 2,
-      "notes": "",
-      "page_id": "p0098",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 2,
-      "source_marginalia_line_ids": [
-        "p0098_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "de Lucio. “Ejus opera Britannia magna ex parte fidem Christi profiteri cœpit.”",
-      "text_ocr_original": "de Lucio. “Ejus opera Britannia magna ex parte fidem Christi profiteri cœpit.”"
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-20T22:31:21+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter IV OCR review 2026-12-19: l.29: The passage from 'Johannes de Garlandia' to 'historiola' (p99 l.4) is in 1687 ed. pp.30-31 (PDF 51-52) but not in 1639 ed. p.56 (PDF 85). Ussher's additions at the end of the 1639 edition, p.977 (PDF 1010), have it, with 'Giraldo Cornubiensi' (1687 and Elrington p99 l.3: Girardo).; fn o: This note is in 1687 ed. p.30 (PDF 51) but not in 1639 ed. p.55 (PDF 84).; paragraph start removed at l.10, 19, 23; verse indent at l.31, 33, 35 made small, so that l.32, 34, 36 stand further in, as in print Chapter IV edition comparison 2026-12-19: fn o: 1687 ed. p.30 (PDF 51) has 'operâ', with the accent that marks the ablative: 'by his effort'. There the note stands in the margin without a mark in the text.",
     "ocr_confidence_avg": 98.97,
     "ocr_confidence_min": 98,
     "ocr_engine": "gemini",
@@ -50,22 +36,32 @@
     ],
     "ocr_page_summary": "Standard layout with header, body text containing indented poetic quotes, and one footnote at the bottom.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0098",
   "page_num": 98,
   "part": "part1",
+  "printed_page_num": "77",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0001",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 14,
             "footnote_id": "p0098_fn_001",
-            "char_offset": 14
+            "number": 1
           }
         ],
         "notes": "",
@@ -74,13 +70,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "thor: “ Lucius cum universis regulis Britanniæ fidem",
         "text_ocr_original": "thor: “ Lucius cum universis regulis Britanniæ fidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -90,13 +95,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "Christi suscepit et baptismi sacramentum, per ministerium",
         "text_ocr_original": "Christi suscepit et baptismi sacramentum, per ministerium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -106,13 +120,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "doctorum venerabilium Fagani et Dimiani.” Ponticus",
         "text_ocr_original": "doctorum venerabilium Fagani et Dimiani.” Ponticus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -122,13 +145,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "Virunnius, historiæ Britannicæ libro quarto: “Lucium bap-",
         "text_ocr_original": "Virunnius, historiæ Britannicæ libro quarto: “Lucium bap-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -138,13 +170,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "tizarunt, et omnes gentes Britanniæ: et diversis cœtibus",
         "text_ocr_original": "tizarunt, et omnes gentes Britanniæ: et diversis cœtibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -154,13 +195,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "ordinatorum insulam replevere, Diis gentilium expulsis et",
         "text_ocr_original": "ordinatorum insulam replevere, Diis gentilium expulsis et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -170,13 +220,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "superstitionibus multis.” Hector Boethius, Scotorum his-",
         "text_ocr_original": "superstitionibus multis.” Hector Boethius, Scotorum his-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -186,13 +245,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "toriæ libro quinto: “ Regem cum tota domo et populo",
         "text_ocr_original": "toriæ libro quinto: “ Regem cum tota domo et populo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -202,13 +270,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "pene universo baptismatis sacramento insigniverunt.”",
         "text_ocr_original": "pene universo baptismatis sacramento insigniverunt.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -218,13 +295,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "Pseudo-Gildas poeta:",
         "text_ocr_original": "Pseudo-Gildas poeta:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -234,13 +320,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "Namque duos misit Præsul sanctissimus illuc",
         "text_ocr_original": "Namque duos misit Præsul sanctissimus illuc"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -250,13 +345,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Doctores fidei; qui sacri gurgitis unda",
         "text_ocr_original": "Doctores fidei; qui sacri gurgitis unda"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -266,13 +370,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "Devotum mundent regem, regisque ministros.",
         "text_ocr_original": "Devotum mundent regem, regisque ministros."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -282,13 +395,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "Exemplo verboque vocant ad præmia vitæ",
         "text_ocr_original": "Exemplo verboque vocant ad præmia vitæ"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -298,13 +420,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "Totius regni populum; verique lavacri",
         "text_ocr_original": "Totius regni populum; verique lavacri"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -314,13 +445,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Unda purificant: et fana profana Deorum",
         "text_ocr_original": "Unda purificant: et fana profana Deorum"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -330,13 +470,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Sancta Deo sanctisque dicant; traduntque probatis",
         "text_ocr_original": "Sancta Deo sanctisque dicant; traduntque probatis"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -346,13 +495,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "Illa colenda viris, Christumque fidemque professis.",
         "text_ocr_original": "Illa colenda viris, Christumque fidemque professis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -362,13 +520,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "Brevius in libri argumento tota res hoc disticho compre-",
         "text_ocr_original": "Brevius in libri argumento tota res hoc disticho compre-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -378,13 +545,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "henditur:",
         "text_ocr_original": "henditur:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -394,13 +570,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Lucius in Christum credit, Christoque dicatas",
         "text_ocr_original": "Lucius in Christum credit, Christoque dicatas"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -410,13 +595,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "Ecclesias dotat, distinctas ordinat urbes.",
         "text_ocr_original": "Ecclesias dotat, distinctas ordinat urbes."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -426,13 +620,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "Et in prosaica Galfridi epitome: “ Lucius baptisma sa-",
         "text_ocr_original": "Et in prosaica Galfridi epitome: “ Lucius baptisma sa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -442,13 +645,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "crum recepit una cum suis subditis; quo facto templa",
         "text_ocr_original": "crum recepit una cum suis subditis; quo facto templa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -458,13 +670,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "idolorum soli Deo viventi dedicavit, ea ampliando ut de-",
         "text_ocr_original": "idolorum soli Deo viventi dedicavit, ea ampliando ut de-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -474,13 +695,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "cebat.” Radulphus de Diceto: “ Eleuther ergo misit",
         "text_ocr_original": "cebat.” Radulphus de Diceto: “ Eleuther ergo misit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -490,13 +720,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Faganum et Diwanum, qui regem Lucium baptizaverunt,",
         "text_ocr_original": "Faganum et Diwanum, qui regem Lucium baptizaverunt,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -506,29 +745,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "templa etiam quæ in honore plurimorum Deorum fundata",
         "text_ocr_original": "templa etiam quæ in honore plurimorum Deorum fundata"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The passage from 'Johannes de Garlandia' to 'historiola' (p99 l.4) is in 1687 ed. pp.30-31 (PDF 51-52) but not in 1639 ed. p.56 (PDF 85). Ussher's additions at the end of the 1639 edition, p.977 (PDF 1010), have it, with 'Giraldo Cornubiensi' (1687 and Elrington p99 l.3: Girardo).",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "erant, uni Deo dedicaverunt.” Johannes de Garlandia,",
         "text_ocr_original": "erant, uni Deo dedicaverunt.” Johannes de Garlandia,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -538,13 +795,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "libro quarto de triumphis Ecclesiæ:",
         "text_ocr_original": "libro quarto de triumphis Ecclesiæ:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -554,13 +820,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "Lucius accivit rex ad baptisma Britannos",
         "text_ocr_original": "Lucius accivit rex ad baptisma Britannos"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -570,13 +845,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "Primitus, et patrios fecit abire Deos.",
         "text_ocr_original": "Primitus, et patrios fecit abire Deos."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -586,13 +870,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "Regis Eleutherio festinat epistola papæ,",
         "text_ocr_original": "Regis Eleutherio festinat epistola papæ,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -602,13 +895,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "Ut legatus ei dogmata sacra ferat.",
         "text_ocr_original": "Ut legatus ei dogmata sacra ferat."
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -618,13 +920,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
         "text_gold": "Anno centeno nonagenoque beati",
         "text_ocr_original": "Anno centeno nonagenoque beati"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0098_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -634,7 +945,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 36,
         "text_gold": "Partus, templa Dei per sua regna novat.",
@@ -652,7 +963,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0098",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. IV. ANTIQUITATES. 77",
@@ -692,6 +1003,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "77"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

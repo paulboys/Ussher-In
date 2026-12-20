@@ -76,7 +76,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-20T22:28:23+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter IV OCR review 2026-12-19: straight quotes made curly at l.2, l.3, l.5, l.6, l.14, l.15, l.16, l.17, l.22, l.24, l.25, l.26, l.27, l.29, l.30, l.33, l.36; joined letters (ﬁ, ﬀ, ﬃ) made plain at l.2, l.5, l.9, l.19, l.25, l.32, l.35, l.36 Chapter IV edition comparison 2026-12-19: l.10: The quotation that opens at l.6 (“Rex Brittonum) has no closing mark in Elrington. 1639 ed. p.45 (PDF 74) and 1687 ed. p.25 (PDF 46) print it in italics and end it here, at 'regenerarent'. l.27: 1639 ed. p.45 (PDF 74) has 'Castoreus', here and at p95 l.11 and p99 l.5 (1639 pp.53 and 56); 1687 has 'Castorius', as in Elrington. Ussher's 1639 additions (p.977, PDF 1010) also have 'Castorius'.",
     "ocr_confidence_avg": 98.33,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -96,6 +100,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -112,13 +125,22 @@
         "text_ocr_original": "Eleutherum Romæ episcopum epistola, ut Christianus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 19,
             "footnote_id": "p0086_fn_001",
-            "char_offset": 17
+            "number": 1
           }
         ],
         "notes": "",
@@ -130,17 +152,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
-        "text_gold": "eﬃciatur obsecrat.\" Et apud Johannem Fordonum, in",
+        "text_gold": "efficiatur obsecrat.” Et apud Johannem Fordonum, in",
         "text_ocr_original": "eﬃciatur obsecrat.\" Et apud Johannem Fordonum, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 22,
             "footnote_id": "p0086_fn_002",
-            "char_offset": 22
+            "number": 2
           }
         ],
         "notes": "",
@@ -152,10 +183,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "Scotichronico: \"Lucius rex Britonum, ut fertur, ad pa-",
+        "text_gold": "Scotichronico: “Lucius rex Britonum, ut fertur, ad pa-",
         "text_ocr_original": "Scotichronico: \"Lucius rex Britonum, ut fertur, ad pa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -172,6 +212,15 @@
         "text_ocr_original": "pam Eleutherum epistolam misit; obsecrans ut per ejus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -184,17 +233,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "mandatum Christianus eﬃceretur.\" Et apud Gotcelinum",
+        "text_gold": "mandatum Christianus efficeretur.” Et apud Gotcelinum",
         "text_ocr_original": "mandatum Christianus eﬃceretur.\" Et apud Gotcelinum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 52,
             "footnote_id": "p0086_fn_003",
-            "char_offset": 52
+            "number": 3
           }
         ],
         "notes": "",
@@ -206,10 +264,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "Bertinianum, in majore historia vitæ Augustini, \"Rex",
+        "text_gold": "Bertinianum, in majore historia vitæ Augustini, “Rex",
         "text_ocr_original": "Bertinianum, in majore historia vitæ Augustini, \"Rex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -226,6 +293,15 @@
         "text_ocr_original": "Brittonum Lucius sanctum Eleutherium, tunc temporis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -242,6 +318,15 @@
         "text_ocr_original": "papam, per epistolam suppliciter expetiit, et gratanter ob-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -254,14 +339,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
-        "text_gold": "tinuit; quatenus ﬁdeles doctores destinaret, qui se ac gen-",
+        "text_gold": "tinuit; quatenus fideles doctores destinaret, qui se ac gen-",
         "text_ocr_original": "tinuit; quatenus ﬁdeles doctores destinaret, qui se ac gen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0010",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The quotation that opens at l.6 (“Rex Brittonum) has no closing mark in Elrington. 1639 ed. p.45 (PDF 74) and 1687 ed. p.25 (PDF 46) print it in italics and end it here, at 'regenerarent'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -274,6 +368,15 @@
         "text_ocr_original": "tem suam in Christo regenerarent."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -290,6 +393,15 @@
         "text_ocr_original": "Quid Lucium ad hoc permoverit, varie refertur a recen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -306,6 +418,15 @@
         "text_ocr_original": "tioribus. Collector Britannicarum antiquitatum, quas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -322,6 +443,15 @@
         "text_ocr_original": "evulgandas curavit Matthæus Parkerus Cantuariensis ar-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -334,10 +464,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
-        "text_gold": "chiepiscopus, \"hujus temporibus, edicto Romano de abo-",
+        "text_gold": "chiepiscopus, “hujus temporibus, edicto Romano de abo-",
         "text_ocr_original": "chiepiscopus, \"hujus temporibus, edicto Romano de abo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -350,10 +489,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "lenda Druydum superstitione e provinciis cautum\" fuisse",
+        "text_gold": "lenda Druydum superstitione e provinciis cautum” fuisse",
         "text_ocr_original": "lenda Druydum superstitione e provinciis cautum\" fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -366,10 +514,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "asserit; indeque \"cœpisse eum de religione et vero Dei",
+        "text_gold": "asserit; indeque “cœpisse eum de religione et vero Dei",
         "text_ocr_original": "asserit; indeque \"cœpisse eum de religione et vero Dei"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -382,10 +539,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "cultu, cujus perstudiosus fuit, inprimis deliberare.\" Sed",
+        "text_gold": "cultu, cujus perstudiosus fuit, inprimis deliberare.” Sed",
         "text_ocr_original": "cultu, cujus perstudiosus fuit, inprimis deliberare.\" Sed"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -402,6 +568,15 @@
         "text_ocr_original": "edictum ejusmodi a Romanis eo tempore fuisse promulga-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -414,10 +589,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
-        "text_gold": "tum, nullus author conﬁrmat. Thomas Rudburnus se-",
+        "text_gold": "tum, nullus author confirmat. Thomas Rudburnus se-",
         "text_ocr_original": "tum, nullus author conﬁrmat. Thomas Rudburnus se-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -434,6 +618,15 @@
         "text_ocr_original": "nior, in chronico minore, et historiolæ Wintoniensis Ec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -450,6 +643,15 @@
         "text_ocr_original": "clesiæ collector, hanc tantummodo occasionem commemo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -462,10 +664,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
-        "text_gold": "rant; quod \"famam Christianitatis audisset Lucius:\" et",
+        "text_gold": "rant; quod “famam Christianitatis audisset Lucius:” et",
         "text_ocr_original": "rant; quod \"famam Christianitatis audisset Lucius:\" et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -482,6 +693,15 @@
         "text_ocr_original": "author historiæ archiepiscoporum Eboracensium (circa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -494,10 +714,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "annum MCCCCLX. scriptæ) quod \"audisset cæteras",
+        "text_gold": "annum MCCCCLX. scriptæ) quod “audisset cæteras",
         "text_ocr_original": "annum MCCCCLX. scriptæ) quod \"audisset cæteras"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -510,10 +739,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "nationes ﬁdem Christi suscepisse:\" Chronicon Gisebur-",
+        "text_gold": "nationes fidem Christi suscepisse:” Chronicon Gisebur-",
         "text_ocr_original": "nationes ﬁdem Christi suscepisse:\" Chronicon Gisebur-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -526,14 +764,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
-        "text_gold": "nense; quod \"audisset de miraculis Domini nostri Jesu",
+        "text_gold": "nense; quod “audisset de miraculis Domini nostri Jesu",
         "text_ocr_original": "nense; quod \"audisset de miraculis Domini nostri Jesu"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0027",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.45 (PDF 74) has 'Castoreus', here and at p95 l.11 and p99 l.5 (1639 pp.53 and 56); 1687 has 'Castorius', as in Elrington. Ussher's 1639 additions (p.977, PDF 1010) also have 'Castorius'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -542,10 +789,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "Christi, et de prædicatione apostolorum:\" Johannes Casto-",
+        "text_gold": "Christi, et de prædicatione apostolorum:” Johannes Casto-",
         "text_ocr_original": "Christi, et de prædicatione apostolorum:\" Johannes Casto-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -562,6 +818,15 @@
         "text_ocr_original": "rius et chronica Britonum abbreviata similiter; quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -574,10 +839,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
-        "text_gold": "\"audisset de apostolis Jesu Christi, et de eorum miracu-",
+        "text_gold": "“audisset de apostolis Jesu Christi, et de eorum miracu-",
         "text_ocr_original": "\"audisset de apostolis Jesu Christi, et de eorum miracu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -590,10 +864,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
-        "text_gold": "lis:\" Radulphus Niger, in chronico; \"Vates quidam",
+        "text_gold": "lis:” Radulphus Niger, in chronico; “Vates quidam",
         "text_ocr_original": "lis:\" Radulphus Niger, in chronico; \"Vates quidam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -610,6 +893,15 @@
         "text_ocr_original": "paganus in Britannia Dominicam nativitatem prædixerat;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -622,17 +914,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
-        "text_gold": "unde rex Lucius Romam pro orthodoxæ ﬁdei doctoribus",
+        "text_gold": "unde rex Lucius Romam pro orthodoxæ fidei doctoribus",
         "text_ocr_original": "unde rex Lucius Romam pro orthodoxæ ﬁdei doctoribus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 31,
             "footnote_id": "p0086_fn_004",
-            "char_offset": 31
+            "number": 4
           }
         ],
         "notes": "",
@@ -644,10 +945,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
-        "text_gold": "misit:\" Galfridus Monemuthensis, \"Serenaverunt men-",
+        "text_gold": "misit:” Galfridus Monemuthensis, “Serenaverunt men-",
         "text_ocr_original": "misit:\" Galfridus Monemuthensis, \"Serenaverunt men-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -664,6 +974,15 @@
         "text_ocr_original": "tem ejus miracula quæ tyrones Christi per diversas natio-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -676,10 +995,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
-        "text_gold": "nes faciebant: unde in amorem veræ ﬁdei anhelans, piæ",
+        "text_gold": "nes faciebant: unde in amorem veræ fidei anhelans, piæ",
         "text_ocr_original": "nes faciebant: unde in amorem veræ ﬁdei anhelans, piæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0086_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -692,7 +1020,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 36,
-        "text_gold": "petitionis eﬀectum consecutus est.\" Quo referendum ce-",
+        "text_gold": "petitionis effectum consecutus est.” Quo referendum ce-",
         "text_ocr_original": "petitionis eﬀectum consecutus est.\" Quo referendum ce-"
       }
     ],

@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "m",
       "marker_number": 2,
-      "notes": "",
+      "notes": "The reference to Colossians 1.23 is in 1687 ed. p.2 (PDF 23) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
       "page_id": "p0034",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -61,7 +61,7 @@
       "kind": "cross_ref",
       "marker_id": "o",
       "marker_number": 4,
-      "notes": "",
+      "notes": "The reference to Lyra is in 1687 ed. p.2 (PDF 23) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
       "page_id": "p0034",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -79,7 +79,7 @@
       "kind": "citation",
       "marker_id": "p",
       "marker_number": 5,
-      "notes": "",
+      "notes": "'op. tom. 4. pag. 1043.' is Elrington's addition; it is not in 1639 or 1687.",
       "page_id": "p0034",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -115,7 +115,7 @@
       "kind": "other",
       "marker_id": "r",
       "marker_number": 7,
-      "notes": "this is a textual variant?",
+      "notes": "this is a textual variant? In 1639, 1687 and Elrington the mark stands at 'a principe' (l.31). 'Tiberio scil.' therefore names the emperor: 'by the emperor, namely Tiberius'. It does not continue a date.",
       "page_id": "p0034",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -148,7 +148,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:19:19+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: joined letters (ﬁ, ﬀ, ﬃ) made plain at l.3, l.5, l.24, l.26 Chapter I edition comparison 2026-12-19: l.29: 1687 ed. p.2 (PDF 23) has a semicolon after 'tempore' ('tempore; ut scimus'). The sense is the same. fn m: The reference to Colossians 1.23 is in 1687 ed. p.2 (PDF 23) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14. fn o: The reference to Lyra is in 1687 ed. p.2 (PDF 23) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14. fn p: 'op. tom. 4. pag. 1043.' is Elrington's addition; it is not in 1639 or 1687. fn r: In 1639, 1687 and Elrington the mark stands at 'a principe' (l.31). 'Tiberio scil.' therefore names the emperor: 'by the emperor, namely Tiberius'. It does not continue a date.",
     "ocr_confidence_avg": 98.49,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -164,9 +168,19 @@
   "page_id": "p0034",
   "page_num": 34,
   "part": "part1",
+  "printed_page_num": "13",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -183,6 +197,15 @@
         "text_ocr_original": "æterni Dei ad obedientiam fidei omnibus gentibus decla-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -199,6 +222,15 @@
         "text_ocr_original": "ratum.” Indeque iis qui in tenebris et umbra mortis erant"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -211,17 +243,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "positi, lumen illud gentibus patefaciendum aﬀulsit: de",
+        "text_gold": "positi, lumen illud gentibus patefaciendum affulsit: de",
         "text_ocr_original": "positi, lumen illud gentibus patefaciendum aﬀulsit: de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 35,
             "footnote_id": "p0034_fn_001",
-            "char_offset": 35
+            "number": 1
           }
         ],
         "notes": "",
@@ -237,6 +278,15 @@
         "text_ocr_original": "quo apud prophetam Deus; “Constitui te ut sis lux"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -249,17 +299,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "gentium, ut sis saluti usque ad ﬁnes terræ.” Christo enim",
+        "text_gold": "gentium, ut sis saluti usque ad fines terræ.” Christo enim",
         "text_ocr_original": "gentium, ut sis saluti usque ad ﬁnes terræ.” Christo enim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 28,
             "footnote_id": "p0034_fn_002",
-            "char_offset": 28
+            "number": 2
           }
         ],
         "notes": "",
@@ -275,6 +334,15 @@
         "text_ocr_original": "apostolis suis imperante, ut profecti in mundum univer-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -291,6 +359,15 @@
         "text_ocr_original": "sum, prædicarent evangelium omni creaturæ; egressi illi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -307,6 +384,15 @@
         "text_ocr_original": "prædicarunt ubique, ita ut nullum locum cœlesti doctrinæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -323,6 +409,15 @@
         "text_ocr_original": "occultum esse sinerent; “μὴ νήσους, μὴ ἤπειρον, μηδ' εἴτινα"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -339,6 +434,15 @@
         "text_ocr_original": "τρίτην ἀνθρώποις κατοικίαν ἡ φύσις ἐδίδου, non insulas,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -355,13 +459,22 @@
         "text_ocr_original": "non continentem, non si quam tertiam habitationem homi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 46,
             "footnote_id": "p0034_fn_003",
-            "char_offset": 46
+            "number": 3
           }
         ],
         "notes": "",
@@ -377,6 +490,15 @@
         "text_ocr_original": "nibus natura concessit:” quemadmodum Gregorius Nys-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -393,13 +515,22 @@
         "text_ocr_original": "senus loquitur. Atque ita completum est quod per Esaiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 29,
             "footnote_id": "p0034_fn_004",
-            "char_offset": 29
+            "number": 4
           }
         ],
         "notes": "",
@@ -415,6 +546,15 @@
         "text_ocr_original": "olim Deus prædixerat: “Mittam ex eis ad gentes in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -431,6 +571,15 @@
         "text_ocr_original": "oceano, insulasque remotissimas, quæ non audiverant fa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -447,6 +596,15 @@
         "text_ocr_original": "mam meam, neque viderant gloriam meam, ut indicent"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -463,13 +621,22 @@
         "text_ocr_original": "gloriam meam in gentibus.” Nam “verbum Dei,” Augus-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 19,
             "footnote_id": "p0034_fn_005",
-            "char_offset": 19
+            "number": 5
           }
         ],
         "notes": "",
@@ -485,6 +652,15 @@
         "text_ocr_original": "tini verba hæc sunt, “non in sola continenti terra præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -501,6 +677,15 @@
         "text_ocr_original": "dicatum est; sed etiam in insulis, quæ constitutæ sunt"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -517,6 +702,15 @@
         "text_ocr_original": "in medio mari: et ipsæ plenæ Christianis, plenæ sunt ser-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -533,6 +727,15 @@
         "text_ocr_original": "vis Dei. Non enim separat mare eum, qui fecerat mare."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -549,6 +752,15 @@
         "text_ocr_original": "Quo naves possunt accedere, verba Dei non possunt?”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -565,6 +777,15 @@
         "text_ocr_original": "Et quidem a primo exortu Evangelii suscepisse Britan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -574,13 +795,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0034",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "nos Christi ﬁdem, illa Gildæ satis indicant; “Interea",
+        "text_gold": "nos Christi fidem, illa Gildæ satis indicant; “Interea",
         "text_ocr_original": "nos Christi ﬁdem, illa Gildæ satis indicant; “Interea"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -597,6 +827,15 @@
         "text_ocr_original": "glaciali frigore rigenti insulæ, et velut longiore terrarum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -609,17 +848,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
-        "text_gold": "secessu soli visibili non proximæ verus ille non de ﬁrma-",
+        "text_gold": "secessu soli visibili non proximæ verus ille non de firma-",
         "text_ocr_original": "secessu soli visibili non proximæ verus ille non de ﬁrma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 11,
             "footnote_id": "p0034_fn_006",
-            "char_offset": 11
+            "number": 6
           }
         ],
         "notes": "",
@@ -635,6 +883,15 @@
         "text_ocr_original": "mento solum temporali, sed de summa etiam cœlorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -651,10 +908,19 @@
         "text_ocr_original": "arce tempora cuncta excedente, universo orbi præfulgi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.2 (PDF 23) has a semicolon after 'tempore' ('tempore; ut scimus'). The sense is the same.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -667,6 +933,15 @@
         "text_ocr_original": "dum sui coruscum ostendens tempore, ut scimus, summo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -683,13 +958,22 @@
         "text_ocr_original": "Tiberii Cæsaris (quo absque ullo impedimento ejus propa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0031",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 53,
             "footnote_id": "p0034_fn_007",
-            "char_offset": 53
+            "number": 7
           }
         ],
         "notes": "",
@@ -705,13 +989,22 @@
         "text_ocr_original": "gabatur religio comminata, senatu nolente, a principe"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 17,
             "footnote_id": "p0034_fn_008",
-            "char_offset": 17
+            "number": 8
           }
         ],
         "notes": "",
@@ -727,6 +1020,15 @@
         "text_ocr_original": "morte delatoribus militum ejusdem) radios suos primum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0034_body_l0033",
         "marker_id": "",
         "markers": [],

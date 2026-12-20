@@ -1,0 +1,594 @@
+{
+ "ab": {
+  "category": "S",
+  "gold_lemma": "ab"
+ },
+ "abbadare": {
+  "category": "P",
+  "gold_lemma": "Abbadare"
+ },
+ "accepit": {
+  "category": "C",
+  "gold_lemma": "accipio"
+ },
+ "ad": {
+  "category": "S",
+  "gold_lemma": "ad"
+ },
+ "addit": {
+  "category": "C",
+  "gold_lemma": "addo"
+ },
+ "adorandam": {
+  "category": "C",
+  "gold_lemma": "adoro"
+ },
+ "ait": {
+  "category": "C",
+  "gold_lemma": "aio"
+ },
+ "alba": {
+  "category": "C",
+  "gold_lemma": "albus"
+ },
+ "alium": {
+  "category": "C",
+  "gold_lemma": "alius"
+ },
+ "altissimum": {
+  "category": "C",
+  "gold_lemma": "altus"
+ },
+ "anglorum": {
+  "category": "P",
+  "gold_lemma": "Anglus"
+ },
+ "angulum": {
+  "category": "C",
+  "gold_lemma": "angulus"
+ },
+ "annales": {
+  "category": "C",
+  "gold_lemma": "annalis"
+ },
+ "annos": {
+  "category": "C",
+  "gold_lemma": "annus"
+ },
+ "ante": {
+  "category": "S",
+  "gold_lemma": "ante"
+ },
+ "apertum": {
+  "category": "C",
+  "gold_lemma": "aperio"
+ },
+ "aqua": {
+  "category": "C",
+  "gold_lemma": "aqua"
+ },
+ "argentea": {
+  "category": "C",
+  "gold_lemma": "argenteus"
+ },
+ "arimathia": {
+  "category": "P",
+  "gold_lemma": "Arimathia"
+ },
+ "avallonis": {
+  "category": "P",
+  "gold_lemma": "Avallonia"
+ },
+ "avida": {
+  "category": "C",
+  "gold_lemma": "avidus"
+ },
+ "bifurcata": {
+  "category": "C",
+  "gold_lemma": "bifurcatus"
+ },
+ "capgravius": {
+  "category": "P",
+  "gold_lemma": "Capgravius"
+ },
+ "centum": {
+  "category": "C",
+  "gold_lemma": "centum"
+ },
+ "cepit": {
+  "category": "C",
+  "gold_lemma": "capio"
+ },
+ "christianus": {
+  "category": "C",
+  "gold_lemma": "christianus"
+ },
+ "cognominatur": {
+  "category": "C",
+  "gold_lemma": "cognomino"
+ },
+ "confirmant": {
+  "category": "C",
+  "gold_lemma": "confirmo"
+ },
+ "cratibus": {
+  "category": "C",
+  "gold_lemma": "cratis"
+ },
+ "cruore": {
+  "category": "C",
+  "gold_lemma": "cruor"
+ },
+ "cum": {
+  "category": "S",
+  "gold_lemma": "cum"
+ },
+ "cæteris": {
+  "category": "C",
+  "gold_lemma": "ceterus"
+ },
+ "cœli": {
+  "category": "C",
+  "gold_lemma": "caelum"
+ },
+ "de": {
+  "category": "S",
+  "gold_lemma": "de"
+ },
+ "decorata": {
+  "category": "C",
+  "gold_lemma": "decoro"
+ },
+ "deficere": {
+  "category": "C",
+  "gold_lemma": "deficio"
+ },
+ "deinde": {
+  "category": "S",
+  "gold_lemma": "deinde"
+ },
+ "descripta": {
+  "category": "C",
+  "gold_lemma": "describo"
+ },
+ "dormitionem": {
+  "category": "C",
+  "gold_lemma": "dormitio"
+ },
+ "duo": {
+  "category": "C",
+  "gold_lemma": "duo"
+ },
+ "ejus": {
+  "category": "S",
+  "gold_lemma": "is"
+ },
+ "enim": {
+  "category": "S",
+  "gold_lemma": "enim"
+ },
+ "eorum": {
+  "category": "S",
+  "gold_lemma": "is"
+ },
+ "erit": {
+  "category": "S",
+  "gold_lemma": "sum"
+ },
+ "eruditionem": {
+  "category": "C",
+  "gold_lemma": "eruditio"
+ },
+ "et": {
+  "category": "S",
+  "gold_lemma": "et"
+ },
+ "etiam": {
+  "category": "S",
+  "gold_lemma": "etiam"
+ },
+ "ex": {
+  "category": "S",
+  "gold_lemma": "ex"
+ },
+ "excellentem": {
+  "category": "C",
+  "gold_lemma": "excellens"
+ },
+ "exemplaribus": {
+  "category": "C",
+  "gold_lemma": "exemplar"
+ },
+ "exhibemus": {
+  "category": "C",
+  "gold_lemma": "exhibeo"
+ },
+ "fere": {
+  "category": "S",
+  "gold_lemma": "fere"
+ },
+ "fuisse": {
+  "category": "S",
+  "gold_lemma": "sum"
+ },
+ "funere": {
+  "category": "C",
+  "gold_lemma": "funus"
+ },
+ "futuris": {
+  "category": "C",
+  "gold_lemma": "futurus"
+ },
+ "futurum": {
+  "category": "C",
+  "gold_lemma": "futurus"
+ },
+ "habentibus": {
+  "category": "C",
+  "gold_lemma": "habeo"
+ },
+ "habet": {
+  "category": "C",
+  "gold_lemma": "habeo"
+ },
+ "habitantibus": {
+  "category": "C",
+  "gold_lemma": "habito"
+ },
+ "hic": {
+  "category": "S",
+  "gold_lemma": "hic"
+ },
+ "his": {
+  "category": "S",
+  "gold_lemma": "hic"
+ },
+ "hæc": {
+  "category": "S",
+  "gold_lemma": "hic"
+ },
+ "ibi": {
+  "category": "S",
+  "gold_lemma": "ibi"
+ },
+ "illibatum": {
+  "category": "C",
+  "gold_lemma": "illibatus"
+ },
+ "in": {
+  "category": "S",
+  "gold_lemma": "in"
+ },
+ "indigna": {
+  "category": "C",
+  "gold_lemma": "indignus"
+ },
+ "insula": {
+  "category": "C",
+  "gold_lemma": "insula"
+ },
+ "insulam": {
+  "category": "C",
+  "gold_lemma": "insula"
+ },
+ "integrum": {
+  "category": "C",
+  "gold_lemma": "integer"
+ },
+ "inter": {
+  "category": "S",
+  "gold_lemma": "inter"
+ },
+ "jacet": {
+  "category": "C",
+  "gold_lemma": "iaceo"
+ },
+ "jesu": {
+  "category": "P",
+  "gold_lemma": "Jesus"
+ },
+ "johannes": {
+  "category": "P",
+  "gold_lemma": "Johannes"
+ },
+ "joseph": {
+  "category": "P",
+  "gold_lemma": "Joseph"
+ },
+ "josephi": {
+  "category": "P",
+  "gold_lemma": "Joseph"
+ },
+ "juxta": {
+  "category": "S",
+  "gold_lemma": "juxta"
+ },
+ "laudantibus": {
+  "category": "C",
+  "gold_lemma": "laudo"
+ },
+ "legantur": {
+  "category": "C",
+  "gold_lemma": "lego"
+ },
+ "licet": {
+  "category": "S",
+  "gold_lemma": "licet"
+ },
+ "linea": {
+  "category": "C",
+  "gold_lemma": "linea"
+ },
+ "locum": {
+  "category": "C",
+  "gold_lemma": "locus"
+ },
+ "marmor": {
+  "category": "C",
+  "gold_lemma": "marmor"
+ },
+ "marmore": {
+  "category": "C",
+  "gold_lemma": "marmor"
+ },
+ "melkinum": {
+  "category": "P",
+  "gold_lemma": "Melkinus"
+ },
+ "memoriæ": {
+  "category": "C",
+  "gold_lemma": "memoria"
+ },
+ "meridianum": {
+  "category": "C",
+  "gold_lemma": "meridianus"
+ },
+ "merlinum": {
+  "category": "P",
+  "gold_lemma": "Merlinus"
+ },
+ "mille": {
+  "category": "C",
+  "gold_lemma": "mille"
+ },
+ "millibus": {
+  "category": "C",
+  "gold_lemma": "mille"
+ },
+ "multum": {
+  "category": "C",
+  "gold_lemma": "multus"
+ },
+ "nec": {
+  "category": "S",
+  "gold_lemma": "nec"
+ },
+ "nobilissimam": {
+  "category": "C",
+  "gold_lemma": "nobilis"
+ },
+ "nobilissimus": {
+  "category": "C",
+  "gold_lemma": "nobilis"
+ },
+ "nomine": {
+  "category": "C",
+  "gold_lemma": "nomen"
+ },
+ "omnes": {
+  "category": "C",
+  "gold_lemma": "omnis"
+ },
+ "omnium": {
+  "category": "C",
+  "gold_lemma": "omnis"
+ },
+ "oratorii": {
+  "category": "C",
+  "gold_lemma": "oratorium"
+ },
+ "orbe": {
+  "category": "C",
+  "gold_lemma": "orbis"
+ },
+ "orbi": {
+  "category": "C",
+  "gold_lemma": "orbis"
+ },
+ "ornata": {
+  "category": "C",
+  "gold_lemma": "orno"
+ },
+ "paganorum": {
+  "category": "C",
+  "gold_lemma": "paganus"
+ },
+ "per": {
+  "category": "S",
+  "gold_lemma": "per"
+ },
+ "perimpleta": {
+  "category": "C",
+  "gold_lemma": "perimpleo"
+ },
+ "perpetuum": {
+  "category": "C",
+  "gold_lemma": "perpetuus"
+ },
+ "potens": {
+  "category": "C",
+  "gold_lemma": "potens"
+ },
+ "potentem": {
+  "category": "C",
+  "gold_lemma": "potens"
+ },
+ "poterit": {
+  "category": "C",
+  "gold_lemma": "possum"
+ },
+ "prodidit": {
+  "category": "C",
+  "gold_lemma": "prodo"
+ },
+ "producuntur": {
+  "category": "C",
+  "gold_lemma": "produco"
+ },
+ "prophetiæ": {
+  "category": "C",
+  "gold_lemma": "prophetia"
+ },
+ "propter": {
+  "category": "S",
+  "gold_lemma": "propter"
+ },
+ "prorsus": {
+  "category": "S",
+  "gold_lemma": "prorsus"
+ },
+ "præ": {
+  "category": "S",
+  "gold_lemma": "prae"
+ },
+ "præparatæ": {
+  "category": "C",
+  "gold_lemma": "praeparatus"
+ },
+ "quatuor": {
+  "category": "C",
+  "gold_lemma": "quattuor"
+ },
+ "quem": {
+  "category": "S",
+  "gold_lemma": "qui"
+ },
+ "qui": {
+  "category": "S",
+  "gold_lemma": "qui"
+ },
+ "quos": {
+  "category": "S",
+  "gold_lemma": "qui"
+ },
+ "quæ": {
+  "category": "S",
+  "gold_lemma": "qui"
+ },
+ "reperietur": {
+  "category": "C",
+  "gold_lemma": "reperio"
+ },
+ "ros": {
+  "category": "C",
+  "gold_lemma": "ros"
+ },
+ "saphat": {
+  "category": "P",
+  "gold_lemma": "Saphat"
+ },
+ "sapiens": {
+  "category": "C",
+  "gold_lemma": "sapiens"
+ },
+ "sarcophago": {
+  "category": "C",
+  "gold_lemma": "sarcophagus"
+ },
+ "sarcophagum": {
+  "category": "C",
+  "gold_lemma": "sarcophagus"
+ },
+ "scriptor": {
+  "category": "C",
+  "gold_lemma": "scriptor"
+ },
+ "secum": {
+  "category": "S",
+  "gold_lemma": "sui"
+ },
+ "sepulturam": {
+  "category": "C",
+  "gold_lemma": "sepultura"
+ },
+ "somnum": {
+  "category": "C",
+  "gold_lemma": "somnus"
+ },
+ "sperulatis": {
+  "category": "C",
+  "gold_lemma": "sperulatus"
+ },
+ "sperulis": {
+  "category": "C",
+  "gold_lemma": "sperula"
+ },
+ "sudore": {
+  "category": "C",
+  "gold_lemma": "sudor"
+ },
+ "super": {
+  "category": "S",
+  "gold_lemma": "super"
+ },
+ "supradictis": {
+  "category": "C",
+  "gold_lemma": "supradictus"
+ },
+ "tem": {
+  "category": "X",
+  "gold_lemma": "-"
+ },
+ "temporibus": {
+  "category": "C",
+  "gold_lemma": "tempus"
+ },
+ "terrarum": {
+  "category": "C",
+  "gold_lemma": "terra"
+ },
+ "testem": {
+  "category": "C",
+  "gold_lemma": "testis"
+ },
+ "toto": {
+  "category": "C",
+  "gold_lemma": "totus"
+ },
+ "tredecim": {
+  "category": "C",
+  "gold_lemma": "tredecim"
+ },
+ "tunc": {
+  "category": "S",
+  "gold_lemma": "tunc"
+ },
+ "variis": {
+  "category": "C",
+  "gold_lemma": "varius"
+ },
+ "vascula": {
+  "category": "C",
+  "gold_lemma": "vasculum"
+ },
+ "vaticinantibus": {
+  "category": "C",
+  "gold_lemma": "vaticinor"
+ },
+ "verba": {
+  "category": "C",
+  "gold_lemma": "verbum"
+ },
+ "videbitur": {
+  "category": "C",
+  "gold_lemma": "video"
+ },
+ "virginem": {
+  "category": "C",
+  "gold_lemma": "virgo"
+ },
+ "vita": {
+  "category": "C",
+  "gold_lemma": "vita"
+ }
+}

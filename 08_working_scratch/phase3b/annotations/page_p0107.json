@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Prælium sylvæ Celedoniæ.",
-      "text_ocr_original": "Prælium sylvæ Celedoniæ.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Prælium sylvæ Celedoniæ."
     },
     {
       "body_line_id": "p0107_body_l0006",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Lind-coit a sylvis Camdeno, pag. 404.",
-      "text_ocr_original": "Lind-coit a sylvis Camdeno, pag. 404.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Lind-coit a sylvis Camdeno, pag. 404."
     },
     {
       "body_line_id": "p0107_body_l0011",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Vid. Guil. Malmesbur. lib. 4. de pontificib. sub finem catalogi Wigor. episc.",
-      "text_ocr_original": "Vid. Guil. Malmesbur. lib. 4. de pontificib. sub finem catalogi Wigor. episc.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Vid. Guil. Malmesbur. lib. 4. de pontificib. sub finem catalogi Wigor. episc.\ncollat. cum MS. et infra finem cap. 6.",
+      "text_ocr_original": "Vid. Guil. Malmesbur. lib. 4. de pontificib. sub finem catalogi Wigor. episc."
     },
     {
       "body_line_id": "p0107_body_l0026",
@@ -63,15 +63,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Cai. de antiquit. Cantabrig. lib. 1. pag. 50.",
-      "text_ocr_original": "Cai. de antiquit. Cantabrig. lib. 1. pag. 50.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Cai. de antiquit. Cantabrig. lib. 1. pag. 50."
     },
     {
       "body_line_id": "p0107_body_l0026",
@@ -81,15 +81,15 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0006"
       ],
       "source_region": "marginalia",
       "text_gold": "2. decis. cap. 47.",
-      "text_ocr_original": "2. decis. cap. 47.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "2. decis. cap. 47."
     },
     {
       "body_line_id": "p0107_body_l0028",
@@ -97,17 +97,17 @@
       "kind": "citation",
       "marker_id": "s",
       "marker_number": 6,
-      "notes": "",
+      "notes": "The remark from Hermolaus is also in 1687 ed. p.36 (PDF 57) but not in 1639 ed. p.65 (PDF 94).",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0007"
       ],
       "source_region": "marginalia",
-      "text_gold": "Num. cap. 35. ver. 4. Certæ nomine Parthis civitatem significari, Hermolaus",
-      "text_ocr_original": "Num. cap. 35. ver. 4. Certæ nomine Parthis civitatem significari, Hermolaus",
-      "reviewer": "Paul Boys"
+      "text_gold": "Num. cap. 35. ver. 4. Certæ nomine Parthis civitatem significari, Hermolaus\nGrammaticus ex Stephano auctor est.",
+      "text_ocr_original": "Num. cap. 35. ver. 4. Certæ nomine Parthis civitatem significari, Hermolaus"
     },
     {
       "body_line_id": "p0107_body_l0032",
@@ -117,15 +117,15 @@
       "marker_number": 7,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 7,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0009"
       ],
       "source_region": "marginalia",
       "text_gold": "Vid. Johannis Twini commentar. Britan. lib. 2. a pag. 108. ad 113.",
-      "text_ocr_original": "Vid. Johannis Twini commentar. Britan. lib. 2. a pag. 108. ad 113.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Vid. Johannis Twini commentar. Britan. lib. 2. a pag. 108. ad 113."
     },
     {
       "body_line_id": "p0107_body_l0033",
@@ -135,15 +135,15 @@
       "marker_number": 8,
       "notes": "",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 8,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0010"
       ],
       "source_region": "marginalia",
       "text_gold": "Solin. Polyhist. cap. 27. edit. Salmasii, vel 30. Delrii.",
-      "text_ocr_original": "Solin. Polyhist. cap. 27. edit. Salmasii, vel 30. Delrii.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Solin. Polyhist. cap. 27. edit. Salmasii, vel 30. Delrii."
     },
     {
       "body_line_id": "p0107_body_l0033",
@@ -151,58 +151,22 @@
       "kind": "citation",
       "marker_id": "w",
       "marker_number": 9,
-      "notes": "",
+      "notes": "Second word: in Elrington its second letter has the same rounded shape as the ר of the first word, so the scan alone could be read חרתא. 1639 ed. p.65 margin (PDF 94) appears to have ד. חדתא ('new', fitting 'civitatem novam') kept. Re-checked 1639 ed. p.65 margin (PDF 94) at 400 dpi, 2026-12-18: the second letter has the flat top and overhang of ד, unlike the rounded ר of the first word; supports חדתא.",
       "page_id": "p0107",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 9,
       "source_marginalia_line_ids": [
         "p0107_marginalia_l0011"
       ],
       "source_region": "marginalia",
       "text_gold": "Chald. et Syr. קרתא חדתא",
-      "text_ocr_original": "Chald. et Syr. קרתא חדתא",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0107_fn_010",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 10,
-      "notes": "",
-      "page_id": "p0107",
-      "review_status": "draft",
-      "seq": 10,
-      "source_marginalia_line_ids": [
-        "p0107_marginalia_l0004"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "collat. cum MS. et infra finem cap. 6.",
-      "text_ocr_original": "collat. cum MS. et infra finem cap. 6.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0107_fn_011",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 11,
-      "notes": "",
-      "page_id": "p0107",
-      "review_status": "draft",
-      "seq": 11,
-      "source_marginalia_line_ids": [
-        "p0107_marginalia_l0008"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Grammaticus ex Stephano auctor est.",
-      "text_ocr_original": "Grammaticus ex Stephano auctor est.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Chald. et Syr. קרתא חדתא"
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: l.3 corrected; l.13 corrected; l.28 corrected; fn w noted; paragraph starts corrected. 1639 check 2026-12-18: fn w: Re-checked 1639 ed. p.65 margin (PDF 94) at 400 dpi, 2026-12-18: the second letter has the flat top and overhang of ד, unlike the rounded ר of the first word; supports חדתא. Chapter V edition comparison 2026-12-19: l.17: 'Huntingdonensi' as printed; 1639 ed. p.64 (PDF 93) has Huntedonensi. fn s: The remark from Hermolaus is also in 1687 ed. p.36 (PDF 57) but not in 1639 ed. p.65 (PDF 94).",
     "ocr_confidence_avg": 99.58,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -212,15 +176,25 @@
     ],
     "ocr_page_summary": "Page with early-modern Latin, footnotes, and some Hebrew. No catchword. Body text has long-s 'ſ' and æ/œ ligatures.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0107",
   "page_num": 107,
   "part": "part1",
+  "printed_page_num": "86",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -230,20 +204,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "narrat. Unde septimum illud prælium, quod contra Saxones Arthurum",
         "text_ocr_original": "narrat. Unde septimum illud prælium, quod contra Saxones Arthurum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 54,
             "footnote_id": "p0107_fn_001",
-            "char_offset": 54
+            "number": 1
           }
         ],
         "notes": "",
@@ -252,29 +235,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "gessisse in sylva Celidonis, id est, Cath coit Celedon prodit Ninius, juxta",
         "text_ocr_original": "gessisse in sylva Celidonis, id est, Cath coit Celedon prodit Ninius, juxta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0003",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Line-end hyphen restored.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "Lincolniam factum fuisse, in polychronici sui libro quinto, capite sexto, scri",
+        "text_gold": "Lincolniam factum fuisse, in polychronici sui libro quinto, capite sexto, scri-",
         "text_ocr_original": "Lincolniam factum fuisse, in polychronici sui libro quinto, capite sexto, scri"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -284,13 +285,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "bit Ranulphus : ne quis ad Scotorum Albiensium sylvam Caledoniam in",
         "text_ocr_original": "bit Ranulphus : ne quis ad Scotorum Albiensium sylvam Caledoniam in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -300,20 +310,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "Albania, quo Saxones nunquam penetrarunt, referendum illud fuisse exis",
+        "text_gold": "Albania, quo Saxones nunquam penetrarunt, referendum illud fuisse exis-",
         "text_ocr_original": "Albania, quo Saxones nunquam penetrarunt, referendum illud fuisse exis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 5,
             "footnote_id": "p0107_fn_002",
-            "char_offset": 5
+            "number": 2
           }
         ],
         "notes": "",
@@ -322,13 +341,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "timet.",
         "text_ocr_original": "timet."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -338,13 +366,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "Pro I. VII. X. et XXV. Henricus Huntingdoniensis in",
         "text_ocr_original": "Pro I. VII. X. et XXV. Henricus Huntingdoniensis in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -354,13 +391,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "primo historiarum suarum libro, sequentes sex supponit.",
         "text_ocr_original": "primo historiarum suarum libro, sequentes sex supponit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -370,13 +416,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
-        "text_gold": "1. Cair Glou, id est, Gloueceastriam : de qua Ninius : “Glovus ædificavit ur",
+        "text_gold": "1. Cair Glou, id est, Gloueceastriam : de qua Ninius : “Glovus ædificavit ur-",
         "text_ocr_original": "1. Cair Glou, id est, Gloueceastriam : de qua Ninius : “Glovus ædificavit ur"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -386,20 +441,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "bem magnam super ripam fluminis Sabrinæ quæ vocatur Britannico ser",
+        "text_gold": "bem magnam super ripam fluminis Sabrinæ quæ vocatur Britannico ser-",
         "text_ocr_original": "bem magnam super ripam fluminis Sabrinæ quæ vocatur Britannico ser"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 42,
             "footnote_id": "p0107_fn_003",
-            "char_offset": 42
+            "number": 3
           }
         ],
         "notes": "",
@@ -408,13 +472,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "mone Cair-glovi, Saxonice autem Gloucester.”",
         "text_ocr_original": "mone Cair-glovi, Saxonice autem Gloucester.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -424,29 +497,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "2. Cair Cei, id est, Ciceastriam, vulgo Chichester.",
         "text_ocr_original": "2. Cair Cei, id est, Ciceastriam, vulgo Chichester."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0013",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Line-end hyphen restored.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "3. Cair Ceri, id est, Circeastriam, vulgo Circester; et Circiter; de qua Asse",
+        "text_gold": "3. Cair Ceri, id est, Circeastriam, vulgo Circester; et Circiter; de qua Asse-",
         "text_ocr_original": "3. Cair Ceri, id est, Circeastriam, vulgo Circester; et Circiter; de qua Asse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -456,13 +547,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "rius Menevensis, in gestis Ælfredi, anno DCCCLXXIX. “ Cirenceastre",
         "text_ocr_original": "rius Menevensis, in gestis Ælfredi, anno DCCCLXXIX. “ Cirenceastre"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -472,13 +572,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "adiit, quæ Britannice Cair-ceri nominatur; quæ est in meridiana parte",
         "text_ocr_original": "adiit, quæ Britannice Cair-ceri nominatur; quæ est in meridiana parte"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -488,29 +597,47 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Huicciorum.”",
         "text_ocr_original": "Huicciorum.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0017",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Huntingdonensi' as printed; 1639 ed. p.64 (PDF 93) has Huntedonensi.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "4. Cair Dorm, id est, Dormeceastre; “quæ sita in Huntingdonensi provincia,",
         "text_ocr_original": "4. Cair Dorm, id est, Dormeceastre; “quæ sita in Huntingdonensi provincia,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -520,13 +647,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "super flumen quod vocatur Nen, penitus destructa est.” Hodie Dorn",
+        "text_gold": "super flumen quod vocatur Nen, penitus destructa est.” Hodie Dorn-",
         "text_ocr_original": "super flumen quod vocatur Nen, penitus destructa est.” Hodie Dorn"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -536,13 +672,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "ford dicitur.",
         "text_ocr_original": "ford dicitur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -552,13 +697,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "5. Cair Dauri, vel ut apud Alphredum Beverlacensem est, Cair Dorin, id est,",
         "text_ocr_original": "5. Cair Dauri, vel ut apud Alphredum Beverlacensem est, Cair Dorin, id est,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -568,13 +722,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Dorcestriam.",
         "text_ocr_original": "Dorcestriam."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -584,13 +747,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "6. Cair Merdin : quæ nunc quoque sic vocatur.",
         "text_ocr_original": "6. Cair Merdin : quæ nunc quoque sic vocatur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -600,13 +772,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "Vox vero Cair, his omnibus præposita, Britannis urbem",
         "text_ocr_original": "Vox vero Cair, his omnibus præposita, Britannis urbem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -616,13 +797,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "vel castrum significat: ut præter alios, libro primo Itine",
+        "text_gold": "vel castrum significat: ut præter alios, libro primo Itine-",
         "text_ocr_original": "vel castrum significat: ut præter alios, libro primo Itine"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -632,25 +822,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "rarii Cambriæ capite quinto notat Giraldus Cambrensis.",
         "text_ocr_original": "rarii Cambriæ capite quinto notat Giraldus Cambrensis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0026",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 14,
             "footnote_id": "p0107_fn_004",
-            "char_offset": 14
+            "number": 4
           },
           {
-            "number": 5,
+            "char_offset": 38,
             "footnote_id": "p0107_fn_005",
-            "char_offset": 38
+            "number": 5
           }
         ],
         "notes": "",
@@ -659,13 +858,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "Johannes Caius ex Gervasio Tilberiensi, “Cair lingua",
         "text_ocr_original": "Johannes Caius ex Gervasio Tilberiensi, “Cair lingua"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -675,35 +883,53 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Trojana, civitatem dici” addit; et “ Cambris murum”",
         "text_ocr_original": "Trojana, civitatem dici” addit; et “ Cambris murum”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0028",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 45,
             "footnote_id": "p0107_fn_006",
-            "char_offset": 45
+            "number": 6
           }
         ],
-        "notes": "",
+        "notes": "Line-end hyphen restored.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
-        "text_gold": "quoque significare. Ut quemadmodum Hebræi קיר mu",
+        "text_gold": "quoque significare. Ut quemadmodum Hebræi קיר mu-",
         "text_ocr_original": "quoque significare. Ut quemadmodum Hebræi קיר mu"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -713,13 +939,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
-        "text_gold": "rum, et קריה urbem vocant; ita Britannis vox non absimi",
+        "text_gold": "rum, et קריה urbem vocant; ita Britannis vox non absimi-",
         "text_ocr_original": "rum, et קריה urbem vocant; ita Britannis vox non absimi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -729,13 +964,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "lis, Cair et mœnia et urbem mœnibus cinctam denotet.",
         "text_ocr_original": "lis, Cair et mœnia et urbem mœnibus cinctam denotet."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -745,20 +989,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "Cujus vocabuli originem etiam in magna Cairo Ægypti",
         "text_ocr_original": "Cujus vocabuli originem etiam in magna Cairo Ægypti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 9,
             "footnote_id": "p0107_fn_007",
-            "char_offset": 9
+            "number": 7
           }
         ],
         "notes": "",
@@ -767,25 +1020,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "observant nonnulli, et in ipsa quoque Carthagine; quam",
         "text_ocr_original": "observant nonnulli, et in ipsa quoque Carthagine; quam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0107_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 40,
             "footnote_id": "p0107_fn_008",
-            "char_offset": 40
+            "number": 8
           },
           {
-            "number": 9,
+            "char_offset": 49,
             "footnote_id": "p0107_fn_009",
-            "char_offset": 49
+            "number": 9
           }
         ],
         "notes": "",
@@ -794,7 +1056,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "Carthadam dictam scribit Solinus, “ quod Phœnicum",
@@ -812,7 +1074,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0107",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "86 BRITANNICARUM ECCLESIARUM CAP. V.",
@@ -987,6 +1249,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "86"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

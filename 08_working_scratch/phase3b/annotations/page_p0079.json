@@ -40,7 +40,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:10:27+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.3: 'Aberto' is as printed, and so 1687 ed. p.22 (PDF 43); possibly an error for Asser of Menevia. 1639 ed. p.39 (PDF 68) does not have this phrase.; l.5: OCR 'procœmio'; scan proœmio.; paragraph start removed at l.27; straight quotes made curly at l.15, l.17, l.34, l.35 Chapter III edition comparison 2026-12-19: l.3: The words 'Annales Anglo-Saxonici, et qui Aberto Menevensi tribuuntur' are in 1687 ed. p.22 (PDF 43) but not in the 1639 edition or its additions. Elsewhere Ussher speaks of the 'annales ... Latini Asserio Menevensi attributi' (p222 l.17-18; also p494 l.15-16). 'Aberto' is therefore probably a misprint for 'Asserio', already in 1687. l.4: Sigebert, and note s on Hermannus, are in 1687 ed. p.22 (PDF 43) but not in the 1639 edition or its additions. l.12: 1639 ed. p.39 (PDF 68) and 1687 ed. p.22 (PDF 43) have 'Llês', with a circumflex.",
     "ocr_confidence_avg": 99.39,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -56,9 +60,19 @@
   "page_id": "p0079",
   "page_num": 79,
   "part": "part1",
+  "printed_page_num": "58",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -75,6 +89,15 @@
         "text_ocr_original": "habenda est fides, Beda, Ado Viennensis, (perperam, ut"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -91,10 +114,19 @@
         "text_ocr_original": "alterius sententiæ patronus, a Baronio citatus), Annales"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0003",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Aberto' is as printed, and so 1687 ed. p.22 (PDF 43); possibly an error for Asser of Menevia. 1639 ed. p.39 (PDF 68) does not have this phrase. The words 'Annales Anglo-Saxonici, et qui Aberto Menevensi tribuuntur' are in 1687 ed. p.22 (PDF 43) but not in the 1639 edition or its additions. Elsewhere Ussher speaks of the 'annales ... Latini Asserio Menevensi attributi' (p222 l.17-18; also p494 l.15-16). 'Aberto' is therefore probably a misprint for 'Asserio', already in 1687.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -107,16 +139,25 @@
         "text_ocr_original": "Anglo-Saxonici, et qui Aberto Menevensi tribuuntur, Her-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 6,
             "footnote_id": "p0079_fn_001",
-            "char_offset": 6
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "Sigebert, and note s on Hermannus, are in 1687 ed. p.22 (PDF 43) but not in the 1639 edition or its additions.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -129,10 +170,19 @@
         "text_ocr_original": "mannus Contractus, Marianus Scotus, Sigebertus Gem-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0005",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'procœmio'; scan proœmio.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -141,10 +191,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "blacensis (in chronici procœmio), Gotcelinus Bertinianus,",
+        "text_gold": "blacensis (in chronici proœmio), Gotcelinus Bertinianus,",
         "text_ocr_original": "blacensis (in chronici procœmio), Gotcelinus Bertinianus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -161,6 +220,15 @@
         "text_ocr_original": "Florentius Wigorniensis, Henricus Huntingtoniensis, Ra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -177,6 +245,15 @@
         "text_ocr_original": "dulphus de Diceto, Radulphus Niger, et alii ad Marci"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -193,6 +270,15 @@
         "text_ocr_original": "tempora retulerunt."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -209,6 +295,15 @@
         "text_ocr_original": "Et hæc quidem sunt quæ de temporis ratione, tantopere"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -225,6 +320,15 @@
         "text_ocr_original": "controversa, dicenda habuimus. De ipso rege, et ejus reg-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -241,10 +345,19 @@
         "text_ocr_original": "no jam aliquid attexendum. Appellatus est ille Britannica"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0012",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.39 (PDF 68) and 1687 ed. p.22 (PDF 43) have 'Llês', with a circumflex.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -257,6 +370,15 @@
         "text_ocr_original": "quidem lingua Lles, Latina vero Lucius: sive a Romanis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -273,6 +395,15 @@
         "text_ocr_original": "sub quibus vixit, prænomen illud primum traxerit; sive"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -289,6 +420,15 @@
         "text_ocr_original": "ab eventu cognomen hoc illi postea fuerit inditum. Apud"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -301,10 +441,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "Britannos enim \"Lucium agnomine Leuer maur, id est,",
+        "text_gold": "Britannos enim “Lucium agnomine Leuer maur, id est,",
         "text_ocr_original": "Britannos enim \"Lucium agnomine Leuer maur, id est,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -321,6 +470,15 @@
         "text_ocr_original": "magni splendoris, propter fidem quæ in ejus tempore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -333,10 +491,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "venit\" vocatum esse, in additionibus ad Ninium author",
+        "text_gold": "venit” vocatum esse, in additionibus ad Ninium author",
         "text_ocr_original": "venit\" vocatum esse, in additionibus ad Ninium author"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -353,6 +520,15 @@
         "text_ocr_original": "est Samuel Beulani filius. Quo etiam referendi sunt illi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -369,6 +545,15 @@
         "text_ocr_original": "Gildæ nescio cui poetæ Britannico adscripti versiculi:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -385,6 +570,15 @@
         "text_ocr_original": "Inde patri Coylo succedit Lucius, orto"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -401,6 +595,15 @@
         "text_ocr_original": "Lucifero prælucidior: nam lucet in ejus"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -417,6 +620,15 @@
         "text_ocr_original": "Tempore vera fides, errorum nube fugata."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -433,6 +645,15 @@
         "text_ocr_original": "et illud Alexandri Necchami, in libro de laudibus divinæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -449,6 +670,15 @@
         "text_ocr_original": "sapientiæ, distichon:"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -465,6 +695,15 @@
         "text_ocr_original": "Prima Britannorum fidei lux Lucius esse"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -481,6 +720,15 @@
         "text_ocr_original": "Fertur, qui rexit mœnia Brute tua."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -497,6 +745,15 @@
         "text_ocr_original": "Nec hoc prætereundum, repertos esse in Anglia duos an-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -513,6 +770,15 @@
         "text_ocr_original": "tiquissimos nummos, (argenteum unum quem habuit M."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -529,6 +795,15 @@
         "text_ocr_original": "Josephus Hollandus, aureum alterum quem inter D. Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -545,6 +820,15 @@
         "text_ocr_original": "berti Cottoni κειμήλια vidimus:) Christiani regis, uti ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -561,6 +845,15 @@
         "text_ocr_original": "signo crucis apposito colligitur, imagine, et literis ob-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -577,6 +870,15 @@
         "text_ocr_original": "scurioribus, quæ LVC denotare videbantur, insignitos."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -593,6 +895,15 @@
         "text_ocr_original": "In Britannia vero regnasse Lucium, omnes consentiunt:"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -605,17 +916,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
-        "text_gold": "indeque \"Britanniam omnium provinciarum primam pub-",
+        "text_gold": "indeque “Britanniam omnium provinciarum primam pub-",
         "text_ocr_original": "indeque \"Britanniam omnium provinciarum primam pub-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0079_body_l0035",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 51,
             "footnote_id": "p0079_fn_002",
-            "char_offset": 51
+            "number": 2
           }
         ],
         "notes": "",
@@ -627,7 +947,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 35,
-        "text_gold": "licitus Christi nomen recepisse,\" notant Sabellicus, Po-",
+        "text_gold": "licitus Christi nomen recepisse,” notant Sabellicus, Po-",
         "text_ocr_original": "licitus Christi nomen recepisse,\" notant Sabellicus, Po-"
       }
     ],
@@ -682,6 +1002,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "58"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

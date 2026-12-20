@@ -9,7 +9,7 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0150",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
@@ -27,7 +27,7 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0150",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
@@ -45,15 +45,19 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0150",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
-        "p0150_marginalia_l0003"
+        "p0150_marginalia_l0003",
+        "p0150_marginalia_l0004",
+        "p0150_marginalia_l0005",
+        "p0150_marginalia_l0006",
+        "p0150_marginalia_l0007"
       ],
       "source_region": "marginalia",
-      "text_gold": "Hilarius Romanus diaconus (vel quicunque author fuit quæstionum in Vetus",
-      "text_ocr_original": "Hilarius Romanus diaconus (vel quicunque author fuit quæstionum in Vetus"
+      "text_gold": "Hilarius Romanus diaconus (vel quicunque author fuit quæstionum in Vetus\net Nov. Test. Augustino perperam adscriptarum) quæstione 91. “ Rex adoratur\nin terris, quasi vicarius Dei.” oper. Augustin. tom. 3. app. pag. 82. et Plinius in\npanegyrico ad Trajanum: “ Te dedit, qui erga omne hominum genus vice sua\nfungereris.” Sic et Fletanus, de jure Anglican. lib. 1. cap. 17.",
+      "text_ocr_original": "Hilarius Romanus diaconus (vel quicunque author fuit quæstionum in Vetus\net Nov. Test. Augustino perperam adscriptarum) quæstione 91. \"Rex adoratur\nin terris, quasi vicarius Dei.\" oper. Augustin. tom. 3. app. pag. 82. et Plinius in\npanegyrico ad Trajanum: \"Te dedit, qui erga omne hominum genus vice sua\nfungereris.\" Sic et Fletanus, de jure Anglican. lib. 1. cap. 17."
     },
     {
       "body_line_id": "p0150_body_l0024",
@@ -63,7 +67,7 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0150",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
@@ -72,78 +76,6 @@
       "source_region": "marginalia",
       "text_gold": "Bracton. lib. 2. cap. 24.",
       "text_ocr_original": "Bracton. lib. 2. cap. 24."
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0150_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0150",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0150_marginalia_l0004"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "et Nov. Test. Augustino perperam adscriptarum) quæstione 91. \"Rex adoratur",
-      "text_ocr_original": "et Nov. Test. Augustino perperam adscriptarum) quæstione 91. \"Rex adoratur"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0150_fn_006",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 6,
-      "notes": "",
-      "page_id": "p0150",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 6,
-      "source_marginalia_line_ids": [
-        "p0150_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "in terris, quasi vicarius Dei.\" oper. Augustin. tom. 3. app. pag. 82. et Plinius in",
-      "text_ocr_original": "in terris, quasi vicarius Dei.\" oper. Augustin. tom. 3. app. pag. 82. et Plinius in"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0150_fn_007",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 7,
-      "notes": "",
-      "page_id": "p0150",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 7,
-      "source_marginalia_line_ids": [
-        "p0150_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "panegyrico ad Trajanum: \"Te dedit, qui erga omne hominum genus vice sua",
-      "text_ocr_original": "panegyrico ad Trajanum: \"Te dedit, qui erga omne hominum genus vice sua"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0150_fn_008",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 8,
-      "notes": "",
-      "page_id": "p0150",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 8,
-      "source_marginalia_line_ids": [
-        "p0150_marginalia_l0007"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "fungereris.\" Sic et Fletanus, de jure Anglican. lib. 1. cap. 17.",
-      "text_ocr_original": "fungereris.\" Sic et Fletanus, de jure Anglican. lib. 1. cap. 17."
     }
   ],
   "meta": {
@@ -158,7 +90,7 @@
     ],
     "ocr_page_summary": "Body text contains several superscript markers linking to footnotes. There is no marginalia. The header contains a chapter title, 'ANTIQUITATES.', and a page number.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0150",
@@ -168,6 +100,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -177,13 +118,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "omnipotens Deus regnum Britanniæ sic regere, ut possitis",
         "text_ocr_original": "omnipotens Deus regnum Britanniæ sic regere, ut possitis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -193,13 +143,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "cum eo regnare in æternum, cujus vicarius estis in regno",
         "text_ocr_original": "cum eo regnare in æternum, cujus vicarius estis in regno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -209,13 +168,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "prædicto.\"",
+        "text_gold": "prædicto.”",
         "text_ocr_original": "prædicto.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -225,13 +193,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "Censuram vero non aliam hic adjicere libet, quam Here-",
         "text_ocr_original": "Censuram vero non aliam hic adjicere libet, quam Here-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -241,20 +218,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "fordensis episcopi; brevem quidem illam, sed liberam et",
         "text_ocr_original": "fordensis episcopi; brevem quidem illam, sed liberam et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 14,
             "footnote_id": "p0150_fn_001",
-            "char_offset": 13
+            "number": 1
           }
         ],
         "notes": "",
@@ -263,13 +249,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "ingenuam: \"De hac epistola si me oporteat sententiam",
+        "text_gold": "ingenuam: “ De hac epistola si me oporteat sententiam",
         "text_ocr_original": "ingenuam: \"De hac epistola si me oporteat sententiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -279,13 +274,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "ferre; non nimis profecto sapere seculum Eleutherianum",
         "text_ocr_original": "ferre; non nimis profecto sapere seculum Eleutherianum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -295,13 +299,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
-        "text_gold": "confitendum reor.\"",
+        "text_gold": "confitendum reor.”",
         "text_ocr_original": "confitendum reor.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -311,13 +324,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Non prætereundum tamen, quod in Analectis suis An-",
         "text_ocr_original": "Non prætereundum tamen, quod in Analectis suis An-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -327,20 +349,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "glo-Britannicis monuit, vir non magis nostri juris quam",
         "text_ocr_original": "glo-Britannicis monuit, vir non magis nostri juris quam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 55,
             "footnote_id": "p0150_fn_002",
-            "char_offset": 55
+            "number": 2
           }
         ],
         "notes": "",
@@ -349,20 +380,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "universæ antiquitatis consultus, Johannes Seldenus; non",
         "text_ocr_original": "universæ antiquitatis consultus, Johannes Seldenus; non"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 18,
             "footnote_id": "p0150_fn_003",
-            "char_offset": 18
+            "number": 3
           }
         ],
         "notes": "",
@@ -371,13 +411,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Lucio soli vicarii Dei titulum esse tributum, sed poste-",
         "text_ocr_original": "Lucio soli vicarii Dei titulum esse tributum, sed poste-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -387,13 +436,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "rioribus etiam temporibus Anglorum subsequentes reges",
         "text_ocr_original": "rioribus etiam temporibus Anglorum subsequentes reges"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -403,13 +461,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "hoc nomine potitos esse: id quod Henrici de Bracton pri-",
         "text_ocr_original": "hoc nomine potitos esse: id quod Henrici de Bracton pri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -419,13 +486,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "marii Angliæ jurisconsulti testimonio confirmat: qui libro",
         "text_ocr_original": "marii Angliæ jurisconsulti testimonio confirmat: qui libro"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -435,13 +511,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "primo de legibus et consuetudinibus Angliæ, capite octavo,",
         "text_ocr_original": "primo de legibus et consuetudinibus Angliæ, capite octavo,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -451,13 +536,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "ita scripsit: \"Quod sub lege [rex] esse debeat, cum sit",
+        "text_gold": "ita scripsit: “ Quod sub lege [rex] esse debeat, cum sit",
         "text_ocr_original": "ita scripsit: \"Quod sub lege [rex] esse debeat, cum sit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -467,13 +561,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "Dei vicarius, evidenter apparet; ad similitudinem Jesu",
         "text_ocr_original": "Dei vicarius, evidenter apparet; ad similitudinem Jesu"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -483,13 +586,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "Christi, cujus vices gerit in terris; quia verax Dei miseri-",
         "text_ocr_original": "Christi, cujus vices gerit in terris; quia verax Dei miseri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -499,13 +611,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "cordia, cum ad reparandum humanum genus ineffabiliter",
         "text_ocr_original": "cordia, cum ad reparandum humanum genus ineffabiliter"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -515,13 +636,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "ei multa suppeterent; hanc potissimam elegit viam, quasi",
         "text_ocr_original": "ei multa suppeterent; hanc potissimam elegit viam, quasi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -531,13 +661,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "ad destruendum opus Diaboli, ut non virtute uteretur poten-",
         "text_ocr_original": "ad destruendum opus Diaboli, ut non virtute uteretur poten-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -547,20 +686,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
-        "text_gold": "tiæ, sed justitiæ ratione:\" cui nos et aliud adjicimus, ex eo-",
+        "text_gold": "tiæ, sed justitiæ ratione:” cui nos et aliud adjicimus, ex eo-",
         "text_ocr_original": "tiæ, sed justitiæ ratione:\" cui nos et aliud adjicimus, ex eo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0024",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 31,
             "footnote_id": "p0150_fn_004",
-            "char_offset": 30
+            "number": 4
           }
         ],
         "notes": "",
@@ -569,13 +717,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "dem Bractono desumptum, \"Habet rex in manu sua om-",
+        "text_gold": "dem Bractono desumptum, “ Habet rex in manu sua om-",
         "text_ocr_original": "dem Bractono desumptum, \"Habet rex in manu sua om-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -585,13 +742,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "nia jura quæ ad coronam et laicalem pertinent potestatem,",
         "text_ocr_original": "nia jura quæ ad coronam et laicalem pertinent potestatem,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -601,13 +767,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "et materialem gladium qui pertinet ad regni gubernaculum.",
         "text_ocr_original": "et materialem gladium qui pertinet ad regni gubernaculum."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -617,13 +792,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "Habet etiam judicium et justitiam, quæ sunt jurisdictiones;",
         "text_ocr_original": "Habet etiam judicium et justitiam, quæ sunt jurisdictiones;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -633,13 +817,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "ut ex jurisdictione sua, sicut Dei vicarius et minister",
         "text_ocr_original": "ut ex jurisdictione sua, sicut Dei vicarius et minister"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -649,13 +842,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
-        "text_gold": "unicuique tribuat quod suum fuerit.\" Et post: \"Cum sit",
+        "text_gold": "unicuique tribuat quod suum fuerit.” Et post: “ Cum sit",
         "text_ocr_original": "unicuique tribuat quod suum fuerit.\" Et post: \"Cum sit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0150_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -665,7 +867,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "Dei vicarius; jus ab injuria, et æquum ab iniquo tenetur",
@@ -699,41 +901,11 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0150",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "CAP. VI.",
+        "text_gold": "CAP. VI. ANTIQUITATES. 129",
         "text_ocr_original": "CAP. VI."
-      },
-      {
-        "line_id": "p0150_header_l0002",
-        "marker_id": "",
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0150",
-        "region": "header",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 2,
-        "text_gold": "ANTIQUITATES.",
-        "text_ocr_original": "ANTIQUITATES."
-      },
-      {
-        "line_id": "p0150_header_l0003",
-        "marker_id": "",
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0150",
-        "region": "header",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 3,
-        "text_gold": "129",
-        "text_ocr_original": "129"
       }
     ],
     "marginalia": [

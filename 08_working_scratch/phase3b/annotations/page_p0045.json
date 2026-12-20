@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "r",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'63' is as printed; 1639 ed. p.12 (PDF 41) has 62. 1687 also has 62.",
       "page_id": "p0045",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:21:51+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: header: Roman numeral restored.; fn r: '63' is as printed; 1639 ed. p.12 (PDF 41) has 62. Chapter I edition comparison 2026-12-19: fn r: 1687 also has 62.",
     "ocr_confidence_avg": 97.29,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -38,9 +42,19 @@
   "page_id": "p0045",
   "page_num": 45,
   "part": "part1",
+  "printed_page_num": "24",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -57,13 +71,22 @@
         "text_ocr_original": "Punici scriptore: quo consulatum gerente, Neronem in-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 56,
             "footnote_id": "p0045_fn_001",
-            "char_offset": 56
+            "number": 1
           }
         ],
         "notes": "",
@@ -79,6 +102,15 @@
         "text_ocr_original": "teriisse, et alii authores confirmant, et ipse Martialis signi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -95,6 +127,15 @@
         "text_ocr_original": "ficat illis de Silio versiculis :"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -111,6 +152,15 @@
         "text_ocr_original": "Postquam bis senis ingentem fascibus annum"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -127,6 +177,15 @@
         "text_ocr_original": "Rexerat, asserto qui sacer orbe fuit :"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -143,6 +202,15 @@
         "text_ocr_original": "Emeritos Musis et Phœbo tradidit annos,"
       },
       {
+        "layout": {
+          "block": "verse",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -159,6 +227,15 @@
         "text_ocr_original": "Proque suo celebrat nunc Helicona foro."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -175,6 +252,15 @@
         "text_ocr_original": "Nerone vero summam rerum obtinente (et quidem, ut"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -191,6 +277,15 @@
         "text_ocr_original": "pluribus placet, sub finem imperii illius) a Paulo illa scripta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -207,6 +302,15 @@
         "text_ocr_original": "est epistola, in qua Timotheum salutant Pudens et Linus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -223,6 +327,15 @@
         "text_ocr_original": "et Claudia. Sed de his in capite tertio iterum etiam erit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0045_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -244,7 +357,7 @@
       {
         "line_id": "p0045_header_l0001",
         "marker_id": "",
-        "notes": "",
+        "notes": "Roman numeral restored.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -253,7 +366,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "24 BRITANNICARUM ECCLESIARUM CAP. 1.",
+        "text_gold": "24 BRITANNICARUM ECCLESIARUM CAP. I.",
         "text_ocr_original": "24 BRITANNICARUM ECCLESIARUM CAP. 1."
       }
     ],

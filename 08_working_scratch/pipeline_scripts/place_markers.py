@@ -41,7 +41,7 @@ if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
 from provider_config import default_config                      # noqa: E402
-from translation_adapters import AnthropicTranslationAdapter    # noqa: E402
+from translation_adapters import AnthropicTranslationAdapter, SLIM_CLI_ARGS    # noqa: E402
 from translation_prompts import _build_marker_lookup            # noqa: E402
 from translate_segments import (                                # noqa: E402
     load_phase3b_page,
@@ -84,6 +84,86 @@ def _placement_markers(rec_markers: list[dict], lookup: dict[str, str],
     return out
 
 
+DEFAULT_PLACEMENT_MODEL = "claude-sonnet-5-5"
+# Slim CLI session args: single definition in translation_adapters (re-exported here).
+
+
+def build_batch_prompt(*, english: str, latin_with_caret: str, marker_ids: list[str]) -> str:
+    """One prompt that places ALL of a sentence's markers at once."""
+    toks = ", ".join(f"'^{m}'" for m in marker_ids)
+    return (
+        "You are inserting footnote-anchor sentinels into an English translation. "
+        f"The Latin source contains the sentinels {toks} at the exact positions where "
+        "printed superscript footnote letters attach. Insert each of these sentinels "
+        "exactly once into the English, at the position that corresponds idiomatically "
+        "to the same anchor in the Latin (immediately after the equivalent word, phrase, "
+        "or punctuation boundary), keeping them in reading order. Do NOT change any other "
+        "character of the English. Do NOT add quotation marks, code fences, or commentary. "
+        "Output exactly the English sentence with every sentinel inserted once.\n\n"
+        f"Latin (with sentinels): {latin_with_caret}\n"
+        f"English (no sentinels): {english}\n\n"
+        "English (with sentinels inserted):"
+    )
+
+
+def validate_batch_placement(response: str, *, input_english: str,
+                             marker_ids: list[str]) -> str | None:
+    """Accept only if each token appears exactly once and removing all tokens
+    reproduces the input English (modulo whitespace)."""
+    if not response:
+        return None
+    resp = response.strip()
+    stripped = resp
+    for m in marker_ids:
+        if resp.count(f"^{m}") != 1:
+            return None
+        stripped = stripped.replace(f"^{m}", "")
+    norm = lambda s: " ".join((s or "").split())  # noqa: E731
+    return resp if norm(stripped) == norm(input_english) else None
+
+
+def place_markers_batched(*, english: str, latin_with_caret: str,
+                          markers: list[dict], adapter) -> tuple[str | None, list[str], dict | None]:
+    """Single LLM call per sentence. Returns (english_or_None, warnings, usage).
+
+    On call failure or failed validation returns ``None`` for the english: the
+    caller leaves the sentence UNTOUCHED (no end-of-line fallback is written),
+    so a rerun retries it. (A written fallback caret would look "already
+    placed" to the idempotency check and never be retried.)
+    """
+    ids = [m["marker_id"] for m in markers if m.get("marker_id")]
+    warnings: list[str] = []
+    usage = None
+    placed = None
+    if adapter is not None and ids:
+        prompt = build_batch_prompt(english=english, latin_with_caret=latin_with_caret,
+                                    marker_ids=ids)
+        try:
+            raw, usage = adapter.complete_text_with_usage(prompt)
+        except Exception as exc:  # noqa: BLE001 - fallback by design
+            warnings.append(f"batch placement call failed: {exc.__class__.__name__}: "
+                            f"{str(exc)[:200]}")
+            raw = ""
+        placed = validate_batch_placement(raw, input_english=english, marker_ids=ids)
+        if placed is None and raw:
+            warnings.append("batch placement validation failed (reply altered text or "
+                            "token count wrong)")
+    return placed, warnings, usage
+
+
+MAX_CONSECUTIVE_FAILURES = 3
+DEFAULT_TIMEOUT_SECONDS = 180.0  # per call; 0/None would let a hung CLI block forever
+
+
+def _write_records(records: list[dict], path: Path) -> None:
+    """Atomic rewrite preserving record order."""
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with tmp.open("w", encoding="utf-8") as fh:
+        for rec in records:
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    tmp.replace(path)
+
+
 def build_range_lookup(part: str, page_ids: list[str]) -> dict[str, str]:
     """Range-wide footnote_id -> symbol lookup from annotation footnotes."""
     all_fns: list[dict] = []
@@ -109,6 +189,15 @@ def main(argv: list[str] | None = None) -> int:
                     help="Report which markers would be placed; no model calls, "
                          "no writes.")
     ap.add_argument("--timeout-seconds", type=float, default=None)
+    ap.add_argument("--model", default=DEFAULT_PLACEMENT_MODEL,
+                    help="Model for placement calls (default: %(default)s; "
+                         "independent of the translation provider default).")
+    ap.add_argument("--no-slim", action="store_true",
+                    help="Disable the slim CLI session (no tools/MCP/skills/settings "
+                         "sources) and use the full default session.")
+    ap.add_argument("--usage-log", type=Path, default=None,
+                    help="JSONL of per-call token usage (default: "
+                         "<segments file>.place_markers_usage.jsonl).")
     args = ap.parse_args(argv)
 
     path = ARTIFACTS_DIR / args.part / args.segments_name
@@ -135,10 +224,16 @@ def main(argv: list[str] | None = None) -> int:
     adapter: AnthropicTranslationAdapter | None = None
     if not args.dry_run:
         from dataclasses import replace
-        provider = default_config().translation_provider()
-        if args.timeout_seconds is not None:
-            provider = replace(provider, timeout_seconds=float(args.timeout_seconds))
+        provider = replace(default_config().translation_provider(), model=args.model)
+        provider = replace(provider, timeout_seconds=float(
+            args.timeout_seconds if args.timeout_seconds is not None else DEFAULT_TIMEOUT_SECONDS))
         adapter = AnthropicTranslationAdapter(provider)
+        if not args.no_slim:
+            adapter.extra_cli_args = SLIM_CLI_ARGS
+    usage_log = args.usage_log or path.with_name(path.name + ".place_markers_usage.jsonl")
+    totals = {"calls": 0, "input_tokens": 0, "output_tokens": 0,
+              "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0,
+              "total_cost_usd": 0.0}
 
     timestamp = _now_iso()
     model = adapter.provider.model if adapter else "(dry-run)"
@@ -147,6 +242,9 @@ def main(argv: list[str] | None = None) -> int:
     n_markers = 0
     n_changed = 0
     all_warnings: list[str] = []
+    failed_ids: list[str] = []
+    consecutive_failures = 0
+    aborted = False
 
     for rec in records:
         if rec.get("segment_type") == "footnote" or not in_range(rec):
@@ -163,14 +261,40 @@ def main(argv: list[str] | None = None) -> int:
         if args.dry_run:
             print(f"{rec.get('segment_id')}: would place {syms}")
             continue
-        placed, warnings = _place_markers_in_english(
+        placed, warnings, usage = place_markers_batched(
             english=eng,
             latin_with_caret=rec.get("latin_text") or "",
             markers=to_place,
             adapter=adapter,
         )
+        status = "ok" if placed is not None else "failed"
+        if usage is not None:
+            totals["calls"] += 1
+            for k in ("input_tokens", "output_tokens",
+                      "cache_creation_input_tokens", "cache_read_input_tokens"):
+                totals[k] += int(usage.get(k) or 0)
+            totals["total_cost_usd"] += float(usage.get("total_cost_usd") or 0.0)
+        # Log EVERY attempt (including failures) so cost and failures are auditable.
+        with usage_log.open("a", encoding="utf-8") as lf:
+            lf.write(json.dumps({"segment_id": rec.get("segment_id"), "model": model,
+                                 "status": status, "n_markers": len(to_place),
+                                 "warnings": warnings, "timestamp": _now_iso(),
+                                 **(usage or {})}, ensure_ascii=False) + "\n")
         for w in warnings:
-            all_warnings.append(f"{rec.get('segment_id')}: {w}")
+            msg = f"{rec.get('segment_id')}: {w}"
+            all_warnings.append(msg)
+            print(f"  WARN: {msg}", flush=True)
+        if placed is None:
+            failed_ids.append(rec.get("segment_id"))
+            consecutive_failures += 1
+            if consecutive_failures >= MAX_CONSECUTIVE_FAILURES:
+                print(f"ABORT: {consecutive_failures} consecutive failures "
+                      "(rate/usage limit or CLI problem?). Progress so far is saved; "
+                      "rerun resumes.", file=sys.stderr)
+                aborted = True
+                break
+            continue
+        consecutive_failures = 0
         if placed != eng:
             n_changed += 1
             hist = rec.setdefault("translation_history", [])
@@ -182,26 +306,27 @@ def main(argv: list[str] | None = None) -> int:
                 "english": placed,
                 "model": model,
             })
-            print(f"{rec.get('segment_id')}: placed {syms}")
+            print(f"{rec.get('segment_id')}: placed {syms}", flush=True)
+            _write_records(records, path)  # checkpoint after every sentence
 
     if args.dry_run:
         print(f"\n[dry-run] {n_markers} marker(s) across {n_records} sentence(s) "
               f"would be placed.")
         return 0
 
-    # Atomic rewrite preserving record order.
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    with tmp.open("w", encoding="utf-8") as fh:
-        for rec in records:
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    tmp.replace(path)
+    _write_records(records, path)
 
     print(f"\nPlaced {n_markers} marker(s) across {n_records} sentence(s); "
           f"{n_changed} record(s) updated.")
-    for w in all_warnings:
-        print(f"  WARN: {w}")
+    print(f"Usage ({model}): {totals['calls']} call(s), "
+          f"in={totals['input_tokens']} out={totals['output_tokens']} "
+          f"cache_create={totals['cache_creation_input_tokens']} "
+          f"cache_read={totals['cache_read_input_tokens']} "
+          f"cost=${totals['total_cost_usd']:.4f}  log: {usage_log}")
+    if failed_ids:
+        print(f"FAILED (left untouched, rerun to retry): {', '.join(failed_ids)}")
     print(f"Wrote {path}")
-    return 0
+    return 3 if aborted else (1 if failed_ids else 0)
 
 
 if __name__ == "__main__":

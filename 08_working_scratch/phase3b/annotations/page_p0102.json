@@ -9,14 +9,14 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0102",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0102_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Joh. a Leid. lib. 2. cap. 1. confer verba Hertmanni Schedelii, in sexta ætat.",
+      "text_gold": "Joh. a Leid. lib. 2. cap. 1. confer verba Hertmanni Schedelii, in sexta ætat.\nMund. f. 115. b. Col. edit.",
       "text_ocr_original": "Joh. a Leid. lib. 2. cap. 1. confer verba Hertmanni Schedelii, in sexta ætat."
     },
     {
@@ -27,7 +27,7 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0102",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
@@ -43,76 +43,22 @@
       "kind": "citation",
       "marker_id": "i",
       "marker_number": 3,
-      "notes": "",
+      "notes": "The end of this note is printed at the foot of p.103, above fn k; it had been left in the p.103 body and was joined here. The quotation from Robertus Antissiodorensis is in 1687 ed. p.32 (PDF 53) but not in the 1639 edition; the same holds for the reference to Schedel in fn g.",
       "page_id": "p0102",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0102_marginalia_l0004"
       ],
       "source_region": "marginalia",
-      "text_gold": "Naucler. volum. 2. chronograph. generat. 6. Robertus Antissiodorensis",
+      "text_gold": "Naucler. volum. 2. chronograph. generat. 6. Robertus Antissiodorensis\nmonachus fol. 39. b. “ Erant tunc in Britannia XX. et VIII. flamines, i. e. pontifices\npaganorum necnon et III. archiflamines quorum potestati cæteri judices morum\natque fanatici submitebantur.”",
       "text_ocr_original": "Naucler. volum. 2. chronograph. generat. 6. Robertus Antissiodorensis"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0102_fn_004",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 4,
-      "notes": "",
-      "page_id": "p0102",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 4,
-      "source_marginalia_line_ids": [
-        "p0102_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Mund. f. 115. b. Col. edit.",
-      "text_ocr_original": "Mund. f. 115. b. Col. edit."
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0102_fn_005",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 5,
-      "notes": "",
-      "page_id": "p0102",
-      "review_status": "draft",
-      "reviewer": "Paul Boys",
-      "seq": 5,
-      "source_marginalia_line_ids": [
-        "p0102_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "monachus fol. 39. b. \" Erant tunc in Britannia XX. et VIII. flamines, i. e. pontifices",
-      "text_ocr_original": "monachus fol. 39. b. \" Erant tunc in Britannia XX. et VIII. flamines, i. e. pontifices"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0102_fn_006",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 6,
-      "notes": "This is a signature referencing that this is volume V of Erlington and Todd translation. `G` is the gathering of pages to be bound together. `A` signifies the ending of the first set of pages to be gathered. `B` (on this page) would signifies the second set of pages to be gathered and bound together. And so on.",
-      "page_id": "p0102",
-      "review_status": "locked",
-      "reviewer": "Paul Boys",
-      "seq": 6,
-      "source_marginalia_line_ids": [
-        "p0102_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "VOL. V. G",
-      "text_ocr_original": "VOL. V. G"
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "Chapter V OCR review 2026-12-18: fn i completed from p.103; layout marked; straight quotes made curly at l.10, l.18, l.24, l.26, l.30, fn i. Chapter V edition comparison 2026-12-19: l.17: 1639 ed. p.58 (PDF 87) has only Johanne Leidensi; 'Gerbrando' is in 1687 ed. p.32 (PDF 53). fn i: The quotation from Robertus Antissiodorensis is in 1687 ed. p.32 (PDF 53) but not in the 1639 edition; the same holds for the reference to Schedel in fn g.",
     "ocr_confidence_avg": 98.54,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -122,7 +68,7 @@
     ],
     "ocr_page_summary": "Page with a header, body text with footnote markers, and three footnotes at the bottom. No catchword. Some catchword-like signature 'VOL. V.' and 'G' at the very bottom.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0102",
@@ -132,6 +78,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -141,13 +96,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "assensu et pari concordia baptizaverunt; destruentes idola,",
         "text_ocr_original": "assensu et pari concordia baptizaverunt; destruentes idola,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -157,13 +121,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "et ecclesias fideliter construentes. Quid multa? hi duo",
         "text_ocr_original": "et ecclesias fideliter construentes. Quid multa? hi duo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -173,13 +146,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "viri sincere in omnibus et per omnia Deo devoti Christi-",
         "text_ocr_original": "viri sincere in omnibus et per omnia Deo devoti Christi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -189,13 +171,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "anitatis executores effecti, constituere decreverunt per loca",
         "text_ocr_original": "anitatis executores effecti, constituere decreverunt per loca"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -205,13 +196,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "singula singulos ministros Dei omnipotentis: et ubi archifla-",
         "text_ocr_original": "singula singulos ministros Dei omnipotentis: et ubi archifla-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -221,13 +221,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "mines secundum legem Gentilium invenerunt, loco eorum",
         "text_ocr_original": "mines secundum legem Gentilium invenerunt, loco eorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -237,13 +246,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "archipræsules; similiter ubi flamines, episcopos subrogave-",
         "text_ocr_original": "archipræsules; similiter ubi flamines, episcopos subrogave-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -253,13 +271,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "runt. Fuerunt autem tunc temporis archipræsules tres,",
         "text_ocr_original": "runt. Fuerunt autem tunc temporis archipræsules tres,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -269,13 +296,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "tribus in locis famosissimis, videlicet Londini, Eboraci, et",
         "text_ocr_original": "tribus in locis famosissimis, videlicet Londini, Eboraci, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -285,13 +321,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "apud urbem legionum.\" Et hæc quidem ex nostrorum mo-",
+        "text_gold": "apud urbem legionum.” Et hæc quidem ex nostrorum mo-",
         "text_ocr_original": "apud urbem legionum.\" Et hæc quidem ex nostrorum mo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -301,13 +346,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "numentis.",
         "text_ocr_original": "numentis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -317,13 +371,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "Inter exteros primi, quod sciam, Martinus Polonus,",
         "text_ocr_original": "Inter exteros primi, quod sciam, Martinus Polonus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -333,13 +396,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "Gnesnensis archiepiscopus, et Ptolemæus Lucensis Tuscus,",
         "text_ocr_original": "Gnesnensis archiepiscopus, et Ptolemæus Lucensis Tuscus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -349,13 +421,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "qui vitas Romanorum pontificum scripserunt, Britanniæ",
         "text_ocr_original": "qui vitas Romanorum pontificum scripserunt, Britanniæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -365,13 +446,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "flamines et archiflamines in episcopos et archiepiscopos",
         "text_ocr_original": "flamines et archiflamines in episcopos et archiepiscopos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -381,35 +471,53 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "conversos fuisse tradiderunt. Martini verba, a Johanne",
         "text_ocr_original": "conversos fuisse tradiderunt. Martini verba, a Johanne"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 36,
             "footnote_id": "p0102_fn_001",
-            "char_offset": 36
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "1639 ed. p.58 (PDF 87) has only Johanne Leidensi; 'Gerbrando' is in 1687 ed. p.32 (PDF 53).",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Gerbrando Leidensi etiam in chronico Belgico usurpata,",
         "text_ocr_original": "Gerbrando Leidensi etiam in chronico Belgico usurpata,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -419,13 +527,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "sunt ista: \" Papa misit duos religiosos viros, videlicet",
+        "text_gold": "sunt ista: “ Papa misit duos religiosos viros, videlicet",
         "text_ocr_original": "sunt ista: \" Papa misit duos religiosos viros, videlicet"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -435,13 +552,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "Fuganum et Damianum: qui regem et populum baptiza-",
         "text_ocr_original": "Fuganum et Damianum: qui regem et populum baptiza-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -451,13 +577,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "runt. Erant tunc in Britannia viginti octo pontifices ido-",
         "text_ocr_original": "runt. Erant tunc in Britannia viginti octo pontifices ido-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -467,13 +602,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "lorum, quos flamines vocabant; inter quos tres archifla-",
         "text_ocr_original": "lorum, quos flamines vocabant; inter quos tres archifla-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -483,13 +627,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "mines erant. Sed prædicti sancti, de mandato apostolici,",
         "text_ocr_original": "mines erant. Sed prædicti sancti, de mandato apostolici,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -499,13 +652,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "ubi erant flamines instituerunt episcopos; ubi archiflami-",
         "text_ocr_original": "ubi erant flamines instituerunt episcopos; ubi archiflami-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -515,20 +677,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "nes, archiepiscopos.\" De eadem re Johannes Baptista Pla-",
+        "text_gold": "nes, archiepiscopos.” De eadem re Johannes Baptista Pla-",
         "text_ocr_original": "nes, archiepiscopos.\" De eadem re Johannes Baptista Pla-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 50,
             "footnote_id": "p0102_fn_002",
-            "char_offset": 50
+            "number": 2
           }
         ],
         "notes": "",
@@ -537,13 +708,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "tina, et eum secutus Jacobus Philippus Bergomensis, ita",
         "text_ocr_original": "tina, et eum secutus Jacobus Philippus Bergomensis, ita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -553,13 +733,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
-        "text_gold": "scribit. \" Erant tum in Britannia pontifices quinque et",
+        "text_gold": "scribit. “ Erant tum in Britannia pontifices quinque et",
         "text_ocr_original": "scribit. \" Erant tum in Britannia pontifices quinque et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -569,13 +758,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "viginti, quos flamines vocabant. Inter hos autem tres",
         "text_ocr_original": "viginti, quos flamines vocabant. Inter hos autem tres"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -585,13 +783,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "archiflamines habebantur; quorum in loco archiepiscopi",
         "text_ocr_original": "archiflamines habebantur; quorum in loco archiepiscopi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -601,13 +808,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "tres constituti sunt, ut Ptolemæus ait. Protoflaminum",
         "text_ocr_original": "tres constituti sunt, ut Ptolemæus ait. Protoflaminum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -617,13 +833,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
-        "text_gold": "vero loco primitiva ecclesia patriarchas instituit.\" Ubi si",
+        "text_gold": "vero loco primitiva ecclesia patriarchas instituit.” Ubi si",
         "text_ocr_original": "vero loco primitiva ecclesia patriarchas instituit.\" Ubi si"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -633,13 +858,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "tres archiflamines in numero reliquorum pontificum recen-",
         "text_ocr_original": "tres archiflamines in numero reliquorum pontificum recen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -649,13 +883,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "seantur, viginti et octo potius flamines cum Martino nume-",
         "text_ocr_original": "seantur, viginti et octo potius flamines cum Martino nume-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -665,20 +908,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "randi fuerint, quam viginti et quinque cum Platina: quod",
         "text_ocr_original": "randi fuerint, quam viginti et quinque cum Platina: quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0102_body_l0034",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 26,
             "footnote_id": "p0102_fn_003",
-            "char_offset": 26
+            "number": 3
           }
         ],
         "notes": "",
@@ -687,14 +939,27 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "clarius a Johanne Nauclero expressum est, illis verbis:",
         "text_ocr_original": "clarius a Johanne Nauclero expressum est, illis verbis:"
       }
     ],
-    "catchword": [],
+    "catchword": [
+      {
+        "line_id": "p0102_catchword_l0001",
+        "marker_id": "",
+        "notes": "This is a signature referencing that this is volume V of Erlington and Todd translation. `G` is the gathering of pages to be bound together. `A` signifies the ending of the first set of pages to be gathered. `B` signifies the second set of pages to be gathered and bound together. And so on.",
+        "page_id": "p0102",
+        "region": "catchword",
+        "review_status": "locked",
+        "reviewer": "Paul Boys",
+        "seq": 1,
+        "text_gold": "VOL. V. G",
+        "text_ocr_original": ""
+      }
+    ],
     "header": [
       {
         "line_id": "p0102_header_l0001",
@@ -705,7 +970,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0102",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. V. ANTIQUITATES. 81",

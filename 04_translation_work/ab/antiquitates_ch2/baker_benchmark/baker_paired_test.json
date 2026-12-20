@@ -1,0 +1,16 @@
+{
+  "note": "Paired statistical test for the Fable-5 vs Opus-4.8 Baker-COMET comparison cited in whitepaper §7.3 (replaces the earlier bare 'statistical tie' claim). Computed from the per-unit COMET scores in baker_scores_fable-5.jsonl and baker_scores_opus-4-8.jsonl (n=58 aligned ch2 units). Paired t via normal approx; Wilcoxon signed-rank via normal approx with tie-averaged ranks.",
+  "n_paired_units": 58,
+  "fable5_system_comet": 0.7578,
+  "opus48_system_comet": 0.7565,
+  "mean_delta_fable_minus_opus": 0.0013,
+  "stdev_of_per_unit_deltas": 0.0172,
+  "per_unit_score_stdev": 0.0743,
+  "delta_vs_score_stdev_ratio": "about 60x smaller (0.074 / 0.0013 = 57)",
+  "per_unit_wins": {"fable": 20, "opus": 14, "ties": 24},
+  "paired_t": 0.598,
+  "paired_t_p_two_tailed": 0.55,
+  "wilcoxon_signed_rank_z": -1.012,
+  "wilcoxon_p_two_tailed": 0.31,
+  "conclusion": "The two systems are not statistically distinguishable on this benchmark (neither test rejects at conventional levels)."
+}

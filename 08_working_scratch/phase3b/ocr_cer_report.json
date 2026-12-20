@@ -1,0 +1,55 @@
+{
+  "n_pages": 552,
+  "method": {
+    "definition": "CER = sum(Levenshtein(hyp,ref)) / sum(len(ref)), micro-averaged",
+    "edit_distance": "uniform-cost Levenshtein (rapidfuzz.distance.Levenshtein)",
+    "unicode": "NFC on both sides; no case-fold, no whitespace collapse",
+    "reference": "human-locked text_gold; hypothesis raw text_ocr_original; review_status==locked only"
+  },
+  "regions": {
+    "body": {
+      "region": "body",
+      "basis": "gold (line-to-line)",
+      "n_lines": 2252,
+      "n_ref_chars": 117824,
+      "total_edits": 149,
+      "cer": 0.001265,
+      "char_accuracy": 0.998735,
+      "n_exact": 2200,
+      "exact_rate": 0.976909
+    },
+    "header": {
+      "region": "header",
+      "basis": "gold (line-to-line)",
+      "n_lines": 69,
+      "n_ref_chars": 1943,
+      "total_edits": 114,
+      "cer": 0.058672,
+      "char_accuracy": 0.941328,
+      "n_exact": 63,
+      "exact_rate": 0.913043
+    },
+    "footnote_naive": {
+      "region": "footnote",
+      "basis": "gold merged (naive whole-note)",
+      "n_lines": 222,
+      "n_ref_chars": 15051,
+      "total_edits": 5764,
+      "cer": 0.382965,
+      "char_accuracy": 0.617035,
+      "n_exact": 153,
+      "exact_rate": 0.689189
+    },
+    "footnote_prefix_aligned": {
+      "region": "footnote",
+      "basis": "prefix-aligned (hyp vs gold[:len(hyp)])",
+      "n_lines": 215,
+      "n_ref_chars": 9526,
+      "total_edits": 239,
+      "cer": 0.025089,
+      "char_accuracy": 0.974911,
+      "n_exact": 192,
+      "exact_rate": 0.893023
+    }
+  }
+}

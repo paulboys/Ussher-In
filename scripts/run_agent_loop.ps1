@@ -76,8 +76,8 @@ After edits, summarize what changed in .agent/run_$runId/fix_summary.md
         claude -p $prompt --dangerously-skip-permissions | Out-File -FilePath (Join-Path $sessionDir "claude_output.txt") -Encoding utf8
     }
 
-    & "C:/Users/User/miniforge3/python.exe" -m pytest 08_working_scratch/tests -q
-    & "C:/Users/User/miniforge3/python.exe" -m mypy 08_working_scratch/pipeline_scripts 08_working_scratch/phase3b/scripts --ignore-missing-imports
+    & $(if ($env:USSHERIN_PYTHON) { $env:USSHERIN_PYTHON } else { "python" }) -m pytest 08_working_scratch/tests -q
+    & $(if ($env:USSHERIN_PYTHON) { $env:USSHERIN_PYTHON } else { "python" }) -m mypy 08_working_scratch/pipeline_scripts 08_working_scratch/phase3b/scripts --ignore-missing-imports
 
     if ($LASTEXITCODE -eq 0) {
         break

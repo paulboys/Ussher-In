@@ -1,0 +1,154 @@
+{
+ "seg_p0037_fn_001": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0034_s0002": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0037_fn_002": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0044_fn_003": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": true
+ },
+ "seg_p0039_s0002": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": true
+ },
+ "seg_p0042_s0001": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0035_s0003": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0035_fn_001": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0041_s0001": {
+  "gemini_score": 98.0,
+  "gemini_n_issues": 1,
+  "gemini_issues": [
+   {
+    "severity": "minor",
+    "dimension": "Accuracy",
+    "error_type": "Mistranslation",
+    "span": "in them",
+    "description": "The Latin 'in ea' (and Greek 'ἐν αὐτῇ') is singular, likely referring back to the region ('regionem' / 'χώραν'), whereas the translation uses the plural 'in them', incorrectly agreeing with 'churches'."
+   }
+  ],
+  "has_greek": true
+ },
+ "seg_p0036_s0003": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": true
+ },
+ "seg_p0032_s0001": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0034_fn_002": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0043_s0008": {
+  "gemini_score": 85.0,
+  "gemini_n_issues": 1,
+  "gemini_issues": [
+   {
+    "severity": "minor",
+    "dimension": "Accuracy",
+    "error_type": "Mistranslation",
+    "span": "grown old to her husband, then likewise not seem an old woman",
+    "description": "The dative 'marito' should construe with 'videatur' ('not seem an old woman to her husband'), rather than with 'cum fuerit' ('grown old to her husband')."
+   }
+  ],
+  "has_greek": false
+ },
+ "seg_p0042_s0002": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0035_s0001": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0041_fn_002": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": true
+ },
+ "seg_p0042_s0004": {
+  "gemini_score": 100.0,
+  "gemini_n_issues": 0,
+  "gemini_issues": [],
+  "has_greek": false
+ },
+ "seg_p0041_fn_003": {
+  "gemini_score": 85.0,
+  "gemini_n_issues": 1,
+  "gemini_issues": [
+   {
+    "severity": "major",
+    "dimension": "Accuracy",
+    "error_type": "Omission",
+    "span": "[Having become a herald in the East and in the West, he won the illustrious renown of his faith, instructing the whole world in righteousness; and coming to the limits of the West and bearing witness before the rulers, he thus departed from the world].",
+    "description": "The translation provides an English rendering of the Greek in brackets, but completely omits Ussher's own Latin translation of the quote ('In oriente ac occidente verbi præco factus... sic e mundo migravit') which is present in the source text."
+   }
+  ],
+  "has_greek": true
+ },
+ "_order": [
+  "seg_p0037_fn_001",
+  "seg_p0034_s0002",
+  "seg_p0037_fn_002",
+  "seg_p0044_fn_003",
+  "seg_p0039_s0002",
+  "seg_p0042_s0001",
+  "seg_p0035_s0003",
+  "seg_p0035_fn_001",
+  "seg_p0041_s0001",
+  "seg_p0036_s0003",
+  "seg_p0032_s0001",
+  "seg_p0034_fn_002",
+  "seg_p0043_s0008",
+  "seg_p0042_s0002",
+  "seg_p0035_s0001",
+  "seg_p0041_fn_002",
+  "seg_p0042_s0004",
+  "seg_p0041_fn_003"
+ ]
+}

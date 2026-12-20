@@ -9,15 +9,16 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0133",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
-        "p0133_marginalia_l0001"
+        "p0133_marginalia_l0001",
+        "p0133_marginalia_l0002"
       ],
       "source_region": "marginalia",
-      "text_gold": "Jo. Balæ. centur. 1. ſcript. Britann. cap. 59. et eum ſecutus Jo. Pitſius,",
-      "text_ocr_original": "Jo. Balæ. centur. 1. ſcript. Britann. cap. 59. et eum ſecutus Jo. Pitſius,",
-      "reviewer": "Paul Boys"
+      "text_gold": "Jo. Balæ. centur. 1. script. Britann. cap. 59. et eum secutus Jo. Pitsius,\nnum. 52.",
+      "text_ocr_original": "Jo. Balæ. centur. 1. script. Britann. cap. 59. et eum secutus Jo. Pitsius,\nnum. 52."
     },
     {
       "body_line_id": "p0133_body_l0002",
@@ -27,15 +28,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0133",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0133_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Vit. Dubricii, in regeſto Landavenſi.",
-      "text_ocr_original": "Vit. Dubricii, in regeſto Landavenſi.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Vit. Dubricii, in regesto Landavensi.",
+      "text_ocr_original": "Vit. Dubricii, in regesto Landavensi."
     },
     {
       "body_line_id": "p0133_body_l0004",
@@ -45,15 +46,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0133",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0133_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Menai.",
-      "text_ocr_original": "Menai.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Menai."
     },
     {
       "body_line_id": "p0133_body_l0011",
@@ -63,15 +64,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0133",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0133_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Pag. 98.",
-      "text_ocr_original": "Pag. 98.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Pag. 98."
     },
     {
       "body_line_id": "p0133_body_l0027",
@@ -81,15 +82,15 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0133",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0133_marginalia_l0006"
       ],
       "source_region": "marginalia",
-      "text_gold": "Bed. lib. 2. hiſt. eccles. cap. 2.",
-      "text_ocr_original": "Bed. lib. 2. hiſt. eccles. cap. 2.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Bed. lib. 2. hist. eccles. cap. 2.",
+      "text_ocr_original": "Bed. lib. 2. hist. eccles. cap. 2."
     },
     {
       "body_line_id": "p0133_body_l0029",
@@ -99,633 +100,922 @@
       "marker_number": 6,
       "notes": "",
       "page_id": "p0133",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0133_marginalia_l0007"
       ],
       "source_region": "marginalia",
       "text_gold": "Galfrid. Monemuth lib. 11. cap. 12. edit. Heidelberg.",
-      "text_ocr_original": "Galfrid. Monemuth lib. 11. cap. 12. edit. Heidelberg.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0133_fn_007",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 7,
-      "notes": "",
-      "page_id": "p0133",
-      "review_status": "draft",
-      "seq": 7,
-      "source_marginalia_line_ids": [
-        "p0133_marginalia_l0002"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "num. 52.",
-      "text_ocr_original": "num. 52.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Galfrid. Monemuth lib. 11. cap. 12. edit. Heidelberg."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
-    "ocr_confidence_avg": 100,
-    "ocr_confidence_min": 100,
+    "notes": "Chapter V edition comparison 2026-12-19: l.2: As in 1687 ed. p.47 (PDF 68). 1639 ed. p.88 (PDF 117) has 'in novâ civitate Bangor ... à Mailgone rege erectâ': Daniel's see is in the city that Maelgwn had founded. l.10: 'Cambrensium' is in 1687 ed. p.47 (PDF 68) but not in 1639 ed. p.88 (PDF 117), which has 'Britonum omnium Monarcha'. l.29: 1639 ed. p.89 (PDF 118) begins the quotation earlier: 'In parte Britonum adhuc vigebat Christianitas; quæ à tempore Eleutherii Papæ habita, nunquam inter eos defecerat.' Not in 1687 ed. p.47 (PDF 68) or Elrington.",
+    "ocr_confidence_avg": 95.12,
+    "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
     "ocr_lang": [
       "lat",
       "grc"
     ],
-    "ocr_page_summary": "Standard early-modern page with footnotes at the bottom.",
+    "ocr_page_summary": "Single column of text with header and footnotes at the bottom, printed in two footnote columns. Several superscript anchor letters in text.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0133",
   "page_num": 133,
   "part": "part1",
+  "printed_page_num": "112",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0001",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "tigernum Glaſcuenſem, Aſaphi magiſtrum: Bangorenſes",
-        "text_ocr_original": "tigernum Glaſcuenſem, Aſaphi magiſtrum: Bangorenſes"
+        "text_gold": "tigernum Glascuensem, Asaphi magistrum: Bangorenses",
+        "text_ocr_original": "tigernum Glascuensem, Asaphi magistrum: Bangorenses"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 16,
             "footnote_id": "p0133_fn_001",
-            "char_offset": 16
+            "number": 1
           },
           {
-            "number": 2,
+            "char_offset": 28,
             "footnote_id": "p0133_fn_002",
-            "char_offset": 28
+            "number": 2
           }
         ],
-        "notes": "",
-        "ocr_confidence": 1,
+        "notes": "As in 1687 ed. p.47 (PDF 68). 1639 ed. p.88 (PDF 117) has 'in novâ civitate Bangor ... à Mailgone rege erectâ': Daniel's see is in the city that Maelgwn had founded.",
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
-        "text_gold": "denique Danielem, a Dubricio conſecratum, eo in loco,",
-        "text_ocr_original": "denique Danielem, a Dubricio conſecratum, eo in loco,"
+        "text_gold": "denique Danielem, a Dubricio consecratum, eo in loco,",
+        "text_ocr_original": "denique Danielem, a Dubricio consecratum, eo in loco,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0003",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "in quo poſtea nova civitas Bangor, ſuper fluvium Mea-",
-        "text_ocr_original": "in quo poſtea nova civitas Bangor, ſuper fluvium Mea-"
+        "text_gold": "in quo postea nova civitas Bangor, super fluvium Mea-",
+        "text_ocr_original": "in quo postea nova civitas Bangor, super fluvium Mea-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 4,
             "footnote_id": "p0133_fn_003",
-            "char_offset": 4
+            "number": 3
           }
         ],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "nath, ut ſcribit Roſſus Warwicenſis, a Mailgone rege eſt",
-        "text_ocr_original": "nath, ut ſcribit Roſſus Warwicenſis, a Mailgone rege eſt"
+        "text_gold": "nath, ut scribit Rossus Warwicensis, a Mailgone rege est",
+        "text_ocr_original": "nath, ut scribit Rossus Warwicensis, a Mailgone rege est"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0005",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "erecta: qui in vita S. Paterni (a quo ſub idem quoque",
-        "text_ocr_original": "erecta: qui in vita S. Paterni (a quo ſub idem quoque"
+        "text_gold": "erecta: qui in vita S. Paterni (a quo sub idem quoque",
+        "text_ocr_original": "erecta: qui in vita S. Paterni (a quo sub idem quoque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0006",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "tempus Paternenſis in Ceretica epiſcopatus duxit origi-",
-        "text_ocr_original": "tempus Paternenſis in Ceretica epiſcopatus duxit origi-"
+        "text_gold": "tempus Paternensis in Ceretica episcopatus duxit origi-",
+        "text_ocr_original": "tempus Paternensis in Ceretica episcopatus duxit origi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0007",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
-        "text_gold": "nem) Mailgunus rex Borealium Britonum appellatur, poſt-",
-        "text_ocr_original": "nem) Mailgunus rex Borealium Britonum appellatur, poſt-"
+        "text_gold": "nem) Mailgunus rex Borealium Britonum appellatur, post-",
+        "text_ocr_original": "nem) Mailgunus rex Borealium Britonum appellatur, post-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0008",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
-        "text_gold": "eaque, juxta Galfridi quidem Monemuthenſis rationes,",
-        "text_ocr_original": "eaque, juxta Galfridi quidem Monemuthenſis rationes,"
+        "text_gold": "eaque, juxta Galfridi quidem Monemuthensis rationes,",
+        "text_ocr_original": "eaque, juxta Galfridi quidem Monemuthensis rationes,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0009",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
-        "text_gold": "circa annum DLI. juxta Matthæum vero Weſtmonaſteri-",
-        "text_ocr_original": "circa annum DLI. juxta Matthæum vero Weſtmonaſteri-"
+        "text_gold": "circa annum DLI. juxta Matthæum vero Westmonasteri-",
+        "text_ocr_original": "circa annum DLI. juxta Matthæum vero Westmonasteri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0010",
         "marker_id": "",
         "markers": [],
-        "notes": "",
-        "ocr_confidence": 1,
+        "notes": "'Cambrensium' is in 1687 ed. p.47 (PDF 68) but not in 1639 ed. p.88 (PDF 117), which has 'Britonum omnium Monarcha'.",
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
-        "text_gold": "enſem, anno DLXXXI. Britonum Cambrenſium omnium",
-        "text_ocr_original": "enſem, anno DLXXXI. Britonum Cambrenſium omnium"
+        "text_gold": "ensem, anno DLXXXI. Britonum Cambrensium omnium",
+        "text_ocr_original": "ensem, anno DLXXXI. Britonum Cambrensium omnium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 55,
             "footnote_id": "p0133_fn_004",
-            "char_offset": 55
+            "number": 4
           }
         ],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "monarcha electus fuiſſe dicitur: de qua electione ſupra",
-        "text_ocr_original": "monarcha electus fuiſſe dicitur: de qua electione ſupra"
+        "text_gold": "monarcha electus fuisse dicitur: de qua electione supra",
+        "text_ocr_original": "monarcha electus fuisse dicitur: de qua electione supra"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0012",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "libri Britannici verba produximus. Sub Davide vero",
         "text_ocr_original": "libri Britannici verba produximus. Sub Davide vero"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0013",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "epiſcopos fuiſſe ſeptem, Glaſtonienſium antiquitatum",
-        "text_ocr_original": "epiſcopos fuiſſe ſeptem, Glaſtonienſium antiquitatum"
+        "text_gold": "episcopos fuisse septem, Glastoniensium antiquitatum",
+        "text_ocr_original": "episcopos fuisse septem, Glastoniensium antiquitatum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0014",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
-        "text_gold": "ſcriptores referunt. Inter quos præcipuus Guilielmus",
-        "text_ocr_original": "ſcriptores referunt. Inter quos præcipuus Guilielmus"
+        "text_gold": "scriptores referunt. Inter quos præcipuus Guilielmus",
+        "text_ocr_original": "scriptores referunt. Inter quos præcipuus Guilielmus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0015",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "Malmesburienſis “magnum illum Davidem Menevenſium",
-        "text_ocr_original": "Malmesburienſis “magnum illum Davidem Menevenſium"
+        "text_gold": "Malmesburiensis “ magnum illum Davidem Menevensium",
+        "text_ocr_original": "Malmesburiensis “ magnum illum Davidem Menevensium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0016",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "archiepiscopum, Glaſtonienſis eccleſiæ dedicationi inten-",
-        "text_ocr_original": "archiepiscopum, Glaſtonienſis eccleſiæ dedicationi inten-"
+        "text_gold": "archiepiscopum, Glastoniensis ecclesiæ dedicationi inten-",
+        "text_ocr_original": "archiepiscopum, Glastoniensis ecclesiæ dedicationi inten-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0017",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "dentem, cum epiſcopis ſeptem, quorum primas erat, ad",
-        "text_ocr_original": "dentem, cum epiſcopis ſeptem, quorum primas erat, ad"
+        "text_gold": "dentem, cum episcopis septem, quorum primas erat, ad",
+        "text_ocr_original": "dentem, cum episcopis septem, quorum primas erat, ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0018",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "locum veniſſe” narrat. Glaſtonienſis etiam tabula ſimi-",
-        "text_ocr_original": "locum veniſſe” narrat. Glaſtonienſis etiam tabula ſimi-"
+        "text_gold": "locum venisse” narrat. Glastoniensis etiam tabula simi-",
+        "text_ocr_original": "locum venisse” narrat. Glastoniensis etiam tabula simi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0019",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
-        "text_gold": "liter: “Anno Domini DLXV. ſanctus David archiepiſ-",
-        "text_ocr_original": "liter: “Anno Domini DLXV. ſanctus David archiepiſ-"
+        "text_gold": "liter: “ Anno Domini DLXV. sanctus David archiepis-",
+        "text_ocr_original": "liter: “ Anno Domini DLXV. sanctus David archiepis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0020",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "copus Menevenſis, cum ſeptem epiſcopis ſuffraganeis ſuis,",
-        "text_ocr_original": "copus Menevenſis, cum ſeptem epiſcopis ſuffraganeis ſuis,"
+        "text_gold": "copus Menevensis, cum septem episcopis suffraganeis suis,",
+        "text_ocr_original": "copus Menevensis, cum septem episcopis suffraganeis suis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0021",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
-        "text_gold": "Glaſtoniam venit ad eccleſiam beatæ virginis dedican-",
-        "text_ocr_original": "Glaſtoniam venit ad eccleſiam beatæ virginis dedican-"
+        "text_gold": "Glastoniam venit ad ecclesiam beatæ virginis dedican-",
+        "text_ocr_original": "Glastoniam venit ad ecclesiam beatæ virginis dedican-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0022",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
-        "text_gold": "dam;” et alter ille de quo diximus, Glaſtonienſis chrono-",
-        "text_ocr_original": "dam;” et alter ille de quo diximus, Glaſtonienſis chrono-"
+        "text_gold": "dam;” et alter ille de quo diximus, Glastoniensis chrono-",
+        "text_ocr_original": "dam;” et alter ille de quo diximus, Glastoniensis chrono-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0023",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
-        "text_gold": "graphus: “Anno DLXVI. ſanctus David, Legionum ar-",
-        "text_ocr_original": "graphus: “Anno DLXVI. ſanctus David, Legionum ar-"
+        "text_gold": "graphus: “ Anno DLXVI. sanctus David, Legionum ar-",
+        "text_ocr_original": "graphus: “ Anno DLXVI. sanctus David, Legionum ar-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0024",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "chiepiſcopus, cum ſeptem epiſcopis, quorum ipſe primas",
-        "text_ocr_original": "chiepiſcopus, cum ſeptem epiſcopis, quorum ipſe primas"
+        "text_gold": "chiepiscopus, cum septem episcopis, quorum ipse primas",
+        "text_ocr_original": "chiepiscopus, cum septem episcopis, quorum ipse primas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0025",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "erat, venit Glaſtoniam, et vetuſtam eccleſiam in honore",
-        "text_ocr_original": "erat, venit Glaſtoniam, et vetuſtam eccleſiam in honore"
+        "text_gold": "erat, venit Glastoniam, et vetustam ecclesiam in honore",
+        "text_ocr_original": "erat, venit Glastoniam, et vetustam ecclesiam in honore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0026",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
-        "text_gold": "ſanctæ Mariæ dedicare diſposuit.”",
-        "text_ocr_original": "ſanctæ Mariæ dedicare diſposuit.”"
+        "text_gold": "sanctæ Mariæ dedicare disposuit.”",
+        "text_ocr_original": "sanctæ Mariæ dedicare disposuit.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 20,
             "footnote_id": "p0133_fn_005",
-            "char_offset": 20
+            "number": 5
           }
         ],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "Poſtea quoque ſeptem Britonum epiſcopos ad ſyno-",
-        "text_ocr_original": "Poſtea quoque ſeptem Britonum epiſcopos ad ſyno-"
+        "text_gold": "Postea quoque septem Britonum episcopos ad syno-",
+        "text_ocr_original": "Postea quoque septem Britonum episcopos ad syno-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0028",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
-        "text_gold": "dum, cui Auguſtinus Gregorii I. legatus intererat, veniſſe",
-        "text_ocr_original": "dum, cui Auguſtinus Gregorii I. legatus intererat, veniſſe"
+        "text_gold": "dum, cui Augustinus Gregorii I. legatus intererat, venisse",
+        "text_ocr_original": "dum, cui Augustinus Gregorii I. legatus intererat, venisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 51,
             "footnote_id": "p0133_fn_006",
-            "char_offset": 50
+            "number": 6
           }
         ],
-        "notes": "",
-        "ocr_confidence": 1,
+        "notes": "1639 ed. p.89 (PDF 118) begins the quotation earlier: 'In parte Britonum adhuc vigebat Christianitas; quæ à tempore Eleutherii Papæ habita, nunquam inter eos defecerat.' Not in 1687 ed. p.47 (PDF 68) or Elrington.",
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
-        "text_gold": "refert Beda: de quo hiſtoria Britannica: “Poſtquam",
-        "text_ocr_original": "refert Beda: de quo hiſtoria Britannica: “Poſtquam"
+        "text_gold": "refert Beda: de quo historia Britannica: “ Postquam",
+        "text_ocr_original": "refert Beda: de quo historia Britannica: “ Postquam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0030",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
-        "text_gold": "autem venit Auguſtinus, invenit in eorum provincia ſeptem",
-        "text_ocr_original": "autem venit Auguſtinus, invenit in eorum provincia ſeptem"
+        "text_gold": "autem venit Augustinus, invenit in eorum provincia septem",
+        "text_ocr_original": "autem venit Augustinus, invenit in eorum provincia septem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0031",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
-        "text_gold": "epiſcopatus et archiepiſcopatum religioſiſſimis præſulibus",
-        "text_ocr_original": "epiſcopatus et archiepiſcopatum religioſiſſimis præſulibus"
+        "text_gold": "episcopatus et archiepiscopatum religiosissimis præsulibus",
+        "text_ocr_original": "episcopatus et archiepiscopatum religiosissimis præsulibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0032",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "munitos, et abbatias complures, in quibus grex Domini",
         "text_ocr_original": "munitos, et abbatias complures, in quibus grex Domini"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0033",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
-        "text_gold": "rectum ordinem tenebat.” Quem archiepiſcopatum idem",
-        "text_ocr_original": "rectum ordinem tenebat.” Quem archiepiſcopatum idem"
+        "text_gold": "rectum ordinem tenebat.” Quem archiepiscopatum idem",
+        "text_ocr_original": "rectum ordinem tenebat.” Quem archiepiscopatum idem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0133_body_l0034",
         "marker_id": "",
         "markers": [],
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
-        "text_gold": "ipſe David eouſque retinere potuerit; ſi id admitteretur",
-        "text_ocr_original": "ipſe David eouſque retinere potuerit; ſi id admitteretur"
+        "text_gold": "ipse David eousque retinere potuerit; si id admitteretur",
+        "text_ocr_original": "ipse David eousque retinere potuerit; si id admitteretur"
       }
     ],
     "catchword": [],
@@ -739,7 +1029,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "112 BRITANNICARUM ECCLESIARUM CAP. V.",
@@ -751,7 +1041,7 @@
         "line_id": "p0133_marginalia_l0001",
         "marker_id": "h",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -759,14 +1049,14 @@
         "review_status": "draft",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "Jo. Balæ. centur. 1. ſcript. Britann. cap. 59. et eum ſecutus Jo. Pitſius,",
-        "text_ocr_original": "Jo. Balæ. centur. 1. ſcript. Britann. cap. 59. et eum ſecutus Jo. Pitſius,"
+        "text_gold": "Jo. Balæ. centur. 1. script. Britann. cap. 59. et eum secutus Jo. Pitsius,",
+        "text_ocr_original": "Jo. Balæ. centur. 1. script. Britann. cap. 59. et eum secutus Jo. Pitsius,"
       },
       {
         "line_id": "p0133_marginalia_l0002",
         "marker_id": "",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -781,7 +1071,7 @@
         "line_id": "p0133_marginalia_l0003",
         "marker_id": "i",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -789,14 +1079,14 @@
         "review_status": "draft",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "Vit. Dubricii, in regeſto Landavenſi.",
-        "text_ocr_original": "Vit. Dubricii, in regeſto Landavenſi."
+        "text_gold": "Vit. Dubricii, in regesto Landavensi.",
+        "text_ocr_original": "Vit. Dubricii, in regesto Landavensi."
       },
       {
         "line_id": "p0133_marginalia_l0004",
         "marker_id": "k",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -811,7 +1101,7 @@
         "line_id": "p0133_marginalia_l0005",
         "marker_id": "l",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -826,7 +1116,7 @@
         "line_id": "p0133_marginalia_l0006",
         "marker_id": "m",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -834,14 +1124,14 @@
         "review_status": "draft",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "Bed. lib. 2. hiſt. eccles. cap. 2.",
-        "text_ocr_original": "Bed. lib. 2. hiſt. eccles. cap. 2."
+        "text_gold": "Bed. lib. 2. hist. eccles. cap. 2.",
+        "text_ocr_original": "Bed. lib. 2. hist. eccles. cap. 2."
       },
       {
         "line_id": "p0133_marginalia_l0007",
         "marker_id": "n",
         "notes": "",
-        "ocr_confidence": 1,
+        "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0133",
@@ -854,6 +1144,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "112"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

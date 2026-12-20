@@ -61,12 +61,13 @@ The two volumes were read at source (page images) on 27 November 2026.
 | Made from the 1639 edition. Evidence: it reads "S. Abban" where the 1687 London edition and Elrington have *Albani* (Elrington vol. vi, p. 348, l. 3) | Arterus 1859b | 1859 writer's inference ("I am convinced") |
 | Date: "if not to Ussher's time, to a period very little later" | Arterus 1859a | Judgement from language and handwriting |
 | Date: "probably about the time that Stillingfleet's *Origines Britannicae* appeared (Lond. 1685)" | Arterus 1859b | Conjecture |
-| "May be in the hand of William Domville" | Annotation by William O'Sullivan on the front flyleaf, reported by the catalogue (comparing TCD MS 888/1, no. 8) | Tentative attribution |
+| "May be in the hand of William Domville" | Annotation by William O'Sullivan on the front flyleaf, reported by the catalogue (comparing TCD MS 888/1, no. 8). The Library confirms the attribution was made by O'Sullivan, former Keeper of Manuscripts, and holds no further information on it (TCD Library, email, December 2026) | Tentative attribution |
 | "The version is exact, but often too literal to be intelligible without reference to the original"; "the poetical quotations are almost all rendered metrically" | Arterus 1859a | 1859 writer's assessment |
 | Errors and variants in proper names, e.g. *Josephus Exoniensis* as "Joseph of Oxford", *Wigorniensis* as "of Winchester", and *juxta urbem Pontanam* as "near the city Pontana" rather than Drogheda | Arterus 1859a | 1859 writer's assessment, with examples |
 | Unpublished. Arterus calls it an "inedited version" and says "no one had ventured on publishing it in English" and "as yet we have neither a translation, nor a good edition of the Latin" | Arterus 1859a, 1859b | True as of 1859 |
 | "An unpublished, and the only known translation of that work"; "about four-fifths of the work complete in translation" | Bookseller's label on the front end leaf, reported by the catalogue (label date unclear) | Sales description |
 | Not digitised; no options for virtual viewing | TCD Library, 26 November 2026 | Current access |
+| Selected pages can be ordered for digitisation through the Library's Digital Collections department, which quotes fees and turnaround | TCD Library, email, December 2026 | Current access |
 
 ### Coverage, mapped to this repository
 
@@ -109,7 +110,8 @@ The two volumes were read at source (page images) on 27 November 2026.
   describes the missing parts as having "perished", and the page numbering
   begins at 162. Both suggest a lost opening section, but that is an
   inference, not something the sources state.
-- **Hand and date:** the hand (Domville is tentative) and a firmer date.
+- **Hand and date:** the hand and a firmer date. Domville is O'Sullivan's
+  tentative attribution, and the Library has no further information on it.
 
 ## What this changes in this repository
 
@@ -158,6 +160,7 @@ This project hasn't checked it against the 1639 and 1687 printings.
 |---|---|---|---|
 | 2026-11-26 | TCD Library, Manuscripts & Archives (enquiry) | MS 1185 | Catalogue description received; not digitised |
 | 2026-11-27 | *Notes and Queries*, 2nd ser., vols. 7–8 (page images) | Articles cited by the catalogue | MS 1185 described (Arterus 1859a, 1859b) |
+| by 2026-12-03 | TCD Library, Manuscripts & Archives (follow-up enquiry) | MS 1185: imaging, hand attribution, citation | Selected pages can be ordered through Digital Collections. The hand attribution is O'Sullivan's; no further information held. The citation form used here is acceptable |
 | 2026-11-28 | WorldCat | Title *Britannicarum ecclesiarum antiquitates*; language: English | No English translation found |
 | 2026-11-28 | Jisc Library Hub Discover | Same | No English translation found |
 | 2026-11-28 | HathiTrust catalogue | Same | No English translation found |

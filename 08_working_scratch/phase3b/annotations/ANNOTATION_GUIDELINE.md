@@ -51,34 +51,20 @@ Use `--force` only when you intentionally want to replace existing annotation JS
 - Record explicit link `marker_id -> footnote_id`.
 - If uncertain, set `marker_uncertain=true` and note alternatives.
 
-## Footnote format (plain language)
+## Footnote conventions (1847 edition)
 
-Use this simple pattern in `text_gold` for each footnote line:
-
-`[fnNN|marker] footnote text`
-
-Meaning:
-- `fnNN` = footnote number on that page (`fn01`, `fn02`, etc.).
-- `marker` = the printed note marker (`a`, `4`, `*`, `ᵈ`, etc.).
-- After the bracket, copy the footnote text as printed.
-
-Examples:
-- `[fn01|4] Bradwardin. Praefat. in libros de causa Dei contra Pelag.`
-- `[fn02|a] Act. cap. 17. ver. 30.`
-- `[fn03|?] Camden. Britann. pag. 47.`
-
-Use `?` when you cannot confidently read the marker yet.
-
-### Marker fields (save-safe rule)
-
-To avoid validation errors in the current UI/backend:
-- Put the real link on the **body** line that contains the marker.
-- On the body line:
-	- `contains_marker=true`
-	- `marker_id=<printed marker>`
-	- `marker_link_target=<matching footnote line_id>`
-- Keep the visible marker in footnotes inside `text_gold` (the `[fnNN|marker]` part).
-- If a footnote line causes marker-field validation errors, leave footnote `marker_id` and `marker_link_target` blank and keep linking on the body line.
+- One footnote = one entry in `footnotes[]`, however many printed lines it
+  spans. The printed line breaks are kept as `\n` in `text_gold`, and a hyphen
+  at a line end is kept (`ap-\npellantur`).
+- The marker letter is stored in `marker_id`, not in the text.
+- OCR emits one entry per printed line; the converter and
+  `scripts/merge_footnote_continuations.py` merge continuation lines into the
+  footnote above them. If an unanchored footnote card remains, use its
+  "Merge into" control.
+- A printer's signature at the page foot ("VOL. V. H") belongs in the
+  `catchword` region, never in `footnotes[]`.
+- A footnote that continues from the previous page is appended to the last
+  footnote of that page.
 
 ## Required fields per line
 
@@ -139,3 +125,13 @@ After:
 	"notes": "Corrected ae ligatures against PDF"
 }
 ```
+
+## Brace diagrams (e.g. Antiquitates pp. 449-451, p0472-p0474)
+
+Bracket/brace tables are not representable as linear body text. Keep every
+printed line verbatim in `regions.body` (labels included, in the body line
+where they print), and record the structure as a tree in
+`phase3b/diagrams/diagram_<first>-<last>.json` (nodes: `text`, `line_ids`,
+`children`, `note`). A label that is begun on one page and finishes on the
+next is one node whose `line_ids` span both pages. Do NOT put diagram labels
+in footnotes. Trees are hand-authored against the PDF page images.

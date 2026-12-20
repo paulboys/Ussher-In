@@ -31,8 +31,8 @@ from typing import Any, Iterable
 ENV_PREFIX = "USSHERIN_"
 PROVIDER_ENV_PREFIX = ENV_PREFIX + "PROVIDERS_"
 
-SUPPORTED_PROVIDERS: tuple[str, ...] = ("gemini", "anthropic", "tesseract", "kraken")
-REMOTE_PROVIDERS: frozenset[str] = frozenset({"gemini", "anthropic"})
+SUPPORTED_PROVIDERS: tuple[str, ...] = ("gemini", "anthropic", "openai", "tesseract", "kraken")
+REMOTE_PROVIDERS: frozenset[str] = frozenset({"gemini", "anthropic", "openai"})
 
 
 @dataclass
@@ -121,6 +121,16 @@ def default_config() -> Config:
                 supports_translation=True,
                 supports_vision=True,
             ),
+            "openai": ProviderConfig(
+                name="openai",
+                model="gpt-6.1-sol",
+                base_url="https://api.openai.com",
+                timeout_seconds=600.0,
+                max_retries=2,
+                supports_ocr=False,
+                supports_translation=True,
+                supports_vision=False,
+            ),
             "tesseract": ProviderConfig(
                 name="tesseract",
                 model="local",
@@ -191,6 +201,7 @@ def _apply_env_overrides(config: Config, environ: dict[str, str]) -> Config:
         "GOOGLE_API_KEY": ("gemini", "api_key"),
         "ANTHROPIC_API_KEY": ("anthropic", "api_key"),
         "CLAUDE_API_KEY": ("anthropic", "api_key"),
+        "OPENAI_API_KEY": ("openai", "api_key"),
     }
     for alias, (provider_name, field_name) in alias_map.items():
         raw = environ.get(alias)

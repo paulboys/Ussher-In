@@ -232,3 +232,14 @@ def test_run_batch_can_continue_after_rate_limit_when_requested(tmp_path):
     assert result["error"] == 1
     rows = _read_jsonl(Path(result["log_path"]))
     assert [row["status"] for row in rows] == ["error", "done"]
+
+
+def test_part2_jobs_target_their_own_folder(tmp_path):
+    from batch_ocr_missing_pages import build_page_jobs
+
+    (tmp_path / "page_p0014.json").write_text("{}", encoding="utf-8")
+    kw = dict(edition="1847_elrington_todd", start_page=14, end_page=14, annotations_root=tmp_path)
+    assert not build_page_jobs(**kw, part="part1")[0].should_run
+    job = build_page_jobs(**kw, part="part2")[0]
+    assert job.should_run
+    assert job.target_path == tmp_path / "part2" / "page_p0014.json"

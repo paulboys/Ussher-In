@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0504",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0504_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Jo. Gerbrand. chronic. Belgic. lib. 5. cap. 30.",
-      "text_ocr_original": "Jo. Gerbrand. chronic. Belgic. lib. 5. cap. 30.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jo. Gerbrand. chronic. Belgic. lib. 5. cap. 30."
     },
     {
       "body_line_id": "p0504_body_l0009",
@@ -27,15 +27,16 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0504",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
-        "p0504_marginalia_l0002"
+        "p0504_marginalia_l0002",
+        "p0504_marginalia_l0003"
       ],
       "source_region": "marginalia",
-      "text_gold": "Arcem Britannicam a Romanis contra Britonum incursiones in litore ex-",
-      "text_ocr_original": "Arcem Britannicam a Romanis contra Britonum incursiones in litore ex-",
-      "reviewer": "Paul Boys"
+      "text_gold": "Arcem Britannicam a Romanis contra Britonum incursiones in litore ex-\ntructam affirmat Guil. Lindanus apud Baron. martyrolog. Roman. Octob. 21.",
+      "text_ocr_original": "Arcem Britannicam a Romanis contra Britonum incursiones in litore ex-\ntructam affirmat Guil. Lindanus apud Baron. martyrolog. Roman. Octob. 21."
     },
     {
       "body_line_id": "p0504_body_l0017",
@@ -45,15 +46,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0504",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0504_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Vid. Stephanum Vinandum Pighium, in Hercule Prodicio, pag. 45, 46.",
-      "text_ocr_original": "Vid. Stephanum Vinandum Pighium, in Hercule Prodicio, pag. 45, 46.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Vid. Stephanum Vinandum Pighium, in Hercule Prodicio, pag. 45, 46."
     },
     {
       "body_line_id": "p0504_body_l0028",
@@ -63,15 +64,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0504",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0504_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Supr. pag. 458.",
-      "text_ocr_original": "Supr. pag. 458.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Supr. pag. 458."
     },
     {
       "body_line_id": "p0504_body_l0033",
@@ -79,58 +80,23 @@
       "kind": "citation",
       "marker_id": "q",
       "marker_number": 5,
-      "notes": "",
+      "notes": "Rough breathing on capital rho written as separate ῾ before Ρ (Paul's preference, 2026-12-17). 1639 ed. (p. 419 margin, PDF 448) also has the rough breathing.",
       "page_id": "p0504",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
-        "p0504_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Καταντικρὺ τῶν τοῦ ῾Ρήνου ἐκβολῶν μάλιστα. Procop. rer. Gothicar",
-      "text_ocr_original": "Καταντικρὺ τῶν τοῦ ῾Ρήνου ἐκβολῶν μάλιστα. Procop. rer. Gothicar",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0504_fn_006",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 6,
-      "notes": "",
-      "page_id": "p0504",
-      "review_status": "draft",
-      "seq": 6,
-      "source_marginalia_line_ids": [
-        "p0504_marginalia_l0003"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "tructam affirmat Guil. Lindanus apud Baron. martyrolog. Roman. Octob. 21.",
-      "text_ocr_original": "tructam affirmat Guil. Lindanus apud Baron. martyrolog. Roman. Octob. 21.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0504_fn_007",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 7,
-      "notes": "",
-      "page_id": "p0504",
-      "review_status": "draft",
-      "seq": 7,
-      "source_marginalia_line_ids": [
+        "p0504_marginalia_l0006",
         "p0504_marginalia_l0007"
       ],
       "source_region": "marginalia",
-      "text_gold": "lib. 4.",
-      "text_ocr_original": "lib. 4.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Καταντικρὺ τῶν τοῦ ῾Ρήνου ἐκβολῶν μάλιστα. Procop. rer. Gothicar\nlib. 4.",
+      "text_ocr_original": "Καταντικρὺ τῶν τοῦ ῾Ρήνου ἐκβολῶν μάλιστα. Procop. rer. Gothicar\nlib. 4."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "notes": "1639 ed. checked (p. 419, PDF 448): fn q rough breathing confirmed.",
     "ocr_confidence_avg": 97.36,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -140,15 +106,25 @@
     ],
     "ocr_page_summary": "Modernized 19th-century typeface with footnote anchors.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0504",
   "page_num": 504,
   "part": "part1",
+  "printed_page_num": "481",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -158,13 +134,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "ad ostia Rheni fluminis ubi Rhenus intrat mare, prope",
         "text_ocr_original": "ad ostia Rheni fluminis ubi Rhenus intrat mare, prope"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -174,13 +159,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "Catwyck vela diviserunt: et ibidem castrum munitissimum",
         "text_ocr_original": "Catwyck vela diviserunt: et ibidem castrum munitissimum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -190,13 +184,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "construxerunt, quod Britton appellaverunt; vicinumque",
         "text_ocr_original": "construxerunt, quod Britton appellaverunt; vicinumque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -206,13 +209,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "populum eis subjecerunt.\"",
+        "text_gold": "populum eis subjecerunt.”",
         "text_ocr_original": "populum eis subjecerunt.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -222,20 +234,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "Hoc castrum idiomate Teutonico Die burch te Britten",
         "text_ocr_original": "Hoc castrum idiomate Teutonico Die burch te Britten"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 10,
             "footnote_id": "p0504_fn_001",
-            "char_offset": 10
+            "number": 1
           }
         ],
         "notes": "",
@@ -244,13 +265,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "idem alibi appellatum docet; quasi Brittenburgum sive",
         "text_ocr_original": "idem alibi appellatum docet; quasi Brittenburgum sive"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -260,13 +290,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "Britonum castellum dixeris: eodemque sensu ab accolis",
         "text_ocr_original": "Britonum castellum dixeris: eodemque sensu ab accolis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -276,20 +315,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "Hollandis hodie Het huys te Britten, id est, Domus Bri-",
         "text_ocr_original": "Hollandis hodie Het huys te Britten, id est, Domus Bri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 22,
             "footnote_id": "p0504_fn_002",
-            "char_offset": 22
+            "number": 2
           }
         ],
         "notes": "",
@@ -298,13 +346,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "tannica nuncupatur. In Batavico litore ad medium Rheni",
         "text_ocr_original": "tannica nuncupatur. In Batavico litore ad medium Rheni"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -314,13 +371,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "ostium sita est arx ista: cujus hodie rudera tantum et",
         "text_ocr_original": "ostium sita est arx ista: cujus hodie rudera tantum et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -330,13 +396,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "fundamenta manent, marinis fluctibus et arenarum cumulis",
         "text_ocr_original": "fundamenta manent, marinis fluctibus et arenarum cumulis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -346,13 +421,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "ita objecta, ut non nisi recedente maris æstu, et vehe-",
         "text_ocr_original": "ita objecta, ut non nisi recedente maris æstu, et vehe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -362,13 +446,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "mentiore vento continuatis flatibus litus nudante, conspi-",
         "text_ocr_original": "mentiore vento continuatis flatibus litus nudante, conspi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -378,13 +471,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "cienda se præbeant. Ejus ichnographia quadrata, du-",
         "text_ocr_original": "cienda se præbeant. Ejus ichnographia quadrata, du-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -394,13 +496,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "centis quadraginta pedibus quaquaversum producta, jus-",
         "text_ocr_original": "centis quadraginta pedibus quaquaversum producta, jus-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -410,20 +521,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "tum duorum Romanorum jugerum spatium complexam",
         "text_ocr_original": "tum duorum Romanorum jugerum spatium complexam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 31,
             "footnote_id": "p0504_fn_003",
-            "char_offset": 31
+            "number": 3
           }
         ],
         "notes": "",
@@ -432,13 +552,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "fuisse demonstrat. Præsidiarium enim Romanorum mu-",
         "text_ocr_original": "fuisse demonstrat. Præsidiarium enim Romanorum mu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -448,13 +577,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "nimentum hoc fuisse, præter alia, veteres nummi, lapides,",
         "text_ocr_original": "nimentum hoc fuisse, præter alia, veteres nummi, lapides,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -464,13 +602,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "coctiles lateres imbricesque cum suis inscriptionibus in",
         "text_ocr_original": "coctiles lateres imbricesque cum suis inscriptionibus in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -480,13 +627,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "iisdem ruinis reperti dubitare nos non sinunt: quos in",
         "text_ocr_original": "iisdem ruinis reperti dubitare nos non sinunt: quos in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -496,13 +652,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Bataviæ suæ capite decimo Hadrianus Junius, et in anti-",
         "text_ocr_original": "Bataviæ suæ capite decimo Hadrianus Junius, et in anti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -512,13 +677,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "quitatum Batavicarum tabulario Petrus Scriverius spec-",
         "text_ocr_original": "quitatum Batavicarum tabulario Petrus Scriverius spec-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -528,13 +702,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "tandos nobis proposuit. Ut igitur castrum hoc a Brito-",
         "text_ocr_original": "tandos nobis proposuit. Ut igitur castrum hoc a Brito-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -544,13 +727,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "nibus constructum Johanni Leidensi concedere non pos-",
         "text_ocr_original": "nibus constructum Johanni Leidensi concedere non pos-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -560,13 +752,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "sumus: ita a Romanis jam derelictum occupavisse illud",
         "text_ocr_original": "sumus: ita a Romanis jam derelictum occupavisse illud"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -576,13 +777,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "Britones, vicinumque populum, quod ille retulit, sibi sub-",
         "text_ocr_original": "Britones, vicinumque populum, quod ille retulit, sibi sub-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -592,20 +802,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "jecisse, ne quasi quiddam incredibile existimetur, facit",
         "text_ocr_original": "jecisse, ne quasi quiddam incredibile existimetur, facit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0028",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 54,
             "footnote_id": "p0504_fn_004",
-            "char_offset": 54
+            "number": 4
           }
         ],
         "notes": "",
@@ -614,13 +833,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "Procopii Cæsariensis a nobis jam productum testimonium;",
         "text_ocr_original": "Procopii Cæsariensis a nobis jam productum testimonium;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -630,13 +858,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "qui Justiniani temporibus Brittiam, distinctam a Britannia",
         "text_ocr_original": "qui Justiniani temporibus Brittiam, distinctam a Britannia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -646,13 +883,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
-        "text_gold": "nostra insulam, a tribus numerosissimis nationibus, \"An-",
+        "text_gold": "nostra insulam, a tribus numerosissimis nationibus, “ An-",
         "text_ocr_original": "nostra insulam, a tribus numerosissimis nationibus, \"An-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -662,13 +908,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "glis, Frisonibus, et qui idem cum insula habebant nomen",
         "text_ocr_original": "glis, Frisonibus, et qui idem cum insula habebant nomen"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -678,20 +933,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
-        "text_gold": "Britonibus,\" habitatam fuisse scripsit. Si verum enim",
+        "text_gold": "Britonibus,” habitatam fuisse scripsit. Si verum enim",
         "text_ocr_original": "Britonibus,\" habitatam fuisse scripsit. Si verum enim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0504_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 21,
             "footnote_id": "p0504_fn_005",
-            "char_offset": 21
+            "number": 5
           }
         ],
         "notes": "",
@@ -700,7 +964,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "est quod ille ait, ex adverso maxime ostiorum Rheni, in",
@@ -709,16 +973,16 @@
     ],
     "catchword": [
       {
+        "line_id": "p0504_catchword_l0001",
+        "marker_id": "",
+        "notes": "This is a signature referencing that this is volume V of Erlington and Todd translation. `II` is the gathering of pages to be bound together. `A` signifies the ending of the first set of pages to be gathered. `B` (on this page) would signifies the second set of pages to be gathered and bound together. And so on.",
         "page_id": "p0504",
         "region": "catchword",
-        "line_id": "p0504_catchword_l0001",
-        "text_gold": "VOL V.  II",
-        "text_ocr_original": "",
-        "marker_id": "",
         "review_status": "locked",
         "reviewer": "Paul Boys",
-        "notes": "This is a signature referencing that this is volume V of Erlington and Todd translation. `II` is the gathering of pages to be bound together. `A` signifies the ending of the first set of pages to be gathered. `B` (on this page) would signifies the second set of pages to be gathered and bound together. And so on.",
-        "seq": 1
+        "seq": 1,
+        "text_gold": "VOL. V.    I I",
+        "text_ocr_original": ""
       }
     ],
     "header": [
@@ -731,7 +995,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0504",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. XII. ANTIQUITATES. 481",

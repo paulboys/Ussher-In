@@ -9,7 +9,7 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0022",
-      "review_status": "draft",
+      "review_status": "locked",
       "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
@@ -157,9 +157,9 @@
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 34,
             "footnote_id": "p0022_fn_001",
-            "char_offset": 34
+            "number": 1
           }
         ],
         "notes": "",

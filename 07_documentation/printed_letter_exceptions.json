@@ -1,0 +1,19 @@
+{
+  "_doc": "Printer's irregularities in the 1847 footnote lettering, each verified against the scan (00_source_pdf). Read by pipeline_scripts/marker_sequence_check.py. An entry suppresses ONLY an issue matching page + kind + skipped letters exactly. Our annotation matches the print in each case; no footnote is missing from the data. The print's alphabet has no 'j' anywhere (it is not in the checker's alphabet).",
+  "exceptions": [
+    {
+      "page": "p0038",
+      "kind": "GAP",
+      "skipped": "i",
+      "reason": "Print omits 'i' (and 'j', never used) on printed p. 17: body markers and footnotes both run h, k, l, m, n, o, p. 'i' is used elsewhere in the same printing (e.g. p0043, p0058).",
+      "verified": "scan, PDF page 38; Paul Boys / Claude 2026-11-12"
+    },
+    {
+      "page": "p0055",
+      "kind": "GAP",
+      "skipped": "uw",
+      "reason": "Print jumps t -> x between printed pp. 33 and 34: p. 34 has a single footnote, body 'Nec^x me praeterit' with 'x' at the foot. Annotated p0054 footnotes are s, t (the 't' glyph is tiny in the scan; consistent with t, not independently certain). 'u' and 'w' are used later in the same chapter (p0062).",
+      "verified": "scan, PDF pages 54-55; Claude 2026-11-12 (p0054 second glyph not fully legible)"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "t",
       "marker_number": 1,
-      "notes": "",
+      "notes": "This note is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.13 (PDF 34).",
       "page_id": "p0061",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:25:41+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.20: OCR 'enin'; scan enim. 1639 ed. p.24 (PDF 53) has enim.; l.25: OCR 'hoo'; scan hoc (worn c). 1639 ed. p.25 (PDF 54) has hoc.; l.30: OCR 'oobo'; the first letter is a worn c (Jacobo). 1639 ed. p.25 (PDF 54) has Iacobo.; straight quotes made curly at l.31 Chapter II edition comparison 2026-12-19: fn t: This note is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.13 (PDF 34).",
     "ocr_confidence_avg": 97.85,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -38,9 +42,19 @@
   "page_id": "p0061",
   "page_num": 61,
   "part": "part1",
+  "printed_page_num": "40",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -57,6 +71,15 @@
         "text_ocr_original": "scripturam contrariam. Continetur enim in floribus sanc-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -73,6 +96,15 @@
         "text_ocr_original": "torum, sub legenda Jacobi minoris, contrarium. Hoc le-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -89,6 +121,15 @@
         "text_ocr_original": "gitur quoque quod Titus intrans Hierusalem, quemdam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -105,6 +146,15 @@
         "text_ocr_original": "murum densissimum vidit, ipsumque perforari jussit: et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -121,6 +171,15 @@
         "text_ocr_original": "intus quendam senem repererunt, qui dixit se esse Joseph"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -137,6 +196,15 @@
         "text_ocr_original": "ab Arimathia, et se ibidem esse inclusum a Judæis quia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -153,6 +221,15 @@
         "text_ocr_original": "Christum sepelisset, et quod usque ad tempus istud cœ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -169,13 +246,22 @@
         "text_ocr_original": "lesti cibo sit pastus. In evangelio tamen Nicodemi di-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 5,
             "footnote_id": "p0061_fn_001",
-            "char_offset": 5
+            "number": 1
           }
         ],
         "notes": "",
@@ -191,6 +277,15 @@
         "text_ocr_original": "citur, quod Christus eum liberavit post resurrectionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -207,6 +302,15 @@
         "text_ocr_original": "suam, et in Arimathiam duxit. Potest autem dici quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -223,6 +327,15 @@
         "text_ocr_original": "eductus cum a prædicatione non cessaret, iterum sit ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -239,6 +352,15 @@
         "text_ocr_original": "ipsis Judæis inclusus. Hæc ubi supra. Cum ergo Joseph"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -255,6 +377,15 @@
         "text_ocr_original": "fuerit incarceratus tanto tempore apud Jerusalem, impos-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -271,6 +402,15 @@
         "text_ocr_original": "sibile est eum fuisse in Anglia, cum sit magna distantia."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -287,6 +427,15 @@
         "text_ocr_original": "III. Potest dici, quod licet hoc fuisset verum, (quod tamen"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -303,6 +452,15 @@
         "text_ocr_original": "non fuit) non sequitur ergo quod totum solium illud sus-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -319,6 +477,15 @@
         "text_ocr_original": "cepit fidem. IV. Dicitur, dato illo quod negatur, adhuc"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -335,6 +502,15 @@
         "text_ocr_original": "tamen Hispani primo susceperunt fidem, quod probatur,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -351,10 +527,19 @@
         "text_ocr_original": "quia Jacobus martyrium subiit vivente Petro. Scriptum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0020",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'enin'; scan enim. 1639 ed. p.24 (PDF 53) has enim.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -363,10 +548,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "est enin de Herode, quod occidit Jacobum gladio, et ap-",
+        "text_gold": "est enim de Herode, quod occidit Jacobum gladio, et ap-",
         "text_ocr_original": "est enin de Herode, quod occidit Jacobum gladio, et ap-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -383,6 +577,15 @@
         "text_ocr_original": "posuit ut apprehenderet Petrum, Actuum capite duode-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -399,6 +602,15 @@
         "text_ocr_original": "cimo. Sed constat, quod Petrus passus est sub Nerone."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -415,6 +627,15 @@
         "text_ocr_original": "Nero autem fuit prope annum Domini LIV. et Titus fuit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -431,10 +652,19 @@
         "text_ocr_original": "prope annum Domini LXXX. Jam certum est quod si"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0025",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'hoo'; scan hoc (worn c). 1639 ed. p.25 (PDF 54) has hoc.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -443,10 +673,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "Joseph fuisset in Anglia, hoo fuisset postquam de carcere",
+        "text_gold": "Joseph fuisset in Anglia, hoc fuisset postquam de carcere",
         "text_ocr_original": "Joseph fuisset in Anglia, hoo fuisset postquam de carcere"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -463,6 +702,15 @@
         "text_ocr_original": "fuisset liberatus per Titum, et sic post octogesimum annum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -479,6 +727,15 @@
         "text_ocr_original": "a nativitate Domini: et Jacobus mortuus est ante Ne-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -495,6 +752,15 @@
         "text_ocr_original": "ronem pluribus annis, quasi prope quadragesimum annum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -511,10 +777,19 @@
         "text_ocr_original": "a nativitate Domini. Et Hispania suscepit fidem a Ja-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0030",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "OCR 'oobo'; the first letter is a worn c (Jacobo). 1639 ed. p.25 (PDF 54) has Iacobo.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -523,10 +798,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
-        "text_gold": "oobo, vivente eo, vel statim in sepultura ejus; ut supra",
+        "text_gold": "cobo, vivente eo, vel statim in sepultura ejus; ut supra",
         "text_ocr_original": "oobo, vivente eo, vel statim in sepultura ejus; ut supra"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -539,10 +823,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
-        "text_gold": "dixi. Ergo Hispania est in fide antiquior.\" Hæc ad",
+        "text_gold": "dixi. Ergo Hispania est in fide antiquior.” Hæc ad",
         "text_ocr_original": "dixi. Ergo Hispania est in fide antiquior.\" Hæc ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -559,6 +852,15 @@
         "text_ocr_original": "patres Basileensis concilii Alphonsus Garsias: in quibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -575,6 +877,15 @@
         "text_ocr_original": "quædam sunt levia admodum, nonnulla etiam oppido ri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -591,6 +902,15 @@
         "text_ocr_original": "dicula."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -607,6 +927,15 @@
         "text_ocr_original": "Ad primam ejus responsionem quod attinet: historias"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -623,6 +952,15 @@
         "text_ocr_original": "et scripta antiqua Josephi ad Britannos legationem confir-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0061_body_l0037",
         "marker_id": "",
         "markers": [],
@@ -675,6 +1013,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "40"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

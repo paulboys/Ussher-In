@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:09:30+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Lines 12-13: Anglo-Saxon passage re-transcribed in insular letters. Old English text transcribed with insular letterforms as printed (ᵹ ꞃ ꞅ ꞇ ƿ ð). Uncertain: the first letter of \"ƿulpihꞇeꞃ\" and whether the second p is ƿ or p. Chapter III OCR review 2026-12-18: l.12: Old English given in the insular letters printed (ꝺ ꝼ ᵹ ꞃ ꞅ ꞇ ƿ). Two earlier doubts settled: 1639 ed. p.36 (PDF 65) and 1687 ed. p.20 (PDF 41) print 'fulwihꞇeꞃ' with an insular f and a roman w, so the first letter is ꝼ and the p-like letter is wynn (ƿ).; l.13: Old English given in the insular letters printed (ꝺ ꝼ ᵹ ꞃ ꞅ ꞇ ƿ). Two earlier doubts settled: 1639 ed. p.36 (PDF 65) and 1687 ed. p.20 (PDF 41) print 'fulwihꞇeꞃ' with an insular f and a roman w, so the first letter is ꝼ and the p-like letter is wynn (ƿ). Chapter III edition comparison 2026-12-19: l.7: 1639 p.36 (PDF 65) has 'Saxonicis'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'Latino-Saxonicis', as in 1687 and Elrington.",
     "ocr_confidence_avg": 97.46,
     "ocr_confidence_min": 85,
     "ocr_engine": "gemini",
@@ -74,9 +78,19 @@
   "page_id": "p0076",
   "page_num": 76,
   "part": "part1",
+  "printed_page_num": "55",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -93,6 +107,15 @@
         "text_ocr_original": "et Aper. IV. Cum Marci et Lucii Aurelii temporibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -109,6 +132,15 @@
         "text_ocr_original": "Lucium Britannorum regem epistolam misisse Beda sig-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -125,6 +157,15 @@
         "text_ocr_original": "nificet; et ipsius Eleutheri initium (ut jam ostensum est)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -141,6 +182,15 @@
         "text_ocr_original": "in conjuncti duorum fratrum imperii postremo anno col-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -157,6 +207,15 @@
         "text_ocr_original": "locet : ex illius sententia, Lucii legationem ad primum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -173,10 +232,19 @@
         "text_ocr_original": "Eleutheri annum necessario esse referendam. Id quod in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0007",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 p.36 (PDF 65) has 'Saxonicis'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'Latino-Saxonicis', as in 1687 and Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -189,6 +257,15 @@
         "text_ocr_original": "Latino-Saxonicis annalibus, quos a V. Cl. Guilielmo Cam-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -205,6 +282,15 @@
         "text_ocr_original": "deno acceptos in instructissima sua bibliotheca reposuit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -221,6 +307,15 @@
         "text_ocr_original": "D. Robertus Cottonus, ita clarius expressum invenio."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -237,6 +332,15 @@
         "text_ocr_original": "“ Anno CLXVII. Eleutherus suscepit papatum, et tenuit"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -253,10 +357,19 @@
         "text_ocr_original": "XV. annos, et hoc ipso anno misit Lucius Britwalanorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0012",
         "marker_id": "",
         "markers": [],
-        "notes": "Saxon",
+        "notes": "Old English given in the insular letters printed (ꝺ ꝼ ᵹ ꞃ ꞅ ꞇ ƿ). Two earlier doubts settled: 1639 ed. p.36 (PDF 65) and 1687 ed. p.20 (PDF 41) print 'fulwihꞇeꞃ' with an insular f and a roman w, so the first letter is ꝼ and the p-like letter is wynn (ƿ).",
         "ocr_confidence": 0.9,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -265,14 +378,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
-        "text_gold": "rex [on ðẏſan ẏlcan geare ſende luciuſ rex britƿalana",
+        "text_gold": "rex [on ꝺẏꞅan ẏlcan ᵹeaꞃe ꞅenꝺe luciuꞅ ꞃex bꞃiꞇƿalana",
         "text_ocr_original": "rex [on þysan ylcan geare sende lucius sex britpalana"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0013",
         "marker_id": "",
         "markers": [],
-        "notes": "Saxon",
+        "notes": "Old English given in the insular letters printed (ꝺ ꝼ ᵹ ꞃ ꞅ ꞇ ƿ). Two earlier doubts settled: 1639 ed. p.36 (PDF 65) and 1687 ed. p.20 (PDF 41) print 'fulwihꞇeꞃ' with an insular f and a roman w, so the first letter is ꝼ and the p-like letter is wynn (ƿ).",
         "ocr_confidence": 0.85,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -281,10 +403,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
-        "text_gold": "cing ⁊ bæd fulƿihteſ. ⁊ he him ſona ſende.] Similiter",
+        "text_gold": "cinᵹ ⁊ bæꝺ ꝼulƿihꞇeꞃ. ⁊ he him ꞅona ꞅenꝺe.] Similiter",
         "text_ocr_original": "cing ⁊ bæð fulpihtes. ⁊ he him sona sende.] Similiter"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -301,13 +432,22 @@
         "text_ocr_original": "et recentiores, Platina in vita Eleutheri, et Nauclerus in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 13,
             "footnote_id": "p0076_fn_001",
-            "char_offset": 13
+            "number": 1
           }
         ],
         "notes": "",
@@ -323,6 +463,15 @@
         "text_ocr_original": "chronographia, “ Inito pontificatu, statim epistolam ac-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -339,6 +488,15 @@
         "text_ocr_original": "cepit a Lucio rege Britanno, qua rogabatur, ut se ac suos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -355,6 +513,15 @@
         "text_ocr_original": "in Christianorum numerum reciperet.” Jacobus Philippus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -371,6 +538,15 @@
         "text_ocr_original": "Bergomensis, in supplemento chronicorum, libro octavo."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -387,6 +563,15 @@
         "text_ocr_original": "“ Hic in principio sui pontificatus a Lucio Britannico rege"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -403,13 +588,22 @@
         "text_ocr_original": "epistolam accepit, qua rogabatur, ut se suosque omnes"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0021",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 38,
             "footnote_id": "p0076_fn_002",
-            "char_offset": 38
+            "number": 2
           }
         ],
         "notes": "",
@@ -425,13 +619,22 @@
         "text_ocr_original": "baptizare dignaretur.” Ant. Sabellicus, et Hector Boe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 5,
             "footnote_id": "p0076_fn_003",
-            "char_offset": 5
+            "number": 3
           }
         ],
         "notes": "",
@@ -447,6 +650,15 @@
         "text_ocr_original": "thius, “ Cum hoc nuper dignitatem adepto, Lucius Bri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -463,6 +675,15 @@
         "text_ocr_original": "tanniæ rex per literas egit, ut se et suos vellet Christiano-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -479,6 +700,15 @@
         "text_ocr_original": "rum numero addicere.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -495,6 +725,15 @@
         "text_ocr_original": "Marianus Scotus, et ejus sectator Florentius Wigorni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -511,6 +750,15 @@
         "text_ocr_original": "ensis, ut ut in applicatione annorum Domini ad annos impe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -527,6 +775,15 @@
         "text_ocr_original": "ratorum a Beda, Eusebio et aliis omnibus discedat, ini-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -543,6 +800,15 @@
         "text_ocr_original": "tium tamen Eleutheri cum Eusebio in chronico ad XVI."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -559,6 +825,15 @@
         "text_ocr_original": "Marci (XV. habent vulgati codices, contra fidem MSS. Ma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -575,6 +850,15 @@
         "text_ocr_original": "riani exemplarium :) legationem Lucii cum Beda ad ini-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -591,6 +875,15 @@
         "text_ocr_original": "tium Eleutheri, et horum utrumque ad consulatum Pol-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -607,6 +900,15 @@
         "text_ocr_original": "lionis et Apri non male retulit. Nec temporis, quo fides"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -623,6 +925,15 @@
         "text_ocr_original": "Christiana a Lucio primum est suscepta, certior aliqua"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -639,6 +950,15 @@
         "text_ocr_original": "circumscriptio inveniri potest inter tam multas tamque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0076_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -721,6 +1041,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "55"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

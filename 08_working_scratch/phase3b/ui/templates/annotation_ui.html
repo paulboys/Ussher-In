@@ -29,12 +29,9 @@
     <select id="ocrPdfSelect"></select>
     <label for="ocrPageInput">Page</label>
     <input id="ocrPageInput" type="number" min="1" value="1" style="width: 5em">
-    <span class="meta-prov-label">Edition</span>
-    <span id="ocrEditionBadge" class="edition-badge">&mdash;</span>
     <label><input id="ocrOverwrite" type="checkbox"> Overwrite</label>
     <button id="ocrRunBtn" type="button">Run Gemini OCR</button>
     <span id="ocrStatus" class="status"></span>
-    <span id="ocrEditionBlurb" class="edition-blurb"></span>
   </section>
 
   <section class="glyph-bar" id="glyphBar">
@@ -107,9 +104,20 @@
         <div id="headerContainer"></div>
       </section>
 
+      <section class="region-section diagram-section" id="diagramSection" hidden>
+        <div class="section-head">
+          <h2>Brace diagram</h2>
+          <button id="saveDiagramBtn" type="button" class="small-btn" title="Save diagram edits (also saved by Save)">Save diagram</button>
+        </div>
+        <p class="diagram-help">Structure of the bracket table on this page (a diagram can span several pages).
+          Edit the text of a node, or use + child / &#10005; to change the structure. Line chips jump to the body line the text is printed on.</p>
+        <div id="diagramContainer"></div>
+      </section>
+
       <section class="region-section" id="bodySection">
         <div class="section-head">
           <h2>Body &amp; Marginalia</h2>
+          <button id="confirmLayoutBtn" type="button" class="small-btn" title="Mark every body line's print layout as checked against the scan">Confirm page layout</button>
           <button id="addBodyBtn" type="button" class="small-btn">+ Body line</button>
         </div>
         <div id="bodyContainer" class="body-grid"></div>
@@ -164,6 +172,7 @@
     <div class="modal-card" role="dialog" aria-labelledby="editionChooserTitle" aria-modal="true">
       <h2 id="editionChooserTitle">Select edition</h2>
       <p class="modal-intro">This page does not have an edition recorded yet. Pick which edition this page belongs to so the editor can show the right layout.</p>
+      <p id="editionChooserPdf" class="modal-intro" hidden></p>
       <div class="edition-choices">
         <label class="edition-choice">
           <input type="radio" name="editionChoice" value="1687_second" checked>
@@ -209,5 +218,6 @@
   <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"
           crossorigin="anonymous"></script>
   <script src="{{ url_for('static', filename='annotation_ui.js') }}"></script>
+  <script src="{{ url_for('static', filename='autoscroll.js') }}"></script>
 </body>
 </html>

@@ -5,7 +5,7 @@ REM Resolve workspace from this script location
 set WORKSPACE=%~dp0..
 cd /d "%WORKSPACE%"
 
-set PYTHON=C:\Users\User\miniforge3\python.exe
+if defined USSHERIN_PYTHON (set PYTHON=%USSHERIN_PYTHON%) else (set PYTHON=python)
 set AGENT_LOG=.agent\agent_loop.log
 
 if not exist .agent mkdir .agent

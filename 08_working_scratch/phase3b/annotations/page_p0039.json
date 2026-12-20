@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "r",
       "marker_number": 2,
-      "notes": "Menolog. — tom. 2. Antiqu. lect. Henr. Canisii. Antholog. Græc. edit. Rom. ann. 1598. pag. 406. et Menæis edit. Venet. ann. 1588. → This is notable because Ussher is citing two different editions of the Greek Menologion — the Roman 1598 edition and the Venetian 1588 edition. He's doing the reader's bibliographic work, pointing to every available printed witness of the Greek passage he quotes in the body",
+      "notes": "Menolog. — tom. 2. Antiqu. lect. Henr. Canisii. Antholog. Græc. edit. Rom. ann. 1598. pag. 406. et Menæis edit. Venet. ann. 1588. → This is notable because Ussher is citing two different editions of the Greek Menologion — the Roman 1598 edition and the Venetian 1588 edition. He's doing the reader's bibliographic work, pointing to every available printed witness of the Greek passage he quotes in the body The reference to the Menaia, Venice 1588 is in 1687 ed. p.4 (PDF 25) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
       "page_id": "p0039",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:20:31+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: l.11: Printed in small capitals; given in capitals like S. PAULUM on p.40.; l.25: Printed in small capitals; given in capitals like S. PAULUM on p.40. Chapter I edition comparison 2026-12-19: l.29: 1639 ed. p.7 (PDF 36) has Symeoni; 1687 ed. p.4 (PDF 25) has Simeoni. fn r: The reference to the Menaia, Venice 1588 is in 1687 ed. p.4 (PDF 25) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
     "ocr_confidence_avg": 99.21,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -74,9 +78,19 @@
   "page_id": "p0039",
   "page_num": 39,
   "part": "part1",
+  "printed_page_num": "18",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -93,6 +107,15 @@
         "text_ocr_original": "rum ibi subjicitur, de Jacobo legitur: “ Hic Hispaniæ, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -109,6 +132,15 @@
         "text_ocr_original": "in occidentalia loca prædicavit: et sub Herode gladio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -125,6 +157,15 @@
         "text_ocr_original": "cæsus occubuit.” Addit Ordericus Vitalis Uticensis mo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -141,6 +182,15 @@
         "text_ocr_original": "nachus, libro secundo ecclesiasticæ historiæ, septem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -157,6 +207,15 @@
         "text_ocr_original": "ipsius discipulos cadaver ejus in Hispaniam detulisse, “ et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -173,6 +232,15 @@
         "text_ocr_original": "a rege Galliciæ susceptos, primum fidem et religionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -189,6 +257,15 @@
         "text_ocr_original": "Hiberis prædicavisse.” An pro Hiberis Vincentius alicubi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -205,6 +282,15 @@
         "text_ocr_original": "Hibernis exaratum repererit, aliis conjiciendum relinquo :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -221,6 +307,15 @@
         "text_ocr_original": "certe hujusmodi aliquo errore dictos Jacobi discipulos ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -237,10 +332,19 @@
         "text_ocr_original": "Hiberniam translatos esse, a vero non est absimile."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0011",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Printed in small capitals; given in capitals like S. PAULUM on p.40.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -249,10 +353,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "Simonem Zelotem evangelii doctrinam “ ad occi-",
+        "text_gold": "SIMONEM ZELOTEM evangelii doctrinam “ ad occi-",
         "text_ocr_original": "Simonem Zelotem evangelii doctrinam “ ad occi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -269,13 +382,22 @@
         "text_ocr_original": "dentalem oceanum, Britannicasque insulas” pertulisse,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0013",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 21,
             "footnote_id": "p0039_fn_001",
-            "char_offset": 21
+            "number": 1
           }
         ],
         "notes": "",
@@ -291,6 +413,15 @@
         "text_ocr_original": "author est Nicephorus Callisti. Eundem “ in Britannia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -307,13 +438,22 @@
         "text_ocr_original": "crucifixum, occisum et sepultum esse,” tradit in synopsi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 51,
             "footnote_id": "p0039_fn_002",
-            "char_offset": 51
+            "number": 2
           }
         ],
         "notes": "",
@@ -329,6 +469,15 @@
         "text_ocr_original": "Dorotheus: astipulantibus etiam Græcorum menologiis."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -345,6 +494,15 @@
         "text_ocr_original": "In quibus ad Maii diem decimum de Simone ita scriptum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -361,6 +519,15 @@
         "text_ocr_original": "legimus. Ὕστερον δὲ ἐν Βρετανίᾳ γενόμενος, καὶ πολλοὺς"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -377,6 +544,15 @@
         "text_ocr_original": "τῷ λόγῳ τοῦ εὐαγγελίου φωτίσας, ὑπὸ τῶν ἀπίστων σταυ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -393,6 +569,15 @@
         "text_ocr_original": "ρωθεὶς καὶ τεθεὶς θάπτεται ἐκεῖ. Postremo in Britanniam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -409,6 +594,15 @@
         "text_ocr_original": "profectus, cum multos evangelii verbo illustrasset, ab in-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -425,6 +619,15 @@
         "text_ocr_original": "fidelibus crucifixus, illic sepultus est.” In martyrologio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -441,6 +644,15 @@
         "text_ocr_original": "tamen et breviario Romano, ut et in Bedæ, Usuardi,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -457,6 +669,15 @@
         "text_ocr_original": "atque Adonis martyrologiis, ad Octobris diem octavum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -473,10 +694,19 @@
         "text_ocr_original": "et vigesimum in Perside martyrium subiisse legitur."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0025",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Printed in small capitals; given in capitals like S. PAULUM on p.40.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -485,10 +715,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
-        "text_gold": "Simonem Petrum, “ duodecim quidem annos esse",
+        "text_gold": "SIMONEM PETRUM, “ duodecim quidem annos esse",
         "text_ocr_original": "Simonem Petrum, “ duodecim quidem annos esse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -505,6 +744,15 @@
         "text_ocr_original": "versatum in oriente, viginti autem et tres annos trans-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -521,6 +769,15 @@
         "text_ocr_original": "egisse Romæ, et in Britannia, et in civitatibus quæ sunt"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -537,16 +794,25 @@
         "text_ocr_original": "in occidente,” retulit alicubi Eusebius Pamphili; siqui-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 38,
             "footnote_id": "p0039_fn_003",
-            "char_offset": 38
+            "number": 3
           }
         ],
-        "notes": "",
+        "notes": "1639 ed. p.7 (PDF 36) has Symeoni; 1687 ed. p.4 (PDF 25) has Simeoni.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -559,6 +825,15 @@
         "text_ocr_original": "dem Simeoni Metaphrastæ credimus. Apud quem etiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -575,6 +850,15 @@
         "text_ocr_original": "legimus, Petrum in Britannia “ longo tempore fuisse mo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -591,6 +875,15 @@
         "text_ocr_original": "ratum, et multas gentes non nominatas attraxisse ad fidem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -607,6 +900,15 @@
         "text_ocr_original": "Christi;” ad extremum vero, cum “ verbo gratiæ multos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0039_body_l0033",
         "marker_id": "",
         "markers": [],

@@ -22,7 +22,7 @@
 #   spot_check.md
 
 $ErrorActionPreference = 'Stop'
-Set-Location 'C:\Users\User\Documents\UssherIn'
+Set-Location (Split-Path -Parent $PSScriptRoot)
 
 # ---------------------------------------------------------------------------
 # 1. Judge pairings (v0/runNN vs v2/runNN), skip if already on disk

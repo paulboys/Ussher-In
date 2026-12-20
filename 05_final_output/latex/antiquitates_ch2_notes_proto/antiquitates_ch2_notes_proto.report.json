@@ -1,0 +1,112 @@
+{
+  "warnings": [
+    "layout file: keep_whole 'seg_p0048_s0002' is not in this page range"
+  ],
+  "split_spreads": [
+    "p0050 -> part 2",
+    "p0050 -> part 3"
+  ],
+  "normalisations": [
+    "aﬄuenter -> affluenter"
+  ],
+  "layout_file": "..\\..\\05_final_output\\latex\\antiquitates_ch2\\antiquitates_ch2.layout.json",
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "translator_notes_file": "..\\..\\04_translation_work\\ab\\antiquitates_ch2\\reconciled\\translator_notes_final_candidate.jsonl",
+  "layout_markup_used": {
+    "confirmed": 0,
+    "proposed": 8
+  },
+  "derived_page_labels": [],
+  "translator_notes": {
+    "printed": 12,
+    "numbered": [
+      {
+        "number": 1,
+        "segment_id": "seg_p0049_fn_003",
+        "anchor": "Franciscus Bivarius",
+        "note": "The Latin abbreviates the forename as *Franc*, expanded here to its full Latin form *Franciscus*; the surname *Bivarius* is kept in the Latin form the text gives rather than reduced to its vernacular equivalent."
+      },
+      {
+        "number": 2,
+        "segment_id": "seg_p0049_s0001",
+        "anchor": "not the Gallo-Greeks",
+        "note": "The Latin *GalloGræcos* names the Asian people elsewhere called Galatians, but it is kept as \"Gallo-Greeks\" to preserve the shared root: the European *Gallos* set against these Asiatic *GalloGræcos*. Calling them \"Galatians\" would hide that verbal parallel."
+      },
+      {
+        "number": 3,
+        "segment_id": "seg_p0050_fn_001",
+        "anchor": "the Life of Joseph",
+        "note": "The capital in \"Life\" renders *vita Josephi* as the title of Capgrave's hagiographical work (a *vita*) rather than as a common phrase describing Joseph's life; the Latin, lacking such capitalization, leaves the two readings formally alike."
+      },
+      {
+        "number": 4,
+        "segment_id": "seg_p0050_s0001",
+        "anchor": "Avallonia",
+        "note": "The verse has the accusative *Avalloniam* as the place entered by the band; the English retains the Latin name rather than the English form \"Avalon,\" giving it in the nominative \"Avallonia.\""
+      },
+      {
+        "number": 5,
+        "segment_id": "seg_p0050_s0002",
+        "anchor": "Josephes, begotten of Joseph",
+        "note": "The Latin marks the son with the Grecized nominative *Josephes*, distinct from the father *Joseph*; the English keeps both forms so the two men are not confused."
+      },
+      {
+        "number": 6,
+        "segment_id": "seg_p0050_s0003",
+        "anchor": "Philip ordered Joseph",
+        "note": "In the verse the words are interlaced, but the cases fix the sense: *Philippus* is nominative and so the one commanding, while *Joseph* is accusative, the one ordered to cross. *cum sociis* is an ablative of accompaniment, 'with his companions,' not a second person commanded."
+      },
+      {
+        "number": 7,
+        "segment_id": "seg_p0050_s0004",
+        "anchor": "A shirt",
+        "note": "*Camisia* is a post-classical and medieval Latin word (not classical) for a linen shirt or undergarment, here the nominative subject that *fert hos*, \"carries these men\"; \"shirt\" renders it literally."
+      },
+      {
+        "number": 8,
+        "segment_id": "seg_p0050_fn_003",
+        "anchor": "great tablet",
+        "note": "Latin *tabula* here denotes not a small tablet but the large inscribed display board or panel mounted in Glastonbury church; \"great tablet\" renders *magna...tabula* in that sense."
+      },
+      {
+        "number": 9,
+        "segment_id": "seg_p0050_s0005",
+        "anchor": "does not believe in him",
+        "note": "The surrounding verbs *consuluit* and *renuit* are past, but *credit* is a present tense; the English preserves this shift with 'does not believe' rather than smoothing it to a past form matching the narrative."
+      },
+      {
+        "number": 10,
+        "segment_id": "seg_p0050_s0006",
+        "anchor": "to Glastonbury",
+        "note": "*Glastoniæ* is read here as a dative, the recipient of *dedit* ('gave … to Glastonbury'); it could instead be genitive ('twelve hides of Glastonbury'), leaving the recipient unnamed. The reading is uncertain."
+      },
+      {
+        "number": 11,
+        "segment_id": "seg_p0050_s0007",
+        "anchor": "of wattles",
+        "note": "*virgis* is an ablative of material from *virga*, a rod or twig: the church is built of interwoven twigs, i.e. wattlework, hence \"of wattles\" rather than simply \"with rods.\""
+      },
+      {
+        "number": 12,
+        "segment_id": "seg_p0050_s0008",
+        "anchor": "named Josephe",
+        "note": "The Latin uses two forms for the son's name: *Josepho* (ablative of Josephus) in the inscription above, and the distinct *Josephe* here in the Graal quotation. The English preserves this difference, printing “Joseph” earlier and “Josephe” here rather than regularizing both to one spelling."
+      }
+    ]
+  },
+  "pages": 2,
+  "spreads": 4,
+  "source": "segments_sentences_xpage_reconciled_markers_slim.jsonl",
+  "cpl": 66,
+  "capacity": 40.0,
+  "compile": {
+    "compiled": true,
+    "pages": 11,
+    "spread_pages": 8,
+    "spread_pages_expected": 8,
+    "page_check": "ok",
+    "overfull_hbox": 0,
+    "missing_glyphs": [],
+    "undefined_refs": 0
+  }
+}

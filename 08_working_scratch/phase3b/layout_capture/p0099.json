@@ -1,0 +1,96 @@
+{
+  "page_id": "p0099",
+  "model": "gemini-3.1-pro-preview",
+  "page_note": "A very short page of text containing a single continuous prose block.",
+  "layouts": {
+    "p0099_body_l0001": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0002": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0003": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0004": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0005": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0006": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0007": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0008": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0009": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0010": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    },
+    "p0099_body_l0011": {
+      "block": "prose",
+      "para_start": false,
+      "centered": false,
+      "indent_left": "none",
+      "indent_right": "none",
+      "smaller_type": false
+    }
+  },
+  "raw": "{\n  \"lines\": [\n    {\n      \"line_id\": \"p0099_body_l0001\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0002\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0003\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0004\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0005\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0006\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0007\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0008\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0009\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0010\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    },\n    {\n      \"line_id\": \"p0099_body_l0011\",\n      \"block\": \"prose\",\n      \"para_start\": false,\n      \"centered\": false,\n      \"indent_left\": \"none\",\n      \"indent_right\": \"none\",\n      \"smaller_type\": false\n    }\n  ],\n  \"page_note\": \"A very short page of text containing a single continuous prose block.\"\n}"
+}

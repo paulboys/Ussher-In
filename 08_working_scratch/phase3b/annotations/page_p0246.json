@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0246_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Lips. Admirand. de Magnitud. Rom. lib. 4. cap. 11.edit. Antwerp. ann. 1598.",
-      "text_ocr_original": "Lips. Admirand. de Magnitud. Rom. lib. 4. cap. 11.edit. Antwerp. ann. 1598.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Lips. Admirand. de Magnitud. Rom. lib. 4. cap. 11.edit. Antwerp. ann. 1598."
     },
     {
       "body_line_id": "p0246_body_l0003",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0246_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Jul. Firmic. Matheseos, lib. 1. cap. 4.",
-      "text_ocr_original": "Jul. Firmic. Matheseos, lib. 1. cap. 4.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Jul. Firmic. Matheseos, lib. 1. cap. 4."
     },
     {
       "body_line_id": "p0246_body_l0010",
@@ -45,15 +45,16 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
-        "p0246_marginalia_l0003"
+        "p0246_marginalia_l0003",
+        "p0246_marginalia_l0004"
       ],
       "source_region": "marginalia",
-      "text_gold": "Δρεπάνη Βιθυνίας, πρὸς τῷ Ἀστακηνῷ κόλπῳ. Τάρσος τῆς Βιθυ-",
-      "text_ocr_original": "Δρεπάνη Βιθυνίας, πρὸς τῷ Ἀστακηνῷ κόλπῳ. Τάρσος τῆς Βιθυ-",
-      "reviewer": "Paul Boys"
+      "text_gold": "Δρεπάνη Βιθυνίας, πρὸς τῷ Ἀστακηνῷ κόλπῳ. Τάρσος τῆς Βιθυ-\nνίας.",
+      "text_ocr_original": "Δρεπάνη Βιθυνίας, πρὸς τῷ Ἀστακηνῷ κόλπῳ. Τάρσος τῆς Βιθυ-\nνίας."
     },
     {
       "body_line_id": "p0246_body_l0010",
@@ -63,15 +64,17 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
-        "p0246_marginalia_l0005"
+        "p0246_marginalia_l0005",
+        "p0246_marginalia_l0006",
+        "p0246_marginalia_l0007"
       ],
       "source_region": "marginalia",
-      "text_gold": "In imperio Alexii Comneni, Manuelis filii sec. 9. Ἐπεὶ δὲ τῇ Ταρσίᾳ ὁ",
-      "text_ocr_original": "In imperio Alexii Comneni, Manuelis filii sec. 9. Ἐπεὶ δὲ τῇ Ταρσίᾳ ὁ",
-      "reviewer": "Paul Boys"
+      "text_gold": "In imperio Alexii Comneni, Manuelis filii sec. 9. Ἐπεὶ δὲ τῇ Ταρσίᾳ ὁ\nἈνδρόνικος ἤγγιζε, καὶ τῶν περὶ τὴν Νικομήδους πόλιν οἱ πλείονες αὐτῷ\nπροσεχώρουν·",
+      "text_ocr_original": "In imperio Alexii Comneni, Manuelis filii sec. 9. Ἐπεὶ δὲ τῇ Ταρσίᾳ ὁ\nἈνδρόνικος ἤγγιζε, καὶ τῶν περὶ τὴν Νικομήδους πόλιν οἱ πλείονες αὐτῷ\nπροσεχώρουν·"
     },
     {
       "body_line_id": "p0246_body_l0011",
@@ -81,15 +84,18 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
-        "p0246_marginalia_l0008"
+        "p0246_marginalia_l0008",
+        "p0246_marginalia_l0009",
+        "p0246_marginalia_l0010",
+        "p0246_marginalia_l0011"
       ],
       "source_region": "marginalia",
-      "text_gold": "Lib. 1. Them. 5. in eas gentes: Βιθυνοὶ, Θυνοὶ, Ταρσιάται. Urbes 1.",
-      "text_ocr_original": "Lib. 1. Them. 5. in eas gentes: Βιθυνοὶ, Θυνοὶ, Ταρσιάται. Urbes 1.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Lib. 1. Them. 5. in eas gentes: Βιθυνοὶ, Θυνοὶ, Ταρσιάται. Urbes 1.\nNicomedia metropolis. 2. Helenopolis. 3. Prænetus. 4. Astacus. 5. Parthenopo-\nlis. In libro notitiarum Orientalis imperii (F. 1.) mari Isauriæ adscriptum ha-\nbetur: Tharsus mare. Vid. Orteli. Thesaur. in Tarsia.",
+      "text_ocr_original": "Lib. 1. Them. 5. in eas gentes: Βιθυνοὶ, Θυνοὶ, Ταρσιάται. Urbes 1.\nNicomedia metropolis. 2. Helenopolis. 3. Prænetus. 4. Astacus. 5. Parthenopo-\nlis. In libro notitiarum Orientalis imperii (F. 1.) mari Isauriæ adscriptum ha-\nbetur: Tharsus mare. Vid. Orteli. Thesaur. in Tarsia."
     },
     {
       "body_line_id": "p0246_body_l0012",
@@ -99,15 +105,17 @@
       "marker_number": 6,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
-        "p0246_marginalia_l0012"
+        "p0246_marginalia_l0012",
+        "p0246_marginalia_l0013",
+        "p0246_marginalia_l0014"
       ],
       "source_region": "marginalia",
-      "text_gold": "Ita in veteri codice haberi notavit etiam Nicolaus Rigaltius, apud Peta-",
-      "text_ocr_original": "Ita in veteri codice haberi notavit etiam Nicolaus Rigaltius, apud Peta-",
-      "reviewer": "Paul Boys"
+      "text_gold": "Ita in veteri codice haberi notavit etiam Nicolaus Rigaltius, apud Peta-\nvium in not. ad Orat. 13. Themistii pag. 661. Ptolemæus, lib. 2. cap. 16. in\nPannonia inferiore Tarsium collocat. ibid. pag. 727.",
+      "text_ocr_original": "Ita in veteri codice haberi notavit etiam Nicolaus Rigaltius, apud Peta-\nvium in not. ad Orat. 13. Themistii pag. 661. Ptolemæus, lib. 2. cap. 16. in\nPannonia inferiore Tarsium collocat. ibid. pag. 727."
     },
     {
       "body_line_id": "p0246_body_l0022",
@@ -117,15 +125,19 @@
       "marker_number": 7,
       "notes": "",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 7,
       "source_marginalia_line_ids": [
-        "p0246_marginalia_l0015"
+        "p0246_marginalia_l0015",
+        "p0246_marginalia_l0016",
+        "p0246_marginalia_l0017",
+        "p0246_marginalia_l0018",
+        "p0246_marginalia_l0019"
       ],
       "source_region": "marginalia",
-      "text_gold": "Ptol. Geograph. lib. 3. cap. 9. Ibid. cap. 4. urbs Naissatensis, in Illyrico,",
-      "text_ocr_original": "Ptol. Geograph. lib. 3. cap. 9. Ibid. cap. 4. urbs Naissatensis, in Illyrico,",
-      "reviewer": "Paul Boys"
+      "text_gold": "Ptol. Geograph. lib. 3. cap. 9. Ibid. cap. 4. urbs Naissatensis, in Illyrico,\nPtolemæo dicitur Νέσος, vel potius Ναῖσσος, ut apud eum legit Joh. Tzetzes\nin varia sua historia; Curopalatæ Nisus; Ammiano Marcellino, lib. 21. et 26.\nNessus; Antonino in itinerario, pag. 30. edit. Colon. ann. 1600. et authori iti-\nnerarii Hierosolymitani, ibid. pag. 145. Naissum.",
+      "text_ocr_original": "Ptol. Geograph. lib. 3. cap. 9. Ibid. cap. 4. urbs Naissatensis, in Illyrico,\nPtolemæo dicitur Νέσος, vel potius Ναῖσσος, ut apud eum legit Joh. Tzetzes\nin varia sua historia; Curopalatæ Nisus; Ammiano Marcellino, lib. 21. et 26.\nNessus; Antonino in itinerario, pag. 30. edit. Colon. ann. 1600. et authori iti-\nnerarii Hierosolymitani, ibid. pag. 145. Naissum."
     },
     {
       "body_line_id": "p0246_body_l0022",
@@ -133,233 +145,19 @@
       "kind": "citation",
       "marker_id": "a",
       "marker_number": 8,
-      "notes": "",
+      "notes": "Continued from p0247 (auto-merged).",
       "page_id": "p0246",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 8,
       "source_marginalia_line_ids": [
-        "p0246_marginalia_l0020"
+        "p0246_marginalia_l0020",
+        "p0247_marginalia_l0001",
+        "p0247_marginalia_l0002"
       ],
       "source_region": "marginalia",
-      "text_gold": "Quæ et Mysia Mediterranea; in codice lib. 11. tit. 6. de Metallariis. lib. 4.",
-      "text_ocr_original": "Quæ et Mysia Mediterranea; in codice lib. 11. tit. 6. de Metallariis. lib. 4.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_009",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 9,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 9,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0004"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "νίας.",
-      "text_ocr_original": "νίας.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_010",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 10,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 10,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Ἀνδρόνικος ἤγγιζε, καὶ τῶν περὶ τὴν Νικομήδους πόλιν οἱ πλείονες αὐτῷ",
-      "text_ocr_original": "Ἀνδρόνικος ἤγγιζε, καὶ τῶν περὶ τὴν Νικομήδους πόλιν οἱ πλείονες αὐτῷ",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_011",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 11,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 11,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0007"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "προσεχώρουν·",
-      "text_ocr_original": "προσεχώρουν·",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_012",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 12,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 12,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0009"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Nicomedia metropolis. 2. Helenopolis. 3. Prænetus. 4. Astacus. 5. Parthenopo-",
-      "text_ocr_original": "Nicomedia metropolis. 2. Helenopolis. 3. Prænetus. 4. Astacus. 5. Parthenopo-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_013",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 13,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 13,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0010"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "lis. In libro notitiarum Orientalis imperii (F. 1.) mari Isauriæ adscriptum ha-",
-      "text_ocr_original": "lis. In libro notitiarum Orientalis imperii (F. 1.) mari Isauriæ adscriptum ha-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_014",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 14,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 14,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0011"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "betur: Tharsus mare. Vid. Orteli. Thesaur. in Tarsia.",
-      "text_ocr_original": "betur: Tharsus mare. Vid. Orteli. Thesaur. in Tarsia.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_015",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 15,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 15,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0013"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "vium in not. ad Orat. 13. Themistii pag. 661. Ptolemæus, lib. 2. cap. 16. in",
-      "text_ocr_original": "vium in not. ad Orat. 13. Themistii pag. 661. Ptolemæus, lib. 2. cap. 16. in",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_016",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 16,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 16,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0014"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Pannonia inferiore Tarsium collocat. ibid. pag. 727.",
-      "text_ocr_original": "Pannonia inferiore Tarsium collocat. ibid. pag. 727.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_017",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 17,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 17,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0016"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Ptolemæo dicitur Νέσος, vel potius Ναῖσσος, ut apud eum legit Joh. Tzetzes",
-      "text_ocr_original": "Ptolemæo dicitur Νέσος, vel potius Ναῖσσος, ut apud eum legit Joh. Tzetzes",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_018",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 18,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 18,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0017"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "in varia sua historia; Curopalatæ Nisus; Ammiano Marcellino, lib. 21. et 26.",
-      "text_ocr_original": "in varia sua historia; Curopalatæ Nisus; Ammiano Marcellino, lib. 21. et 26.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_019",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 19,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 19,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0018"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Nessus; Antonino in itinerario, pag. 30. edit. Colon. ann. 1600. et authori iti-",
-      "text_ocr_original": "Nessus; Antonino in itinerario, pag. 30. edit. Colon. ann. 1600. et authori iti-",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0246_fn_020",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 20,
-      "notes": "",
-      "page_id": "p0246",
-      "review_status": "draft",
-      "seq": 20,
-      "source_marginalia_line_ids": [
-        "p0246_marginalia_l0019"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "nerarii Hierosolymitani, ibid. pag. 145. Naissum.",
-      "text_ocr_original": "nerarii Hierosolymitani, ibid. pag. 145. Naissum.",
-      "reviewer": "Paul Boys"
+      "text_gold": "Quæ et Mysia Mediterranea; in codice lib. 11. tit. 6. de Metallariis. lib. 4.\ncum procuratores. Ptol. lib. 3. cap. 9. Dardaniam Mysiæ superioris partem\nfacit.",
+      "text_ocr_original": "Quæ et Mysia Mediterranea; in codice lib. 11. tit. 6. de Metallariis. lib. 4.\ncum procuratores. Ptol. lib. 3. cap. 9. Dardaniam Mysiæ superioris partem\nfacit."
     }
   ],
   "meta": {
@@ -374,15 +172,25 @@
     ],
     "ocr_page_summary": "Page with Latin body text containing polytonic Greek in footnotes. Catchword and volume indicators present at the bottom.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0246",
   "page_num": 246,
   "part": "part1",
+  "printed_page_num": "225",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -392,20 +200,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "Sed de Bithynica Constantini patria novam hic litem",
         "text_ocr_original": "Sed de Bithynica Constantini patria novam hic litem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 13,
             "footnote_id": "p0246_fn_001",
-            "char_offset": 13
+            "number": 1
           }
         ],
         "notes": "",
@@ -414,20 +231,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "movet Lipsius, ex depravato Julii Firmici testimonio :",
         "text_ocr_original": "movet Lipsius, ex depravato Julii Firmici testimonio :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 32,
             "footnote_id": "p0246_fn_002",
-            "char_offset": 32
+            "number": 2
           }
         ],
         "notes": "",
@@ -436,13 +262,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "apud quem \" Constantinus Maximus, Divi Constantini",
+        "text_gold": "apud quem “ Constantinus Maximus, Divi Constantini",
         "text_ocr_original": "apud quem \" Constantinus Maximus, Divi Constantini"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -452,13 +287,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "filius, apud Tharsum genitus, a primo ætatis gradu imperii",
         "text_ocr_original": "filius, apud Tharsum genitus, a primo ætatis gradu imperii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -468,13 +312,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "gubernacula retinuisse,\" vulgo legitur. Hic enim Con-",
+        "text_gold": "gubernacula retinuisse,” vulgo legitur. Hic enim Con-",
         "text_ocr_original": "gubernacula retinuisse,\" vulgo legitur. Hic enim Con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -484,13 +337,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "stantinum Magnum Divi, non Constantini, sed Constantii",
         "text_ocr_original": "stantinum Magnum Divi, non Constantini, sed Constantii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -500,13 +362,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "filium ille intelligit, genitum ad sinum et curvaturam maris",
         "text_ocr_original": "filium ille intelligit, genitum ad sinum et curvaturam maris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -516,13 +387,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "(cujusmodi loca communi nomine Drepana Græci, quasi",
         "text_ocr_original": "(cujusmodi loca communi nomine Drepana Græci, quasi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -532,25 +412,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Falces, a similitudine, vocaverint) juxta Nicomediam Bi-",
         "text_ocr_original": "Falces, a similitudine, vocaverint) juxta Nicomediam Bi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 34,
             "footnote_id": "p0246_fn_003",
-            "char_offset": 34
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 53,
             "footnote_id": "p0246_fn_004",
-            "char_offset": 53
+            "number": 4
           }
         ],
         "notes": "",
@@ -559,20 +448,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "thyniæ, ubi Tarsum hanc a Stephano de urbibus, Niceta,",
         "text_ocr_original": "thyniæ, ubi Tarsum hanc a Stephano de urbibus, Niceta,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0011",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 18,
             "footnote_id": "p0246_fn_005",
-            "char_offset": 18
+            "number": 5
           }
         ],
         "notes": "",
@@ -581,20 +479,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "et Porphyrogenneta, poni notat. Verum codices manu-",
         "text_ocr_original": "et Porphyrogenneta, poni notat. Verum codices manu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 36,
             "footnote_id": "p0246_fn_006",
-            "char_offset": 36
+            "number": 6
           }
         ],
         "notes": "",
@@ -603,13 +510,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "scripti pro Tharso habent hic Naisum; ut si locus hic de",
         "text_ocr_original": "scripti pro Tharso habent hic Naisum; ut si locus hic de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -619,13 +535,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "Constantino Magno fuerit accipiendus; non Lipsio, sed",
         "text_ocr_original": "Constantino Magno fuerit accipiendus; non Lipsio, sed"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -635,13 +560,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "(cui ille aurem hic non præbet) Georgio Cedreno sit aus-",
         "text_ocr_original": "(cui ille aurem hic non præbet) Georgio Cedreno sit aus-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -651,13 +585,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "cultandum potius, qui in urbe Daciæ genitum illum fuisse",
         "text_ocr_original": "cultandum potius, qui in urbe Daciæ genitum illum fuisse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -667,13 +610,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "asserit: de quo et Cuspinianus, in Cæsaribus: \" Con-",
+        "text_gold": "asserit: de quo et Cuspinianus, in Cæsaribus: “ Con-",
         "text_ocr_original": "asserit: de quo et Cuspinianus, in Cæsaribus: \" Con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -683,13 +635,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "stantinus natus est in Britanniis: licet alii apud Dacos",
         "text_ocr_original": "stantinus natus est in Britanniis: licet alii apud Dacos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -699,13 +660,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "natum scribant; quod verisimilius est:\" eo videlicet, quod",
+        "text_gold": "natum scribant; quod verisimilius est:” eo videlicet, quod",
         "text_ocr_original": "natum scribant; quod verisimilius est:\" eo videlicet, quod"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -715,13 +685,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "et patri Constantio Illyricum patriam fuisse Aurelius Vic-",
         "text_ocr_original": "et patri Constantio Illyricum patriam fuisse Aurelius Vic-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -731,13 +710,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "tor, et avum Eutropium nobilissimum gentis Dardanæ",
         "text_ocr_original": "tor, et avum Eutropium nobilissimum gentis Dardanæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -747,25 +735,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "virum extitisse, testetur Trebellius Pollio in Claudio. Ut",
         "text_ocr_original": "virum extitisse, testetur Trebellius Pollio in Claudio. Ut"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "confirmed",
         "line_id": "p0246_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 29,
             "footnote_id": "p0246_fn_007",
-            "char_offset": 29
+            "number": 7
           },
           {
-            "number": 8,
+            "char_offset": 42,
             "footnote_id": "p0246_fn_008",
-            "char_offset": 42
+            "number": 8
           }
         ],
         "notes": "",
@@ -774,27 +771,11 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "enim Naisus, sive Nesus, urbs est Dardaniæ; ita Da-",
         "text_ocr_original": "enim Naisus, sive Nesus, urbs est Dardaniæ; ita Da-"
-      },
-      {
-        "line_id": "p0246_body_l0023",
-        "marker_id": "",
-        "markers": [],
-        "notes": "",
-        "ocr_confidence": 1,
-        "ocr_illegible": false,
-        "ocr_marginalia_anchor_index": null,
-        "page_id": "p0246",
-        "region": "body",
-        "review_status": "draft",
-        "reviewer": "Paul Boys",
-        "seq": 23,
-        "text_gold": "VOL. V.",
-        "text_ocr_original": "VOL. V."
       }
     ],
     "catchword": [
@@ -810,7 +791,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "VOL V.  Q",
+        "text_gold": "VOL. V.  Q",
         "text_ocr_original": "Q"
       }
     ],
@@ -824,7 +805,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0246",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. VIII. ANTIQUITATES. 225",

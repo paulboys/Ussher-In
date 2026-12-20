@@ -199,8 +199,19 @@ def _parse_gemini_payload(payload: str) -> tuple[str, list[GeminiLineRecord]]:
     except json.JSONDecodeError as exc:
         raise GeminiOcrError(f"Gemini response was not valid JSON: {exc}") from exc
 
+    # Gemini sometimes wraps the reply in a list: either the whole object in a
+    # one-item list, or just the bare list of line entries.
+    if isinstance(data, list) and data and all(isinstance(item, dict) for item in data):
+        if len(data) == 1 and "lines" in data[0]:
+            data = data[0]
+        elif all("text" in item for item in data):
+            data = {"lines": data}
+
     if not isinstance(data, dict):
-        raise GeminiOcrError("Gemini response root must be a JSON object")
+        raise GeminiOcrError(
+            "Gemini response root must be a JSON object; "
+            f"got {type(data).__name__}: {cleaned[:200]}"
+        )
 
     raw_lines = data.get("lines", [])
     if not isinstance(raw_lines, list):

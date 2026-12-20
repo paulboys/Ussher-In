@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "t",
       "marker_number": 1,
-      "notes": "",
+      "notes": "'op. pag. 6.' is Elrington's addition; it is not in 1639 or 1687.",
       "page_id": "p0035",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -25,7 +25,7 @@
       "kind": "cross_ref",
       "marker_id": "u",
       "marker_number": 2,
-      "notes": "",
+      "notes": "Verse number: the second figure is a broken 8 (lower left worn away), read as 9 by OCR. 1639 ed. p.4 (PDF 33) has 'Rom. 10. 18.', the verse quoted. 'Psal. 94.' is as printed; 1639 has 'Psal. 19. 4.', the verse quoted; Elrington misprint, kept. The Toronto copy of Elrington (p.14) has the same worn figure; 18 confirmed by Paul 2026-12-18. 1687 ed. p.2 (PDF 23) also has 'Psal. 94. 4.', so the misprint is older than Elrington; 1639 ed. p.4 (PDF 33) has 'Psal. 19. 4.', the verse quoted. Both early editions have Rom. 10. 18.",
       "page_id": "p0035",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -34,7 +34,7 @@
         "p0035_marginalia_l0002"
       ],
       "source_region": "marginalia",
-      "text_gold": "Psal. 94. ver. 4. Rom. cap. 10. ver. 19.",
+      "text_gold": "Psal. 94. ver. 4. Rom. cap. 10. ver. 18.",
       "text_ocr_original": "Psal. 94. ver. 4. Rom. cap. 10. ver. 19."
     },
     {
@@ -61,7 +61,7 @@
       "kind": "citation",
       "marker_id": "x",
       "marker_number": 4,
-      "notes": "",
+      "notes": "1687 ed. p.2 (PDF 23) cites p.96 of another edition; Elrington put Cotelier's edition (vol. 2, p.77) in its place. This is his reference, not Ussher's.",
       "page_id": "p0035",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -76,7 +76,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:19:35+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: fn u: Verse number: the second figure is a broken 8 (lower left worn away), read as 9 by OCR. 1639 ed. p.4 (PDF 33) has 'Rom. 10. 18.', the verse quoted. 'Psal. 94.' is as printed; 1639 has 'Psal. 19. 4.', the verse quoted; Elrington misprint, kept.; straight quotes made curly at l.3, l.6, l.11, l.12, l.18, l.20, l.30, l.33 fn u: The Toronto copy of Elrington (p.14) has the same worn figure; 18 confirmed by Paul 2026-12-18. Chapter I edition comparison 2026-12-19: l.11: In 1639 ed. p.4 (PDF 33) these words appear to be in roman type, as Ussher's own; in 1687 ed. p.2 (PDF 23) they are in italics, as part of the quotation from Eusebius, and Elrington does the same. fn t: 'op. pag. 6.' is Elrington's addition; it is not in 1639 or 1687. fn u: 1687 ed. p.2 (PDF 23) also has 'Psal. 94. 4.', so the misprint is older than Elrington; 1639 ed. p.4 (PDF 33) has 'Psal. 19. 4.', the verse quoted. Both early editions have Rom. 10. 18. l.30: The quotation from Hegesippus and the Greek from Ignatius (l.30-35) is in 1687 ed. p.2 (PDF 23) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14. fn x: 1687 ed. p.2 (PDF 23) cites p.96 of another edition; Elrington put Cotelier's edition (vol. 2, p.77) in its place. This is his reference, not Ussher's.",
     "ocr_confidence_avg": 98.88,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -92,9 +96,19 @@
   "page_id": "p0035",
   "page_num": 35,
   "part": "part1",
+  "printed_page_num": "14",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -111,6 +125,15 @@
         "text_ocr_original": "incolis tepide suscepta sunt; apud quosdam tamen integre,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -127,6 +150,15 @@
         "text_ocr_original": "et alios minus, usque ad persecutionem Diocletiani per-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -139,10 +171,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "mansere.\" Hæc Gildas; ubi quod de tempore summo",
+        "text_gold": "mansere.” Hæc Gildas; ubi quod de tempore summo",
         "text_ocr_original": "mansere.\" Hæc Gildas; ubi quod de tempore summo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -159,6 +200,15 @@
         "text_ocr_original": "Tiberii dicit, ex Eusebii chronico exponendum est: in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -175,6 +225,15 @@
         "text_ocr_original": "quo ad annum vel ultimum, vel penultimum Tiberii anno-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -187,10 +246,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "tatum est, \"Pilato de Christianorum dogmate ad Tibe-",
+        "text_gold": "tatum est, “Pilato de Christianorum dogmate ad Tibe-",
         "text_ocr_original": "tatum est, \"Pilato de Christianorum dogmate ad Tibe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -207,6 +275,15 @@
         "text_ocr_original": "rium referente, Tiberius retulit ad senatum, ut inter cæ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -223,6 +300,15 @@
         "text_ocr_original": "tera sacra reciperetur. Verum quum ex consulto patrum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -239,6 +325,15 @@
         "text_ocr_original": "Christianos eliminari urbe placuisset; Tiberius per edic-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -255,10 +350,19 @@
         "text_ocr_original": "tum accusatoribus Christianorum comminatus est mortem."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0011",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "In 1639 ed. p.4 (PDF 33) these words appear to be in roman type, as Ussher's own; in 1687 ed. p.2 (PDF 23) they are in italics, as part of the quotation from Eusebius, and Elrington does the same.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -267,17 +371,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "Scribit Tertullianus in apologetico.\"",
+        "text_gold": "Scribit Tertullianus in apologetico.”",
         "text_ocr_original": "Scribit Tertullianus in apologetico.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 17,
             "footnote_id": "p0035_fn_001",
-            "char_offset": 17
+            "number": 1
           }
         ],
         "notes": "",
@@ -289,10 +402,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
-        "text_gold": "Verba Tertulliani hæc sunt; \"Tiberius, cujus tempore",
+        "text_gold": "Verba Tertulliani hæc sunt; “Tiberius, cujus tempore",
         "text_ocr_original": "Verba Tertulliani hæc sunt; \"Tiberius, cujus tempore"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -309,6 +431,15 @@
         "text_ocr_original": "nomen Christianum in sæculum introivit, annunciatum sibi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -325,6 +456,15 @@
         "text_ocr_original": "ex Syria Palæstina, quod illic veritatem illius divinitatis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -341,6 +481,15 @@
         "text_ocr_original": "revelaverat, detulit ad senatum cum prærogativa suf-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -357,6 +506,15 @@
         "text_ocr_original": "fragii sui. Senatus, quia non in se probaverat, respuit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -373,6 +531,15 @@
         "text_ocr_original": "Cæsar in sententia mansit, comminatus periculum accusa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -385,10 +552,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "toribus Christianorum.\" Subdit Eusebius libro secundo",
+        "text_gold": "toribus Christianorum.” Subdit Eusebius libro secundo",
         "text_ocr_original": "toribus Christianorum.\" Subdit Eusebius libro secundo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -405,6 +581,15 @@
         "text_ocr_original": "historiæ ecclesiasticæ, capite tertio, Ruffino interprete."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -417,10 +602,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "\"Quod profecto divina providentia ita tunc Cæsaris sen-",
+        "text_gold": "“Quod profecto divina providentia ita tunc Cæsaris sen-",
         "text_ocr_original": "\"Quod profecto divina providentia ita tunc Cæsaris sen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -437,6 +631,15 @@
         "text_ocr_original": "sibus ingessit, ut absque ullo obstaculo, in ipsis duntaxat"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -453,6 +656,15 @@
         "text_ocr_original": "initiis Evangelii sermo usquequaque percurreret. Unde et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -469,6 +681,15 @@
         "text_ocr_original": "factum est, ut repente quasi cœlitus lumen ostensum, aut"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -485,6 +706,15 @@
         "text_ocr_original": "radius quidam solis erumpens, totum orbem claritate su-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -501,13 +731,22 @@
         "text_ocr_original": "perni luminis illustraret: ut compleretur illa prophetia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0026",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 15,
             "footnote_id": "p0035_fn_002",
-            "char_offset": 15
+            "number": 2
           }
         ],
         "notes": "",
@@ -523,6 +762,15 @@
         "text_ocr_original": "quæ dixerat, In omnem terram exivit sonus eorum, evange-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -539,6 +787,15 @@
         "text_ocr_original": "listarum scilicet et apostolorum, et in fines orbis terræ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -555,6 +812,15 @@
         "text_ocr_original": "verba eorum. Ex quo et per omnes civitates ac vicos,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -571,10 +837,19 @@
         "text_ocr_original": "immensæ multitudines, velut messium tempore frumenta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0030",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "The quotation from Hegesippus and the Greek from Ignatius (l.30-35) is in 1687 ed. p.2 (PDF 23) but not in the 1639 edition (chapter I, pp.1-12); Ussher's additions at the end of 1639 have no entry before p.14.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -583,17 +858,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
-        "text_gold": "ad areas, ita ad Ecclesias populi congregabantur.\" \"Con-",
+        "text_gold": "ad areas, ita ad Ecclesias populi congregabantur.” “Con-",
         "text_ocr_original": "ad areas, ita ad Ecclesias populi congregabantur.\" \"Con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0031",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 8,
             "footnote_id": "p0035_fn_003",
-            "char_offset": 8
+            "number": 3
           }
         ],
         "notes": "",
@@ -609,6 +893,15 @@
         "text_ocr_original": "gregatio Christianorum in omne hominum penetravit ge-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -625,13 +918,22 @@
         "text_ocr_original": "nus; nec ulla natio Romani orbis remansit, quæ cultus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0033",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 31,
             "footnote_id": "p0035_fn_004",
-            "char_offset": 31
+            "number": 4
           }
         ],
         "notes": "ejus expers relinqueretur.\" Míα ἡ ἐκκλησία, ἣν ἱδρύσαντο",
@@ -643,10 +945,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
-        "text_gold": "ejus expers relinqueretur.\" Μία ἡ ἐκκλησία, ἣν ἱδρύσαντο",
+        "text_gold": "ejus expers relinqueretur.” Μία ἡ ἐκκλησία, ἣν ἱδρύσαντο",
         "text_ocr_original": "ejus expers relinqueretur.\" Μία ἡ ἐκκλησία, ἣν ἱδρύσαντο"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -663,6 +974,15 @@
         "text_ocr_original": "οἱ ἅγιοι ἀπόστολοι ἀπὸ περάτων ἕως περάτων ἐν τῷ αἵματι"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0035_body_l0035",
         "marker_id": "",
         "markers": [],

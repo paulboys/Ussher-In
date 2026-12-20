@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0166",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0166_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "al. fecunda.",
-      "text_ocr_original": "al. fecunda.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "al. fecunda."
     },
     {
       "body_line_id": "p0166_body_l0019",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0166",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0166_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Leland. assert. Arturii; fol. 25. a. et 26. b.",
-      "text_ocr_original": "Leland. assert. Arturii; fol. 25. a. et 26. b.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Leland. assert. Arturii; fol. 25. a. et 26. b."
     },
     {
       "body_line_id": "p0166_body_l0031",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0166",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0166_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Balæ. script. Britann. centur. 2. cap. 73.",
-      "text_ocr_original": "Balæ. script. Britann. centur. 2. cap. 73.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Balæ. script. Britann. centur. 2. cap. 73."
     },
     {
       "body_line_id": "p0166_body_l0032",
@@ -63,15 +63,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0166",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0166_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Matth. Paris. in hist. anni 1142.",
-      "text_ocr_original": "Matth. Paris. in hist. anni 1142.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Matth. Paris. in hist. anni 1142."
     }
   ],
   "meta": {
@@ -86,7 +86,7 @@
     ],
     "ocr_page_summary": "Page with a header, main text body including indented verses, and footnotes. Long-s is not present here (or normalized in this particular print), but exact ligatures are preserved where found.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0166",
@@ -104,11 +104,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "intro invenerunt, et quandam crucem de plumbo totam in",
-        "text_ocr_original": "intro invenerunt, et quandam crucem de plumbo totam in"
+        "text_ocr_original": "intro invenerunt, et quandam crucem de plumbo totam in",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0002",
@@ -120,11 +129,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "una parte ita descriptam. Hic jacet sepultus inclitus",
-        "text_ocr_original": "una parte ita descriptam. Hic jacet sepultus inclitus"
+        "text_ocr_original": "una parte ita descriptam. Hic jacet sepultus inclitus",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0003",
@@ -136,11 +154,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "Rex Arthurus in insula Avallonia. Deinde tumbam",
-        "text_ocr_original": "Rex Arthurus in insula Avallonia. Deinde tumbam"
+        "text_ocr_original": "Rex Arthurus in insula Avallonia. Deinde tumbam",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0004",
@@ -152,11 +179,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "reginæ aperuerunt, et crines capitis sui per similitudinem",
-        "text_ocr_original": "reginæ aperuerunt, et crines capitis sui per similitudinem"
+        "text_ocr_original": "reginæ aperuerunt, et crines capitis sui per similitudinem",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0005",
@@ -168,11 +204,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "sicut noviter ibidem sepulta erat, circa corpus suum jacu-",
-        "text_ocr_original": "sicut noviter ibidem sepulta erat, circa corpus suum jacu-"
+        "text_ocr_original": "sicut noviter ibidem sepulta erat, circa corpus suum jacu-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0006",
@@ -184,11 +229,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
         "text_gold": "erunt: sed cum eas tetigerunt, totum in pulverem deve-",
-        "text_ocr_original": "erunt: sed cum eas tetigerunt, totum in pulverem deve-"
+        "text_ocr_original": "erunt: sed cum eas tetigerunt, totum in pulverem deve-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0007",
@@ -200,11 +254,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "nerunt. Abbas vero et conventus cum ingenti gaudio et",
-        "text_ocr_original": "nerunt. Abbas vero et conventus cum ingenti gaudio et"
+        "text_ocr_original": "nerunt. Abbas vero et conventus cum ingenti gaudio et",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0008",
@@ -216,11 +279,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "honore maximo eorum exuvias inde transtulerunt, et in",
-        "text_ocr_original": "honore maximo eorum exuvias inde transtulerunt, et in"
+        "text_ocr_original": "honore maximo eorum exuvias inde transtulerunt, et in",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0009",
@@ -232,11 +304,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "mausoleo intus bipartito et extra nobiliter in petra exciso,",
-        "text_ocr_original": "mausoleo intus bipartito et extra nobiliter in petra exciso,"
+        "text_ocr_original": "mausoleo intus bipartito et extra nobiliter in petra exciso,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0010",
@@ -248,11 +329,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "in majori ecclesia eos ita collocaverunt: regium videlicet",
-        "text_ocr_original": "in majori ecclesia eos ita collocaverunt: regium videlicet"
+        "text_ocr_original": "in majori ecclesia eos ita collocaverunt: regium videlicet",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0011",
@@ -264,11 +354,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "corpus per se ad caput tumbæ, et reginam in orientali par-",
-        "text_ocr_original": "corpus per se ad caput tumbæ, et reginam in orientali par-"
+        "text_ocr_original": "corpus per se ad caput tumbæ, et reginam in orientali par-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0012",
@@ -280,11 +379,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "te imposuerunt. Et hi versus circa epitaphium subtiliter",
-        "text_ocr_original": "te imposuerunt. Et hi versus circa epitaphium subtiliter"
+        "text_ocr_original": "te imposuerunt. Et hi versus circa epitaphium subtiliter",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0013",
@@ -296,11 +404,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "exsculpti sunt.",
-        "text_ocr_original": "exsculpti sunt."
+        "text_ocr_original": "exsculpti sunt.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0014",
@@ -312,11 +429,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "Hic jacet Arthurus, flos regum, gloria regni;",
-        "text_ocr_original": "Hic jacet Arthurus, flos regum, gloria regni;"
+        "text_ocr_original": "Hic jacet Arthurus, flos regum, gloria regni;",
+        "layout": {
+          "block": "verse",
+          "para_start": false,
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": true
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0015",
@@ -328,11 +454,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "Quem mores, probitas, commendant laude perenni.",
-        "text_ocr_original": "Quem mores, probitas, commendant laude perenni."
+        "text_ocr_original": "Quem mores, probitas, commendant laude perenni.",
+        "layout": {
+          "block": "verse",
+          "para_start": false,
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": true
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0016",
@@ -344,20 +479,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Arthuri jacet hic conjunx tumulata secunda ;",
-        "text_ocr_original": "Arthuri jacet hic conjunx tumulata secunda ;"
+        "text_ocr_original": "Arthuri jacet hic conjunx tumulata secunda ;",
+        "layout": {
+          "block": "verse",
+          "para_start": false,
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": true
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0017",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 40,
             "footnote_id": "p0166_fn_001",
-            "char_offset": 40
+            "number": 1
           }
         ],
         "notes": "",
@@ -366,11 +510,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "Quæ meruiti cœlos virtutum prole secunda.",
-        "text_ocr_original": "Quæ meruiti cœlos virtutum prole secunda."
+        "text_ocr_original": "Quæ meruiti cœlos virtutum prole secunda.",
+        "layout": {
+          "block": "verse",
+          "para_start": false,
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": true
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0018",
@@ -382,20 +535,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "Henricum abbatem, cujus in hac historia facta est",
-        "text_ocr_original": "Henricum abbatem, cujus in hac historia facta est"
+        "text_ocr_original": "Henricum abbatem, cujus in hac historia facta est",
+        "layout": {
+          "block": "prose",
+          "para_start": true,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 25,
             "footnote_id": "p0166_fn_002",
-            "char_offset": 25
+            "number": 2
           }
         ],
         "notes": "",
@@ -404,11 +566,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "mentio, Johannes Lelandus Blesensem alias Soliacensem",
-        "text_ocr_original": "mentio, Johannes Lelandus Blesensem alias Soliacensem"
+        "text_ocr_original": "mentio, Johannes Lelandus Blesensem alias Soliacensem",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0020",
@@ -420,11 +591,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "dictum fuisse ait ; Henrici II. regis ex Adela nepotem et",
-        "text_ocr_original": "dictum fuisse ait ; Henrici II. regis ex Adela nepotem et"
+        "text_ocr_original": "dictum fuisse ait ; Henrici II. regis ex Adela nepotem et",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0021",
@@ -436,11 +616,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "Richardi regis consanguineum, ex abbate Bermundianæ",
-        "text_ocr_original": "Richardi regis consanguineum, ex abbate Bermundianæ"
+        "text_ocr_original": "Richardi regis consanguineum, ex abbate Bermundianæ",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0022",
@@ -452,11 +641,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "insulæ Glastoniensem primum præsidem, ac deinde Win-",
-        "text_ocr_original": "insulæ Glastoniensem primum præsidem, ac deinde Win-"
+        "text_ocr_original": "insulæ Glastoniensem primum præsidem, ac deinde Win-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0023",
@@ -468,11 +666,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "toniensem episcopum designatum. Verum sciendum est,",
-        "text_ocr_original": "toniensem episcopum designatum. Verum sciendum est,"
+        "text_ocr_original": "toniensem episcopum designatum. Verum sciendum est,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0024",
@@ -484,11 +691,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "duos fuisse Henricos abbates Glastonienses, a Lelando hic",
-        "text_ocr_original": "duos fuisse Henricos abbates Glastonienses, a Lelando hic"
+        "text_ocr_original": "duos fuisse Henricos abbates Glastonienses, a Lelando hic",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0025",
@@ -500,11 +716,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "in unum conflatos. Prior Blesensis fuit, Henrici, non",
-        "text_ocr_original": "in unum conflatos. Prior Blesensis fuit, Henrici, non"
+        "text_ocr_original": "in unum conflatos. Prior Blesensis fuit, Henrici, non",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0026",
@@ -516,11 +741,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "secundi, sed primi ex sorore Adela nepos, Stephani regis",
-        "text_ocr_original": "secundi, sed primi ex sorore Adela nepos, Stephani regis"
+        "text_ocr_original": "secundi, sed primi ex sorore Adela nepos, Stephani regis",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0027",
@@ -532,11 +766,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "et Theobaldi comitis Blesensis frater: qui anno MCXXIX.",
-        "text_ocr_original": "et Theobaldi comitis Blesensis frater: qui anno MCXXIX."
+        "text_ocr_original": "et Theobaldi comitis Blesensis frater: qui anno MCXXIX.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0028",
@@ -548,11 +791,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "ad Wintoniensem episcopatum promotus, anno MCLXXI.",
-        "text_ocr_original": "ad Wintoniensem episcopatum promotus, anno MCLXXI."
+        "text_ocr_original": "ad Wintoniensem episcopatum promotus, anno MCLXXI.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0029",
@@ -564,11 +816,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "vivere desiit. Atque huic librum de Glastoniensis ecclesiæ",
-        "text_ocr_original": "vivere desiit. Atque huic librum de Glastoniensis ecclesiæ"
+        "text_ocr_original": "vivere desiit. Atque huic librum de Glastoniensis ecclesiæ",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0030",
@@ -580,20 +841,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "antiquitate dicavit Guilielmus bibliothecarius Malmesbu-",
-        "text_ocr_original": "antiquitate dicavit Guilielmus bibliothecarius Malmesbu-"
+        "text_ocr_original": "antiquitate dicavit Guilielmus bibliothecarius Malmesbu-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0031",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 55,
             "footnote_id": "p0166_fn_003",
-            "char_offset": 55
+            "number": 3
           }
         ],
         "notes": "",
@@ -602,20 +872,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "riensis, proprio cognomine Somerset dictus; quem Balæus",
-        "text_ocr_original": "riensis, proprio cognomine Somerset dictus; quem Balæus"
+        "text_ocr_original": "riensis, proprio cognomine Somerset dictus; quem Balæus",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 40,
             "footnote_id": "p0166_fn_004",
-            "char_offset": 40
+            "number": 4
           }
         ],
         "notes": "",
@@ -624,11 +903,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "anno MCXLII. vitam, Matthæus Parisiensis Anglorum",
-        "text_ocr_original": "anno MCXLII. vitam, Matthæus Parisiensis Anglorum"
+        "text_ocr_original": "anno MCXLII. vitam, Matthæus Parisiensis Anglorum",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0033",
@@ -640,11 +928,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
         "text_gold": "historiam terminavisse asserit: licet principia gestorum",
-        "text_ocr_original": "historiam terminavisse asserit: licet principia gestorum"
+        "text_ocr_original": "historiam terminavisse asserit: licet principia gestorum",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0166_body_l0034",
@@ -656,11 +953,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 34,
         "text_gold": "anni MCXLIII. ipse exponat in novella sua historia.",
-        "text_ocr_original": "anni MCXLIII. ipse exponat in novella sua historia."
+        "text_ocr_original": "anni MCXLIII. ipse exponat in novella sua historia.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       }
     ],
     "catchword": [
@@ -690,7 +996,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0166",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. VI. ANTIQUITATES. 145",
@@ -760,5 +1066,6 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
+  "printed_page_num": "145"
 }

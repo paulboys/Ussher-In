@@ -94,7 +94,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:08:07+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.28: 'semel' is as printed, and so 1687 ed. p.18 (PDF 39); 1639 ed. p.32 (PDF 61) has 'simul'. Chapter III edition comparison 2026-12-19: l.10: The sentence on Dempster (l.10-14), with note t, is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.18 (PDF 39). l.28: With 'simul' (1639 ed. p.32 (PDF 61)) the clause means 'with whom we shared the word of faith together'; with 'semel' (1687 ed. p.18 (PDF 39), Elrington), 'with whom we once shared the word of faith'. The 1639 errata do not change 'simul'. The letter of Pius was not consulted in another edition.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -110,9 +114,19 @@
   "page_id": "p0071",
   "page_num": 71,
   "part": "part1",
+  "printed_page_num": "50",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -129,6 +143,15 @@
         "text_ocr_original": "similiter ex ecclesiæ Curiensis annalibus: “ Quoniam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -145,6 +168,15 @@
         "text_ocr_original": "apostolorum discipuli passim per terrarum orbem Christo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -161,6 +193,15 @@
         "text_ocr_original": "Ecclesiam colligerent, factum est ut etiam Britannia a S."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -177,6 +218,15 @@
         "text_ocr_original": "Pauli auditoribus ab idolorum cultu ad Christum conver-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -193,6 +243,15 @@
         "text_ocr_original": "teretur. Itaque factum est ut S. Lucius Timothei disci-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -209,6 +268,15 @@
         "text_ocr_original": "pulus, et ex regio Britannorum sanguine prognatus, sibi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -225,6 +293,15 @@
         "text_ocr_original": "proposuerit plures homines in errore perseverantes Christo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -241,6 +318,15 @@
         "text_ocr_original": "lucrificare. Propterea Rhenum ascendens ubique evan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -257,16 +343,25 @@
         "text_ocr_original": "gelium prædicavit, atque demum in Boioariam pervenit,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0010",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 23,
             "footnote_id": "p0071_fn_001",
-            "char_offset": 23
+            "number": 1
           }
         ],
-        "notes": "",
+        "notes": "The sentence on Dempster (l.10-14), with note t, is not in the main text of 1639. It is in Ussher's additions at the end of that edition (p.975, PDF 1008) and in 1687 ed. p.18 (PDF 39).",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -279,6 +374,15 @@
         "text_ocr_original": "&c.” Denique Dempsterus, die III. Decembris, quo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -295,6 +399,15 @@
         "text_ocr_original": "Curiæ apud Rhætos illum quievisse supra est dictum, “ in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -311,6 +424,15 @@
         "text_ocr_original": "Scotia baptizationem Lucii regis per Timotheum S. Pauli"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -327,6 +449,15 @@
         "text_ocr_original": "discipulum, cum Emerita sorore,” ex Constantini Felicis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -343,6 +474,15 @@
         "text_ocr_original": "ephemeridibus factam esse notat."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -359,6 +499,15 @@
         "text_ocr_original": "Hic vero notandum est, præter Timotheum illum, ad"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -375,6 +524,15 @@
         "text_ocr_original": "quem a B. Paulo binæ scriptæ sunt epistolæ, alium etiam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -391,6 +549,15 @@
         "text_ocr_original": "a scriptoribus commemorari ejusdem Pauli discipulum, qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -407,6 +574,15 @@
         "text_ocr_original": "ad Antonini Pii imperatoris, et Pii episcopi Romani tem-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -423,13 +599,22 @@
         "text_ocr_original": "pora vitam produxisse dicitur. Qua ratione ejusdem fere"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0020",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 56,
             "footnote_id": "p0071_fn_002",
-            "char_offset": 56
+            "number": 2
           }
         ],
         "notes": "",
@@ -445,6 +630,15 @@
         "text_ocr_original": "cum Polycarpo fuisset ætatis, qui, testante Irenæo, “ ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -461,6 +655,15 @@
         "text_ocr_original": "apostolis edoctus, et conversatus cum multis ex eis qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -477,13 +680,22 @@
         "text_ocr_original": "Dominum nostrum viderunt;” Romam tamen sub Aniceto"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0023",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 32,
             "footnote_id": "p0071_fn_003",
-            "char_offset": 32
+            "number": 3
           }
         ],
         "notes": "",
@@ -492,13 +704,22 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0071",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "Pii successore venit, et septimo demum anno Marci",
         "text_ocr_original": "Pii successore venit, et septimo demum anno Marci"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -515,6 +736,15 @@
         "text_ocr_original": "Aurelii Veri, successoris Antonini Pii, nobili martyrio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -531,13 +761,22 @@
         "text_ocr_original": "vitam consummavit. De Timothei hujus exitu in epistola"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0026",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 3,
             "footnote_id": "p0071_fn_004",
-            "char_offset": 3
+            "number": 4
           }
         ],
         "notes": "",
@@ -553,6 +792,15 @@
         "text_ocr_original": "Pio I. Romano episcopo inscripta ita legimus: “ Pres-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -569,10 +817,19 @@
         "text_ocr_original": "byteri illi qui ab apostolis educati usque ad nos pervene-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0028",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'semel' is as printed, and so 1687 ed. p.18 (PDF 39); 1639 ed. p.32 (PDF 61) has 'simul'. With 'simul' (1639 ed. p.32 (PDF 61)) the clause means 'with whom we shared the word of faith together'; with 'semel' (1687 ed. p.18 (PDF 39), Elrington), 'with whom we once shared the word of faith'. The 1639 errata do not change 'simul'. The letter of Pius was not consulted in another edition.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -585,6 +842,15 @@
         "text_ocr_original": "runt, cum quibus semel verbum fidei partiti sumus, a"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -601,6 +867,15 @@
         "text_ocr_original": "Domino vocati, in cubilibus æternis clausi tenentur, Sanc-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -617,6 +892,15 @@
         "text_ocr_original": "tus Timotheus et Marcus per bonum certamen transie-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -633,13 +917,22 @@
         "text_ocr_original": "runt.” Utrumque sub Antonino imperatore martyrio"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0071_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 42,
             "footnote_id": "p0071_fn_005",
-            "char_offset": 42
+            "number": 5
           }
         ],
         "notes": "",
@@ -796,6 +1089,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "50"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "t",
       "marker_number": 2,
-      "notes": "",
+      "notes": "1639 ed. p.42 (PDF 71) and 1687 ed. p.23 (PDF 44) have the reference in the text: 'libro 8. Historiæ Britannicæ, cap. 4.' So 'Britann.' stands for 'Britannicæ', and the title is Historia Britannica.",
       "page_id": "p0083",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -74,20 +74,20 @@
       "text_ocr_original": "Capitolin. in Marco. ^x Tacit. annal. lib. 14. cap. 31."
     },
     {
-      "footnote_id": "p0083_fn_008",
-      "page_id": "p0083",
-      "marker_number": 5,
-      "marker_id": "x",
       "body_line_id": "p0083_body_l0027",
-      "text_gold": "Tacit. annal. lib. 14. cap. 31.",
-      "text_ocr_original": "",
+      "footnote_id": "p0083_fn_008",
       "kind": "citation",
-      "source_region": "manual",
-      "source_marginalia_line_ids": [],
-      "review_status": "locked",
+      "marker_id": "x",
+      "marker_number": 5,
       "notes": "",
+      "page_id": "p0083",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
-      "reviewer": "Paul Boys"
+      "source_marginalia_line_ids": [],
+      "source_region": "manual",
+      "text_gold": "Tacit. annal. lib. 14. cap. 31.",
+      "text_ocr_original": ""
     },
     {
       "body_line_id": "p0083_body_l0031",
@@ -95,7 +95,7 @@
       "kind": "citation",
       "marker_id": "y",
       "marker_number": 6,
-      "notes": "",
+      "notes": "The second part of this note, from 'De Musonii', is in 1687 ed. p.24 (PDF 45) but not in the 1639 edition or its additions. There it is a separate note without a mark.",
       "page_id": "p0083",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -104,13 +104,17 @@
         "p0083_marginalia_l0005"
       ],
       "source_region": "marginalia",
-      "text_gold": "Tacit. in vita Agricolæ, cap. 14. De Musonii Philosophi tempore, Jo. Stobæus. (serm. de regno.) ἦσαν ἔτι τότε ἐν Συρίᾳ Βασιλεῖς Ῥωμαίων ὑπήκοοι.",
+      "text_gold": "Tacit. in vita Agricolæ, cap. 14. De Musonii Philosophi tempore, Jo. Stobæus. (serm. de regno.) ἦσαν ἔτι τότε ἐν Συρίᾳ Βασιλεῖς ῾Ρωμαίων ὑπήκοοι.",
       "text_ocr_original": "Tacit. in vita Agricolæ, cap. 14. De Musonii Philosophi tempore, Jo. Sto-"
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:11:20+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.31: 'vetere ... ut haberet' is as printed; 1639 ed. p.43 (PDF 72) has 'ut vetere ... haberet'. Chapter III edition comparison 2026-12-19: fn t: 1639 ed. p.42 (PDF 71) and 1687 ed. p.23 (PDF 44) have the reference in the text: 'libro 8. Historiæ Britannicæ, cap. 4.' So 'Britann.' stands for 'Britannicæ', and the title is Historia Britannica. l.31: the 1639 list of errata (p.1191, PDF 1224) corrects the 1639 reading to 'consuetudine; ut haberet', as in 1687 and Elrington. fn y: The second part of this note, from 'De Musonii', is in 1687 ed. p.24 (PDF 45) but not in the 1639 edition or its additions. There it is a separate note without a mark.",
     "ocr_confidence_avg": 97.78,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -126,9 +130,19 @@
   "page_id": "p0083",
   "page_num": 83,
   "part": "part1",
+  "printed_page_num": "62",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -145,6 +159,15 @@
         "text_ocr_original": "solum repugnantes, verumetiam suos usus omnibus præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -161,13 +184,22 @@
         "text_ocr_original": "eminentiores, sancti papæ Eleutherii auctoritate pronun-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 34,
             "footnote_id": "p0083_fn_001",
-            "char_offset": 34
+            "number": 1
           }
         ],
         "notes": "",
@@ -183,6 +215,15 @@
         "text_ocr_original": "tiantes.” Allegantes insuper “suas ceremonias non solum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -199,6 +240,15 @@
         "text_ocr_original": "a sancto Eleutherio papa primo institutore suo ab ipsa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -215,6 +265,15 @@
         "text_ocr_original": "pene infantia Ecclesiæ dicatas, verum a sanctis patribus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -231,6 +290,15 @@
         "text_ocr_original": "suis Dei amicis et apostolorum sequacibus hactenus ob-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -247,6 +315,15 @@
         "text_ocr_original": "servatas; quas non deberent mutare propter novos dog-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -263,13 +340,22 @@
         "text_ocr_original": "matistas.” Ita Galfridus Monemuthensis, de eadem Au-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 36,
             "footnote_id": "p0083_fn_002",
-            "char_offset": 36
+            "number": 2
           }
         ],
         "notes": "",
@@ -285,6 +371,15 @@
         "text_ocr_original": "gustini legatione verba faciens, “In parte Britonum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -301,6 +396,15 @@
         "text_ocr_original": "adhuc vigebat Christianitas; quæ a tempore Eleutherii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -317,6 +421,15 @@
         "text_ocr_original": "papæ habita, nunquam inter eos defecerat.” Similiter"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -333,6 +446,15 @@
         "text_ocr_original": "scribit Rogerus de Wendover, ejusque sequaces Matthæus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -349,6 +471,15 @@
         "text_ocr_original": "Parisiensis, Matthæus Westmonasteriensis, et Roffensis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -365,13 +496,22 @@
         "text_ocr_original": "historiæ author; ad annum gratiæ DLXXXXVI. Gi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 6,
             "footnote_id": "p0083_fn_003",
-            "char_offset": 6
+            "number": 3
           }
         ],
         "notes": "",
@@ -387,6 +527,15 @@
         "text_ocr_original": "raldus denique Cambrensium suorum laudabilia descri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -403,6 +552,15 @@
         "text_ocr_original": "bens; “Olim,” inquit, “longeque ante excidium Britan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -419,6 +577,15 @@
         "text_ocr_original": "nicum (quia per annos circiter ducentos) per Faganum et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -435,6 +602,15 @@
         "text_ocr_original": "Damianum ad petitionem Lucii regis ab Eleutherio papa"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -451,6 +627,15 @@
         "text_ocr_original": "in insulam transmissos, in fide fundati sunt et solidati.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -467,6 +652,15 @@
         "text_ocr_original": "Neque est quod miremur, illis temporibus in Romana"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -483,6 +677,15 @@
         "text_ocr_original": "provincia regi Britannico locum esse potuisse. Nam præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -499,6 +702,15 @@
         "text_ocr_original": "terquam quod imperante Marco arma in Romanos sump-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -515,13 +727,22 @@
         "text_ocr_original": "serint Britanni, adversus quos Calphurnium Agricolam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0024",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 41,
             "footnote_id": "p0083_fn_004",
-            "char_offset": 41
+            "number": 4
           }
         ],
         "notes": "",
@@ -537,6 +758,15 @@
         "text_ocr_original": "missum esse author est Julius Capitolinus : tenendum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -553,6 +783,15 @@
         "text_ocr_original": "est, Romanos ut Judæis et aliis provincialibus complu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -569,13 +808,22 @@
         "text_ocr_original": "ribus, ita et Britannis reges suos concessisse. Inde-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 32,
             "footnote_id": "p0083_fn_008",
-            "char_offset": 32
+            "number": 5
           }
         ],
         "notes": "",
@@ -591,6 +839,15 @@
         "text_ocr_original": "que apud Tacitum legimus, “Regem Icenorum Pra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -607,6 +864,15 @@
         "text_ocr_original": "sutagum, longe opulentia clarum,” Neronem hæredem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -623,6 +889,15 @@
         "text_ocr_original": "scripsisse; “tali obsequio ratum, regnum et domum suam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -639,16 +914,25 @@
         "text_ocr_original": "procul injuria fore :” et Cogiduno regi postea civitates"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0031",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 37,
             "footnote_id": "p0083_fn_005",
-            "char_offset": 37
+            "number": 6
           }
         ],
-        "notes": "",
+        "notes": "'vetere ... ut haberet' is as printed; 1639 ed. p.43 (PDF 72) has 'ut vetere ... haberet'. the 1639 list of errata (p.1191, PDF 1224) corrects the 1639 reading to 'consuetudine; ut haberet', as in 1687 and Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -661,6 +945,15 @@
         "text_ocr_original": "aliquot in Britannia donatas, “vetere ac jampridem re-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0083_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -783,7 +1076,7 @@
         "review_status": "draft",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "bæus. (serm. de regno.) ἦσαν ἔτι τότε ἐν Συρίᾳ Βασιλεῖς Ῥωμαίων ὑπή-",
+        "text_gold": "bæus. (serm. de regno.) ἦσαν ἔτι τότε ἐν Συρίᾳ Βασιλεῖς ῾Ρωμαίων ὑπή-",
         "text_ocr_original": "bæus. (serm. de regno.) ἦσαν ἔτι τότε ἐν Συρίᾳ Βασιλεῖς Ῥωμαίων ὑπή-"
       },
       {
@@ -803,6 +1096,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "62"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -30,3 +30,5 @@
 {"ts": "2026-05-26T00:00:10.125087+00:00", "page_id": "p0046", "scope": "line", "target_id": "p0046_body_l0027", "field": "review_status", "before": "draft", "after": "locked", "reviewer": "Paul Boys"}
 {"ts": "2026-05-26T00:00:10.125087+00:00", "page_id": "p0046", "scope": "line", "target_id": "p0046_body_l0028", "field": "review_status", "before": "draft", "after": "locked", "reviewer": "Paul Boys"}
 {"ts": "2026-05-26T00:00:10.125087+00:00", "page_id": "p0046", "scope": "line", "target_id": "p0046_body_l0029", "field": "review_status", "before": "draft", "after": "locked", "reviewer": "Paul Boys"}
+{"ts": "2026-12-19T01:27:54.303732+00:00", "page_id": "p0046", "scope": "page_meta", "target_id": "p0046", "field": "notes", "before": "", "after": "Chapter II OCR review 2026-12-18: straight quotes made curly at l.15", "reviewer": "Paul Boys"}
+{"ts": "2026-12-19T01:27:54.303732+00:00", "page_id": "p0046", "scope": "line", "target_id": "p0046_body_l0015", "field": "text_gold", "before": "\" Post Dominicæ resurrectionis gloriam, ascensionisque", "after": "“ Post Dominicæ resurrectionis gloriam, ascensionisque", "reviewer": "Paul Boys"}

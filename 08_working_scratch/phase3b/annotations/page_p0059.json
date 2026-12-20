@@ -5,9 +5,9 @@
       "body_line_id": "p0059_body_l0004",
       "footnote_id": "p0059_fn_003",
       "kind": "citation",
-      "marker_id": "p",
+      "marker_id": "q",
       "marker_number": 1,
-      "notes": "",
+      "notes": "Printer's error in 1847 print: footnote is labelled 'p' at the foot of the page, but the body superscript (after 'poemate', l0004) is 'q', and 'p' was already used on p0058. Emended to 'q' (Paul Boys, from PDF check).",
       "page_id": "p0059",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -43,7 +43,7 @@
       "kind": "citation",
       "marker_id": "s",
       "marker_number": 3,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.13 (PDF 34) but not in the 1639 edition or its additions. There it stands in square brackets in the text.",
       "page_id": "p0059",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -58,7 +58,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:25:06+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.1: 'erant' is as printed; 1639 ed. p.22 (PDF 51) has erunt (future).; l.13: 'Europæanorum' is as printed; 1639 ed. p.22 (PDF 51) has Europæorum.; l.29: 'mota est' is as printed; 1639 ed. p.23 (PDF 52) has mota esset. Chapter II edition comparison 2026-12-19: l.1: 1687 ed. p.12 (PDF 33) also has 'erunt', so 'erant' is found only in Elrington. The prophecy speaks of the future throughout ('reperietur', 'videbitur', 'erit', 'poterit'), and note i on p58 has 'reperietur ... erit' in the same place. l.13: 1687 ed. p.13 (PDF 34) also has Europæanorum. l.29: 1687 ed. p.13 (PDF 34) also has 'mota est'. fn s: This note is in 1687 ed. p.13 (PDF 34) but not in the 1639 edition or its additions. There it stands in square brackets in the text.",
     "ocr_confidence_avg": 97.64,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -74,13 +78,23 @@
   "page_id": "p0059",
   "page_num": 59,
   "part": "part1",
+  "printed_page_num": "38",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0001",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'erant' is as printed; 1639 ed. p.22 (PDF 51) has erunt (future). 1687 ed. p.12 (PDF 33) also has 'erunt', so 'erant' is found only in Elrington. The prophecy speaks of the future throughout ('reperietur', 'videbitur', 'erit', 'poterit'), and note i on p58 has 'reperietur ... erit' in the same place.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -93,6 +107,15 @@
         "text_ocr_original": "pus ante diem judicialem in Josaphat erant aperta hæc et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -109,6 +132,15 @@
         "text_ocr_original": "viventibus declarata.” Hunc Mevinum Britannum chro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -125,13 +157,22 @@
         "text_ocr_original": "nographum appellat Johannes Hardingus in chronico suo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 7,
             "footnote_id": "p0059_fn_003",
-            "char_offset": 7
+            "number": 1
           }
         ],
         "notes": "",
@@ -147,6 +188,15 @@
         "text_ocr_original": "poemate, pro quo Nenii nomen, capite octavo et qua-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -163,6 +213,15 @@
         "text_ocr_original": "dragesimo irrepsit : ubi bellam istam ex eo recitat fabel-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -179,6 +238,15 @@
         "text_ocr_original": "lam, quod Josephus Arvirago regi pro gentis Britannicæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -195,6 +263,15 @@
         "text_ocr_original": "insignibus crucem, quæ Georgiana postea dicta est, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -211,6 +288,15 @@
         "text_ocr_original": "clypeo argenteo depictam tradiderit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -227,6 +313,15 @@
         "text_ocr_original": "Verum et otio meo et lectoris patientia abutar, si nuga-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -243,6 +338,15 @@
         "text_ocr_original": "cissima commenta, quæ ex stramentitiis ejusmodi scriptis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -259,6 +363,15 @@
         "text_ocr_original": "tum ab Hardingo et Capgravio, tum in magna Glastoni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -275,10 +388,19 @@
         "text_ocr_original": "ensium tabula de Josepho referuntur, rememorem. Il-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0013",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Europæanorum' is as printed; 1639 ed. p.22 (PDF 51) has Europæorum. 1687 ed. p.13 (PDF 34) also has Europæanorum.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -291,6 +413,15 @@
         "text_ocr_original": "lud minime prætereundum, quod in Europæanorum nos-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -307,6 +438,15 @@
         "text_ocr_original": "trorum synodis generalibus, quando de Britannici regni"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -323,6 +463,15 @@
         "text_ocr_original": "dignitate cum Gallis et Hispanis habita est controversia,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -339,6 +488,15 @@
         "text_ocr_original": "ad hanc de Josepho traditionem provocare subinde soliti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -355,6 +513,15 @@
         "text_ocr_original": "sunt Anglicanæ gentis oratores. Agitata est hæc quæs-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -371,6 +538,15 @@
         "text_ocr_original": "tio anno MCCCCIX. in Pisano primum, deinde anno"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -387,6 +563,15 @@
         "text_ocr_original": "MCCCCXVII. in Constantiensi concilio : ex quo ex-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -403,6 +588,15 @@
         "text_ocr_original": "cerpta est “ Nobilissima disceptatio super dignitate"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -419,6 +613,15 @@
         "text_ocr_original": "et magnitudine regnorum Britannici et Gallici, habita"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -435,6 +638,15 @@
         "text_ocr_original": "ab utriusque oratoribus et legatis in concilio Constanti-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -451,6 +663,15 @@
         "text_ocr_original": "ensi,” Lovanii anno MDXVII. typis excusa. Eam ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -467,6 +688,15 @@
         "text_ocr_original": "actis concilii in ipsa urbe Constantiensi asservatis eden-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -483,6 +713,15 @@
         "text_ocr_original": "dam curavit D. Robertus Wingfeldius eques auratus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -499,13 +738,22 @@
         "text_ocr_original": "Henrici VIII. Anglorum regis ad Maximilianum impera-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0027",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 40,
             "footnote_id": "p0059_fn_001",
-            "char_offset": 40
+            "number": 2
           }
         ],
         "notes": "",
@@ -521,6 +769,15 @@
         "text_ocr_original": "torem orator : quam etiam in duobus MSS. ejusdem con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -537,10 +794,19 @@
         "text_ocr_original": "cilii exemplaribus invenimus. Hic vero quum in tricesima"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0029",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'mota est' is as printed; 1639 ed. p.23 (PDF 52) has mota esset. 1687 ed. p.13 (PDF 34) also has 'mota est'.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -553,6 +819,15 @@
         "text_ocr_original": "sessione mota est hæc quæstio : “ an juri et rationi con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -569,6 +844,15 @@
         "text_ocr_original": "sonum sit, æquiparare regnum Angliæ regno Franciæ, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -585,13 +869,22 @@
         "text_ocr_original": "concilio generali :” pro dignitate Ecclesiæ Anglicanæ, inter"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0032",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 33,
             "footnote_id": "p0059_fn_002",
-            "char_offset": 33
+            "number": 3
           }
         ],
         "notes": "",
@@ -607,6 +900,15 @@
         "text_ocr_original": "alia allegatum est, quod “ Statim post passionem Christi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0059_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -719,6 +1021,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "38"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

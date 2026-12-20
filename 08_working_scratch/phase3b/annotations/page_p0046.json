@@ -3,7 +3,11 @@
   "footnotes": [],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:17:06+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: straight quotes made curly at l.15",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -19,9 +23,19 @@
   "page_id": "p0046",
   "page_num": 46,
   "part": "part1",
+  "printed_page_num": "25",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -38,6 +52,15 @@
         "text_ocr_original": "CAP. II."
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -54,6 +77,15 @@
         "text_ocr_original": "De duodecim Philippi discipulis, et Josepho Arimathæensi, Glastoniensium mo-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -70,6 +102,15 @@
         "text_ocr_original": "nachorum traditiones; veterum nominibus fucatæ, et in Europæorum gene-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -86,6 +127,15 @@
         "text_ocr_original": "ralibus conciliis venditatæ."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -102,6 +152,15 @@
         "text_ocr_original": "AD Glastoniensium monachorum, de Josepho Arima-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -118,6 +177,15 @@
         "text_ocr_original": "thæensi et ejus sociis, traditiones nunc venio: quas etsi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -134,6 +202,15 @@
         "text_ocr_original": "Normannorum adventu antiquiores non existimem, et pos-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -150,6 +227,15 @@
         "text_ocr_original": "teriorum temporum superstitionem plane redoleant; tamen"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -166,6 +252,15 @@
         "text_ocr_original": "qualescunque sunt, ex Guilielmi Malmesburiensis de an-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -182,6 +277,15 @@
         "text_ocr_original": "tiquitate Glastoniensis ecclesiæ libello exhibere visum est."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -198,6 +302,15 @@
         "text_ocr_original": "Sic igitur ille, præmissa præfatione ad Henricum Blesen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -214,6 +327,15 @@
         "text_ocr_original": "sem, Henrici I. regis ex Adela sorore nepotem, Wintoni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -230,6 +352,15 @@
         "text_ocr_original": "ensem tum episcopum et Glastoniensem abbatem, archæ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -246,6 +377,15 @@
         "text_ocr_original": "ologiam suam ab apostolicis exorditur temporibus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -258,10 +398,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "\" Post Dominicæ resurrectionis gloriam, ascensionisque",
+        "text_gold": "“ Post Dominicæ resurrectionis gloriam, ascensionisque",
         "text_ocr_original": "\" Post Dominicæ resurrectionis gloriam, ascensionisque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -278,6 +427,15 @@
         "text_ocr_original": "triumphum, ac Spiritus paracliti de supernis missionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -294,6 +452,15 @@
         "text_ocr_original": "(qui discipulorum corda temporalis pœnæ adhuc formidine"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -310,6 +477,15 @@
         "text_ocr_original": "trepidantia replevit, scientiam omnium linguarum tribuendo)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -326,6 +502,15 @@
         "text_ocr_original": "erant omnes credentes simul cum mulieribus, et Maria matre"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -342,6 +527,15 @@
         "text_ocr_original": "Jesu, ut Lucas narrat evangelista: et verbum Dei disse-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -358,6 +552,15 @@
         "text_ocr_original": "minabatur, crescebatque numerus credentium quotidie;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -374,6 +577,15 @@
         "text_ocr_original": "eratque omnibus cor unum et anima una. Invidiæ ergo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -390,6 +602,15 @@
         "text_ocr_original": "facibus accensi sacerdotes Judæorum cum Pharisæis et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -406,6 +627,15 @@
         "text_ocr_original": "Scribis, concitaverunt persecutionem in Ecclesia, interfi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -422,6 +652,15 @@
         "text_ocr_original": "ciendo protomartyrem Stephanum, et fere a finibus suis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -438,6 +677,15 @@
         "text_ocr_original": "omnes procul pellentes. Hac igitur persecutionis procella"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -454,6 +702,15 @@
         "text_ocr_original": "sæviente, dispersi credentes petierunt diversa regna terra-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -470,6 +727,15 @@
         "text_ocr_original": "rum a Domino sibi delegata, verbum salutis gentibus pro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0046_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -506,6 +772,5 @@
     ],
     "marginalia": []
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "25"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

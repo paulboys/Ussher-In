@@ -23,7 +23,7 @@
 #   04_translation_work/ab/p0041/spot_check.md
 
 $ErrorActionPreference = 'Stop'
-Set-Location 'C:\Users\User\Documents\UssherIn'
+Set-Location (Split-Path -Parent $PSScriptRoot)
 
 # ---------------------------------------------------------------------------
 # 0. Wait until 19:00:30 local time (quota resets at 19:00 America/New_York)

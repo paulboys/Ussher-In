@@ -1,0 +1,29 @@
+{
+  "label": "gemini-judges-baker",
+  "judge_provider": "gemini",
+  "judge_model": "gemini-3.1-pro-preview",
+  "segments_file": "..\\..\\04_translation_work\\ab\\antiquitates_ch2\\mqm\\baker_segments.jsonl",
+  "units_scored": 58,
+  "mean_score_0_100": 75.93,
+  "total_issues": 135,
+  "mqm_penalty_per_100_src_tokens": 15.178,
+  "by_severity": {
+    "minor": 72,
+    "major": 42,
+    "critical": 21
+  },
+  "by_dimension": {
+    "Accuracy": 88,
+    "Fluency": 45,
+    "Terminology": 1,
+    "Style": 1
+  },
+  "classification_distribution": {
+    "8-very good": 5,
+    "9-excellent": 7,
+    "4-unreliable": 17,
+    "6-understandable but flawed": 12,
+    "7-good": 8,
+    "10-perfect": 9
+  }
+}

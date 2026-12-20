@@ -1,7 +1,26 @@
-pytesseract>=0.3.10
-pdf2image>=1.17.0
+# Python packages for the Ussher-In pipeline (Windows conda env "ussher",
+# Python 3.11). Install: pip install -r 06_tools_config/python_env_requirements.txt
+# Floors are the versions in the working env on 2026-11-22.
+# Kraken OCR runs under WSL: see python_wsl_requirements.txt.
+
+# --- Core: annotator UI, OCR conversion, segmentation, translation, tests ---
+Flask>=3.0.0
+pdf2image>=1.17.0          # also needs the poppler binaries on PATH
 Pillow>=10.0.0
+pytesseract>=0.3.10        # Tesseract fallback OCR; needs the tesseract binary
 pandas>=2.2.0
 numpy>=1.26.0
+rapidfuzz>=3.14            # ocr_cer.py
 pytest>=8.0.0
-Flask>=3.0.0
+
+# --- Scoring (heavy): COMET / CometKiwi, statistics, embeddings ---
+# CometKiwi models are gated on Hugging Face: run `huggingface-cli login` first.
+unbabel-comet>=2.2.7
+scipy>=1.12
+torch>=2.12
+transformers>=4.57
+huggingface_hub>=0.36
+sentencepiece>=0.2
+
+# --- Optional: rejected lemmatizer experiment only (lemmatizer_error_p0058.py) ---
+# cltk==1.5.0

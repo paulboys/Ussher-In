@@ -1,0 +1,475 @@
+{
+ "diagram_id": "dg1",
+ "pages": [
+  "p0472",
+  "p0473",
+  "p0474"
+ ],
+ "edition": "1847_elrington_todd",
+ "authored_by": "Claude, hand-authored from the PDF page images (pp. 472-474); structure verified for p0474 by Paul, pp. 472-473 not yet reviewed",
+ "schema": "node = {node_id, text (disentangled reading, brace-children below), line_ids (body line_ids the text is printed on, reading order; label and content lines may share a line), children?, note?}",
+ "root": {
+  "node_id": "dg1_001",
+  "text": "Qui in Britanniam venerunt ex",
+  "line_ids": [
+   "p0472_body_l0006"
+  ],
+  "children": [
+   {
+    "node_id": "dg1_002",
+    "text": "Jutia; possederunt",
+    "line_ids": [
+     "p0472_body_l0010",
+     "p0472_body_l0011"
+    ],
+    "children": [
+     {
+      "node_id": "dg1_003",
+      "text": "Cantium.",
+      "line_ids": [
+       "p0472_body_l0007"
+      ]
+     },
+     {
+      "node_id": "dg1_004",
+      "text": "Vectam insulam.",
+      "line_ids": [
+       "p0472_body_l0008"
+      ]
+     },
+     {
+      "node_id": "dg1_005",
+      "text": "Southantoniensis agri partem Vectæ objectam, qua Homelea sive Humble fluvius oceanum intrat: quæ licet ad provinciam occidentalium Saxonum pertineret, a prima tamen sua origine iuꞇnacẏnn, id est, Jutarum nationis appellationem Anglo-Saxonum temporibus retinuit.",
+      "line_ids": [
+       "p0472_body_l0009",
+       "p0472_body_l0010",
+       "p0472_body_l0011",
+       "p0472_body_l0012",
+       "p0472_body_l0013",
+       "p0472_body_l0014",
+       "p0472_body_l0015"
+      ]
+     }
+    ],
+    "note": "Label lines l0010-l0011 are interleaved with the first content lines in the OCR; line_ids of the content lines overlap them."
+   },
+   {
+    "node_id": "dg1_006",
+    "text": "Saxonia: ratione situs distincti sunt in Saxones.",
+    "line_ids": [
+     "p0472_body_l0021",
+     "p0473_body_l0001",
+     "p0473_body_l0002",
+     "p0473_body_l0003",
+     "p0473_body_l0004",
+     "p0473_body_l0005"
+    ],
+    "children": [
+     {
+      "node_id": "dg1_007",
+      "text": "Australes: Qui Suthsexiam tenuerunt;",
+      "line_ids": [
+       "p0472_body_l0016"
+      ]
+     },
+     {
+      "node_id": "dg1_008",
+      "text": "Orientales: qui occuparunt",
+      "line_ids": [
+       "p0472_body_l0017",
+       "p0472_body_l0019",
+       "p0472_body_l0020"
+      ],
+      "children": [
+       {
+        "node_id": "dg1_009",
+        "text": "Essexiam.",
+        "line_ids": [
+         "p0472_body_l0017"
+        ]
+       },
+       {
+        "node_id": "dg1_010",
+        "text": "Middlesexiam.",
+        "line_ids": [
+         "p0472_body_l0018"
+        ]
+       },
+       {
+        "node_id": "dg1_011",
+        "text": "Hertfordiæ partem australem.",
+        "line_ids": [
+         "p0472_body_l0019",
+         "p0472_body_l0020"
+        ]
+       }
+      ]
+     },
+     {
+      "node_id": "dg1_012",
+      "text": "Occidentales: qui antiquitus Gevissi vocabantur. Habitaverunt autem in comitatu",
+      "line_ids": [
+       "p0473_body_l0006",
+       "p0473_body_l0007",
+       "p0473_body_l0008",
+       "p0473_body_l0009",
+       "p0473_body_l0010",
+       "p0473_body_l0011",
+       "p0473_body_l0012"
+      ],
+      "children": [
+       {
+        "node_id": "dg1_013",
+        "text": "Suthreiæ, sive Surriæ.",
+        "line_ids": [
+         "p0473_body_l0013"
+        ]
+       },
+       {
+        "node_id": "dg1_014",
+        "text": "Southantoniæ; parte illa maritima excepta, quam a Jutis occupatam diximus.",
+        "line_ids": [
+         "p0473_body_l0014",
+         "p0473_body_l0015",
+         "p0473_body_l0016",
+         "p0473_body_l0017"
+        ]
+       },
+       {
+        "node_id": "dg1_015",
+        "text": "Bercheriæ.",
+        "line_ids": [
+         "p0473_body_l0018"
+        ]
+       },
+       {
+        "node_id": "dg1_016",
+        "text": "Wiltoniæ.",
+        "line_ids": [
+         "p0473_body_l0019"
+        ]
+       },
+       {
+        "node_id": "dg1_017",
+        "text": "Dorsettiæ.",
+        "line_ids": [
+         "p0473_body_l0020"
+        ]
+       },
+       {
+        "node_id": "dg1_018",
+        "text": "Somersettiæ.",
+        "line_ids": [
+         "p0473_body_l0021"
+        ]
+       },
+       {
+        "node_id": "dg1_019",
+        "text": "Devoniæ.",
+        "line_ids": [
+         "p0473_body_l0022"
+        ]
+       },
+       {
+        "node_id": "dg1_020",
+        "text": "Cornubiæ; licet maxima illius pars a veterum Britannorum reliquiis ad nostra usque tempora retenta fuerit.",
+        "line_ids": [
+         "p0473_body_l0023",
+         "p0473_body_l0024",
+         "p0473_body_l0025",
+         "p0473_body_l0026",
+         "p0473_body_l0027"
+        ]
+       }
+      ]
+     }
+    ],
+    "note": "Reading to verify: the p0473 line \"ratione situs distincti sunt in Saxones.\" belongs to the \"Saxonia:\" label begun at the foot of p0472; its brace spans Australes, Orientales (p0472) and Occidentales (p0473)."
+   },
+   {
+    "node_id": "dg1_021",
+    "text": "Anglia; originem dederunt",
+    "line_ids": [
+     "p0473_body_l0037",
+     "p0474_body_l0037"
+    ],
+    "children": [
+     {
+      "node_id": "dg1_022",
+      "text": "Orientalibus Anglis; in agris",
+      "line_ids": [
+       "p0473_body_l0028",
+       "p0473_body_l0029",
+       "p0473_body_l0030"
+      ],
+      "children": [
+       {
+        "node_id": "dg1_023",
+        "text": "Northfolciæ.",
+        "line_ids": [
+         "p0473_body_l0031"
+        ]
+       },
+       {
+        "node_id": "dg1_024",
+        "text": "Suthfolciæ.",
+        "line_ids": [
+         "p0473_body_l0032"
+        ]
+       },
+       {
+        "node_id": "dg1_025",
+        "text": "Cantabrigiæ: cum Eliensi insula et parte (ut videtur) etiam Bedfordiæ.",
+        "line_ids": [
+         "p0473_body_l0033",
+         "p0473_body_l0034",
+         "p0473_body_l0035",
+         "p0473_body_l0036"
+        ]
+       }
+      ]
+     },
+     {
+      "node_id": "dg1_026",
+      "text": "Mediterraneis Anglis, sive Middilenglis; qui Leicestrensem provinciam incoluerunt, Merciorum ditioni subditam. Unde in Merciorum regno a Radulpho Nigro collocatur Leghecestresyre et Lindeseia. Et a Matthæo Florilego Leicestrensis provincia.",
+      "line_ids": [
+       "p0473_body_l0038",
+       "p0473_body_l0039",
+       "p0473_body_l0040",
+       "p0473_body_l0041",
+       "p0473_body_l0042",
+       "p0473_body_l0043",
+       "p0473_body_l0044"
+      ]
+     },
+     {
+      "node_id": "dg1_027",
+      "text": "Merciis; qui Trenta fluvio dividebantur in",
+      "line_ids": [
+       "p0474_body_l0001"
+      ],
+      "children": [
+       {
+        "node_id": "dg1_028",
+        "text": "Australes: in comitatu",
+        "line_ids": [
+         "p0474_body_l0002"
+        ],
+        "children": [
+         {
+          "node_id": "dg1_029",
+          "text": "Lincolniæ.",
+          "line_ids": [
+           "p0474_body_l0003"
+          ]
+         },
+         {
+          "node_id": "dg1_030",
+          "text": "Northantoniæ, (et quæ pars illius olim fuit) Rutlandiæ.",
+          "line_ids": [
+           "p0474_body_l0004",
+           "p0474_body_l0005"
+          ]
+         },
+         {
+          "node_id": "dg1_031",
+          "text": "Huntingdoniæ.",
+          "line_ids": [
+           "p0474_body_l0006"
+          ]
+         },
+         {
+          "node_id": "dg1_032",
+          "text": "Bedfordiæ et Hertfordiæ parte boreali.",
+          "line_ids": [
+           "p0474_body_l0007",
+           "p0474_body_l0008"
+          ]
+         },
+         {
+          "node_id": "dg1_033",
+          "text": "Buchingamiæ.",
+          "line_ids": [
+           "p0474_body_l0009"
+          ]
+         },
+         {
+          "node_id": "dg1_034",
+          "text": "Oxoniæ.",
+          "line_ids": [
+           "p0474_body_l0010"
+          ]
+         },
+         {
+          "node_id": "dg1_035",
+          "text": "Glocestriæ.",
+          "line_ids": [
+           "p0474_body_l0011"
+          ]
+         },
+         {
+          "node_id": "dg1_036",
+          "text": "Warwici.",
+          "line_ids": [
+           "p0474_body_l0012"
+          ]
+         },
+         {
+          "node_id": "dg1_037",
+          "text": "Wigorniæ.",
+          "line_ids": [
+           "p0474_body_l0013"
+          ]
+         },
+         {
+          "node_id": "dg1_038",
+          "text": "Herefordiæ.",
+          "line_ids": [
+           "p0474_body_l0014"
+          ]
+         },
+         {
+          "node_id": "dg1_039",
+          "text": "Staffordiæ.",
+          "line_ids": [
+           "p0474_body_l0015"
+          ]
+         },
+         {
+          "node_id": "dg1_040",
+          "text": "Salopiæ.",
+          "line_ids": [
+           "p0474_body_l0016"
+          ]
+         }
+        ]
+       },
+       {
+        "node_id": "dg1_041",
+        "text": "Aquilonares: in comitatu",
+        "line_ids": [
+         "p0474_body_l0017"
+        ],
+        "children": [
+         {
+          "node_id": "dg1_042",
+          "text": "Cestriæ.",
+          "line_ids": [
+           "p0474_body_l0018"
+          ]
+         },
+         {
+          "node_id": "dg1_043",
+          "text": "Derbiæ.",
+          "line_ids": [
+           "p0474_body_l0019"
+          ]
+         },
+         {
+          "node_id": "dg1_044",
+          "text": "Nottinghamiæ.",
+          "line_ids": [
+           "p0474_body_l0020"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "node_id": "dg1_045",
+      "text": "Nordanhumbris: qui ad borealem Humbri fluminis plagam habitantes, distinguebantur in",
+      "line_ids": [
+       "p0474_body_l0021",
+       "p0474_body_l0022",
+       "p0474_body_l0023"
+      ],
+      "children": [
+       {
+        "node_id": "dg1_046",
+        "text": "Deiros: in",
+        "line_ids": [
+         "p0474_body_l0024"
+        ],
+        "children": [
+         {
+          "node_id": "dg1_047",
+          "text": "Lancastria.",
+          "line_ids": [
+           "p0474_body_l0025"
+          ]
+         },
+         {
+          "node_id": "dg1_048",
+          "text": "Eboracensi comitatu.",
+          "line_ids": [
+           "p0474_body_l0026"
+          ]
+         },
+         {
+          "node_id": "dg1_049",
+          "text": "Westmorlandia.",
+          "line_ids": [
+           "p0474_body_l0027"
+          ]
+         },
+         {
+          "node_id": "dg1_050",
+          "text": "Cumbriæ parte australi, cis Derventionem fluvium.",
+          "line_ids": [
+           "p0474_body_l0028",
+           "p0474_body_l0029"
+          ]
+         }
+        ]
+       },
+       {
+        "node_id": "dg1_051",
+        "text": "Bernicios: in",
+        "line_ids": [
+         "p0474_body_l0030"
+        ],
+        "children": [
+         {
+          "node_id": "dg1_052",
+          "text": "Cumbriæ parte boreali, cum Westmorlandiæ portione illi contigua.",
+          "line_ids": [
+           "p0474_body_l0031",
+           "p0474_body_l0032",
+           "p0474_body_l0033"
+          ]
+         },
+         {
+          "node_id": "dg1_053",
+          "text": "Dunelmensi episcopatu.",
+          "line_ids": [
+           "p0474_body_l0034"
+          ]
+         },
+         {
+          "node_id": "dg1_054",
+          "text": "Northumbria.",
+          "line_ids": [
+           "p0474_body_l0035"
+          ]
+         },
+         {
+          "node_id": "dg1_055",
+          "text": "Scotiæ parte australi; quæ",
+          "line_ids": [
+           "p0474_body_l0036"
+          ]
+         }
+        ],
+        "note": "Last leaf continues in running prose at p0475_body_l0001 (\"ab oriente et occidenti mari Germanico…\")."
+       }
+      ]
+     }
+    ],
+    "note": "Reading (Paul, 2026-11-22): this label begins at the foot of p0473 and heads every bracket below it, through p0474."
+   }
+  ]
+ },
+ "printed_pages": "449–451",
+ "title": "Table of the peoples of Britain"
+}

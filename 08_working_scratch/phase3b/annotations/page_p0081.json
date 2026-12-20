@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "z",
       "marker_number": 1,
-      "notes": "",
+      "notes": "Breathing mark typed as an apostrophe; made a smooth breathing.",
       "page_id": "p0081",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -16,7 +16,7 @@
         "p0081_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Guil. Lambard. 'Αρχαιονομία fol. 130. b. collat. cum MS. Cottoniano.",
+      "text_gold": "Guil. Lambard. Ἀρχαιονομία fol. 130. b. collat. cum MS. Cottoniano.",
       "text_ocr_original": "Guil. Lambard. 'Αρχαιονομία fol. 130. b. collat. cum MS. Cottoniano."
     },
     {
@@ -76,7 +76,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-19T01:10:55+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter III OCR review 2026-12-18: l.17: Missing space added.; fn z: Breathing mark typed as an apostrophe; made a smooth breathing.; straight quotes made curly at l.4, l.14, l.16, l.17, l.18, l.21, l.22, l.27, l.29, l.33 Chapter III edition comparison 2026-12-19: l.16: 1639 p.41 (PDF 70) has 'Britaninam'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'Britanniam'.",
     "ocr_confidence_avg": 98.05,
     "ocr_confidence_min": 98,
     "ocr_engine": "gemini",
@@ -92,9 +96,19 @@
   "page_id": "p0081",
   "page_num": 81,
   "part": "part1",
+  "printed_page_num": "60",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -111,6 +125,15 @@
         "text_ocr_original": "Totam illi assignant nostrorum plurimi: insulas quoque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -127,13 +150,22 @@
         "text_ocr_original": "omnes ad Norwegiam et Daciam usque adjicere videtur"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0003",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 38,
             "footnote_id": "p0081_fn_001",
-            "char_offset": 38
+            "number": 1
           }
         ],
         "notes": "",
@@ -149,6 +181,15 @@
         "text_ocr_original": "legum Edvardi confessoris interpolator; de limitibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -161,10 +202,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
-        "text_gold": "regni Britannici ita disserens. \"Universa terra et tota,",
+        "text_gold": "regni Britannici ita disserens. “Universa terra et tota,",
         "text_ocr_original": "regni Britannici ita disserens. \"Universa terra et tota,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -181,6 +231,15 @@
         "text_ocr_original": "et insulæ omnes usque Norwegiam et usque Daciam, per-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -197,6 +256,15 @@
         "text_ocr_original": "tinent ad coronam regni ejus, et sunt de appendiciis et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -213,6 +281,15 @@
         "text_ocr_original": "dignitate regis: et una est monarchia, et unum est regnum;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -229,6 +306,15 @@
         "text_ocr_original": "et vocabatur quondam regnum Britanniæ, modo autem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -245,6 +331,15 @@
         "text_ocr_original": "vocatur regnum Anglorum. Tales enim metas et fines,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -261,6 +356,15 @@
         "text_ocr_original": "ut prædictæ sunt, constituit et imposuit coronæ regni"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -277,13 +381,22 @@
         "text_ocr_original": "hujus dominus Eleutherius papa sententia sua, anno sci-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 16,
             "footnote_id": "p0081_fn_002",
-            "char_offset": 16
+            "number": 2
           }
         ],
         "notes": "",
@@ -299,6 +412,15 @@
         "text_ocr_original": "licet sexagesimo septimo post passionem Christi; qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -315,6 +437,15 @@
         "text_ocr_original": "primo destinavit coronam benedictam Britanniæ et Chris-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -327,10 +458,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
-        "text_gold": "tianitatem Deo inspirante Lucio regi Britonum.\" Petrus",
+        "text_gold": "tianitatem Deo inspirante Lucio regi Britonum.” Petrus",
         "text_ocr_original": "tianitatem Deo inspirante Lucio regi Britonum.\" Petrus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -347,10 +487,19 @@
         "text_ocr_original": "Cratepolius in Trevirensium archiepiscoporum catalogo,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0016",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 p.41 (PDF 70) has 'Britaninam'; the 1639 list of errata (p.1191, PDF 1224) corrects it to 'Britanniam'.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -359,14 +508,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
-        "text_gold": "\"ejus opera Britanniam magna ex parte fidem Christi",
+        "text_gold": "“ejus opera Britanniam magna ex parte fidem Christi",
         "text_ocr_original": "\"ejus opera Britanniam magna ex parte fidem Christi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0017",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "Missing space added.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -375,10 +533,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
-        "text_gold": "profiteri cœpisse;\"et in libello de sanctis Germaniæ, \"ejus",
+        "text_gold": "profiteri cœpisse;” et in libello de sanctis Germaniæ, “ejus",
         "text_ocr_original": "profiteri cœpisse;\"et in libello de sanctis Germaniæ, \"ejus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -391,17 +558,26 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "studio totam Angliam ad Christi fidem appulsam esse\"",
+        "text_gold": "studio totam Angliam ad Christi fidem appulsam esse”",
         "text_ocr_original": "studio totam Angliam ad Christi fidem appulsam esse\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0019",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 25,
             "footnote_id": "p0081_fn_003",
-            "char_offset": 25
+            "number": 3
           }
         ],
         "notes": "",
@@ -417,6 +593,15 @@
         "text_ocr_original": "scribit. Reginaldus Polus cardinalis in oratione ad regem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -433,6 +618,15 @@
         "text_ocr_original": "Philippum et Mariam, Westmonasterii in regni comitiis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -445,10 +639,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
-        "text_gold": "habita, \"receptam tum publice Christi fidem per totam",
+        "text_gold": "habita, “receptam tum publice Christi fidem per totam",
         "text_ocr_original": "habita, \"receptam tum publice Christi fidem per totam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -461,10 +664,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
-        "text_gold": "insulam\" fuisse dixit. Britannos enim, \"non ut cæteras",
+        "text_gold": "insulam” fuisse dixit. Britannos enim, “non ut cæteras",
         "text_ocr_original": "insulam\" fuisse dixit. Britannos enim, \"non ut cæteras"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -481,6 +693,15 @@
         "text_ocr_original": "gentes, quæ sensim et diuturni temporis interposita mora"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -497,6 +718,15 @@
         "text_ocr_original": "fidem hauserunt, neque ut in horologiis usu venire solet,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -513,6 +743,15 @@
         "text_ocr_original": "quæ temporibus paulatim succedentibus horarum suarum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -529,6 +768,15 @@
         "text_ocr_original": "accipiunt incrementa; sed uno eodemque pene momento"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -541,10 +789,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "omnes simul religionem Christianam amplexatos esse.\"",
+        "text_gold": "omnes simul religionem Christianam amplexatos esse.”",
         "text_ocr_original": "omnes simul religionem Christianam amplexatos esse.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -561,13 +818,22 @@
         "text_ocr_original": "Ego vero in reverendi patris Francisci Godwini episcopi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 48,
             "footnote_id": "p0081_fn_004",
-            "char_offset": 48
+            "number": 4
           }
         ],
         "notes": "",
@@ -579,10 +845,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
-        "text_gold": "Herefordensis sententiam libens concedo; \"Lucium uni-",
+        "text_gold": "Herefordensis sententiam libens concedo; “Lucium uni-",
         "text_ocr_original": "Herefordensis sententiam libens concedo; \"Lucium uni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -599,6 +874,15 @@
         "text_ocr_original": "versæ Britanniæ regem nunquam fuisse, imo nec potioris"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -615,6 +899,15 @@
         "text_ocr_original": "alicujus partis ejusdem, quam tam multis ante id tempus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -631,6 +924,15 @@
         "text_ocr_original": "annis Romani subegerant, et in provinciæ formam rede-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0081_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -643,7 +945,7 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 33,
-        "text_gold": "gerant.\" Veteres enim Britannos non uni alicui monarchæ,",
+        "text_gold": "gerant.” Veteres enim Britannos non uni alicui monarchæ,",
         "text_ocr_original": "gerant.\" Veteres enim Britannos non uni alicui monarchæ,"
       }
     ],
@@ -743,6 +1045,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "60"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

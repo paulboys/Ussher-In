@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "c",
       "marker_number": 1,
-      "notes": "locates the Latin translation of Chrysostom's sermon on Pentecost, citing two printed editions (Paris 1546, Basel 1558).",
+      "notes": "locates the Latin translation of Chrysostom's sermon on Pentecost, citing two printed editions (Paris 1546, Basel 1558). As printed; 1639 ed. p.8 (PDF 37) has 'Paris. an. 1546. & 1556. & Basil. an. 1558.' 1687 ed. p.4 (PDF 25) has only the 1546 Paris edition; 1639 p.8 adds 1556.",
       "page_id": "p0041",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -43,7 +43,7 @@
       "kind": "gloss",
       "marker_id": "e",
       "marker_number": 3,
-      "notes": " Starts with Nicephorus in Greek (hist. eccles. lib. 12. cap. 34), then adds Chrysostom in Latin (homil. 4. de laudib. Pauli), then Clement of Rome in Greek with a full Latin translation (epistola ad Corinthios pag. 8). Three authorities stacked to corroborate Paul's thirty-five years of ministry and his reaching \"the limit of the West.\"",
+      "notes": "Starts with Nicephorus in Greek (hist. eccles. lib. 12. cap. 34), then adds Chrysostom in Latin (homil. 4. de laudib. Pauli), then Clement of Rome in Greek with a full Latin translation (epistola ad Corinthios pag. 8). Three authorities stacked to corroborate Paul's thirty-five years of ministry and his reaching \"the limit of the West.\" OCR 'fainam'; scan famam. Greek: αὑτοῦ corrected to αὐτοῦ (smooth breathing in the scan). 'lib. 12. cap. 34.' is as printed; 1639 ed. p.8 (PDF 37) has 'lib. 2. cap. 34.' The 1639 note ends there; the Chrysostom and Clement passages are not in it. The Toronto copy of Elrington (archive.org wholeworkswithli05usshuoft, p.20) clearly reads famam and αὐτοῦ. 1687 ed. p.4 (PDF 25) has lib. 12, as in Elrington; 1639 p.8 has lib. 2. Book 2 may well be right, since Nicephorus on the apostles is cited from books 2 and 3 in the notes just before (p39 fn q, p41 fn d). Nicephorus was not consulted. The Chrysostom and Clement passages are in 1687 but not in 1639.",
       "page_id": "p0041",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -52,7 +52,7 @@
         "p0041_marginalia_l0006"
       ],
       "source_region": "marginalia",
-      "text_gold": "Πᾶσαν σχεδὸν τὴν γῆν διελθὼν, καὶ ἐπὶ πέντε καὶ τριάκοντα ὑπὲρ Χριστοῦ τῷ εὐαγγελίῳ διαθλεύσας ἐνιαυτοῖς. Niceph. hist. eccles. lib. 12. cap. 34. Vix triginta annorum spatio et Romanos, et Persas, et Parthos, et Medos, et Indos, et Scythas, et Sauromatas, et Sarracenos, et omne prorsus humanum genus sub jugum mitteret veritatis, &c. Chrysost. homil. 4. de laudib. Pauli. Clemens in epistola ad Corinthios pag. 8. de eodem: Κῆρυξ γενόμενος ἐν τῇ ἀνατολῇ καὶ ἐν τῇ δύσει, τὸ γενναῖον τῆς πίστεως αὑτοῦ κλέος ἔλαβεν δικαιοσύνην διδάξαι ὅλον τὸν κόσμον, καὶ ἐπὶ τὸ τέρμα τῆς δύσεως ἐλθὼν, καὶ μαρτυρήσας ἐπὶ τῶν ἡγουμένων, οὕτως ἀπηλλάγη τοῦ κόσμου. In oriente ac occidente verbi præco factus, illustrem fidei suæ fainam sortitus est, in justitia mundum universum instruens, et ad occidentis terminos veniens, et sub imperatoribus martyrium subiens, sic e mundo migravit.",
+      "text_gold": "Πᾶσαν σχεδὸν τὴν γῆν διελθὼν, καὶ ἐπὶ πέντε καὶ τριάκοντα ὑπὲρ Χριστοῦ τῷ εὐαγγελίῳ διαθλεύσας ἐνιαυτοῖς. Niceph. hist. eccles. lib. 12. cap. 34. Vix triginta annorum spatio et Romanos, et Persas, et Parthos, et Medos, et Indos, et Scythas, et Sauromatas, et Sarracenos, et omne prorsus humanum genus sub jugum mitteret veritatis, &c. Chrysost. homil. 4. de laudib. Pauli. Clemens in epistola ad Corinthios pag. 8. de eodem: Κῆρυξ γενόμενος ἐν τῇ ἀνατολῇ καὶ ἐν τῇ δύσει, τὸ γενναῖον τῆς πίστεως αὐτοῦ κλέος ἔλαβεν δικαιοσύνην διδάξαι ὅλον τὸν κόσμον, καὶ ἐπὶ τὸ τέρμα τῆς δύσεως ἐλθὼν, καὶ μαρτυρήσας ἐπὶ τῶν ἡγουμένων, οὕτως ἀπηλλάγη τοῦ κόσμου. In oriente ac occidente verbi præco factus, illustrem fidei suæ famam sortitus est, in justitia mundum universum instruens, et ad occidentis terminos veniens, et sub imperatoribus martyrium subiens, sic e mundo migravit.",
       "text_ocr_original": "Πᾶσαν σχεδὸν τὴν γῆν διελθὼν, καὶ ἐπὶ πέντε καὶ τριάκοντα ὑπὲρ"
     },
     {
@@ -76,7 +76,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:20:57+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter I OCR review 2026-12-18: fn e: OCR 'fainam'; scan famam. Greek: αὑτοῦ corrected to αὐτοῦ (smooth breathing in the scan). 'lib. 12. cap. 34.' is as printed; 1639 ed. p.8 (PDF 37) has 'lib. 2. cap. 34.' The 1639 note ends there; the Chrysostom and Clement passages are not in it.; fn c: As printed; 1639 ed. p.8 (PDF 37) has 'Paris. an. 1546. & 1556. & Basil. an. 1558.' fn e: The Toronto copy of Elrington (archive.org wholeworkswithli05usshuoft, p.20) clearly reads famam and αὐτοῦ. Chapter I edition comparison 2026-12-19: fn c: 1687 ed. p.4 (PDF 25) has only the 1546 Paris edition; 1639 p.8 adds 1556. fn e: 1687 ed. p.4 (PDF 25) has lib. 12, as in Elrington; 1639 p.8 has lib. 2. Book 2 may well be right, since Nicephorus on the apostles is cited from books 2 and 3 in the notes just before (p39 fn q, p41 fn d). Nicephorus was not consulted. The Chrysostom and Clement passages are in 1687 but not in 1639.",
     "ocr_confidence_avg": 97.81,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -92,9 +96,19 @@
   "page_id": "p0041",
   "page_num": 41,
   "part": "part1",
+  "printed_page_num": "20",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -111,13 +125,22 @@
         "text_ocr_original": "fide refero, mihi enim ipsi auctorem videre nondum con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 50,
             "footnote_id": "p0041_fn_001",
-            "char_offset": 50
+            "number": 1
           }
         ],
         "notes": "",
@@ -133,6 +156,15 @@
         "text_ocr_original": "tigit. Vetus quoque interpres sermonis Chrysostomi de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -149,13 +181,22 @@
         "text_ocr_original": "Pentecoste, ab Hispaniis “ in ultimas partes” terræ eum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 36,
             "footnote_id": "p0041_fn_002",
-            "char_offset": 36
+            "number": 2
           }
         ],
         "notes": "",
@@ -171,6 +212,15 @@
         "text_ocr_original": "cucurrisse innuit. Denique “ tanquam cœlestis quædam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -187,13 +237,22 @@
         "text_ocr_original": "volucris orbem habitabilem circumcirca peragrans; tri-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0006",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 5,
             "footnote_id": "p0041_fn_003",
-            "char_offset": 5
+            "number": 3
           }
         ],
         "notes": "",
@@ -209,6 +268,15 @@
         "text_ocr_original": "ginta et quinque annis evangelico pro Christo certamine"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -225,6 +293,15 @@
         "text_ocr_original": "peracto,” ut scribit Nicephorus, Romæ demum sub Ne-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -241,13 +318,22 @@
         "text_ocr_original": "rone martyrio cursum consummavit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0009",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 52,
             "footnote_id": "p0041_fn_004",
-            "char_offset": 52
+            "number": 4
           }
         ],
         "notes": "",
@@ -263,6 +349,15 @@
         "text_ocr_original": "Aristobulum quoque cujus ipse in epistola ad Romanos"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -279,6 +374,15 @@
         "text_ocr_original": "meminit, Britannorum episcopum a Paulo ordinatum, in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -295,6 +399,15 @@
         "text_ocr_original": "Menæis Græcorum invenio: ubi Aristobuli ad decimum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -311,6 +424,15 @@
         "text_ocr_original": "quintum diem Martii, hujusmodi fit commemoratio: “ Οὗ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -327,6 +449,15 @@
         "text_ocr_original": "τος ἦν εἷς τῶν ἑβδομήκοντα μαθητῶν, ἠκολούθησε δὲ τῷ ἁγίῳ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -343,6 +474,15 @@
         "text_ocr_original": "ἀποστόλῳ Παύλῳ, κηρύττων τὸ εὐαγγέλιον εἰς πᾶσαν τὴν οἰ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -359,6 +499,15 @@
         "text_ocr_original": "κουμένην διακονῶν αὐτῷ· ὑφ᾽ οὗ καὶ χειροτονεῖται ἐπίσκοπος"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -375,6 +524,15 @@
         "text_ocr_original": "εἰς τὴν τῶν Βρετανῶν χώραν, ἀγρίων ἀνδρῶν καὶ ὠμοτάτων·"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -391,6 +549,15 @@
         "text_ocr_original": "παρ᾽ ὧν ποτὲ μὲν τυπτόμενος, ποτὲ δὲ καὶ κατὰ τῆς ἀγορᾶς"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -407,6 +574,15 @@
         "text_ocr_original": "συρόμενος, πολλοὺς ἔπεισε τῷ Χριστῷ προσελθεῖν· ὅθεν καὶ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -423,6 +599,15 @@
         "text_ocr_original": "ἐκκλησίας συστησάμενος, καὶ πρεσβυτέρους καὶ διακόνους ἐν"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -439,6 +624,15 @@
         "text_ocr_original": "αὐτῇ καταστήσας, ἐτελειώθη. E septuaginta discipulis erat"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -455,6 +649,15 @@
         "text_ocr_original": "hic unus, sequutus est autem S. Paulum, prædicans evan-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -471,6 +674,15 @@
         "text_ocr_original": "gelium, et ubique terrarum ministrans illi. A quo et epis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0041_body_l0023",
         "marker_id": "",
         "markers": [],

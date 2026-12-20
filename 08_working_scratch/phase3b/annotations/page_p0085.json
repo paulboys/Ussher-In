@@ -3,7 +3,11 @@
   "footnotes": [],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-20T22:28:09+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter IV OCR review 2026-12-19: l.3: 'missæ fuisse' is as printed, and so 1687 ed. p.24 (PDF 45); 1639 ed. p.44 (PDF 73) has 'missæ dicuntur' without 'fuisse'. Chapter IV edition comparison 2026-12-19: l.4: 1687 ed. p.24 (PDF 45) has 'Deruuiano'; 1639 ed. p.44 (PDF 73) has 'Derwiano', as in Elrington. l.10: 1639 ed. p.44 (PDF 73) has 'Quæstor'; 1687 ed. p.24 (PDF 45) has 'Questor', as in Elrington.",
     "ocr_confidence_avg": 97.97,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -23,6 +27,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "heading",
+          "centered": true,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -39,6 +52,15 @@
         "text_ocr_original": "CAP. IV."
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "small",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -55,10 +77,19 @@
         "text_ocr_original": "De literis, quæ a rege Lucio, per legatos Eluanum et Medwinum, ad Eleutherum"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0003",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'missæ fuisse' is as printed, and so 1687 ed. p.24 (PDF 45); 1639 ed. p.44 (PDF 73) has 'missæ dicuntur' without 'fuisse'.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -71,10 +102,19 @@
         "text_ocr_original": "Romanum episcopum missæ fuisse dicuntur. De doctoribus Cantabrigiensi-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0004",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.24 (PDF 45) has 'Deruuiano'; 1639 ed. p.44 (PDF 73) has 'Derwiano', as in Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -87,6 +127,15 @@
         "text_ocr_original": "bus, nec non Timotheo, Fagano, Derwiano et Aarone, qui fidem tum Bri-"
       },
       {
+        "layout": {
+          "block": "argument",
+          "centered": false,
+          "indent_left": "large",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": true
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -103,6 +152,15 @@
         "text_ocr_original": "tannis feruntur prædicavisse."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -119,6 +177,15 @@
         "text_ocr_original": "DE LUcii regno satis jam dictum : quibus authoribus et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -135,6 +202,15 @@
         "text_ocr_original": "quibus rationibus adductus, Christo nomen dederit, jam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -151,6 +227,15 @@
         "text_ocr_original": "porro disquiramus. Et ex Ninio quidem audivimus, bap-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -167,10 +252,19 @@
         "text_ocr_original": "tismum eum suscepisse, “ missa legatione ab imperatori-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0010",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1639 ed. p.44 (PDF 73) has 'Quæstor'; 1687 ed. p.24 (PDF 45) has 'Questor', as in Elrington.",
         "ocr_confidence": 0.98,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -183,6 +277,15 @@
         "text_ocr_original": "bus Romanorum et a papa Romano.” Fabius Questor"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -199,6 +302,15 @@
         "text_ocr_original": "Ethelwerdus, libro primo annalium, ea de re ita scribit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -215,6 +327,15 @@
         "text_ocr_original": "“Idem beatissimus Christi famulus Eleuther per nuntium"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -231,6 +352,15 @@
         "text_ocr_original": "et literas Lucium adiit insulæ regem, ammonens eum de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -247,6 +377,15 @@
         "text_ocr_original": "fide et baptismo Catholico, qui tum Britanniæ rex potes-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -263,6 +402,15 @@
         "text_ocr_original": "tate pollebat : qui etiam concessit verisimili ratione Chris-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -279,6 +427,15 @@
         "text_ocr_original": "tianum se esse futurum; quod et perfecit.” Ubi a Ro-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -295,6 +452,15 @@
         "text_ocr_original": "mano episcopo consilium hoc primo profectum fuisse in-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -311,6 +477,15 @@
         "text_ocr_original": "nuitur: cum antiquiores authores, quod a legatis regis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -327,6 +502,15 @@
         "text_ocr_original": "Anglorum in Basileensi concilio propositum est, potius con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -343,6 +527,15 @@
         "text_ocr_original": "firment ; Lucium, “ audita sola fidei fama, non vocatum,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -359,6 +552,15 @@
         "text_ocr_original": "non alicujus prædicatione inductum, misisse suas epistolas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -375,6 +577,15 @@
         "text_ocr_original": "ad papam.” Ita author libri pontificalis (ab aliis Damasus,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -391,6 +602,15 @@
         "text_ocr_original": "ab aliis Hieronymus perperam existimatus) in vita Eleu-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -407,6 +627,15 @@
         "text_ocr_original": "theri: “Hic accepit epistolam a Lucio Britannico rege,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -423,6 +652,15 @@
         "text_ocr_original": "ut Christianus efficeretur per ejus mandatum.” Idem iis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -439,6 +677,15 @@
         "text_ocr_original": "dem fere verbis, non solum a Luithprando Ticinensi et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -455,6 +702,15 @@
         "text_ocr_original": "Abbone Floriacensi in vitis pontificum, sed etiam a Beda"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -471,6 +727,15 @@
         "text_ocr_original": "et Adone Viennensi in martyrologiis suis, ad VIII. Kalen-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -487,6 +752,15 @@
         "text_ocr_original": "das Junii, repetitum est. Similiter etiam in ejusdem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -503,6 +777,15 @@
         "text_ocr_original": "Bedæ et Adonis chronicis, et annalibus Anglo-Saxonice"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0085_body_l0031",
         "marker_id": "",
         "markers": [],

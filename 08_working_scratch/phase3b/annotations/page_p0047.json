@@ -7,22 +7,26 @@
       "kind": "citation",
       "marker_id": "a",
       "marker_number": 1,
-      "notes": "",
+      "notes": "1639 ed. p.13 (PDF 42) and 1687 p.7 also have the marginal note 'Literis' against 'Brevi dictas' (1639 with a capital B). Ussher thus explains 'brevi' as a written document, not as the adverb 'shortly'.",
       "page_id": "p0047",
       "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0047_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Literis.",
-      "text_ocr_original": "Literis.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Literis."
     }
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:22:09+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.31: 'et' is as printed; 1639 ed. p.14 (PDF 43) has 'ex deformi quidem schemate'.; straight quotes made curly at l.22, l.23 Chapter II edition comparison 2026-12-19: fn a: 1639 ed. p.13 (PDF 42) and 1687 p.7 also have the marginal note 'Literis' against 'Brevi dictas' (1639 with a capital B). Ussher thus explains 'brevi' as a written document, not as the adverb 'shortly'. l.31: 1687 ed. p.7 (PDF 28) also has 'ex deformi quidem schemate'.",
     "ocr_confidence_avg": 98.85,
     "ocr_confidence_min": 95,
     "ocr_engine": "gemini",
@@ -38,9 +42,19 @@
   "page_id": "p0047",
   "page_num": 47,
   "part": "part1",
+  "printed_page_num": "26",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -57,6 +71,15 @@
         "text_ocr_original": "phus libro secundo, capitulo quarto, regionem Francorum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -73,6 +96,15 @@
         "text_ocr_original": "adiens gratia prædicandi plures ad fidem convertit et bap-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -89,6 +121,15 @@
         "text_ocr_original": "tizavit. Volens igitur verbum Christi dilatari, duodecim"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -105,6 +146,15 @@
         "text_ocr_original": "ex suis discipulis elegit, et ad evangelizandum verbum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -121,6 +171,15 @@
         "text_ocr_original": "vitæ misit in Britanniam: quibus, ut ferunt, charissimum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -137,6 +196,15 @@
         "text_ocr_original": "amicum suum Joseph ab Arimathia, qui et Dominum sepe-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -153,6 +221,15 @@
         "text_ocr_original": "livit, præfecit. Venientes igitur in Britanniam anno ab"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -169,6 +246,15 @@
         "text_ocr_original": "incarnatione Domini sexagesimo tertio, ab assumptione"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -185,6 +271,15 @@
         "text_ocr_original": "beatæ Mariæ decimoquinto, fidem Christi fiducialiter præ-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -201,6 +296,15 @@
         "text_ocr_original": "dicabant. Rex autem barbarus cum sua gente, tam nova"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -217,6 +321,15 @@
         "text_ocr_original": "audiens et inconsueta, omnino prædicationi eorum con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -233,6 +346,15 @@
         "text_ocr_original": "sentire renuebat, nec paternas traditiones commutare vo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -249,6 +371,15 @@
         "text_ocr_original": "lebat: quia tamen de longe venerant, vitæque eorum exi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -265,6 +396,15 @@
         "text_ocr_original": "gebat modestia; quandam insulam sylvis, rubis atque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -281,6 +421,15 @@
         "text_ocr_original": "paludibus circundatam, ab incolis Ynswitrin nuncupa-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -297,6 +446,15 @@
         "text_ocr_original": "tam, in lateribus suæ regionis ad habitandum concessit."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -313,6 +471,15 @@
         "text_ocr_original": "Postea etiam alii duo reges pagani successive comperta"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -329,6 +496,15 @@
         "text_ocr_original": "vitæ eorum sanctimonia, unicuique eorum unam portionem"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -345,13 +521,22 @@
         "text_ocr_original": "terræ concesserunt; ac ad petitionem ipsorum, secundum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0020",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 19,
             "footnote_id": "p0047_fn_001",
-            "char_offset": 19
+            "number": 1
           }
         ],
         "notes": "",
@@ -367,6 +552,15 @@
         "text_ocr_original": "morem gentis, brevi dictas duodecim hidas confirmave-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -383,6 +577,15 @@
         "text_ocr_original": "runt. Unde et duodecim hidæ per eos adhuc, ut creditur,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -395,10 +598,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
-        "text_gold": "nomen sortiuntur.\"",
+        "text_gold": "nomen sortiuntur.”",
         "text_ocr_original": "nomen sortiuntur.\""
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -411,10 +623,19 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
-        "text_gold": "\" Prædicti itaque sancti in eodem deserto conversantes,",
+        "text_gold": "“ Prædicti itaque sancti in eodem deserto conversantes,",
         "text_ocr_original": "\" Prædicti itaque sancti in eodem deserto conversantes,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -431,6 +652,15 @@
         "text_ocr_original": "post pusillum temporis visione archangeli Gabrielis admo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -447,6 +677,15 @@
         "text_ocr_original": "niti sunt ecclesiam in honore sanctæ Dei genitricis et vir-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -463,6 +702,15 @@
         "text_ocr_original": "ginis Mariæ, in loco cœlitus eis demonstrato construere."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -479,6 +727,15 @@
         "text_ocr_original": "Qui divinis præceptis non segniter obedientes, secundum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -495,6 +752,15 @@
         "text_ocr_original": "quod eis fuerat ostensum, quandam capellam, inferius per"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -511,6 +777,15 @@
         "text_ocr_original": "circuitum virgis torquatis muros perficientes, consumma-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -527,10 +802,19 @@
         "text_ocr_original": "verunt in anno post passionem Domini tricesimo primo,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0031",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'et' is as printed; 1639 ed. p.14 (PDF 43) has 'ex deformi quidem schemate'. 1687 ed. p.7 (PDF 28) also has 'ex deformi quidem schemate'.",
         "ocr_confidence": 0.99,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -543,6 +827,15 @@
         "text_ocr_original": "post assumptionem gloriosæ virginis decimo quinto, et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -559,6 +852,15 @@
         "text_ocr_original": "deformi quidem schemate, sed Dei multipliciter adornatam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -575,6 +877,15 @@
         "text_ocr_original": "virtute. Et cum hæc in hac regione prima fuerit; am-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -591,6 +902,15 @@
         "text_ocr_original": "pliori eam dignitate Dei filius insignivit, ipsam videlicet in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -607,6 +927,15 @@
         "text_ocr_original": "honore suæ matris dedicando. Duodecim igitur sancti"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0036",
         "marker_id": "",
         "markers": [],
@@ -623,6 +952,15 @@
         "text_ocr_original": "sæpius memorati, in eodem loco Deo et beatæ virgini"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0047_body_l0037",
         "marker_id": "",
         "markers": [],
@@ -675,6 +1013,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "26"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

@@ -7,7 +7,7 @@
       "kind": "citation",
       "marker_id": "e",
       "marker_number": 1,
-      "notes": "",
+      "notes": "This note is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions. There it stands in the text, after 'traditum invenimus'.",
       "page_id": "p0065",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -16,7 +16,7 @@
         "p0065_marginalia_l0001"
       ],
       "source_region": "marginalia",
-      "text_gold": "Septoniæ enim sepultum fuisse (ea Dorsettensium Sćhaſtesburia est) per errorem scriptum legitur in Jo. Caii historiæ Cantabrig. lib. 1. pag. 23. nam Glasconiæ ibidem, pag. 31. legitur.",
+      "text_gold": "Septoniæ enim sepultum fuisse (ea Dorsettensium Schaftesburia est) per errorem scriptum legitur in Jo. Caii historiæ Cantabrig. lib. 1. pag. 23. nam Glasconiæ ibidem, pag. 31. legitur.",
       "text_ocr_original": "Septoniæ enim sepultum fuisse (ea Dorsettensium Sćhaſtesburia est) per"
     },
     {
@@ -25,7 +25,7 @@
       "kind": "citation",
       "marker_id": "f",
       "marker_number": 2,
-      "notes": "",
+      "notes": "No number follows 'part.' in the print; 1639 ed. p.27 (PDF 56) has 'part 1. membran. 8.' 1687 ed. p.15 (PDF 36) also has 'part. 1. membran. 8.' Elrington has dropped the number.",
       "page_id": "p0065",
       "review_status": "locked",
       "reviewer": "Paul Boys",
@@ -40,7 +40,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:26:43+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.32: 'prætiosas' is as printed; 1639 ed. p.28 (PDF 57) has pretiosas.; fn f: No number follows 'part.' in the print; 1639 ed. p.27 (PDF 56) has 'part 1. membran. 8.' Chapter II edition comparison 2026-12-19: fn e: This note is in 1687 ed. p.15 (PDF 36) but not in the 1639 edition or its additions. There it stands in the text, after 'traditum invenimus'. fn f: 1687 ed. p.15 (PDF 36) also has 'part. 1. membran. 8.' Elrington has dropped the number. l.32: 1687 p.16 (PDF 37) also has 'pretiosas'.",
     "ocr_confidence_avg": 94.74,
     "ocr_confidence_min": 90,
     "ocr_engine": "gemini",
@@ -56,9 +60,19 @@
   "page_id": "p0065",
   "page_num": 65,
   "part": "part1",
+  "printed_page_num": "44",
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -75,13 +89,22 @@
         "text_ocr_original": "neque alibi quam Glastoniæ mortuum et sepultum fuisse,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0002",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 25,
             "footnote_id": "p0065_fn_001",
-            "char_offset": 25
+            "number": 1
           }
         ],
         "notes": "",
@@ -97,6 +120,15 @@
         "text_ocr_original": "uspiam traditum invenimus."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -113,6 +145,15 @@
         "text_ocr_original": "Extat vetustus catalogus sanctorum in Anglia sepulto-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -129,6 +170,15 @@
         "text_ocr_original": "rum Saxonice scriptus, ac Latine, a Gotcelino Bertiniano"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -145,6 +195,15 @@
         "text_ocr_original": "monacho Cantuariensi, Anselmi archiepiscopi diebus edi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -161,6 +220,15 @@
         "text_ocr_original": "tus: et de reliquis in Glastoniensi monasterio repositis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0007",
         "marker_id": "",
         "markers": [],
@@ -177,6 +245,15 @@
         "text_ocr_original": "libellus alter, Henrici III. Anglorum regis temporibus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -193,6 +270,15 @@
         "text_ocr_original": "exaratus. In neutro vero Josephi ulla occurrit mentio."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -209,6 +295,15 @@
         "text_ocr_original": "Anno demum MCCCXLV. a Johanne Blomæo Londi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -225,6 +320,15 @@
         "text_ocr_original": "nensi, cujusdam revelationis sibi factæ prætextu, ab Ed-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -241,13 +345,22 @@
         "text_ocr_original": "vardo III. licentia quærendi corpus Josephi ab Arima-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 44,
             "footnote_id": "p0065_fn_002",
-            "char_offset": 44
+            "number": 2
           }
         ],
         "notes": "",
@@ -263,6 +376,15 @@
         "text_ocr_original": "thia impetrata est: quam, ex archivis regiis in arce Lon-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -279,6 +401,15 @@
         "text_ocr_original": "dinensi asservatis a me descriptam, lectori communicare"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -295,6 +426,15 @@
         "text_ocr_original": "non gravabor."
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -311,6 +451,15 @@
         "text_ocr_original": "“Rex omnibus ad quos, &c. salutem. Supplicavit nobis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0016",
         "marker_id": "",
         "markers": [],
@@ -327,6 +476,15 @@
         "text_ocr_original": "Johannes Blome de London, ut cum sibi (sicut asserit)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -343,6 +501,15 @@
         "text_ocr_original": "divinitus sit injunctum, ut venerandum corpus decurionis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0018",
         "marker_id": "",
         "markers": [],
@@ -359,6 +526,15 @@
         "text_ocr_original": "nobilis Josephi ab Arimathia, quod infra septa monasterii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -375,6 +551,15 @@
         "text_ocr_original": "Glastoniensis in Christo quiescit humatum, et est ad ho-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -391,6 +576,15 @@
         "text_ocr_original": "norem et multorum ædificationem his temporibus reve-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -407,6 +601,15 @@
         "text_ocr_original": "landum, quærat donec inveniat diligenter. Et quia in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -423,6 +626,15 @@
         "text_ocr_original": "quibusdam antiquis scripturis dicitur contineri corpus ejus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -439,6 +651,15 @@
         "text_ocr_original": "ibidem fuisse sepultum. Nos, si sit ita, desiderantes mo-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -455,6 +676,15 @@
         "text_ocr_original": "numentum ejus, et venerandas ipsius reliquias, qui re-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -471,6 +701,15 @@
         "text_ocr_original": "demptori nostro morienti tantum exhibebat pietatis et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -487,6 +726,15 @@
         "text_ocr_original": "humanitatis obsequium, corpus ejus de cruce deponendo,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -503,6 +751,15 @@
         "text_ocr_original": "et illud in monumento suo novo ponendo, devotis hono-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -519,6 +776,15 @@
         "text_ocr_original": "ribus prævenire; et sperantes nobis et toti regno nostro ex"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -535,6 +801,15 @@
         "text_ocr_original": "revelatione prædicta gratiam uberiorem provenire: con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0030",
         "marker_id": "",
         "markers": [],
@@ -551,6 +826,15 @@
         "text_ocr_original": "cessimus et licentiam dedimus (quantum in nobis est)"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -567,10 +851,19 @@
         "text_ocr_original": "eidem Johanni quod ipse infra præcinctum dicti monasterii"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0032",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'prætiosas' is as printed; 1639 ed. p.28 (PDF 57) has pretiosas. 1687 p.16 (PDF 37) also has 'pretiosas'.",
         "ocr_confidence": 0.95,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -583,6 +876,15 @@
         "text_ocr_original": "fodere, et illas prætiosas reliquias juxta injunctionem et"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -599,6 +901,15 @@
         "text_ocr_original": "revelationem sibi factam quærere valeat in locis ubi melius"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0065_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -646,7 +957,7 @@
         "review_status": "draft",
         "reviewer": "Paul Boys",
         "seq": 1,
-        "text_gold": "Septoniæ enim sepultum fuisse (ea Dorsettensium Sćhaſtesburia est) per",
+        "text_gold": "Septoniæ enim sepultum fuisse (ea Dorsettensium Schaftesburia est) per",
         "text_ocr_original": "Septoniæ enim sepultum fuisse (ea Dorsettensium Sćhaſtesburia est) per"
       },
       {
@@ -696,6 +1007,5 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
-  "printed_page_num": "44"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
 }

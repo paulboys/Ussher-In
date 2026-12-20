@@ -442,6 +442,64 @@ class AnthropicTranslationAdapter:
             )
         return _strip_code_fence(result.stdout or "").strip()
 
+    def complete_text_with_usage(self, prompt: str) -> tuple[str, dict]:
+        """Like :meth:`complete_text` but also returns token-usage metadata.
+
+        Runs the CLI with ``--output-format json`` and returns
+        ``(text, usage)`` where *usage* carries ``input_tokens``,
+        ``output_tokens``, ``cache_creation_input_tokens``,
+        ``cache_read_input_tokens``, ``total_cost_usd``, ``num_turns`` and
+        ``model_usage`` when the CLI reports them (missing keys are simply
+        absent). If stdout is not the expected JSON envelope, the raw text
+        is returned with ``usage == {"usage_parse_error": True}``.
+        """
+
+        argv = (self._build_argv(prompt) + ["--output-format", "json"]
+                + list(getattr(self, "extra_cli_args", []) or []))
+        timeout_value: float | None
+        if self.provider.timeout_seconds is None or float(
+            self.provider.timeout_seconds
+        ) <= 0:
+            timeout_value = None
+        else:
+            timeout_value = float(self.provider.timeout_seconds)
+        result = self._runner(argv, "", timeout_value)
+        if result.returncode != 0:
+            stderr = result.stderr or ""
+            lowered = stderr.lower()
+            if "permission" in lowered or "not allowed" in lowered:
+                raise TranslationPermissionError(stderr.strip())
+            raise CLIExecutionError(
+                f"Claude CLI exited with code {result.returncode}: "
+                f"{stderr.strip()[:200]}"
+            )
+        stdout = result.stdout or ""
+        try:
+            env = json.loads(stdout)
+            text = env.get("result") or ""
+            u = env.get("usage") or {}
+            usage = {
+                k: u[k]
+                for k in (
+                    "input_tokens",
+                    "output_tokens",
+                    "cache_creation_input_tokens",
+                    "cache_read_input_tokens",
+                )
+                if k in u
+            }
+            for k_out, k_in in (
+                ("total_cost_usd", "total_cost_usd"),
+                ("num_turns", "num_turns"),
+                ("duration_ms", "duration_ms"),
+                ("model_usage", "modelUsage"),
+            ):
+                if k_in in env:
+                    usage[k_out] = env[k_in]
+        except (ValueError, AttributeError):
+            text, usage = stdout, {"usage_parse_error": True}
+        return _strip_code_fence(text).strip(), usage
+
     # -- single-line compatibility shim (legacy) --------------------------
 
     def translate_text(
@@ -479,6 +537,317 @@ class AnthropicTranslationAdapter:
 
 
 # ---------------------------------------------------------------------------
+# Gemini translation adapter (direct REST API — cross-provider A/B)
+# ---------------------------------------------------------------------------
+
+
+class GeminiTranslationError(TranslationError):
+    """The Gemini generateContent call failed (HTTP error, empty, or blocked)."""
+
+    category = "gemini_failure"
+
+
+# (model, prompt, provider, temperature, thinking_budget) -> raw model text
+GeminiTextRequestFn = Callable[[str, str, ProviderConfig, float, "int | None"], str]
+
+
+# usageMetadata of the most recent default Gemini text request (prompt / candidates / thoughts /
+# total token counts). Kept out of the request function's return value so the request_fn seam and
+# its test fakes are unchanged; GeminiTranslationAdapter copies it to ``last_usage`` after a call.
+LAST_GEMINI_USAGE: dict[str, Any] | None = None
+
+
+def _default_gemini_text_request(
+    model: str,
+    prompt: str,
+    provider: ProviderConfig,
+    temperature: float,
+    thinking_budget: int | None,
+) -> str:
+    """Default text-only Gemini ``generateContent`` call; returns raw model text.
+
+    Mirrors the OCR adapter's Gemini call (``ocr_adapters._default_gemini_request``)
+    but sends a text-only prompt and, unlike the Claude CLI path, DOES set
+    ``temperature`` and a bounded ``thinkingBudget`` so the run is reproducible.
+    """
+    import urllib.error
+    import urllib.request
+
+    if not provider.api_key:
+        raise GeminiTranslationError("Gemini provider has no api_key configured")
+
+    url = (
+        f"{provider.base_url.rstrip('/')}/v1beta/models/{model}:generateContent"
+        f"?key={provider.api_key}"
+    )
+    generation_config: dict[str, Any] = {
+        "response_mime_type": "application/json",
+        "temperature": float(temperature),
+    }
+    if thinking_budget is not None and thinking_budget >= 0:
+        generation_config["thinkingConfig"] = {"thinkingBudget": int(thinking_budget)}
+    body = json.dumps(
+        {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": generation_config,
+        }
+    ).encode("utf-8")
+    request = urllib.request.Request(
+        url, data=body, headers={"Content-Type": "application/json"}, method="POST"
+    )
+    timeout = (
+        float(provider.timeout_seconds)
+        if provider.timeout_seconds and float(provider.timeout_seconds) > 0
+        else 300.0
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            raw = response.read().decode("utf-8")
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300] if hasattr(exc, "read") else ""
+        raise GeminiTranslationError(f"Gemini HTTP {exc.code}: {detail}") from exc
+    except urllib.error.URLError as exc:
+        raise GeminiTranslationError(f"Gemini request failed: {exc}") from exc
+
+    parsed = json.loads(raw)
+    global LAST_GEMINI_USAGE
+    LAST_GEMINI_USAGE = parsed.get("usageMetadata")
+    candidates = parsed.get("candidates", [])
+    if not candidates:
+        feedback = parsed.get("promptFeedback", {})
+        raise GeminiTranslationError(
+            f"Gemini response contained no candidates (promptFeedback={feedback})"
+        )
+    parts = candidates[0].get("content", {}).get("parts", [])
+    # Skip reasoning ("thought") parts; keep the answer text.
+    texts = [str(p["text"]) for p in parts if "text" in p and not p.get("thought")]
+    if not texts:
+        raise GeminiTranslationError("Gemini response had no answer text part")
+    return "".join(texts)
+
+
+class GeminiTranslationAdapter:
+    """Translation adapter backed by the Gemini ``generateContent`` REST API.
+
+    Interface-compatible with the part of :class:`AnthropicTranslationAdapter`
+    the sentence runner uses: it exposes ``complete_text(prompt) -> str``
+    returning the model's raw output (expected to be the JSON translation
+    contract). Unlike the Claude CLI path, temperature and thinking budget ARE
+    set here and recorded, so the cross-provider A/B is reproducible.
+    """
+
+    def __init__(
+        self,
+        provider: ProviderConfig,
+        *,
+        temperature: float = 0.2,
+        thinking_budget: int | None = 4096,
+        request_fn: GeminiTextRequestFn | None = None,
+    ) -> None:
+        if provider.name != "gemini":
+            raise ValueError(
+                "GeminiTranslationAdapter expects provider.name='gemini', "
+                f"got {provider.name!r}"
+            )
+        self.provider = provider
+        self.temperature = float(temperature)
+        self.thinking_budget = thinking_budget
+        self._request_fn = request_fn or _default_gemini_text_request
+
+    def is_ready(self) -> bool:
+        return bool(self.provider.api_key) and bool(self.provider.model)
+
+    def complete_text(self, prompt: str) -> str:
+        """Send *prompt* to Gemini and return the raw text output.
+
+        Retries up to ``provider.max_retries`` times on transient Gemini
+        failures; an empty response after all attempts raises
+        :class:`MalformedOutputError` (same contract as the Anthropic shim).
+        """
+        attempts = max(1, self.provider.max_retries + 1)
+        last_error: Exception | None = None
+        self.last_usage = None
+        self.last_attempts = 0
+        for _ in range(attempts):
+            self.last_attempts += 1
+            try:
+                raw = self._request_fn(
+                    self.provider.model,
+                    prompt,
+                    self.provider,
+                    self.temperature,
+                    self.thinking_budget,
+                )
+            except GeminiTranslationError as exc:
+                last_error = exc
+                continue
+            self.last_usage = LAST_GEMINI_USAGE
+            text = _strip_code_fence(raw or "").strip()
+            if text:
+                return text
+            last_error = MalformedOutputError("Gemini returned empty output")
+        assert last_error is not None
+        raise last_error
+
+    def translate_units(
+        self,
+        prompt: str,
+        *,
+        expected_unit_ids: Sequence[str] = (),
+    ) -> TranslationResult:
+        """Parity shim: parse the JSON translation contract from Gemini output."""
+        raw = self.complete_text(prompt)
+        units, warnings = parse_translation_payload(
+            raw, expected_unit_ids=expected_unit_ids
+        )
+        return TranslationResult(
+            translations=units,
+            raw_response=raw,
+            usage_tokens=None,
+            errors=warnings,
+            prompt=prompt,
+        )
+
+
+class OpenAITranslationError(TranslationError):
+    """The OpenAI Responses call failed (HTTP error, empty, or incomplete)."""
+
+    category = "openai_failure"
+
+
+# usage of the most recent default OpenAI text request (input / output / reasoning tokens).
+LAST_OPENAI_USAGE: dict[str, Any] | None = None
+
+
+def _default_openai_text_request(
+    model: str,
+    prompt: str,
+    provider: ProviderConfig,
+    max_output_tokens: int,
+) -> str:
+    """Text-only OpenAI Responses API call; returns the raw answer text."""
+    import urllib.error
+    import urllib.request
+
+    if not provider.api_key:
+        raise OpenAITranslationError("OpenAI provider has no api_key configured")
+    body = json.dumps(
+        {
+            "model": model,
+            "input": prompt,
+            "max_output_tokens": int(max_output_tokens),
+            "text": {"format": {"type": "json_object"}},
+        }
+    ).encode("utf-8")
+    request = urllib.request.Request(
+        f"{provider.base_url.rstrip('/')}/v1/responses",
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {provider.api_key}",
+        },
+        method="POST",
+    )
+    timeout = (
+        float(provider.timeout_seconds)
+        if provider.timeout_seconds and float(provider.timeout_seconds) > 0
+        else 600.0
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            raw = response.read().decode("utf-8")
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300] if hasattr(exc, "read") else ""
+        raise OpenAITranslationError(f"OpenAI HTTP {exc.code}: {detail}") from exc
+    except urllib.error.URLError as exc:
+        raise OpenAITranslationError(f"OpenAI request failed: {exc}") from exc
+
+    parsed = json.loads(raw)
+    global LAST_OPENAI_USAGE
+    LAST_OPENAI_USAGE = parsed.get("usage")
+    if parsed.get("status") == "incomplete":
+        reason = (parsed.get("incomplete_details") or {}).get("reason")
+        raise OpenAITranslationError(f"OpenAI response incomplete: {reason}")
+    texts = [
+        str(part["text"])
+        for item in parsed.get("output", [])
+        if item.get("type") == "message"
+        for part in item.get("content", [])
+        if part.get("type") == "output_text" and "text" in part
+    ]
+    if not texts:
+        raise OpenAITranslationError("OpenAI response had no output_text")
+    return "".join(texts)
+
+
+class OpenAITranslationAdapter:
+    """Translation adapter backed by the OpenAI Responses API.
+
+    Same ``complete_text`` / ``translate_units`` surface as the Gemini adapter.
+    No temperature is sent (reasoning models may reject it), so sampling is not
+    controlled; token usage is kept on ``last_usage`` for cost tracking.
+    """
+
+    def __init__(
+        self,
+        provider: ProviderConfig,
+        *,
+        max_output_tokens: int = 32000,
+        request_fn: Callable[[str, str, ProviderConfig, int], str] | None = None,
+    ) -> None:
+        if provider.name != "openai":
+            raise ValueError(
+                f"OpenAITranslationAdapter expects provider.name='openai', got {provider.name!r}"
+            )
+        self.provider = provider
+        self.max_output_tokens = int(max_output_tokens)
+        self._request_fn = request_fn or _default_openai_text_request
+        self.last_usage: dict[str, Any] | None = None
+        self.last_attempts = 0
+
+    def is_ready(self) -> bool:
+        return bool(self.provider.api_key) and bool(self.provider.model)
+
+    def complete_text(self, prompt: str) -> str:
+        attempts = max(1, self.provider.max_retries + 1)
+        last_error: Exception | None = None
+        self.last_usage = None
+        self.last_attempts = 0
+        for _ in range(attempts):
+            self.last_attempts += 1
+            try:
+                raw = self._request_fn(
+                    self.provider.model, prompt, self.provider, self.max_output_tokens
+                )
+            except OpenAITranslationError as exc:
+                last_error = exc
+                continue
+            self.last_usage = LAST_OPENAI_USAGE
+            text = _strip_code_fence(raw or "").strip()
+            if text:
+                return text
+            last_error = MalformedOutputError("OpenAI returned empty output")
+        assert last_error is not None
+        raise last_error
+
+    def translate_units(
+        self,
+        prompt: str,
+        *,
+        expected_unit_ids: Sequence[str] = (),
+    ) -> TranslationResult:
+        raw = self.complete_text(prompt)
+        units, warnings = parse_translation_payload(raw, expected_unit_ids=expected_unit_ids)
+        return TranslationResult(
+            translations=units,
+            raw_response=raw,
+            usage_tokens=None,
+            errors=warnings,
+            prompt=prompt,
+        )
+
+
+# ---------------------------------------------------------------------------
 # Optional usage extraction
 # ---------------------------------------------------------------------------
 
@@ -505,8 +874,52 @@ def _extract_usage_tokens(stderr: str) -> dict[str, int] | None:
     return {key.lower(): int(value) for key, value in matches}
 
 
+# Slim Claude CLI session for pure text transforms: no tools, MCP servers, skills or settings
+# sources. (--bare is unusable: it requires an API key, not OAuth.) Opt-in for judges/reconcile.
+SLIM_CLI_ARGS = ["--tools", "", "--strict-mcp-config", "--disable-slash-commands",
+                 "--setting-sources", "", "--no-session-persistence"]
+
+
+class ModelMismatchError(RuntimeError):
+    """The Claude CLI reported a different model than the one requested."""
+
+
+def models_seen(usage: dict | None) -> list[str]:
+    """Model ids the Claude CLI reports it used (keys of ``model_usage``), else []."""
+    mu = (usage or {}).get("model_usage")
+    return sorted(mu) if isinstance(mu, dict) else []
+
+
+def complete_with_usage(adapter, prompt: str, *, expected_model: str | None = None) -> tuple[str, dict | None]:
+    """``(text, usage)`` from any text adapter, for reconciler/judge logging.
+
+    Claude adapters use ``complete_text_with_usage`` (JSON envelope; same model behaviour as
+    ``complete_text``, only the stdout wrapper differs); others fall back to ``complete_text``
+    plus their ``last_usage``. With *expected_model*, a Claude CLI run whose reported model does
+    not contain it raises :class:`ModelMismatchError` (the config default is not the model the
+    project's judging/reconciling used, so a missing ``--model`` must fail loudly). The model
+    ids seen are stored in ``usage["models_seen"]``. When the CLI reports no model usage the
+    check is skipped (``models_seen`` is empty), so it can only prove a match or a mismatch.
+    """
+    if hasattr(adapter, "complete_text_with_usage"):
+        text, usage = adapter.complete_text_with_usage(prompt)
+        usage = dict(usage or {})
+        seen = models_seen(usage)
+        usage["models_seen"] = seen
+        if expected_model and seen and not any(expected_model in m for m in seen):
+            raise ModelMismatchError(f"requested {expected_model!r} but the CLI used {seen}")
+        return text, usage
+    return adapter.complete_text(prompt), getattr(adapter, "last_usage", None)
+
+
 __all__ = [
+    "SLIM_CLI_ARGS",
+    "ModelMismatchError",
+    "complete_with_usage",
+    "models_seen",
     "AnthropicTranslationAdapter",
+    "GeminiTranslationAdapter",
+    "GeminiTranslationError",
     "CLIUnavailableError",
     "CommandResult",
     "CommandRunner",

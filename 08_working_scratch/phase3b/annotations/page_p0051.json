@@ -22,7 +22,11 @@
   ],
   "meta": {
     "annotation_status": "ocr_seeded",
-    "notes": "",
+    "layout_capture": {
+      "at": "2026-11-14T01:22:51+00:00",
+      "model": "gemini-3.1-pro-preview"
+    },
+    "notes": "Chapter II OCR review 2026-12-18: l.7: 'Josepho' is as printed; 1639 ed. p.16 (PDF 45) has Josephe.; l.16: 'Josepho' is as printed; 1639 ed. p.17 (PDF 46) has Josephe.; joined letters (ﬁ, ﬀ, ﬃ) made plain at l.6 Chapter II edition comparison 2026-12-19: l.7: 1639 has 'Josephe' for the son here, at l.16 and at l.21. 1687 ed. p.9 (PDF 30) has 'Josepho' here and 'Josephe' at l.16 and l.21. Elrington keeps 'Josephe' only at l.21. l.16: 1687 ed. p.9 (PDF 30) also has 'Josephe'. l.18: 1687 ed. p.9 (PDF 30) has 'Josephe ab Arimathia' for the father, probably a misprint; 1639 has 'Joseph'.",
     "ocr_confidence_avg": 100,
     "ocr_confidence_min": 100,
     "ocr_engine": "gemini",
@@ -42,6 +46,15 @@
   "regions": {
     "body": [
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0001",
         "marker_id": "",
         "markers": [],
@@ -58,6 +71,15 @@
         "text_ocr_original": "lissimum virum, D. Guilielmum Howardum, Thomæ Nor-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0002",
         "marker_id": "",
         "markers": [],
@@ -74,6 +96,15 @@
         "text_ocr_original": "folciæ Ducis filium, ingens tabula, Glastonienses antiqui-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0003",
         "marker_id": "",
         "markers": [],
@@ -90,6 +121,15 @@
         "text_ocr_original": "tates undique conquisitas complectens : in qua, inter alia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0004",
         "marker_id": "",
         "markers": [],
@@ -106,6 +146,15 @@
         "text_ocr_original": "fabulosissima, et ista legimus : “ Joseph ab Arimathia"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0005",
         "marker_id": "",
         "markers": [],
@@ -122,6 +171,15 @@
         "text_ocr_original": "beati Philippi apostoli discipulatui se contulit, atque ejus"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0006",
         "marker_id": "",
         "markers": [],
@@ -134,14 +192,23 @@
         "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "salubri doctrina aﬄuenter refertus et ab ipso cum filio suo",
+        "text_gold": "salubri doctrina affluenter refertus et ab ipso cum filio suo",
         "text_ocr_original": "salubri doctrina aﬄuenter refertus et ab ipso cum filio suo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0007",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Josepho' is as printed; 1639 ed. p.16 (PDF 45) has Josephe. 1639 has 'Josephe' for the son here, at l.16 and at l.21. 1687 ed. p.9 (PDF 30) has 'Josepho' here and 'Josephe' at l.16 and l.21. Elrington keeps 'Josephe' only at l.21.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -154,6 +221,15 @@
         "text_ocr_original": "Josepho baptizatus est. Postea vero a beato Johanne"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0008",
         "marker_id": "",
         "markers": [],
@@ -170,6 +246,15 @@
         "text_ocr_original": "apostolo ipsi prædicationi Ephesiorum insudante, beatæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0009",
         "marker_id": "",
         "markers": [],
@@ -186,6 +271,15 @@
         "text_ocr_original": "perpetuæque virginis Mariæ paranymphus delegatus est :"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0010",
         "marker_id": "",
         "markers": [],
@@ -202,6 +296,15 @@
         "text_ocr_original": "ejusdem quoque gloriosæ virginis venerandæ assumptioni"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0011",
         "marker_id": "",
         "markers": [],
@@ -218,6 +321,15 @@
         "text_ocr_original": "cum beato Philippo cæterisque discipulis interfuit, atque"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0012",
         "marker_id": "",
         "markers": [],
@@ -234,6 +346,15 @@
         "text_ocr_original": "ea quæ de Domino Jesu Christo atque ejus gloriosa geni-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0013",
         "marker_id": "",
         "markers": [],
@@ -250,6 +371,15 @@
         "text_ocr_original": "trice Maria audierat et viderat instanter per diversas"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0014",
         "marker_id": "",
         "markers": [],
@@ -266,6 +396,15 @@
         "text_ocr_original": "regiones prædicans, ac multos convertens et baptizans ;"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0015",
         "marker_id": "",
         "markers": [],
@@ -282,10 +421,19 @@
         "text_ocr_original": "tandem decimo quinto post eandem gloriosam assumptio-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0016",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "'Josepho' is as printed; 1639 ed. p.17 (PDF 46) has Josephe. 1687 ed. p.9 (PDF 30) also has 'Josephe'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -298,6 +446,15 @@
         "text_ocr_original": "nem anno, cum memorato filio suo Josepho ad sanctum Phi-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0017",
         "marker_id": "",
         "markers": [],
@@ -314,10 +471,19 @@
         "text_ocr_original": "lippum in Gallias venit. Ac deinde secundum quod legitur"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0018",
         "marker_id": "",
         "markers": [],
-        "notes": "",
+        "notes": "1687 ed. p.9 (PDF 30) has 'Josephe ab Arimathia' for the father, probably a misprint; 1639 has 'Joseph'.",
         "ocr_confidence": 1,
         "ocr_illegible": false,
         "ocr_marginalia_anchor_index": null,
@@ -330,6 +496,15 @@
         "text_ocr_original": "in libro qui dicitur Graal, Joseph ab Arimathia, qui do-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0019",
         "marker_id": "",
         "markers": [],
@@ -346,6 +521,15 @@
         "text_ocr_original": "minum sepelivit, baptizatus a beato Philippo apostolo"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0020",
         "marker_id": "",
         "markers": [],
@@ -362,6 +546,15 @@
         "text_ocr_original": "venit in majorem Britanniam, sibi et semini ejus promis-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0021",
         "marker_id": "",
         "markers": [],
@@ -378,6 +571,15 @@
         "text_ocr_original": "sam, cum uxore, et filio Josephe nomine, quem ipse"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0022",
         "marker_id": "",
         "markers": [],
@@ -394,6 +596,15 @@
         "text_ocr_original": "Salvator noster in civitate Saraz prius in episcopum con-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0023",
         "marker_id": "",
         "markers": [],
@@ -410,6 +621,15 @@
         "text_ocr_original": "secraverat.”"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": true,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0024",
         "marker_id": "",
         "markers": [],
@@ -426,6 +646,15 @@
         "text_ocr_original": "Sequuntur deinde portenta illa, quæ in vita Josephi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0025",
         "marker_id": "",
         "markers": [],
@@ -442,6 +671,15 @@
         "text_ocr_original": "refert Capgravius ex eodem nugacissimo libro, qui sanctum"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0026",
         "marker_id": "",
         "markers": [],
@@ -458,6 +696,15 @@
         "text_ocr_original": "Graal appellatur, cujus auctor Guilielmo Malmesburiensi"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0027",
         "marker_id": "",
         "markers": [],
@@ -474,6 +721,15 @@
         "text_ocr_original": "paulo videtur fuisse posterior ; licet ab Helinando Clunia-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0028",
         "marker_id": "",
         "markers": [],
@@ -490,6 +746,15 @@
         "text_ocr_original": "censi, Frigidi montis in Gallia monacho, ad annum salutis"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0029",
         "marker_id": "",
         "markers": [],
@@ -506,13 +771,22 @@
         "text_ocr_original": "DCCXX. referatur. Sic enim ille in chronico, a Vin-"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0030",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 6,
             "footnote_id": "p0051_fn_001",
-            "char_offset": 6
+            "number": 1
           }
         ],
         "notes": "",
@@ -528,6 +802,15 @@
         "text_ocr_original": "centio Bellovacensi citato : “ Hoc,” inquit, “ tempore in"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0031",
         "marker_id": "",
         "markers": [],
@@ -544,6 +827,15 @@
         "text_ocr_original": "Britannia cuidam eremitæ monstrata est mirabilis quædam"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0032",
         "marker_id": "",
         "markers": [],
@@ -560,6 +852,15 @@
         "text_ocr_original": "visio per angelum, de sancto Joseph decurione nobili, qui"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0033",
         "marker_id": "",
         "markers": [],
@@ -576,6 +877,15 @@
         "text_ocr_original": "corpus Domini deposuit de cruce, et de catino illo vel de"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0034",
         "marker_id": "",
         "markers": [],
@@ -592,6 +902,15 @@
         "text_ocr_original": "paropside, in quo Dominus cœnavit cum discipulis suis,"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0035",
         "marker_id": "",
         "markers": [],
@@ -608,6 +927,15 @@
         "text_ocr_original": "de quo ab eodem eremita descripta est historia, quæ"
       },
       {
+        "layout": {
+          "block": "prose",
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "para_start": false,
+          "smaller_type": false
+        },
+        "layout_status": "proposed",
         "line_id": "p0051_body_l0036",
         "marker_id": "",
         "markers": [],

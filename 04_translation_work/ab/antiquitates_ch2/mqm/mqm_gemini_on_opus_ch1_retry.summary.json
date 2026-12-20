@@ -1,0 +1,22 @@
+{
+  "label": "gemini-judges-opus-ch1-retry",
+  "judge_provider": "gemini",
+  "judge_model": "gemini-3.1-pro-preview",
+  "segments_file": "..\\..\\04_translation_work\\ab\\antiquitates_ch2\\mqm\\opus_ch1_retry.jsonl",
+  "units_scored": 40,
+  "mean_score_0_100": 99.08,
+  "total_issues": 4,
+  "mqm_penalty_per_100_src_tokens": 0.582,
+  "by_severity": {
+    "minor": 3,
+    "major": 1
+  },
+  "by_dimension": {
+    "Accuracy": 4
+  },
+  "classification_distribution": {
+    "10-perfect": 36,
+    "9-excellent": 2,
+    "8-very good": 2
+  }
+}

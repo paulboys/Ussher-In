@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0230",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0230_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Regin. chronic. lib. 1.",
-      "text_ocr_original": "Regin. chronic. lib. 1.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Regin. chronic. lib. 1."
     },
     {
       "body_line_id": "p0230_body_l0018",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0230",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0230_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Ut supr. pag. 94.",
-      "text_ocr_original": "Ut supr. pag. 94.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Ut supr. pag. 94."
     },
     {
       "body_line_id": "p0230_body_l0022",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0230",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0230_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Hist. reg. Angl. pag. 53.",
-      "text_ocr_original": "Hist. reg. Angl. pag. 53.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Hist. reg. Angl. pag. 53."
     },
     {
       "body_line_id": "p0230_body_l0022",
@@ -63,15 +63,15 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0230",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
         "p0230_marginalia_l0004"
       ],
       "source_region": "marginalia",
       "text_gold": "Eutrop. hist. lib. 10. et Hieron. in chron. Vide supr. pag. 82.",
-      "text_ocr_original": "Eutrop. hist. lib. 10. et Hieron. in chron. Vide supr. pag. 82.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Eutrop. hist. lib. 10. et Hieron. in chron. Vide supr. pag. 82."
     },
     {
       "body_line_id": "p0230_body_l0025",
@@ -81,15 +81,15 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0230",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0230_marginalia_l0005"
       ],
       "source_region": "marginalia",
       "text_gold": "Euseb. de vit. Constantini, lib. 1. cap. 15.",
-      "text_ocr_original": "Euseb. de vit. Constantini, lib. 1. cap. 15.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Euseb. de vit. Constantini, lib. 1. cap. 15."
     },
     {
       "body_line_id": "p0230_body_l0029",
@@ -99,15 +99,15 @@
       "marker_number": 6,
       "notes": "",
       "page_id": "p0230",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0230_marginalia_l0006"
       ],
       "source_region": "marginalia",
       "text_gold": "Ad Constantinum Aug. Panegyric. 9.",
-      "text_ocr_original": "Ad Constantinum Aug. Panegyric. 9.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Ad Constantinum Aug. Panegyric. 9."
     }
   ],
   "meta": {
@@ -122,7 +122,7 @@
     ],
     "ocr_page_summary": "Polytonic Greek, Latin body text with footnotes. Marginal marks/smudges correctly ignored.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0230",
@@ -140,11 +140,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "Κωνστάντιος ὁ Κωνσταντίνου πατὴρ ἀδεῶς θρησκεύειν συνε-",
-        "text_ocr_original": "Κωνστάντιος ὁ Κωνσταντίνου πατὴρ ἀδεῶς θρησκεύειν συνε-"
+        "text_ocr_original": "Κωνστάντιος ὁ Κωνσταντίνου πατὴρ ἀδεῶς θρησκεύειν συνε-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0002",
@@ -156,11 +165,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "χώρησε τοῖς Χριστιανοῖς. Cum ecclesiæ in aliis orbis par-",
-        "text_ocr_original": "χώρησε τοῖς Χριστιανοῖς. Cum ecclesiæ in aliis orbis par-"
+        "text_ocr_original": "χώρησε τοῖς Χριστιανοῖς. Cum ecclesiæ in aliis orbis par-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0003",
@@ -172,11 +190,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
         "text_gold": "tibus persecutionum fluctibus jactarentur, solus Constan-",
-        "text_ocr_original": "tibus persecutionum fluctibus jactarentur, solus Constan-"
+        "text_ocr_original": "tibus persecutionum fluctibus jactarentur, solus Constan-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0004",
@@ -188,11 +215,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "tius Constantini pater permisit Christianis potestatem li-",
-        "text_ocr_original": "tius Constantini pater permisit Christianis potestatem li-"
+        "text_ocr_original": "tius Constantini pater permisit Christianis potestatem li-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0005",
@@ -204,11 +240,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
-        "text_gold": "bere suam religionem excolendi:” “Ἐντεῦθεν εἰκότως, ἔτι",
-        "text_ocr_original": "bere suam religionem excolendi:” “Ἐντεῦθεν εἰκότως, ἔτι"
+        "text_gold": "bere suam religionem excolendi:” “ Ἐντεῦθεν εἰκότως, ἔτι",
+        "text_ocr_original": "bere suam religionem excolendi:” “Ἐντεῦθεν εἰκότως, ἔτι",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0006",
@@ -220,11 +265,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "Κωνσταντίου περιόντος, οὐκ ἐδόκει παράνομον χριστιάνίζειν",
-        "text_ocr_original": "Κωνσταντίου περιόντος, οὐκ ἐδόκει παράνομον χριστιάνίζειν"
+        "text_gold": "Κωνσταντίου περιόντος, οὐκ ἐδόκει παράνομον χριστιανίζειν",
+        "text_ocr_original": "Κωνσταντίου περιόντος, οὐκ ἐδόκει παράνομον χριστιάνίζειν",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0007",
@@ -236,11 +290,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "τοῖς Ἰταλῶν ἐπέκεινα Γαλάταις τε καὶ Βρεττανοῖς, καὶ ὅσοι",
-        "text_ocr_original": "τοῖς Ἰταλῶν ἐπέκεινα Γαλάταις τε καὶ Βρεττανοῖς, καὶ ὅσοι"
+        "text_ocr_original": "τοῖς Ἰταλῶν ἐπέκεινα Γαλάταις τε καὶ Βρεττανοῖς, καὶ ὅσοι",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0008",
@@ -252,11 +315,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "περὶ τὸ Πυρηναῖον ὄρος οἰκοῦσι, μέχρι τοῦ πρὸς ἑσπέραν",
-        "text_ocr_original": "περὶ τὸ Πυρηναῖον ὄρος οἰκοῦσι, μέχρι τοῦ πρὸς ἑσπέραν"
+        "text_ocr_original": "περὶ τὸ Πυρηναῖον ὄρος οἰκοῦσι, μέχρι τοῦ πρὸς ἑσπέραν",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0009",
@@ -268,11 +340,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "ὠκεανοῦ· quamobrem hinc capere conjecturam licet, neque",
-        "text_ocr_original": "ὠκεανοῦ· quamobrem hinc capere conjecturam licet, neque"
+        "text_ocr_original": "ὠκεανοῦ· quamobrem hinc capere conjecturam licet, neque",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0010",
@@ -284,11 +365,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "Gallis, neque Britannis, qui ultra fines Italiæ habitant,",
-        "text_ocr_original": "Gallis, neque Britannis, qui ultra fines Italiæ habitant,"
+        "text_ocr_original": "Gallis, neque Britannis, qui ultra fines Italiæ habitant,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0011",
@@ -300,11 +390,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
         "text_gold": "neque aliis qui circiter montes Pyrenæos ad oceanum",
-        "text_ocr_original": "neque aliis qui circiter montes Pyrenæos ad oceanum"
+        "text_ocr_original": "neque aliis qui circiter montes Pyrenæos ad oceanum",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0012",
@@ -316,11 +415,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "occidentalem usque incolunt, contra leges visum esse,",
-        "text_ocr_original": "occidentalem usque incolunt, contra leges visum esse,"
+        "text_ocr_original": "occidentalem usque incolunt, contra leges visum esse,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0013",
@@ -332,11 +440,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "Christianam religionem, dum adhuc vita suppeditabat",
-        "text_ocr_original": "Christianam religionem, dum adhuc vita suppeditabat"
+        "text_ocr_original": "Christianam religionem, dum adhuc vita suppeditabat",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0014",
@@ -348,20 +465,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
         "text_gold": "Constantio, profiteri.”",
-        "text_ocr_original": "Constantio, profiteri.”"
+        "text_ocr_original": "Constantio, profiteri.”",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0015",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 37,
             "footnote_id": "p0230_fn_001",
-            "char_offset": 36
+            "number": 1
           }
         ],
         "notes": "",
@@ -370,11 +496,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
-        "text_gold": "Addit Regino Prumiensis, “Constantii temporibus pace",
-        "text_ocr_original": "Addit Regino Prumiensis, “Constantii temporibus pace"
+        "text_gold": "Addit Regino Prumiensis, “ Constantii temporibus pace",
+        "text_ocr_original": "Addit Regino Prumiensis, “Constantii temporibus pace",
+        "layout": {
+          "block": "prose",
+          "para_start": true,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0016",
@@ -386,11 +521,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "ecclesiis reddita, episcopos privatis sedibus restitutos,",
-        "text_ocr_original": "ecclesiis reddita, episcopos privatis sedibus restitutos,"
+        "text_ocr_original": "ecclesiis reddita, episcopos privatis sedibus restitutos,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0017",
@@ -402,20 +546,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "et alia plura Christianæ religioni profutura” fuisse con-",
-        "text_ocr_original": "et alia plura Christianæ religioni profutura” fuisse con-"
+        "text_ocr_original": "et alia plura Christianæ religioni profutura” fuisse con-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0018",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 50,
             "footnote_id": "p0230_fn_002",
-            "char_offset": 50
+            "number": 2
           }
         ],
         "notes": "",
@@ -424,11 +577,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
         "text_gold": "cessa. Nec tamen idcirco episcopalem sedem Eboraci",
-        "text_ocr_original": "cessa. Nec tamen idcirco episcopalem sedem Eboraci"
+        "text_ocr_original": "cessa. Nec tamen idcirco episcopalem sedem Eboraci",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0019",
@@ -440,11 +602,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "ab illo constitutam magis crediderim, quam a Constantio",
-        "text_ocr_original": "ab illo constitutam magis crediderim, quam a Constantio"
+        "text_ocr_original": "ab illo constitutam magis crediderim, quam a Constantio",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0020",
@@ -456,11 +627,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
-        "text_gold": "rege, sive hoc, sive alio, esse “conditam Warwici eccle-",
-        "text_ocr_original": "rege, sive hoc, sive alio, esse “conditam Warwici eccle-"
+        "text_gold": "rege, sive hoc, sive alio, esse “ conditam Warwici eccle-",
+        "text_ocr_original": "rege, sive hoc, sive alio, esse “conditam Warwici eccle-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0021",
@@ -472,25 +652,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "siam, in honorem Johannis Baptistæ:” quod a Rosso",
-        "text_ocr_original": "siam, in honorem Johannis Baptistæ:” quod a Rosso"
+        "text_ocr_original": "siam, in honorem Johannis Baptistæ:” quod a Rosso",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 10,
             "footnote_id": "p0230_fn_003",
-            "char_offset": 10
+            "number": 3
           },
           {
-            "number": 4,
+            "char_offset": 45,
             "footnote_id": "p0230_fn_004",
-            "char_offset": 45
+            "number": 4
           }
         ],
         "notes": "",
@@ -499,11 +688,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "Warwicensi proditum invenio. Quanquam Eboraci ex-",
-        "text_ocr_original": "Warwicensi proditum invenio. Quanquam Eboraci ex-"
+        "text_ocr_original": "Warwicensi proditum invenio. Quanquam Eboraci ex-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0023",
@@ -515,11 +713,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "tremum spiritum duxisse Constantium non ignorem: ubi",
-        "text_ocr_original": "tremum spiritum duxisse Constantium non ignorem: ubi"
+        "text_ocr_original": "tremum spiritum duxisse Constantium non ignorem: ubi",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0024",
@@ -531,20 +738,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
-        "text_gold": "“in medio filiorum pariter et filiarum,” ut refert Euse-",
-        "text_ocr_original": "“in medio filiorum pariter et filiarum,” ut refert Euse-"
+        "text_gold": "“ in medio filiorum pariter et filiarum,” ut refert Euse-",
+        "text_ocr_original": "“in medio filiorum pariter et filiarum,” ut refert Euse-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0025",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 4,
             "footnote_id": "p0230_fn_005",
-            "char_offset": 4
+            "number": 5
           }
         ],
         "notes": "",
@@ -553,11 +769,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "bius, ipsum instar chori undique cingentium se statuens,",
-        "text_ocr_original": "bius, ipsum instar chori undique cingentium se statuens,"
+        "text_ocr_original": "bius, ipsum instar chori undique cingentium se statuens,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0026",
@@ -569,11 +794,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "et in ipsa regia inque regio cubili decumbens, regni hæ-",
-        "text_ocr_original": "et in ipsa regia inque regio cubili decumbens, regni hæ-"
+        "text_ocr_original": "et in ipsa regia inque regio cubili decumbens, regni hæ-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0027",
@@ -585,11 +819,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
         "text_gold": "reditate filio, qui reliquos ætate anteibat, communi lege",
-        "text_ocr_original": "reditate filio, qui reliquos ætate anteibat, communi lege"
+        "text_ocr_original": "reditate filio, qui reliquos ætate anteibat, communi lege",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0028",
@@ -601,20 +844,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
         "text_gold": "naturæ tradita, decessit e vita.” Unde ad novum impe-",
-        "text_ocr_original": "naturæ tradita, decessit e vita.” Unde ad novum impe-"
+        "text_ocr_original": "naturæ tradita, decessit e vita.” Unde ad novum impe-",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 6,
+            "char_offset": 23,
             "footnote_id": "p0230_fn_006",
-            "char_offset": 23
+            "number": 6
           }
         ],
         "notes": "",
@@ -623,11 +875,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
-        "text_gold": "ratorem Eumenius Rhetor: “Sacrum istud palatium non",
-        "text_ocr_original": "ratorem Eumenius Rhetor: “Sacrum istud palatium non"
+        "text_gold": "ratorem Eumenius Rhetor: “ Sacrum istud palatium non",
+        "text_ocr_original": "ratorem Eumenius Rhetor: “Sacrum istud palatium non",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0030",
@@ -639,11 +900,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 30,
         "text_gold": "candidatus imperii, sed designatus intrasti: confestimque",
-        "text_ocr_original": "candidatus imperii, sed designatus intrasti: confestimque"
+        "text_ocr_original": "candidatus imperii, sed designatus intrasti: confestimque",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0031",
@@ -655,11 +925,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 31,
         "text_gold": "te illi paterni Lares successorem videre legitimum. Neque",
-        "text_ocr_original": "te illi paterni Lares successorem videre legitimum. Neque"
+        "text_ocr_original": "te illi paterni Lares successorem videre legitimum. Neque",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0230_body_l0032",
@@ -671,11 +950,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 32,
         "text_gold": "enim erat dubium quin ei competeret hæreditas, quem",
-        "text_ocr_original": "enim erat dubium quin ei competeret hæreditas, quem"
+        "text_ocr_original": "enim erat dubium quin ei competeret hæreditas, quem",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       }
     ],
     "catchword": [
@@ -705,7 +993,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0230",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. VII. ANTIQUITATES. 209",
@@ -805,5 +1093,6 @@
       }
     ]
   },
-  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf"
+  "source_pdf": "00_source_pdf/JamesUssher_Britannicarum ecclesiarum antiquitates_Part1.pdf",
+  "printed_page_num": "209"
 }

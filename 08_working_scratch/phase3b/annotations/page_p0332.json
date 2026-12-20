@@ -9,15 +9,15 @@
       "marker_number": 1,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 1,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0001"
       ],
       "source_region": "marginalia",
       "text_gold": "Baron. ann. 415. sec. 21.",
-      "text_ocr_original": "Baron. ann. 415. sec. 21.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Baron. ann. 415. sec. 21."
     },
     {
       "body_line_id": "p0332_body_l0008",
@@ -27,15 +27,15 @@
       "marker_number": 2,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 2,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0002"
       ],
       "source_region": "marginalia",
       "text_gold": "Resp. ad caus. 4. pag. 445.",
-      "text_ocr_original": "Resp. ad caus. 4. pag. 445.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Resp. ad caus. 4. pag. 445."
     },
     {
       "body_line_id": "p0332_body_l0012",
@@ -45,15 +45,15 @@
       "marker_number": 3,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 3,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0003"
       ],
       "source_region": "marginalia",
       "text_gold": "Baron. ann. 415. sec. 20.",
-      "text_ocr_original": "Baron. ann. 415. sec. 20.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Baron. ann. 415. sec. 20."
     },
     {
       "body_line_id": "p0332_body_l0014",
@@ -63,15 +63,20 @@
       "marker_number": 4,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 4,
       "source_marginalia_line_ids": [
-        "p0332_marginalia_l0004"
+        "p0332_marginalia_l0004",
+        "p0332_marginalia_l0005",
+        "p0332_marginalia_l0006",
+        "p0332_marginalia_l0007",
+        "p0332_marginalia_l0008",
+        "p0332_marginalia_l0009"
       ],
       "source_region": "marginalia",
-      "text_gold": "Post mille centenos annos inventus ab illustri et docto viro Davide Rothæo",
-      "text_ocr_original": "Post mille centenos annos inventus ab illustri et docto viro Davide Rothæo",
-      "reviewer": "Paul Boys"
+      "text_gold": "Post mille centenos annos inventus ab illustri et docto viro Davide Rothæo\nHiberno in bibliotheca Fesulana canonicorum regularium in Hetruria liber de\ngestis Pelagii contra adversarios gratiæ, ab eodemque extractus per illustriss.\nD. Petrum Lombardum archiepiscopum Armachanum totius Hiberniæ prima-\ntem: ut notat in præfatione ad lectorem Francisci Assisiatis opusculis a se edi-\ntis præfixa, Lucas Waddingus Hibernus.",
+      "text_ocr_original": "Post mille centenos annos inventus ab illustri et docto viro Davide Rothæo\nHiberno in bibliotheca Fesulana canonicorum regularium in Hetruria liber de\ngestis Pelagii contra adversarios gratiæ, ab eodemque extractus per illustriss.\nD. Petrum Lombardum archiepiscopum Armachanum totius Hiberniæ prima\ntem: ut notat in præfatione ad lectorem Francisci Assisiatis opusculis a se edi\ntis præfixa, Lucas Waddingus Hibernus."
     },
     {
       "body_line_id": "p0332_body_l0020",
@@ -81,15 +86,15 @@
       "marker_number": 5,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 5,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0010"
       ],
       "source_region": "marginalia",
       "text_gold": "Prosper. contra Collator. cap. 42.",
-      "text_ocr_original": "Prosper. contra Collator. cap. 42.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Prosper. contra Collator. cap. 42."
     },
     {
       "body_line_id": "p0332_body_l0020",
@@ -99,15 +104,15 @@
       "marker_number": 6,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 6,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0011"
       ],
       "source_region": "marginalia",
       "text_gold": "Augustin. de peccat. Original. cap. 14.",
-      "text_ocr_original": "Augustin. de peccat. Original. cap. 14.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Augustin. de peccat. Original. cap. 14."
     },
     {
       "body_line_id": "p0332_body_l0022",
@@ -117,15 +122,15 @@
       "marker_number": 7,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 7,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0012"
       ],
       "source_region": "marginalia",
       "text_gold": "Id. Retractat. lib. 2. cap. 47, 49.",
-      "text_ocr_original": "Id. Retractat. lib. 2. cap. 47, 49.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Id. Retractat. lib. 2. cap. 47, 49."
     },
     {
       "body_line_id": "p0332_body_l0029",
@@ -135,105 +140,15 @@
       "marker_number": 8,
       "notes": "",
       "page_id": "p0332",
-      "review_status": "draft",
+      "review_status": "locked",
+      "reviewer": "Paul Boys",
       "seq": 8,
       "source_marginalia_line_ids": [
         "p0332_marginalia_l0013"
       ],
       "source_region": "marginalia",
       "text_gold": "Id. de peccat. Original. cap. 23.",
-      "text_ocr_original": "Id. de peccat. Original. cap. 23.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0332_fn_009",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 9,
-      "notes": "",
-      "page_id": "p0332",
-      "review_status": "draft",
-      "seq": 9,
-      "source_marginalia_line_ids": [
-        "p0332_marginalia_l0005"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "Hiberno in bibliotheca Fesulana canonicorum regularium in Hetruria liber de",
-      "text_ocr_original": "Hiberno in bibliotheca Fesulana canonicorum regularium in Hetruria liber de",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0332_fn_010",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 10,
-      "notes": "",
-      "page_id": "p0332",
-      "review_status": "draft",
-      "seq": 10,
-      "source_marginalia_line_ids": [
-        "p0332_marginalia_l0006"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "gestis Pelagii contra adversarios gratiæ, ab eodemque extractus per illustriss.",
-      "text_ocr_original": "gestis Pelagii contra adversarios gratiæ, ab eodemque extractus per illustriss.",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0332_fn_011",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 11,
-      "notes": "",
-      "page_id": "p0332",
-      "review_status": "draft",
-      "seq": 11,
-      "source_marginalia_line_ids": [
-        "p0332_marginalia_l0007"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "D. Petrum Lombardum archiepiscopum Armachanum totius Hiberniæ prima",
-      "text_ocr_original": "D. Petrum Lombardum archiepiscopum Armachanum totius Hiberniæ prima",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0332_fn_012",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 12,
-      "notes": "",
-      "page_id": "p0332",
-      "review_status": "draft",
-      "seq": 12,
-      "source_marginalia_line_ids": [
-        "p0332_marginalia_l0008"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "tem: ut notat in præfatione ad lectorem Francisci Assisiatis opusculis a se edi",
-      "text_ocr_original": "tem: ut notat in præfatione ad lectorem Francisci Assisiatis opusculis a se edi",
-      "reviewer": "Paul Boys"
-    },
-    {
-      "body_line_id": "",
-      "footnote_id": "p0332_fn_013",
-      "kind": "citation",
-      "marker_id": "",
-      "marker_number": 13,
-      "notes": "",
-      "page_id": "p0332",
-      "review_status": "draft",
-      "seq": 13,
-      "source_marginalia_line_ids": [
-        "p0332_marginalia_l0009"
-      ],
-      "source_region": "marginalia",
-      "text_gold": "tis præfixa, Lucas Waddingus Hibernus.",
-      "text_ocr_original": "tis præfixa, Lucas Waddingus Hibernus.",
-      "reviewer": "Paul Boys"
+      "text_ocr_original": "Id. de peccat. Original. cap. 23."
     }
   ],
   "meta": {
@@ -248,12 +163,13 @@
     ],
     "ocr_page_summary": "Modernized 19th-century reissue set in modern round 's'. The footnotes appear in two columns and are labelled sequentially with letters e-m.",
     "ocr_provider_model": "gemini-3.1-pro-preview",
-    "review_status": "draft",
+    "review_status": "locked",
     "reviewer": "Paul Boys"
   },
   "page_id": "p0332",
   "page_num": 332,
   "part": "part1",
+  "printed_page_num": "309",
   "regions": {
     "body": [
       {
@@ -266,11 +182,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "gium hæreticum, et alia de libellis ejus, quæ in Palæstina",
-        "text_ocr_original": "gium hæreticum, et alia de libellis ejus, quæ in Palæstina"
+        "text_ocr_original": "gium hæreticum, et alia de libellis ejus, quæ in Palæstina",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0002",
@@ -282,11 +207,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 2,
         "text_gold": "synodo sibi objecta damnare compulsus est :” cum proœmio",
-        "text_ocr_original": "synodo sibi objecta damnare compulsus est :” cum proœmio"
+        "text_ocr_original": "synodo sibi objecta damnare compulsus est :” cum proœmio",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0003",
@@ -298,20 +232,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 3,
-        "text_gold": "etiam illo quod ab Africanis episcopis adjectum fuisse puta",
-        "text_ocr_original": "etiam illo quod ab Africanis episcopis adjectum fuisse puta"
+        "text_gold": "etiam illo quod ab Africanis episcopis adjectum fuisse puta-",
+        "text_ocr_original": "etiam illo quod ab Africanis episcopis adjectum fuisse puta",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0004",
         "marker_id": "",
         "markers": [
           {
-            "number": 1,
+            "char_offset": 12,
             "footnote_id": "p0332_fn_001",
-            "char_offset": 12
+            "number": 1
           }
         ],
         "notes": "",
@@ -320,11 +263,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 4,
         "text_gold": "vit Baronius, et tanquam rarum aliquod monumentum ex",
-        "text_ocr_original": "vit Baronius, et tanquam rarum aliquod monumentum ex"
+        "text_ocr_original": "vit Baronius, et tanquam rarum aliquod monumentum ex",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0005",
@@ -336,11 +288,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 5,
         "text_gold": "Cresconiana collectione annalibus suis intexuit; et epilogo,",
-        "text_ocr_original": "Cresconiana collectione annalibus suis intexuit; et epilogo,"
+        "text_ocr_original": "Cresconiana collectione annalibus suis intexuit; et epilogo,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0006",
@@ -352,11 +313,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 6,
-        "text_gold": "quem pro synodi Diospolitanæ canone per errorem am",
-        "text_ocr_original": "quem pro synodi Diospolitanæ canone per errorem am"
+        "text_gold": "quem pro synodi Diospolitanæ canone per errorem am-",
+        "text_ocr_original": "quem pro synodi Diospolitanæ canone per errorem am",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0007",
@@ -368,20 +338,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 7,
         "text_gold": "plexus est vir doctissimus, qui sub Petri Aurelii nomine",
-        "text_ocr_original": "plexus est vir doctissimus, qui sub Petri Aurelii nomine"
+        "text_ocr_original": "plexus est vir doctissimus, qui sub Petri Aurelii nomine",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0008",
         "marker_id": "",
         "markers": [
           {
-            "number": 2,
+            "char_offset": 2,
             "footnote_id": "p0332_fn_002",
-            "char_offset": 2
+            "number": 2
           }
         ],
         "notes": "",
@@ -390,11 +369,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 8,
         "text_gold": "ad octo causas respondit Jesuiticæ Spongiæ præambulas.",
-        "text_ocr_original": "ad octo causas respondit Jesuiticæ Spongiæ præambulas."
+        "text_ocr_original": "ad octo causas respondit Jesuiticæ Spongiæ præambulas.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0009",
@@ -406,11 +394,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 9,
         "text_gold": "Pleniorem vero rerum istarum descriptionem Augustinus,",
-        "text_ocr_original": "Pleniorem vero rerum istarum descriptionem Augustinus,"
+        "text_ocr_original": "Pleniorem vero rerum istarum descriptionem Augustinus,",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0010",
@@ -422,11 +419,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 10,
         "text_gold": "integra Diospolitanæ synodi acta jam nactus, singulari ad",
-        "text_ocr_original": "integra Diospolitanæ synodi acta jam nactus, singulari ad"
+        "text_ocr_original": "integra Diospolitanæ synodi acta jam nactus, singulari ad",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0011",
@@ -438,20 +444,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 11,
-        "text_gold": "Aurelium tractatu edito explicavit. Liber ille, quem peri",
-        "text_ocr_original": "Aurelium tractatu edito explicavit. Liber ille, quem peri"
+        "text_gold": "Aurelium tractatu edito explicavit. Liber ille, quem peri-",
+        "text_ocr_original": "Aurelium tractatu edito explicavit. Liber ille, quem peri",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0012",
         "marker_id": "",
         "markers": [
           {
-            "number": 3,
+            "char_offset": 27,
             "footnote_id": "p0332_fn_003",
-            "char_offset": 27
+            "number": 3
           }
         ],
         "notes": "",
@@ -460,11 +475,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 12,
         "text_gold": "isse existimaverat Baronius, apud Fesulanos in bibliotheca",
-        "text_ocr_original": "isse existimaverat Baronius, apud Fesulanos in bibliotheca"
+        "text_ocr_original": "isse existimaverat Baronius, apud Fesulanos in bibliotheca",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0013",
@@ -476,20 +500,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 13,
         "text_gold": "canonicorum regularium abbatiæ S. Bartholomæi a Davide",
-        "text_ocr_original": "canonicorum regularium abbatiæ S. Bartholomæi a Davide"
+        "text_ocr_original": "canonicorum regularium abbatiæ S. Bartholomæi a Davide",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0014",
         "marker_id": "",
         "markers": [
           {
-            "number": 4,
+            "char_offset": 30,
             "footnote_id": "p0332_fn_004",
-            "char_offset": 30
+            "number": 4
           }
         ],
         "notes": "",
@@ -498,11 +531,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 14,
-        "text_gold": "Rothæo Hiberno primum repertus, indeque a Petro Lom",
-        "text_ocr_original": "Rothæo Hiberno primum repertus, indeque a Petro Lom"
+        "text_gold": "Rothæo Hiberno primum repertus, indeque a Petro Lom-",
+        "text_ocr_original": "Rothæo Hiberno primum repertus, indeque a Petro Lom",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0015",
@@ -514,11 +556,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 15,
         "text_gold": "bardo item Hiberno extractus, Marci Velseri et Davidis",
-        "text_ocr_original": "bardo item Hiberno extractus, Marci Velseri et Davidis"
+        "text_ocr_original": "bardo item Hiberno extractus, Marci Velseri et Davidis",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0016",
@@ -530,11 +581,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 16,
         "text_gold": "Hœschelii opera Augustæ Vindelicorum in lucem postea",
-        "text_ocr_original": "Hœschelii opera Augustæ Vindelicorum in lucem postea"
+        "text_ocr_original": "Hœschelii opera Augustæ Vindelicorum in lucem postea",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0017",
@@ -546,11 +606,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 17,
         "text_gold": "est productus, atque etiam a Francisco Suarez ad finem",
-        "text_ocr_original": "est productus, atque etiam a Francisco Suarez ad finem"
+        "text_ocr_original": "est productus, atque etiam a Francisco Suarez ad finem",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0018",
@@ -562,11 +631,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 18,
-        "text_gold": "sexti sui prolegomeni de gratia appositus. Is in Fesu",
-        "text_ocr_original": "sexti sui prolegomeni de gratia appositus. Is in Fesu"
+        "text_gold": "sexti sui prolegomeni de gratia appositus. Is in Fesu-",
+        "text_ocr_original": "sexti sui prolegomeni de gratia appositus. Is in Fesu",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0019",
@@ -578,25 +656,34 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 19,
         "text_gold": "lano exemplari, de gestis Pelagii, in indiculo Possidii",
-        "text_ocr_original": "lano exemplari, de gestis Pelagii, in indiculo Possidii"
+        "text_ocr_original": "lano exemplari, de gestis Pelagii, in indiculo Possidii",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0020",
         "marker_id": "",
         "markers": [
           {
-            "number": 5,
+            "char_offset": 33,
             "footnote_id": "p0332_fn_005",
-            "char_offset": 33
+            "number": 5
           },
           {
-            "number": 6,
+            "char_offset": 52,
             "footnote_id": "p0332_fn_006",
-            "char_offset": 52
+            "number": 6
           }
         ],
         "notes": "",
@@ -605,11 +692,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 20,
         "text_gold": "contra gesta Pelagii, in Prospero, et ipso Augustino multo",
-        "text_ocr_original": "contra gesta Pelagii, in Prospero, et ipso Augustino multo"
+        "text_ocr_original": "contra gesta Pelagii, in Prospero, et ipso Augustino multo",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0021",
@@ -621,20 +717,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 21,
         "text_gold": "rectius, de gestis Palæstinis est inscriptus. Nec ita multo",
-        "text_ocr_original": "rectius, de gestis Palæstinis est inscriptus. Nec ita multo"
+        "text_ocr_original": "rectius, de gestis Palæstinis est inscriptus. Nec ita multo",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0022",
         "marker_id": "",
         "markers": [
           {
-            "number": 7,
+            "char_offset": 7,
             "footnote_id": "p0332_fn_007",
-            "char_offset": 7
+            "number": 7
           }
         ],
         "notes": "",
@@ -643,11 +748,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 22,
         "text_gold": "post ab eodem Augustino scripta est epistola centesima",
-        "text_ocr_original": "post ab eodem Augustino scripta est epistola centesima"
+        "text_ocr_original": "post ab eodem Augustino scripta est epistola centesima",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0023",
@@ -659,11 +773,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 23,
         "text_gold": "et octogesima septima ad Dardanum; in qua, suam",
-        "text_ocr_original": "et octogesima septima ad Dardanum; in qua, suam"
+        "text_ocr_original": "et octogesima septima ad Dardanum; in qua, suam",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0024",
@@ -675,11 +798,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 24,
         "text_gold": "intentionem contra hæresim Pelagianam, non expresse",
-        "text_ocr_original": "intentionem contra hæresim Pelagianam, non expresse"
+        "text_ocr_original": "intentionem contra hæresim Pelagianam, non expresse",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0025",
@@ -691,11 +823,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 25,
         "text_gold": "nominatam, maxime vigilavisse profitetur.",
-        "text_ocr_original": "nominatam, maxime vigilavisse profitetur."
+        "text_ocr_original": "nominatam, maxime vigilavisse profitetur.",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0026",
@@ -707,11 +848,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 26,
         "text_gold": "Hoc interim spatio Celestius, ex Asia Romam profectus,",
-        "text_ocr_original": "Hoc interim spatio Celestius, ex Asia Romam profectus,"
+        "text_ocr_original": "Hoc interim spatio Celestius, ex Asia Romam profectus,",
+        "layout": {
+          "block": "prose",
+          "para_start": true,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0027",
@@ -723,11 +873,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 27,
-        "text_gold": "coram novo pontifice (quem magis sibi benevolum expec",
-        "text_ocr_original": "coram novo pontifice (quem magis sibi benevolum expec"
+        "text_gold": "coram novo pontifice (quem magis sibi benevolum expec-",
+        "text_ocr_original": "coram novo pontifice (quem magis sibi benevolum expec",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0028",
@@ -739,20 +898,29 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 28,
-        "text_gold": "tabat quam Innocentium expertus fuerat) sese stitit, ei",
-        "text_ocr_original": "tabat quam Innocentium expertus fuerat) sese stitit, ei"
+        "text_gold": "tabat quam Innocentium expertus fuerat) sese stitit, ei-",
+        "text_ocr_original": "tabat quam Innocentium expertus fuerat) sese stitit, ei",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       },
       {
         "line_id": "p0332_body_l0029",
         "marker_id": "",
         "markers": [
           {
-            "number": 8,
+            "char_offset": 45,
             "footnote_id": "p0332_fn_008",
-            "char_offset": 45
+            "number": 8
           }
         ],
         "notes": "",
@@ -761,11 +929,20 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "body",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 29,
         "text_gold": "que purgationis suæ libellum obtulit: ubi cum fidem",
-        "text_ocr_original": "que purgationis suæ libellum obtulit: ubi cum fidem"
+        "text_ocr_original": "que purgationis suæ libellum obtulit: ubi cum fidem",
+        "layout": {
+          "block": "prose",
+          "para_start": false,
+          "centered": false,
+          "indent_left": "none",
+          "indent_right": "none",
+          "smaller_type": false
+        },
+        "layout_status": "confirmed"
       }
     ],
     "catchword": [],
@@ -779,7 +956,7 @@
         "ocr_marginalia_anchor_index": null,
         "page_id": "p0332",
         "region": "header",
-        "review_status": "draft",
+        "review_status": "locked",
         "reviewer": "Paul Boys",
         "seq": 1,
         "text_gold": "CAP. X. ANTIQUITATES. 309",

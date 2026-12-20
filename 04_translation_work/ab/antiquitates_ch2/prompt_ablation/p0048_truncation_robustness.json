@@ -1,0 +1,13 @@
+{
+  "note": "Robustness check for the §8.6 glossary-injection experiment. Char-lengths of two long chapter-2 sentence units across repeated opus-4-8 generations, glossary-injected vs control (no injection). The apparent injection-induced truncation does NOT reproduce: on s0001 two fresh injected runs are full-length (~1150, matching control); on s0002 the control itself truncates to ~870 in 3 of 4 samples, so the control's original 2439-char full rendering was the atypical sample, not the injected short one. Conclusion: the single-sample injection fidelity penalty was a generation-variance artifact, not an injection effect. Source runs: translate_sentences.py --prompt-version ussher_v5 [--inject-glossary] --cross-page --model claude-opus-4-8, p47-48, --force. Bulky per-run segment files were removed after extracting these lengths.",
+  "units": {
+    "seg_p0048_s0001": {
+      "control":  { "lengths": [1148, 1125, 1109, 1143], "mean": 1131.3, "ellipsis_truncated": 0, "n": 4 },
+      "injected": { "lengths": [125, 1139, 1162],        "mean": 808.7,  "ellipsis_truncated": 1, "n": 3 }
+    },
+    "seg_p0048_s0002": {
+      "control":  { "lengths": [2439, 867, 878, 863], "mean": 1261.8, "ellipsis_truncated": 0, "n": 4 },
+      "injected": { "lengths": [80, 856, 868],        "mean": 601.3,  "ellipsis_truncated": 1, "n": 3 }
+    }
+  }
+}
