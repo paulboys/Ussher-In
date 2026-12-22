@@ -2,6 +2,7 @@
   "warnings": [],
   "split_spreads": [
     "p0032 -> part 2",
+    "p0032 -> part 3",
     "p0036 -> part 2",
     "p0040 -> part 2",
     "p0043 -> part 2"
@@ -19,15 +20,15 @@
     "p0032 -> p. 11"
   ],
   "pages": 14,
-  "spreads": 18,
+  "spreads": 19,
   "source": "segments_sentences_xpage_reconciled_ch1.jsonl",
   "cpl": 66,
   "capacity": 40.0,
   "compile": {
     "compiled": true,
-    "pages": 39,
-    "spread_pages": 36,
-    "spread_pages_expected": 36,
+    "pages": 41,
+    "spread_pages": 38,
+    "spread_pages_expected": 38,
     "page_check": "ok",
     "overfull_hbox": 5,
     "missing_glyphs": [],

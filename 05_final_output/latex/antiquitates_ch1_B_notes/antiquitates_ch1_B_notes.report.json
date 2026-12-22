@@ -2,6 +2,7 @@
   "warnings": [],
   "split_spreads": [
     "p0032 -> part 2",
+    "p0032 -> part 3",
     "p0036 -> part 2",
     "p0040 -> part 2",
     "p0043 -> part 2"
@@ -20,7 +21,7 @@
     "p0032 -> p. 11"
   ],
   "translator_notes": {
-    "printed": 62,
+    "printed": 64,
     "numbered": [
       {
         "number": 1,
@@ -43,8 +44,8 @@
       {
         "number": 4,
         "segment_id": "seg_p0032_fn_003",
-        "anchor": "part 23",
-        "note": "Elrington prints *part. 23*. The editions of 1639 and 1687 print *pag. 23*, \"page 23\", which is probably right."
+        "anchor": "page 23",
+        "note": "Elrington prints *part. 23*. The editions of 1639 and 1687 print *pag. 23*, \"page 23\", and the passage is on page 23 of Godwin's London edition of 1616, so we print \"page\"."
       },
       {
         "number": 5,
@@ -144,252 +145,264 @@
       },
       {
         "number": 21,
-        "segment_id": "seg_p0037_fn_004",
-        "anchor": "Maximus, Chronicle",
-        "note": "The Latin here is a compressed marginal citation: *Maxim.* and *chronic.* are abbreviations, expanded to the author Maximus and his work (the *Chronicon*), with *ad annum Christi 583* giving the year under which the reference is entered. The 1639 edition (p. 5) has the year 621; that of 1687 (p. 3) has 583, as here."
+        "segment_id": "seg_p0037_fn_001",
+        "anchor": "Mariana",
+        "note": "Mariana, whose words Ussher repeats here, says that he had not seen Anastasius' Arabic book himself."
       },
       {
         "number": 22,
+        "segment_id": "seg_p0037_fn_004",
+        "anchor": "583",
+        "note": "*Maxim. chronic.* abbreviates Maximus and his *Chronicon*. The edition of 1639 (p. 5) gives the year as 621; that of 1687 (p. 3) has 583, as here. The Saragossa printing of 1619 sets two year columns against this entry, headed \"Caesar.\" (621) and \"Christ.\" (583). The first is the Spanish Era, or \"Era of Caesar\", which runs 38 years ahead of the year of Christ."
+      },
+      {
+        "number": 23,
         "segment_id": "seg_p0037_fn_006",
         "anchor": "chapter 7",
         "note": "The Venice edition of 1494 reads *hibernie*, as Ussher quotes; the Douai edition of 1624 reads *Iberiae oris*, \"the shores of Iberia,\" which would place St James's landing in Spain."
       },
       {
-        "number": 23,
+        "number": 24,
         "segment_id": "seg_p0036_s0004",
         "anchor": "Tisephon",
         "note": "The Latin gives the accusative *Tisephontem*; the English keeps this spelling as printed rather than adjusting it to the more familiar form 'Ctesiphon', so that the name-form of the source is preserved."
       },
       {
-        "number": 24,
+        "number": 25,
         "segment_id": "seg_p0036_s0004",
         "anchor": "with their assistance",
         "note": "All three editions print *collogio*, which is not a regular Latin word. The English takes it loosely in the sense of *collegio*, \"fellowship\"; *colloquio*, \"conversation\", is also possible."
       },
       {
-        "number": 25,
+        "number": 26,
         "segment_id": "seg_p0037_fn_008",
-        "anchor": "chapter 14",
-        "note": "The editions of 1639 and 1687 print *§. 1. 14.*, without *cap.*; the reference is probably to sections 1 and 14."
+        "anchor": "sections 1 and 14",
+        "note": "Elrington prints *sec. 1. cap. 14*. The editions of 1639 and 1687 print *§. 1. 14.*, that is, sections 1 and 14 of the year 44: the *Annales* are divided by year and numbered section, with no chapters. Section 1 relates James's death under Agrippa; section 14 places the dispersal of the apostles after it."
       },
       {
-        "number": 26,
+        "number": 27,
         "segment_id": "seg_p0037_s0001",
         "anchor": "the very authors whom Vincent himself followed",
         "note": "Elrington, like the 1687 edition, prints a full stop after *authores*, which separates \"the authors whom Vincent himself followed\" from Turpin and Calixtus. The translation follows the comma of the 1639 edition (p. 6), by which Turpin and Calixtus are those authors."
       },
       {
-        "number": 27,
+        "number": 28,
         "segment_id": "seg_p0038_fn_001",
         "anchor": "Bene't (Corpus Christi) College",
         "note": "*Collegii Benedicti*, literally \"Benedict's College,\" names the Cambridge house historically called Bene't (from the adjacent church of St Benet) and formally known as Corpus Christi College; the parenthesis identifies this single institution rather than two."
       },
       {
-        "number": 28,
+        "number": 29,
         "segment_id": "seg_p0037_s0001",
         "anchor": "episcopal insignia",
         "note": "An *infula* is a band or fillet worn as a mark of sacred office, so *infulis episcopalibus* denotes the insignia of a bishop rather than a specific object; \"episcopal insignia\" keeps this breadth instead of narrowing it to \"mitres\" or recasting the phrase as being ordained bishops."
       },
       {
-        "number": 29,
+        "number": 30,
         "segment_id": "seg_p0038_s0001",
         "anchor": "rested",
         "note": "*Quieverunt* (\"they were at rest\") is the martyrological idiom for a holy death, hence \"rested\" rather than plainly \"died.\" With this verb the bare place-names (*Acci*, *Vergi*, and the rest) stand as locatives marking where each was laid to rest, not as marks of origin."
       },
       {
-        "number": 30,
+        "number": 31,
         "segment_id": "seg_p0038_fn_002",
         "anchor": "Variant reading:",
         "note": "The Latin *al.* is the standard abbreviation of *alii* or *aliter*, flagging an alternative reading of the name recorded in the margin; it is spelled out here as an explicit apparatus note."
       },
       {
-        "number": 31,
+        "number": 32,
         "segment_id": "seg_p0038_fn_003",
         "anchor": "otherwise",
         "note": "The Latin *al.* abbreviates *alias* (*aliter*), the standard scholarly marker introducing an alternative name or reading; here it flags *Hesychius* as a variant form, rendered literally as \"otherwise.\""
       },
       {
-        "number": 32,
+        "number": 33,
         "segment_id": "seg_p0038_fn_006",
         "anchor": "By Peter, that is, and Paul",
         "note": "The forms *Petro* and *Paulo* are ablative, picking up the body's phrase *ab apostolis Petro et Paulo*, where *ab* governs the ablative; hence the English \"By Peter ... and Paul,\" naming the apostles through whom the thing in question came."
       },
       {
-        "number": 33,
+        "number": 34,
         "segment_id": "seg_p0038_fn_007",
         "anchor": "Master",
         "note": "The abbreviation *D.* stands for *Domini* (\"of Master\"), an honorific before the name; it is rendered here \"Master.\" The following *apud nos episcopi*, literally \"bishop among us,\" is given as \"our bishop.\""
       },
       {
-        "number": 34,
+        "number": 35,
         "segment_id": "seg_p0038_s0002",
         "anchor": "(the Irish)",
         "note": "The point turns on one letter: *Hiberis* means the Iberians of Spain, *Hibernis* the Irish, and the two forms stand so close that a copyist could easily write one for the other. The parenthetical glosses are added here to make the distinction clear, since the Latin only names the two forms."
       },
       {
-        "number": 35,
+        "number": 36,
         "segment_id": "seg_p0039_s0001",
         "anchor": "Nicephorus Callistus",
         "note": "In the Latin *Callisti* stands in the genitive, the historian's patronymic (\"Nicephorus [son] of Callistus\"); the English prints the name in its conventional nominative form, *Nicephorus Callistus*, rather than treating *Callisti* as a separate possessor."
       },
       {
-        "number": 36,
+        "number": 37,
         "segment_id": "seg_p0039_fn_002",
         "anchor": "Antiquae Lectiones",
         "note": "The abbreviated *Antiqu. lect.* is expanded to *Antiquae Lectiones*, the title of Canisius's collection, and left in Latin as a book-name rather than rendered as an English phrase such as \"ancient readings.\""
       },
       {
-        "number": 37,
+        "number": 38,
+        "segment_id": "seg_p0039_fn_002",
+        "anchor": "Venice edition of 1588",
+        "note": "The edition of 1639 (p. 7) ends this footnote at \"pag. 406.\" and does not have the Venice Menaia of 1588; the edition of 1687 (p. 4) adds it, as Elrington prints it here."
+      },
+      {
+        "number": 39,
         "segment_id": "seg_p0039_s0002",
         "anchor": "Finally, having set out to Britain",
         "note": "The bracketed English renders the running Latin *Postremo … sepultus est*, which paraphrases the Greek quotation just given; *Postremo* yields \"Finally\" and the perfect *sepultus est* \"was buried,\" matching the Latin rather than the Greek's present tense."
       },
       {
-        "number": 38,
+        "number": 40,
         "segment_id": "seg_p0039_s0003",
         "anchor": "Eusebius Pamphili",
         "note": "*Pamphili* is a genitive epithet linking Eusebius to Pamphilus, the standard Latin way of naming the writer usually called Eusebius of Caesarea. The English keeps this Latin form of the name as printed rather than substituting the conventional epithet."
       },
       {
-        "number": 39,
+        "number": 41,
         "segment_id": "seg_p0040_fn_001",
         "anchor": "narrow confines",
         "note": "The printed Latin *an gustias* is a broken spacing of a single word *angustias*, \"straits, narrow confines\" (accusative plural), governed by *demonstrantem*; the English renders the joined form. The editions of 1639 and 1687 print *angustias*."
       },
       {
-        "number": 40,
+        "number": 42,
         "segment_id": "seg_p0040_s0001",
         "anchor": "highest part",
         "note": "*Summum* here means the highest point or top, so *A summo cœlo ... usque ad summum ejus* is rendered \"highest heaven ... highest part,\" following Ussher's Latin rather than the more familiar \"from the end of heaven ... unto the ends of it\" of Psalm 19:6."
       },
       {
-        "number": 41,
+        "number": 43,
         "segment_id": "seg_p0040_fn_004",
         "anchor": "Areopagitica",
         "note": "The abbreviated *in Areopag.* is taken as the title of Hilduin's work on Dionysius the Areopagite, hence \"Areopagitica,\" rather than as a phrase meaning \"on the Areopagite.\" The expansion follows the sense of a named treatise. The 1639 edition (p. 8) prints the title in full, *in Areopagiticis*."
       },
       {
-        "number": 42,
+        "number": 44,
         "segment_id": "seg_p0040_s0002",
         "anchor": "feast of the apostles",
         "note": "In ecclesiastical Latin *natali* (from *natalis*) denotes the commemorative feast-day of a saint, conventionally the day of martyrdom, not a literal birth; hence *de natali apostolorum* is here the apostles' feast rather than any account of their nativity."
       },
       {
-        "number": 43,
-        "segment_id": "seg_p0040_fn_008",
-        "anchor": "Accounts of English Affairs",
-        "note": "The Latin gives only the abbreviation *relat. Anglic.*, not a full title; the English renders it as a readable description rather than reconstructing the unstated longer Latin form."
-      },
-      {
-        "number": 44,
+        "number": 45,
         "segment_id": "seg_p0041_fn_002",
         "anchor": "whole inhabited world",
         "note": "The recurring Greek *οἰκουμένη* (from *οἰκέω*, 'to inhabit') denotes the inhabited world, as rendered in both passages; 'whole' appears here only because *πᾶσαν* qualifies it in this second citation, whereas the first lacks that word."
       },
       {
-        "number": 45,
+        "number": 46,
         "segment_id": "seg_p0041_fn_003",
         "anchor": "book 12",
         "note": "The 1639 edition (p. 8) has book 2, which is right: the passage is in Nicephorus 2.34. The 1687 edition and Elrington misprint it as book 12."
       },
       {
-        "number": 46,
+        "number": 47,
         "segment_id": "seg_p0041_fn_003",
         "anchor": "under the emperors",
         "note": "Here the Latin *sub imperatoribus martyrium subiens* makes the martyrdom explicit and names \"the emperors\", and the printed English follows it; the parallel Greek *μαρτυρήσας ἐπὶ τῶν ἡγουμένων* says only \"bearing witness before the rulers.\""
       },
       {
-        "number": 47,
+        "number": 48,
         "segment_id": "seg_p0041_s0001",
         "anchor": "deacons in that country",
         "note": "The singular *in ea* (matching Greek *ἐν αὐτῇ*) cannot agree with the plural *ecclesiis* (\"churches\") just named; it refers back to the singular *regionem*, the Britons' country, hence \"in that country\" rather than \"in them.\""
       },
       {
-        "number": 48,
+        "number": 49,
         "segment_id": "seg_p0042_s0001",
         "anchor": "the mother-in-law of Andrew",
         "note": "The Latin *socrus etiam Andreæ* (\"mother-in-law also of Andrew\") could attach either to the subject Concordia (*hæc*) or to Salome; the attachment is uncertain. The English takes it with Salome, since Andrew married *alteram sororem Concordiæ* (\"the other sister of Concordia\"), so his mother-in-law must be the sisters' mother."
       },
       {
-        "number": 49,
+        "number": 50,
         "segment_id": "seg_p0042_s0004",
         "anchor": "Although",
         "note": "*Cum* with the subjunctive *sit...edita* can be either causal (\"since\") or concessive (\"although\"); it is taken concessively here because the epigram sets Claudia's British birth against her Latin sensibility."
       },
       {
-        "number": 50,
+        "number": 51,
         "segment_id": "seg_p0043_s0001",
         "anchor": "the women of Attica",
         "note": "*Atthides* is a Greek-derived substantive meaning \"Attic (Athenian) women,\" standing alone; unlike *matres Italides* (\"Italian mothers\"), it carries no word for \"mothers,\" so the English keeps \"the women of Attica\" rather than echoing \"mothers\" across both clauses."
       },
       {
-        "number": 51,
+        "number": 52,
         "segment_id": "seg_p0043_s0002",
         "anchor": "as many children as the young woman hopes for",
         "note": "*Generos* and *nurus* (sons-in-law and daughters-in-law) are the objects of *sperat* (hopes for), not of *peperit* (has borne): the girl bore her husband as many children as she hopes to gain in-laws, each daughter yielding a son-in-law and each son a daughter-in-law. The implied object of *peperit* is children."
       },
       {
-        "number": 52,
+        "number": 53,
         "segment_id": "seg_p0043_s0003",
         "anchor": "one husband alone",
         "note": "The emphatic *uno*, held back to the stressed end of the line, does more than count: it marks the wife as keeping to a single husband for life. \"Alone\" renders this force, which a bare \"one\" would not carry."
       },
       {
-        "number": 53,
+        "number": 54,
         "segment_id": "seg_p0043_s0004",
         "anchor": "be blessed",
         "note": "*Macte esto* is an honorific addressed to the vocative *o Hymenæe*, with *tædis... tuis* as an instrumental ablative; the blessing falls upon Hymenaeus in respect of his wedding torches, not upon the torches themselves."
       },
       {
-        "number": 54,
+        "number": 55,
         "segment_id": "seg_p0043_s0005",
         "anchor": "are Massic wines mixed",
         "note": "The second clause has no verb of its own; the passive *miscentur* (\"are mixed\") from the first clause governs it as well, and is supplied here for readability. *Thesæis* is kept as the proper epithet \"Thesean.\""
       },
       {
-        "number": 55,
+        "number": 56,
         "segment_id": "seg_p0043_s0006",
         "anchor": "or the myrtle the shores",
         "note": "The single verb *amat* serves both clauses: its subjects are the nominatives *lotos* and *myrtus*, its objects the accusatives *aquas* and *littora*. The English supplies no second verb, so *or the myrtle the shores* hangs on that one *amat*, mirroring the Latin's shared construction."
       },
       {
-        "number": 56,
+        "number": 57,
         "segment_id": "seg_p0043_s0007",
         "anchor": "favourable",
         "note": "*æqua* basically means \"equal\" or \"even-handed,\" and is here taken in its extended sense \"favourable, well-disposed\"; the word deliberately echoes the \"even\" of *pari... jugo* (\"a yoke so evenly matched\"), so that the goddess's even favour answers the even match of the couple."
       },
       {
-        "number": 57,
+        "number": 58,
         "segment_id": "seg_p0043_s0008",
         "anchor": "to her husband",
         "note": "The dative *marito* is construed with *non videatur anus* ('not seem an old woman to her husband'), not with the nearer *cum fuerit*; though the word order sets it earlier, it governs the final clause rather than the intervening one."
       },
       {
-        "number": 58,
+        "number": 59,
         "segment_id": "seg_p0043_fn_002",
         "anchor": "number 102",
         "note": "The 1639 edition has 302, which is the number of the Claudia entry. The 1687 edition and Elrington misprint it as 102."
       },
       {
-        "number": 59,
+        "number": 60,
         "segment_id": "seg_p0043_fn_004",
         "anchor": "Propempticon",
         "note": "*Propemptico* names a specific poetic genre, a send-off or escort poem addressed to someone or something departing; the printed English keeps this technical term rather than softening it to a farewell."
       },
       {
-        "number": 60,
+        "number": 61,
         "segment_id": "seg_p0043_s0009",
         "anchor": "as Plutarch himself",
         "note": "The pronoun *illo* in *eodem cum illo vixit seculo* refers back to *Plutarchum*, named earlier in the sentence; Ussher's point is that this Claudia was Plutarch's own contemporary, not the ancient Vestal he names. The English spells out this referent by naming Plutarch."
       },
       {
-        "number": 61,
+        "number": 62,
         "segment_id": "seg_p0044_fn_003",
         "anchor": "for the third time, the name of Nerva",
         "note": "The phrase *tertia nomina ... refers Nervæ* is a poetic idiom: Janus, god of the year's opening, records Nerva's name a third time in the consular records (*fastis*), marking a third consulship. A literal \"the third names\" would obscure this chronological sense."
       },
       {
-        "number": 62,
+        "number": 63,
+        "segment_id": "seg_p0044_fn_003",
+        "anchor": "Hadrian",
+        "note": "Ussher's Greek, with the work addressed to Hadrian, is the text of a Bern manuscript (No. 97) and of the earlier printed editions. In their edition of 1855, Köchly and Rüstow name Trajan as the addressee and change this sentence to read \"in the time of your divine father Nerva,\" so that the \"father\" is Nerva himself. On their text, the preface does not show that Trajan was called Nerva."
+      },
+      {
+        "number": 64,
         "segment_id": "seg_p0044_s0001",
         "anchor": "which was sacred",
         "note": "The masculine relative *qui* agrees with *annum* in *ingentem... annum*, so \"which\" refers to the consular year, not to Silius or the poet; the year is called sacred because during it the world was set free (*asserto... orbe*)."
@@ -397,17 +410,17 @@
     ]
   },
   "pages": 14,
-  "spreads": 18,
+  "spreads": 19,
   "source": "segments_sentences_xpage_reconciled_ch1.jsonl",
   "cpl": 66,
   "capacity": 40.0,
   "compile": {
     "compiled": true,
-    "pages": 46,
-    "spread_pages": 36,
-    "spread_pages_expected": 36,
+    "pages": 49,
+    "spread_pages": 38,
+    "spread_pages_expected": 38,
     "page_check": "ok",
-    "overfull_hbox": 11,
+    "overfull_hbox": 10,
     "missing_glyphs": [],
     "undefined_refs": 0
   }

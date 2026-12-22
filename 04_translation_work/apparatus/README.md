@@ -30,9 +30,16 @@ The one empty footnote, `p0032_fn_007` (a draft stub), is left out.
 
 ## Chapter 1 footnotes (19 December 2026)
 
-Traced: 81 rows for 64 footnotes (11 were split): 50 `located`, 25 `todo`, 6 `dropped`. The review list is
+Traced: 81 rows for 64 footnotes (11 were split): 70 `located`, 5 `todo`, 6 `dropped`. The review list is
 `07_documentation/APPARATUS_CH1_REVIEW.md`. `located` means the passage was found in an online text;
 `verified` is left for Paul. The log now has 636 rows.
+
+## Abbreviations
+
+`abbreviations.csv` is the one list of abbreviations for the whole *Antiquitates* (series such as PL, PG, CSEL,
+Loeb). The PDF exporter prints it, with a short note on the conventions of the added brackets, on the page after
+the title page of every build. When a bracket uses a new series, add a row here; a test checks that every series
+cited in chapter 1's brackets is listed.
 
 ## Where the sources came from
 
