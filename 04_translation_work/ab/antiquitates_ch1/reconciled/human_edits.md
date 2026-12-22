@@ -408,3 +408,216 @@ Each is a flag raised by the deterministic glossary check; the editor kept the E
   **After:** Turpin, On the Deeds of Charlemagne, chapter 1 [Historia Karoli Magni 1, ed. Castets, 1880, p. 2].
 
 `[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-30  ·  `seg_p0038_fn_006`  ·  modern reference (2026-12-20)
+
+**Reason:** Gregory VII, Register 1.64 (to Alfonso VI and Sancho IV, Rome, 19 March 1074), read in the page images of Caspar, MGH Epp. sel. 2.1, pp. 92–93 (archive.org dasregistergrego00cath n139–n140): *septem episcopos ab urbe Roma ad instruendos Hyspanię populos a PETRO et PAULO apostolis directos fuisse*. The PL column (148:339) is from Caspar's apparatus; PL itself not opened. Approved by Paul.
+
+- **Before:** By Peter, that is, and Paul, as Gregory VII has it in his Register, book 1, letter 64.
+  **After:** By Peter, that is, and Paul, as Gregory VII has it in his Register, book 1, letter 64 [Reg. 1.64, ed. Caspar, MGH Epp. sel. 2.1, p. 93; PL 148:339].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-31  ·  `seg_p0040_fn_004`  ·  modern reference (2026-12-20)
+
+**Reason:** Hilduin, *Passio S. Dionysii* ch. XVII, read in the page image of PL 106, col. 38A (archive.org patrologiaecur106mign n22): *Paulo autem Romae, et post primam suam defensionem in Occiduis partibus … Christum testificante*. Migne's heading at col. 13 is *Areopagitica sive Sancti Dionysii Vita*, the title Ussher uses. Hilduin's letter to Louis the Pious (cols. 13–22) was skimmed in the page images; no comparable sentence seen. The existing translator's note on "Areopagitica" had its english_sha256 updated to the new English; wording unchanged. Approved by Paul.
+
+- **Before:** Jerome, in his catalogue of ecclesiastical writers, on Paul [On Illustrious Men 5], and Hilduin in his Areopagitica, and Ado in his little book on the festivals of the apostles [PL 123:182].
+  **After:** Jerome, in his catalogue of ecclesiastical writers, on Paul [On Illustrious Men 5], and Hilduin in his Areopagitica [Passio S. Dionysii 17, PL 106:38], and Ado in his little book on the festivals of the apostles [PL 123:182].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-32  ·  `seg_p0044_fn_003`  ·  modern reference; translator's note (2026-12-20)
+
+**Reason:** Aelian, *Tactica*, preface 3, read in the page images of Köchly and Rüstow, *Griechische Kriegsschriftsteller* 2.1 (Leipzig 1855), pp. 236–237 (archive.org griechischekrie00aeligoog n255–n256). Their critical note gives the Bern manuscript (No. 97) and the usual printed text as *Ἐπεὶ δὲ τῷ θεῷ πατρί σου νερουα συμβαλὼν*, Ussher's Greek, and *ἀδριανέ* as the addressee; they print *Τραϊανέ* and emend to *ἐπὶ τοῦ θεοῦ πατρός σου Νέρουας*. Their introduction, p. 86 n. 201, argues for Trajan as dedicatee. A translator's note records that on their text the preface does not support Ussher's point. Approved by Paul.
+
+- **Before:** Martial, book 11, epigram 4 [11.4.5–6, Loeb 480]: "And you, Janus, who now record in the purple fasti, for the third time, the name of Nerva." But Trajan, after his adoption, was also called Nerva — as in Aelian, in the preface to his "Tactics" addressed to the emperor Hadrian: Ἐπεὶ δὲ τῷ Θεῷ πατρί σου Νέρουᾳ συμβαλὼν, &c.
+  **After:** Martial, book 11, epigram 4 [11.4.5–6, Loeb 480]: "And you, Janus, who now record in the purple fasti, for the third time, the name of Nerva." But Trajan, after his adoption, was also called Nerva — as in Aelian, in the preface to his "Tactics" addressed to the emperor Hadrian [Tactica, preface 3; ed. Köchly and Rüstow, Leipzig 1855, p. 236]: Ἐπεὶ δὲ τῷ Θεῷ πατρί σου Νέρουᾳ συμβαλὼν, &c.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-33  ·  `seg_p0032_fn_003`  ·  modern reference (2026-12-20)
+
+**Reason:** Camden, *Britannia* (London 1607), pp. 47–48, read in the page images of the Lyon Public Library copy (archive.org bub_gb_S1j9xN8L8PkC n66–n67), section "Romani in Britannia": *quodq; prodit Origenes, Britannos in fidem consensisse, & ad Deum per Druidas viam sibi muniuisse, qui vnum esse Deum semper inculcarunt*. Ussher's pages match. The 1607 date rests on archive.org's records; no imprint was legible in the scans. Approved by Paul.
+
+- **Before:** Camden, "Britannia," pp. 47, 48, London edition, 1607. Francis Godwin, "On the Conversion of Britain," chapter 3, part 23, where Origen should be substituted for Tertullian.
+  **After:** Camden, "Britannia," pp. 47, 48, London edition, 1607 [section "Romani in Britannia"]. Francis Godwin, "On the Conversion of Britain," chapter 3, part 23, where Origen should be substituted for Tertullian.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-34  ·  `seg_p0032_fn_003`  ·  modern reference and wording (2026-12-20)
+
+**Reason:** Godwin's treatise on the conversion of Britain opens his *De praesulibus Angliae commentarius* (London 1616). Page 23, read in the page image (archive.org bub_gb_BqycyHgBYW8C n48), has *vnum namque Deum colendum Druides teste Tertulliano inculcarant semper*, with the margin note "In Ezech. 4.", which is Origen's homily on Ezekiel, not Tertullian. The passage is on page 23, so "part" (Elrington's *part. 23*) becomes "page", as in the editions of 1639 and 1687 (*pag. 23*). The translator's note on this word was revised to match. Approved by Paul.
+
+- **Before:** Camden, "Britannia," pp. 47, 48, London edition, 1607 [section "Romani in Britannia"]. Francis Godwin, "On the Conversion of Britain," chapter 3, part 23, where Origen should be substituted for Tertullian.
+  **After:** Camden, "Britannia," pp. 47, 48, London edition, 1607 [section "Romani in Britannia"]. Francis Godwin, "On the Conversion of Britain," chapter 3, page 23 [De praesulibus Angliae commentarius, London 1616, p. 23], where Origen should be substituted for Tertullian.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-35  ·  `seg_p0033_fn_001`  ·  modern reference (2026-12-20)
+
+**Reason:** Camden, *Britannia* (London 1607), p. 726, read in the page image of the Lyon copy (archive.org bub_gb_S1j9xN8L8PkC n781). It is the first page of the section "Hibernia", where Camden reports that Postel derived the name from the Hebrews: *Postellus dum Pomponium Melam legeret, vt altum sapere videretur, ab Hebraeis repetit, vt sit Irin, quasi Hebraeorum terra*. Ussher names no edition here; the page fits the 1607 edition he names in footnote d. Approved by Paul.
+
+- **Before:** Camden, Hibernia, p. 726.
+  **After:** Camden, Hibernia, p. 726 [Britannia, London 1607, opening of the section "Hibernia"].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-36  ·  `seg_p0033_fn_003`  ·  modern reference (2026-12-20)
+
+**Reason:** Camden, *Britannia* (London 1607), read in the page images of the Lyon copy (archive.org bub_gb_S1j9xN8L8PkC). Page 170 (n201) is the account of Bath, with the margin note *Minervae templum* and Solinus' *Minervae numen*. Page 563 (n616) gives the Greetland altar to the god of the Brigantes and Camden's list of the Britons' local gods: *Andatem* in Essex, *Bellotucadrum* in Cumberland, *Viterinum* and *Mogontum* in Northumbria. Ussher names no edition; both page numbers fit 1607. Approved by Paul.
+
+- **Before:** Xiphilinus, Epitome, on Nero [Cassius Dio 62.6–7, Loeb 176]. See Camden, on Somersetshire, p. 170, and on Yorkshire, p. 563; and John Selden, on the Arundel Marbles, p. 176. See Laurentius Pignorius, Symbolae epistolicae, chapter 23, pp. 77, 78.
+  **After:** Xiphilinus, Epitome, on Nero [Cassius Dio 62.6–7, Loeb 176]. See Camden, on Somersetshire, p. 170, and on Yorkshire, p. 563 [Britannia, London 1607: Minerva at Bath; the local gods of the Britons, among them Andate]; and John Selden, on the Arundel Marbles, p. 176. See Laurentius Pignorius, Symbolae epistolicae, chapter 23, pp. 77, 78.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-37  ·  `seg_p0033_fn_003`  ·  modern reference (2026-12-20)
+
+**Reason:** Selden, *Marmora Arundelliana*, p. 176, read in the page image of the Getty Research Institute copy (archive.org marmoraarundelli00seld n199, dated 1629 in the record). In his note on the inscription *Deae Nymphae Brig.* Selden writes *Montes enim & Fluuios inprimis diuino honore colebant veteres Britanni*, citing the same sentence of Gildas that Ussher quotes in this paragraph. Approved by Paul.
+
+- **Before:** Xiphilinus, Epitome, on Nero [Cassius Dio 62.6–7, Loeb 176]. See Camden, on Somersetshire, p. 170, and on Yorkshire, p. 563 [Britannia, London 1607: Minerva at Bath; the local gods of the Britons, among them Andate]; and John Selden, on the Arundel Marbles, p. 176. See Laurentius Pignorius, Symbolae epistolicae, chapter 23, pp. 77, 78.
+  **After:** Xiphilinus, Epitome, on Nero [Cassius Dio 62.6–7, Loeb 176]. See Camden, on Somersetshire, p. 170, and on Yorkshire, p. 563 [Britannia, London 1607: Minerva at Bath; the local gods of the Britons, among them Andate]; and John Selden, on the Arundel Marbles, p. 176 [Marmora Arundelliana, London 1629, note on the inscription "Deae Nymphae Brig."]. See Laurentius Pignorius, Symbolae epistolicae, chapter 23, pp. 77, 78.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-38  ·  `seg_p0033_fn_003`  ·  modern reference (2026-12-20)
+
+**Reason:** Pignoria, *Symbolarum epistolicarum liber* (Padua 1628), letter 23, to Andrea Chiocco, on an Egyptian stone tablet. Page 77, read in the page image (archive.org laurentiipignori00pign_3 n94), says that Gildas could find nothing to express his country's *Idolomania* except Egyptian follies; p. 78 (read in the OCR) quotes the same Gildas passage that Ussher quotes. The book is a series of numbered letters; Ussher's "chapter 23" is letter 23. Approved by Paul.
+
+- **Before:** Xiphilinus, Epitome, on Nero [Cassius Dio 62.6–7, Loeb 176]. See Camden, on Somersetshire, p. 170, and on Yorkshire, p. 563 [Britannia, London 1607: Minerva at Bath; the local gods of the Britons, among them Andate]; and John Selden, on the Arundel Marbles, p. 176 [Marmora Arundelliana, London 1629, note on the inscription "Deae Nymphae Brig."]. See Laurentius Pignorius, Symbolae epistolicae, chapter 23, pp. 77, 78.
+  **After:** Xiphilinus, Epitome, on Nero [Cassius Dio 62.6–7, Loeb 176]. See Camden, on Somersetshire, p. 170, and on Yorkshire, p. 563 [Britannia, London 1607: Minerva at Bath; the local gods of the Britons, among them Andate]; and John Selden, on the Arundel Marbles, p. 176 [Marmora Arundelliana, London 1629, note on the inscription "Deae Nymphae Brig."]. See Laurentius Pignorius, Symbolae epistolicae, chapter 23, pp. 77, 78 [Symbolarum epistolicarum liber, Padua 1628, letter 23, to Andrea Chiocco].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-39  ·  `seg_p0037_fn_001`  ·  modern reference and translator's note (2026-12-20)
+
+**Reason:** Mariana, *Tractatus VII* (Cologne 1609), first tract, chapter 7, p. 11, read in the page image (archive.org ioannis-marianae-e-societate-iesu-tracta n23): *accedat Anastasius... in libro de passionibus martyrum Arabicè scripto, Iacobum Apostolum abijsse in Occidentem ait: multaque ijs locis fecisse miracula. Hunc librum nos non vidimus*. Ussher's Latin repeats Mariana's nearly word for word. A translator's note records that Mariana had not seen the book. Approved by Paul.
+
+- **Before:** Juan de Mariana, On the Coming of James into Spain, chapter 7.
+  **After:** Juan de Mariana, On the Coming of James into Spain, chapter 7 [Tractatus VII, Cologne 1609, tract 1, p. 11].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-40  ·  `seg_p0037_fn_004`  ·  modern reference and translator's note (2026-12-20)
+
+**Reason:** the Maximus chronicle, Saragossa 1619, p. 89, read in the page image (archive.org bib_fict_9075525 n120): *celebris est festiuitas S. Iacobi Apostoli filij Zebedaei, qui primus omnium Apostolorum praedicauit in oris Occidentalibus*. The entry carries two year columns, headed "Caesar." (621) and "Christ." (583); Paul noticed the headings. The edition of 1639 gives the Era year, 621; Elrington gives the year of Christ. A translator's note explains the two numbers; at Paul's request it absorbs the earlier model note on this footnote (which gave the 1639 and 1687 readings), so the footnote now has one note. Approved by Paul.
+
+- **Before:** Maximus, Chronicle, at the year of Christ 583.
+  **After:** Maximus, Chronicle, at the year of Christ 583 [Dexter and Maximus, Saragossa 1619, p. 89].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-41  ·  `seg_p0037_fn_008`  ·  correction, modern reference and translator's note (2026-12-20)
+
+**Reason:** Baronius, *Annales ecclesiastici*, vol. 1 (Antwerp 1610), year 44, read in the page images (archive.org A204053): § I (p. 310) relates the killing of James by Agrippa; § XIV (p. 314) places the dispersal of the apostles after it, which is Ussher's point. The editions of 1639 and 1687 print *§. 1. 14.*; Elrington's *sec. 1. cap. 14* was translated "section 1, chapter 14", but the *Annales* have no chapters, so the English now reads "sections 1 and 14". The earlier translator's note ("probably sections 1 and 14") is replaced by one that states the finding. Approved by Paul.
+
+- **Before:** See Baronius, Annals, volume 1, year 44, section 1, chapter 14.
+  **After:** See Baronius, Annals, volume 1, year 44, sections 1 and 14 [Annales ecclesiastici, vol. 1, Antwerp 1610, pp. 310, 314].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-42  ·  `seg_p0038_fn_004`  ·  modern reference (2026-12-20)
+
+**Reason:** Baronius, *Tractatio de Martyrologio Romano*, Rome 1586, read in the page images (Universidad de Granada copy, PDF supplied by Paul). Chapter 9, "De caeteris antiquis Martyrologiis", begins on p. x; on p. xi Baronius writes *Post Martyrologium Romanum, quod aeque & Hieronymi nomine olim editum reperimus*, the phrase Ussher repeats. The same chapter number in Venice 1587 (pp. x–xi), Antwerp 1613 (p. xxi), and Ussher's 1639 margin. Approved by Paul.
+
+- **Before:** Baronius, On the Roman Martyrology, chapter 9.
+  **After:** Baronius, On the Roman Martyrology, chapter 9 [Tractatio de Martyrologio Romano, prefixed to his Martyrologium Romanum, Rome 1586, p. xi].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-43  ·  `seg_p0038_fn_005`  ·  modern reference (2026-12-20)
+
+**Reason:** the same *Tractatio*, Rome 1586: chapter 5 (from p. vi) prints the letter of Chromatius and Heliodorus to Jerome; chapter 6 treats Eusebius' book of martyrs and Jerome's version; chapter 7, "De fide epistolarum, quae Chromatii, Heliodori & Hieronymi nomine inscriptae sunt" (pp. viii–ix), ends *ad coarguendam praedictarum epistolarum falsitatem sufficere existimamus*. This is the "supposititious" letter of Ussher's text. Same chapters in Venice 1587 (pp. vi–ix) and Antwerp 1613 (pp. xv–xix). Approved by Paul.
+
+- **Before:** Ibid., chapters 5, 6, 7.
+  **After:** Ibid., chapters 5, 6, 7 [Rome 1586, pp. vi–ix].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-44  ·  `seg_p0039_fn_003`  ·  modern reference (2026-12-21)
+
+**Reason:** Baronius, *Annales ecclesiastici*, vol. 1 (Antwerp 1610), year 61, § IV, read in the page images (archive.org A204053, pp. 617–618). At the end of § IV Baronius doubts what is written in Metaphrastes' sermon for 29 June "on the authority of Eusebius, as he says", since Eusebius is nowhere found to have written it. The editions of 1639 (p. 7) and 1687 (p. 4) read *an. 61. §. 4.*, as Elrington does, so no translator's note is needed. Approved by Paul.
+
+- **Before:** Metaphrastes, Commentary on Peter and Paul, under the 29th of June; on which see Baronius, Annals, volume 1, year 61, section 4.
+  **After:** Metaphrastes, Commentary on Peter and Paul, under the 29th of June; on which see Baronius, Annals, volume 1, year 61, section 4 [Annales ecclesiastici, vol. 1, Antwerp 1610, pp. 617–618].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-45  ·  `seg_p0039_fn_003`  ·  modern reference (2026-12-21)
+
+**Reason:** the *Commentarius* on Peter and Paul ascribed to Symeon Metaphrastes, in the Latin version printed by Surius, *De probatis sanctorum historiis*, vol. 3 (Cologne 1579), read in the page images (Granada copy, PDF supplied by Paul). The piece begins on p. 963 under 29 June; ch. 10 (p. 966) has Peter in Britain, *venit in Britanniam. Quo in loco cùm longo tempore fuisset moratus, & multas gentes non nominatas attraxisset ad fidem Christi*; ch. 23 (p. 970) has *Eusebius autem Pamphili dicit, Petrum duodecim quidem annos esse versatum in Oriente, viginti autem & tres annos transegisse Romæ, & in Britannia*. Both are the passages Ussher quotes. The lead came from Baronius' margin, "Sur. tom. 3". Approved by Paul.
+
+- **Before:** Metaphrastes, Commentary on Peter and Paul, under the 29th of June; on which see Baronius, Annals, volume 1, year 61, section 4 [Annales ecclesiastici, vol. 1, Antwerp 1610, pp. 617–618].
+  **After:** Metaphrastes, Commentary on Peter and Paul, under the 29th of June [Latin version in Surius, De probatis sanctorum historiis, vol. 3, Cologne 1579, chs 10 and 23, pp. 966, 970]; on which see Baronius, Annals, volume 1, year 61, section 4 [Annales ecclesiastici, vol. 1, Antwerp 1610, pp. 617–618].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-46  ·  `seg_p0040_fn_008`  ·  modern references and Latin misprint (2026-12-21)
+
+**Reason:** the Magdeburg Centuries, Century 1 (Basel, [1560]), col. 23, end of book 2 chapter 2, and Persons, *A Treatise of Three Conversions of England* (1603), part 1, chapter 1, § 22 (pp. 21–22), read in the page images. Both report Sophronius on Paul in Britain; Persons cites Theodoret "as the Magdeburgians do cite him". Elrington prints *Madgeburgens.*, a misprint that Paul confirmed in the Elrington PDF; the edition of 1639 (p. 8) prints *Magdeburgens.*, and the Latin is corrected to that. Pits is not yet looked up. Approved by Paul.
+
+- **Latin before:** Madgeburgens. Centur. 1. lib. 2. cap. 2.
+  **Latin after:** Magdeburgens. Centur. 1. lib. 2. cap. 2.
+- **Before:** The Magdeburg Centuriators, Century 1, book 2, chapter 2; Robert Persons, On the Three Conversions of England, part 1, chapter 1, section 22; John Pits, Accounts of English Affairs, volume 1, page 11.
+  **After:** The Magdeburg Centuriators, Century 1, book 2, chapter 2 [Ecclesiastica historia, Basel 1560, col. 23]; Robert Persons, On the Three Conversions of England, part 1, chapter 1, section 22 [A Treatise of Three Conversions of England, 1603, pp. 21–22]; John Pits, Accounts of English Affairs, volume 1, page 11.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-47  ·  `seg_p0040_fn_008`  ·  modern reference and note removed (2026-12-21)
+
+**Reason:** John Pits, *Relationum historicarum de rebus Anglicis tomus primus* (Paris 1619), p. 11, section "De antiquitate Ecclesiae Brytannicae", read in the page image (Munich copy, bsb10679545). It reports Sophronius on Paul in Britain, as the Magdeburg Centuries and Persons do. The 1639 margin (p. 8) has the same page number. With the full title now in the bracket, the model translator's note on *relat. Anglic.* is no longer needed and is removed. Approved by Paul.
+
+- **Before:** ... John Pits, Accounts of English Affairs, volume 1, page 11.
+  **After:** ... John Pits, Accounts of English Affairs, volume 1, page 11 [Relationum historicarum de rebus Anglicis tomus primus, Paris 1619, p. 11].
+- **Note removed:** "The Latin gives only the abbreviation *relat. Anglic.*, not a full title; the English renders it as a readable description rather than reconstructing the unstated longer Latin form."
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-48  ·  `seg_p0039_fn_002`  ·  modern reference and translator's note (2026-12-21)
+
+**Reason:** the *Menologium Graecorum* in the Latin of Cardinal Sirleto, printed in Canisius, *Antiquae lectionis tomus 2* (Ingolstadt 1602), read in the page images (Munich copy, bsb11048520). Under 10 May, pp. 767–768, Simon the Zealot: *postremo Britanniam profectus, cum multos Euangelij verbo illustrasset, ab infidelibus crucifixus, illic sepultus est*. Ussher's Latin on p. 39 matches this apart from *in* before *Britanniam*. The edition of 1639 (p. 7) ends the footnote at "pag. 406." without the Venice Menaia of 1588, which the edition of 1687 (p. 4) adds; a translator's note records this. Approved by Paul.
+
+- **Before:** Menologion, in volume 2 of the Antiquae Lectiones of Henricus Canisius; the Greek Anthologion, ...
+  **After:** Menologion, in volume 2 of the Antiquae Lectiones of Henricus Canisius [Menologium Graecorum, Latin by Sirleto, in Antiquae lectionis tomus 2, Ingolstadt 1602, pp. 767–768]; the Greek Anthologion, ...
+- **Note added** (anchor "Venice edition of 1588"): "The edition of 1639 (p. 7) ends this footnote at "pag. 406." and does not have the Venice Menaia of 1588; the edition of 1687 (p. 4) adds it, as Elrington prints it here."
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`

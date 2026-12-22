@@ -24,6 +24,7 @@ Usage
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import math
 import os
@@ -48,6 +49,8 @@ import translate_diagrams as tdg  # noqa: E402
 WORKSPACE_ROOT = _HERE.parent.parent
 ANNOT_DIR = WORKSPACE_ROOT / "08_working_scratch" / "phase3b" / "annotations"
 DEFAULT_OUT_ROOT = WORKSPACE_ROOT / "05_final_output" / "latex"
+# One list of abbreviations for the whole Antiquitates, printed in the front matter of every build.
+ABBREVIATIONS_FILE = WORKSPACE_ROOT / "04_translation_work" / "apparatus" / "abbreviations.csv"
 
 # ---------------------------------------------------------------------------
 # Text normalisation and TeX conversion
@@ -596,7 +599,7 @@ $tnotes
 \vspace{1.2em}{\large $title\par}
 \vspace{1.2em}{\small $edition\par}
 \end{titlepage}
-\mainmatter
+$abbrev\mainmatter
 \pagestyle{fancy}
 """)
 
@@ -759,15 +762,42 @@ def notes_section(notes: list[dict]) -> str:
             + items + "\n" r"\end{list}}" "\n")
 
 
+def load_abbreviations(path: Path | None) -> list[dict]:
+    """Rows of abbreviations.csv (abbreviation, full_title, what_it_is); [] if no file."""
+    if path is None or not path.exists():
+        return []
+    with path.open(encoding="utf-8-sig", newline="") as fh:
+        return [r for r in csv.DictReader(fh) if (r.get("abbreviation") or "").strip()]
+
+
+def abbreviations_section(rows: list[dict]) -> str:
+    """Front-matter page: the conventions of the added references, then one line per series."""
+    if not rows:
+        return ""
+    items = "\n".join(
+        r"\item[\textbf{" + tex_escape(r["abbreviation"].strip()) + "}] "
+        + r"\emph{" + tex_escape(r["full_title"].strip()) + "}. "
+        + tex_escape((r.get("what_it_is") or "").strip())
+        for r in rows)
+    return ("\\clearpage\n\\section*{Abbreviations and conventions}\n"
+            r"{\small Square brackets in Ussher's notes enclose references added in this edition. "
+            r"“=” means that the same passage is found under a different number in the edition named. "
+            r"“col.” is a column, “fol.” a leaf, “ed.” the editor.\par}\vspace{0.8em}" "\n"
+            r"{\small\begin{list}{}{\labelwidth 3.2em\leftmargin 3.8em\labelsep 0.6em\itemsep 0.4em}" "\n"
+            + items + "\n" r"\end{list}}" "\n")
+
+
 def render_document(spreads: list[Spread], *, font: str, greekfont: str,
                     title: str, edition: str, fallbackfont: str = "Junicode",
-                    layout: bool = False, tnotes: list[dict] | None = None) -> str:
+                    layout: bool = False, tnotes: list[dict] | None = None,
+                    abbreviations: list[dict] | None = None) -> str:
     # layout mode follows the print: indented paragraphs, no paragraph skip
     parfmt = (r"\setlength{\parindent}{1.2em}" "\n" r"\setlength{\parskip}{0pt}") if layout else \
              (r"\setlength{\parindent}{0pt}" "\n" r"\setlength{\parskip}{0.6\baselineskip}")
     pre = PREAMBLE.substitute(font=font, greekfont=greekfont, fallbackfont=fallbackfont,
                               title=tex_escape(title), edition=tex_escape(edition), parfmt=parfmt,
-                              tnotes=(TNOTES_PREAMBLE if tnotes else ""))
+                              tnotes=(TNOTES_PREAMBLE if tnotes else ""),
+                              abbrev=abbreviations_section(abbreviations or []))
     body = "\n".join(render_spread(s, layout) for s in spreads)
     # logical pages of the first verso and the last recto, read back by compile_pdf to
     # verify that every spread occupied exactly two pages
@@ -875,6 +905,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--translator-notes", type=Path, default=None,
                     help="translator_notes_final_candidate.jsonl: numerals in the text (continuous through "
                          "the chapter; Ussher's letters untouched), note texts in a list at the chapter's end")
+    ap.add_argument("--abbreviations", type=Path, default=ABBREVIATIONS_FILE,
+                    help="abbreviations CSV printed in the front matter (default: the one list "
+                         "for the whole Antiquitates, %(default)s)")
+    ap.add_argument("--no-abbreviations", action="store_true", help="omit the abbreviations page")
     ap.add_argument("--compile", action="store_true")
     a = ap.parse_args(argv)
 
@@ -918,7 +952,9 @@ def main(argv: list[str] | None = None) -> int:
     tex = out_dir / f"{a.name}.tex"
     tex.write_text(render_document(spreads, font=a.font, greekfont=a.greek_font, fallbackfont=a.fallback_font,
                                    title=a.title, edition=a.edition_label, layout=markup is not None,
-                                   tnotes=(report.get("translator_notes") or {}).get("numbered")),
+                                   tnotes=(report.get("translator_notes") or {}).get("numbered"),
+                                   abbreviations=(None if a.no_abbreviations
+                                                  else load_abbreviations(a.abbreviations))),
                    encoding="utf-8")
     if markup is not None:
         u = report["layout_markup_used"]

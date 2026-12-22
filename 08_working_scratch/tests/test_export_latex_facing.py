@@ -288,3 +288,31 @@ def test_quote_gate_warns_and_quote_ok_waives():
 
     assert warnings()
     assert not warnings(quote_ok={sid: "test"})
+
+
+def test_abbreviations_page_lists_every_row_and_is_optional(tmp_path):
+    csv_path = tmp_path / "abbr.csv"
+    csv_path.write_text("abbreviation,full_title,what_it_is\n"
+                        "PL,\"Patrologia Latina, ed. J.-P. Migne\",Volume and column.\n"
+                        "SC,Sources Chrétiennes,The number is the volume.\n", encoding="utf-8")
+    rows = ex.load_abbreviations(csv_path)
+    assert [r["abbreviation"] for r in rows] == ["PL", "SC"]
+    sec = ex.abbreviations_section(rows)
+    assert "Abbreviations and conventions" in sec
+    assert r"\item[\textbf{PL}]" in sec and "Sources Chrétiennes" in sec
+    assert ex.abbreviations_section([]) == ""
+    assert ex.load_abbreviations(tmp_path / "missing.csv") == []
+
+
+def test_shared_abbreviations_file_covers_series_cited_in_ch1():
+    import json, re
+    rows = ex.load_abbreviations(ex.ABBREVIATIONS_FILE)
+    listed = {r["abbreviation"] for r in rows}
+    seg = ex.WORKSPACE_ROOT / "03_segmented_text" / "part1" / "segments_sentences_xpage_reconciled_ch1.jsonl"
+    used = set()
+    for line in seg.read_text(encoding="utf-8").splitlines():
+        d = json.loads(line)
+        eng = d["translation_history"][-1]["english"]
+        for br in re.findall(r"\[[^\]]*\]", eng):
+            used |= set(re.findall(r"\b(PL|PG|CSEL|CCSL|CCCM|SC|GCS|MGH|Loeb)\b", br))
+    assert used <= listed, used - listed
