@@ -8,8 +8,8 @@
     "p0043 -> part 2"
   ],
   "normalisations": [],
-  "layout_markup_file": "/home/user/Ussher-private/03_segmented_text/part1/layout_markup.jsonl",
-  "translator_notes_file": "04_translation_work/ab/antiquitates_ch1/reconciled/translator_notes_final_candidate.jsonl",
+  "layout_markup_file": "C:\\Users\\User\\Documents\\UssherIn\\03_segmented_text\\part1\\layout_markup.jsonl",
+  "translator_notes_file": "04_translation_work\\ab\\antiquitates_ch1\\reconciled\\translator_notes_final_candidate.jsonl",
   "layout_markup_used": {
     "confirmed": 0,
     "proposed": 30

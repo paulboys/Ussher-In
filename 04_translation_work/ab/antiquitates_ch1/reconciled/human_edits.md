@@ -621,3 +621,38 @@ Each is a flag raised by the deterministic glossary check; the editor kept the E
 - **Note added** (anchor "Venice edition of 1588"): "The edition of 1639 (p. 7) ends this footnote at "pag. 406." and does not have the Venice Menaia of 1588; the edition of 1687 (p. 4) adds it, as Elrington prints it here."
 
 `[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-49  ·  `seg_p0039_fn_002`  ·  modern reference (2026-12-21)
+
+**Reason:** the *Neon Anthologion* (Rome, Vatican press, 1598), p. 406, read in the page image (archive.org, Google Books copy). Under 10 May, Simon the Zealot: ὕστερον δὲ ἐν Βρετανίᾳ γενόμενος, καὶ πολλοὺς τῷ λόγῳ τοῦ εὐαγγελίου φωτίσας, ὑπὸ τῶν ἀπίστων σταυρωθεὶς καὶ τεθεὶς θάπτεται ἐκεῖ, the Greek Ussher quotes on p. 39. Approved by Paul.
+
+- **Before:** ...; the Greek Anthologion, Roman edition of 1598, page 406; and in the Menaea, Venice edition of 1588.
+  **After:** ...; the Greek Anthologion, Roman edition of 1598, page 406 [Neon Anthologion, Rome 1598, p. 406]; and in the Menaea, Venice edition of 1588.
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-50  ·  `seg_p0039_fn_002`, `seg_p0041_fn_002`  ·  modern references from an earlier printing (2026-12-21)
+
+**Reason:** the Venice Menaia of 1588 were not found online. The Munich May–June volume of a Venice printing dated 1528–1549 was read instead. Under 10 May (fol. 30r) it has the Greek sentence on Simon the Zealot in Britain that Ussher quotes on p. 39; under 29 June (fol. 142v), in the synaxarion of Peter and Paul, it has καθάπερ ὑποπτερός τις, πᾶσαν διαδραμὼν τὴν οἰκουμένην, ἐσαγήνευσε, which Ussher quotes in footnote d on p. 41. The brackets are worded so that they are not taken for the 1588 printing. Approved by Paul.
+
+- **p39 Before:** ...; and in the Menaea, Venice edition of 1588.
+  **After:** ...; and in the Menaea, Venice edition of 1588 [not seen; same text in the Venice printing of 1528–1549, May, fol. 30r].
+- **p41 Before:** ... Menaia of the Greeks, June 29.
+  **After:** ... Menaia of the Greeks, June 29 [same text in the Venice printing of 1528–1549, June, fol. 142v].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`
+
+---
+
+### H-51  ·  `seg_p0044_fn_002`  ·  modern references (2026-12-22)
+
+**Reason:** Persons, A Treatise of Three Conversions of England (1603), part 1, chapter 1, § 18 (pp. 17–18), and Pontanus, Historiae Gelricae libri XIV (Harderwijk 1639), book 1, p. 72, read in the page images. Persons says it is not proved that Martial's Claudia was the Claudia Paul greets. Pontanus quotes Camden for their being one woman and says the dates allow it. The Pontanus reference is in the 1687 edition, not the 1639 one. Approved by Paul.
+
+- **Before:** Robert Persons, On the Conversion of England, part 1, chapter 1, section 18. See Isaac Pontanus, History of Guelders, book 1, page 72.
+  **After:** Robert Persons, On the Conversion of England, part 1, chapter 1, section 18 [A Treatise of Three Conversions of England, 1603, pp. 17–18]. See Isaac Pontanus, History of Guelders, book 1, page 72 [Historiae Gelricae libri XIV, Harderwijk 1639, p. 72].
+
+`[x] accept`   `[ ] accept, change:`   `[ ] reject:`

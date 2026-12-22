@@ -30,7 +30,7 @@ The one empty footnote, `p0032_fn_007` (a draft stub), is left out.
 
 ## Chapter 1 footnotes (19 December 2026)
 
-Traced: 81 rows for 64 footnotes (11 were split): 70 `located`, 5 `todo`, 6 `dropped`. The review list is
+Traced: 81 rows for 64 footnotes (11 were split): 72 `located`, 3 `todo`, 6 `dropped`. The review list is
 `07_documentation/APPARATUS_CH1_REVIEW.md`. `located` means the passage was found in an online text;
 `verified` is left for Paul. The log now has 636 rows.
 

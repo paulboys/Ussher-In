@@ -262,11 +262,13 @@ def split_sentences(sentences: list[Sentence], capacity: float) -> tuple[list[li
 
 
 def _pieces(text: str) -> list[str]:
-    """Cut *text* just after each ^x caret; the last piece is the tail after the final caret."""
+    """Cut *text* just after each ^x caret and any punctuation that follows it, so that no
+    part begins with a stray mark; the last piece is the tail after the final caret."""
     out, last = [], 0
     for m in CARET.finditer(text):
-        out.append(text[last:m.end()])
-        last = m.end()
+        end = m.end() + len(re.match(r"[;:,.!?)\]”’]*", text[m.end():]).group())
+        out.append(text[last:end])
+        last = end
     out.append(text[last:])
     return out
 
