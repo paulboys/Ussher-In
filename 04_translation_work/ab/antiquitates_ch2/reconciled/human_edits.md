@@ -37,3 +37,10 @@ Translator's note 40 (formerly 38) was replaced to match (`translator_notes_hand
   **After:** these things will be open and declared
 
 Translator's notes changed or added on the same day are in `translator_notes_hand.jsonl`.
+
+### H-05  ·  `seg_p0048_fn_001`  ·  modern references (2026-12-22)
+
+**Reason:** Elrington p. 27 footnote b. All four works located. Inchofer ch. 13 (pp. 69-75; pp. 70-72 treat the voyage and Joseph of Arimathea) read in the Messina 1629 printing. The 1639 margin (p. 14) has only the Baronius reference; the other three are in the 1687 margin (p. 8). Approved by Paul.
+
+- **Before:** Baronius, Annals, vol. 1, year 35, section 5. See Petrus de Natalibus, book 6, chapter 124; Melchior Inchofer, “On the Truth of the Epistle of the Blessed Mary to the Messinese”, chapter 13; and François Bosquet, “History of the Gallican Church”, book 1, section 3.
+  **After:** Baronius, Annals, vol. 1, year 35, section 5 [Annales ecclesiastici, vol. 1, Antwerp 1610, p. 250]. See Petrus de Natalibus, book 6, chapter 124 [Catalogus sanctorum, Venice 1506, fol. 140r]; Melchior Inchofer, “On the Truth of the Epistle of the Blessed Mary to the Messinese”, chapter 13 [Epistolae B. Virginis Mariae ad Messanenses veritas vindicata, Messina 1629, pp. 69–75]; and François Bosquet, “History of the Gallican Church”, book 1, section 3 [Ecclesiae Gallicanae historiarum tomus primus, Paris 1636, p. 14].

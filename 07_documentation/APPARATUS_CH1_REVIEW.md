@@ -9,8 +9,8 @@ The 64 footnotes hold 81 separate references, because 11 of them cite more than 
 
 | Result | References |
 |---|---|
-| Located: the passage was read in an online text, translation or scan, or (Ricemarch) in the modern editor's introduction | 70 (11 Bible, 59 other works) |
-| Not finished: the work is named, but the passage was not read | 5 |
+| Located: the passage was read in an online text, translation or scan, or (Ricemarch) in the modern editor's introduction | 72 (11 Bible, 61 other works) |
+| Not finished: the work is named, but the passage was not read | 3 |
 | Nothing to cite: variant spellings and glosses | 6 |
 
 **Limits.** "Located" means book, chapter or line was found. Printed modern editions were not consulted, so
@@ -235,10 +235,21 @@ Britain ... was crucified by unbelievers and buried there". Ussher's Latin after
 margin (p. 7) ends at "pag. 406."; the Venice Menaia of 1588 first appears in 1687 (p. 4), and a translator's note says so (H-48,
 approved by Paul). The Anthologion and the Menaia in this footnote are still open.
 
-## D. Not finished (5 references)
+**p39 r (Anthologion), 2026-12-21:** *Neon Anthologion*, Rome 1598, p. 406 (10 May), read in the page image (archive.org, Google
+Books copy; the scan runs backwards). It has the Greek sentence Ussher quotes on Simon the Zealot in Britain. So on this reading the
+Greek on p. 39 comes from the Anthologion and the Latin from Sirleto in Canisius; that is inferred from the wording (H-49, approved
+by Paul). The Venice Menaia of 1588 was not found online.
+
+**p39 r and p41 d (Menaia), 2026-12-21:** the Venice printing of 1588 was not found online. A Venice printing dated 1528–1549
+(Munich, May–June volume, bsb00120589) was read: 10 May, fol. 30r, has the same Greek on Simon the Zealot as the Anthologion; 29
+June, fol. 142v, has Ussher's "καθάπερ ὑποπτερός τις ... ἐσαγήνευσε" in the synaxarion of Peter and Paul. p41 d names no edition,
+so it is counted as located; p39 r names 1588, which stays open. That the 1588 printing has the same text is likely but not
+checked (H-50, approved by Paul).
+
+## D. Not finished (3 references)
 
 - **Partly settled:** p38 h (the Cotton manuscript only; see above).
-- **Work known, text not read:** Greek: Menaia and Anthologion (p39 r, p41 d).
+- **Work known, text not read:** Greek: Menaia, Venice 1588 (p39 r); the text was read in an earlier Venice printing.
 - **Early modern pages not looked up:** Persons part 1 ch. 1 § 18 and Pontanus (p44 b).
 
 Most of these need scanned books (Migne's Greek volumes and the early modern books), searched page by page.
