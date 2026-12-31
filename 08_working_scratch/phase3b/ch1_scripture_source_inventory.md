@@ -19,28 +19,56 @@ Reference readings were adjudicated by Paul Boys against first-hand sources:
 - **Vulgate** — vulgate.org, cross-checked at Blue Letter Bible (VUL) and Bible Study Tools (VUL)
 - **Jerome, *De viris illustribus* 5** — Migne *PL* 23 text
 
-**Claim discipline (per CLAUDE.md).** n = 4 own-voice quotations examined in ch. 1.
-This establishes the pattern *for those four*, not "always." What would change the
-conclusion: examining ch. 2–3 own-voice quotations; a critical-edition check on the
-Jerome variant noted below.
+**Claim discipline (per CLAUDE.md).** n = 7 own-voice passages in ch. 1: five printed
+as quotations and two woven into Ussher's sentence. (Until 30 Dec 2026 this file
+listed four; see the corrections below.) The findings hold *for those seven*, not
+"always." What would change the conclusion: own-voice quotations in later chapters;
+Beza editions not yet compared; a critical-edition check on the Jerome variant noted
+below.
+
+**Corrections, 30 December 2026** (found by Claude in a comparison with page images
+of early Beza editions; PB approved making them, but has not adjudicated the new
+readings one by one as he did the original four):
+1. Isa 49:6 / Acts 13:47 is closest to **Beza at Acts 13:47**, not to
+   Tremellius–Junius at Isaiah (Item 3).
+2. Isa 66:19 is **quoted**, not only cited; it is closest to Tremellius–Junius (Item 5).
+3. Mark 16:15, 20 is **woven into the sentence**, not only cited in the margin (Item 6).
+4. Luke 1:79 with 2:32 is also woven in, without a footnote, and was missing (Item 7).
+5. Eph 2:12: Beza 1565 prints *spē*, that is *spem*, so *spem* is not a variation by
+   Ussher (Item 1).
+
+Beza editions read on page images for these corrections:
+[1565](https://doi.org/10.3931/e-rara-6190) and the
+[1588 folio](https://www.e-rara.ch/lac1_g/content/zoom/11394858) for every NT verse
+named above except Luke 1:79, which was read in 1588 only. "Closest to" describes the
+wording; it does not show which book Ussher had open.
 
 ---
 
 ## 1. Denominator — every ch. 1 scripture reference, classified
 
 Ussher's own-voice quotations (where *he* prints the verse to make his own point)
-are the only testable set. Verses embedded inside a quoted Church Father reflect
+are the only testable set, whether set in quotation marks (A) or woven into his
+sentence (A2). Verses embedded inside a quoted Church Father reflect
 *that Father's* Bible, not Ussher's choice; marginal citations with no verse text
 are untestable.
 
-### A. Quoted by Ussher in his own voice — testable (n = 4)
+### A. Quoted by Ussher in his own voice — testable (n = 5)
 
 | # | Verse | Page / body lines | Source | Verdict |
 |---|-------|-------------------|--------|---------|
 | 1 | Eph 2:12 | p0032 L11–14 | **Beza** (from the Greek/TR) | adapted |
 | 2 | Rom 16:25–26 | p0033 L30–32 (→p0034 L01) | **Beza** (from the Greek/TR) | adapted |
-| 3 | Isa 49:6 / Acts 13:47 | p0034 L02–04 | **Tremellius–Junius** (OT) | adapted |
+| 3 | Isa 49:6 / Acts 13:47 | p0034 L04–05 | **Beza** (at Acts 13:47) | adapted |
 | 4 | 2 Tim 4:16–17 | p0040 L13–17 | **Vulgate** (independent of Jerome) | adapted |
+| 5 | Isa 66:19 | p0034 L14–17 | **Tremellius–Junius** (OT) | adapted |
+
+### A2. Woven into Ussher's own sentence, without quotation marks (n = 2)
+
+| # | Verse | Page / body lines | Closest to | Footnote |
+|---|-------|-------------------|------------|----------|
+| 6 | Mark 16:15, 20 | p0034 L06–08 | **Beza** (1565 / 1588 wording) | Marc. 16:15, 20, with Col 1:23 |
+| 7 | Luke 1:79 with 2:32 | p0034 L02–03 | **Beza** (1565 / 1588 wording) | none |
 
 ### B. Quoted but embedded in a Church Father — NOT a clean test of Ussher's Bible
 
@@ -57,14 +85,13 @@ are untestable.
 | Verse | Page | How it appears |
 |-------|------|----------------|
 | Acts 17:30 | p0032 | alluded ("priscæ … ignorantiæ temporibus"), not quoted |
-| Mark 16:15,20 + Col 1:23 | p0034 | marginal cross-reference |
-| Isa 66:19 | p0034 | marginal (with Lyra reference) |
+| Col 1:23 | p0034 | marginal cross-reference, with Mark 16:15, 20 (for Mark see A2) |
 | Rom 16:10 | p0041 | "cujus ipse in epistola ad Romanos meminit" |
 | 2 Tim 4:21 | p0042 | paraphrase: "commemorantur simul … Pudens, et Linus, et Claudia" |
 
 ---
 
-## 2. The four testable quotations — evidence
+## 2. The seven testable passages — evidence
 
   ### Item 1 — Ephesians 2:12 → Beza (parallel rendering; dependence unproven)
 
@@ -72,7 +99,7 @@ are untestable.
   *fuisse absque Christo, alienos a republica Israelis, et extraneos quod ad fœdera promissionis attinet, spem non habentes, et sine Deo in mundo.*
 
 - **Beza (1565, Eph 2:12):**  
-  *Vos, inquit, illo tempore fuisse absque Christo, alienos à republica Israelis, & extraneos à pactis promissionis, spe non habentes, & Dei expertes in mundo.*
+  *Vos, inquit, illo tempore fuisse absque Christo, alienos à republica Israelis, & extraneos à pactis promissionis, spē [= spem] non habentes, & Dei expertes in mundo.*
 
 - **Textual correspondence:** Both renderings share several distinctive expressions:
   - *fuisse absque Christo*
@@ -84,8 +111,9 @@ are untestable.
 - **Ussher's variations:**
   - *pactis promissionis* → *foedera promissionis*, replacing *pacta* with *foedera*.
   - *extraneos a pactis promissionis* → *extraneos quod ad foedera promissionis attinet*, recasting the construction as "strangers with respect to the covenants of promise."
-  - *spe non habentes* → *spem non habentes*, adjusting the case of *spes*.
   - *Dei expertes* → *sine Deo*, using a different but equivalent expression.
+  - *Corrected 30 Dec 2026:* this list used to include "*spe* → *spem*". The 1565
+    page prints *spē*, with the abbreviation mark for *m*, so Beza also has *spem*.
 
 - **Vulgate comparison (Clementine):**  
   *Quia eratis illo in tempore sine Christo, alienati a conversatione Israël, et hospites testamentorum, promissionis spem non habentes, et sine Deo in hoc mundo.*
@@ -105,18 +133,24 @@ are untestable.
   est per scripturas prophetarum…"). Ussher ≠ Vulgate.
 - Adjudicated by PB: "Ussher's own reading of the TR."
 
-### Item 3 — Isa 49:6 (with Acts 13:47) → Tremellius–Junius (adapted)
-- **Ussher (p0034 L02–04):** "Constitui te ut sis lux gentium, ut sis saluti usque
+### Item 3 — Isa 49:6 (with Acts 13:47) → Beza at Acts 13:47 (adapted)
+- **Ussher (p0034 L04–05):** "Constitui te ut sis lux gentium, ut sis saluti usque
   ad fines terræ."
-- **Tremellius–Junius (PB, verbatim):** "ergo constituo te in lucem gentium, ut sis
-  salus mea usque ad extremitatem terræ."
+- **Beza, Acts 13:47 (1565 and 1588, page images):** "Constitui te ut sis lux
+  Gentium, ut sis saluti usque ad ultimas terras."
+- **Tremellius–Junius, Isa 49:6 (PB, verbatim):** "ergo constituo te in lucem gentium,
+  ut sis salus mea usque ad extremitatem terræ."
 - **Vulgate:** Isa 49:6 "dedi te in lucem gentium…"; Acts 13:47 "posui te in lumen
   gentium…".
-- **Discriminator = the verb.** T–J **constituo** → Ussher **Constitui** (present→
-  perfect). The Vulgate has *dedi*/*posui* — so *constitu-* can only be T–J. Ussher
-  further adapts: "in lucem gentium" → "ut sis lux gentium" (recast, harmonised
-  toward the Acts 13:47 construction he cites); "salus mea" → "saluti";
-  "extremitatem" → "fines terræ."
+- **Observation:** Ussher and Beza agree in every word up to *usque ad*; only the last
+  two words differ (*fines terræ* / *ultimas terras*). T–J shares the verb in another
+  tense, but not "ut sis lux" or "saluti". Ussher's footnote cites both verses, though
+  he introduces the words as spoken "apud prophetam".
+- **Open:** where *fines terræ* comes from. It occurs in Tremellius's Latin of the
+  Syriac at this verse (T–J 1585, machine-read text only, page not checked). That
+  Ussher took it from there is a hypothesis; he may equally have reworded it himself.
+- *Corrected 30 Dec 2026.* This item used to conclude that *constitu-* "can only be
+  T–J". That was wrong: Beza has *Constitui* at Acts 13:47, which had not been compared.
 
 ### Item 4 — 2 Tim 4:16–17 → Vulgate (independent of Jerome; adapted)
 - **Ussher (p0040 L13–17):** "In prima mea defensione nemo mihi adfuit; sed omnes me
@@ -165,6 +199,42 @@ actual Vulgate text.
 against Richardson's critical edition (TU 14.1). Five discriminators moving together
 make this unlikely to matter.
 
+### Item 5 — Isa 66:19 → Tremellius–Junius (adapted; added 30 Dec 2026)
+- **Ussher (p0034 L14–17):** "Mittam ex eis ad gentes in oceano, insulasque
+  remotissimas, quæ non audiverant famam meam, neque viderant gloriam meam, ut
+  indicent gloriam meam in gentibus."
+- **Tremellius–Junius (1646 printing, PDF p. 512):** "& mittam ex his qui evaserint ad
+  gentes in Oceanum … regiones longinquissimas quæ non audiverant famam meam, neque
+  viderant gloriam meam, ut indicent gloriam meam in gentibus."
+- **Observation:** from *quæ non audiverant* to the end the words are the same. Ussher
+  leaves out the list of nations.
+- **Not from T–J:** "insulasque remotissimas" (T–J: *regiones longinquissimas*).
+  Pagninus 1564 has *insulas remotas* (machine-read text only). Whether Ussher used
+  Pagninus here is not established.
+
+### Item 6 — Mark 16:15, 20 → Beza, 1565 / 1588 wording (woven in; added 30 Dec 2026)
+- **Ussher (p0034 L06–08):** "ut profecti in mundum universum, prædicarent evangelium
+  omni creaturæ; egressi illi prædicarunt ubique"
+- **Beza (1565 and 1588):** "Profecti in mundum universum, prædicate Euangelium omni
+  creaturæ … Illi vero egressi prædicarunt ubique"
+- **Beza (in T–J 1596, and 1598), v. 20:** *profecti*, not *egressi*.
+- **Vulgate:** "euntes in mundum universum prædicate … Illi autem profecti prædicaverunt
+  ubique".
+- **Observation:** *profecti* in v. 15 and *egressi … prædicarunt* in v. 20 match the
+  earlier Beza editions and not the Vulgate.
+
+### Item 7 — Luke 1:79 with 2:32 → Beza, 1565 / 1588 wording (woven in; added 30 Dec 2026)
+- **Ussher (p0034 L02–03, no footnote):** "iis qui in tenebris et umbra mortis erant
+  positi, lumen illud gentibus patefaciendum affulsit"
+- **Beza, Luke 1:79 (1588):** "iis qui in tenebris & umbra mortis positi sunt"
+- **Beza, Luke 2:32 (1565 and 1588):** "Lumen patefaciendum Gentibus"; *detegendum* in
+  T–J 1596, *revelandum* in 1598.
+- **Vulgate:** 1:79 "his qui in tenebris et in umbra mortis sedent"; 2:32 "lumen ad
+  revelationem gentium".
+- **Observation:** *positi* and *patefaciendum* are Beza's words and not the Vulgate's.
+  With no footnote or quotation marks, reading this as a use of these verses is an
+  inference from the wording.
+
 ---
 
 ## 3. Supporting datum — Ussher's own stance on the Vulgate (ch. 2, p0064)
@@ -207,29 +277,33 @@ biblical touchpoint is one of:
   is itself structural evidence.
 
 Method caveat (per CLAUDE.md): an unmarked, un-cited short quotation could evade all
-three scans; but ch1's four quotations were all detectable this way, so coverage is
-good. Chapter 2 is documentary/historical — a tissue of quoted charters, chronicles,
+three scans. The correction of 30 Dec 2026 shows this can happen: the passage from Luke in
+ch. 1 (Item 7) has neither quotation marks nor a citation. The sweep of ch. 2 has not
+been repeated with that in mind. Chapter 2 is documentary/historical — a tissue of quoted charters, chronicles,
 hagiography, and pseudo-prophecy — which is why it carries no doctrinal proof-texts.
 
-**Consequence:** the ch1 set of **n=4 own-voice quotations is the full testable set
-across chapters 1–2.** "Quotations cluster in chapter 1" is confirmed for ch1–2.
+**Consequence:** the ch1 set of **n=7 own-voice passages is the full testable set
+found so far in chapters 1–2.** In what these scans can detect, the quotations cluster
+in chapter 1.
 
 ---
 
 ## 5. Bounded finding
 
-Of Ussher's **four** own-voice verbatim scripture quotations in chapter 1:
-**three follow the Reformed Latin (Beza NT ×2; Tremellius–Junius OT ×1) and one
-follows the Vulgate (2 Tim 4:16–17), each adapted to his syntax.**
+Of the **seven** own-voice scripture passages found in chapter 1 (five quoted, two
+woven in), **five are closest to Beza's New Testament, one to Tremellius–Junius's Old
+Testament (Isa 66:19) and one to the Vulgate (2 Tim 4:16–17), each adapted to his
+syntax.** One of the five, Isa 49:6, is an Old Testament verse in Beza's wording of
+Acts 13:47.
 
-- The paper's "Ussher quotes the Vulgate" is wrong **as a uniform claim** — true for
-  1 of 4, false for 3 of 4.
+- The paper's "Ussher quotes the Vulgate" is wrong **as a uniform claim** — of the
+  seven, only one is closest to the Vulgate.
 - "Always Reformed" is **equally unsupported** — falsified by item 4.
 - The **operational rule is untouched and reinforced**: translate the Latin Ussher
   prints; do not recite a received English Bible and do not assume any single base
   version.
-- Denominator: chapters 1–2 swept. Chapter 2 adds **no** own-voice quotations
-  (§4), so n=4 is the full testable set for ch1–2. Chapter 3 not yet examined.
+- Denominator: chapters 1–2 swept. The sweep of chapter 2 found
+  **no** own-voice quotations (§4), so n=7 is the testable set found for ch1–2. Chapter 3 not yet examined.
 
 **Not yet done (pending user direction):** decide whether to inventory ch. 2–3
 own-voice quotations before finalising wording; then correct draft.md:21 & :165,
