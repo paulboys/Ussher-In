@@ -307,5 +307,10 @@ Acts 13:47.
 
 **Not yet done (pending user direction):** decide whether to inventory ch. 2–3
 own-voice quotations before finalising wording; then correct draft.md:21 & :165,
-`glossary_ussher.jsonl` (33/35/36), `translation_prompts.py:355`, and
-`evidence_inventory.md:81`. Commit to the `private` remote only.
+`translation_prompts.py:355`, and `evidence_inventory.md:81`. (The glossary note on
+Isa 49:6 was corrected on 30 Dec 2026.)
+
+**To do, on hold (PB, 30 Dec 2026):** `translation_prompts_v1_1.py` still describes
+Ussher's Bibles by the old four-quotation finding (docstring and scripture rule). PB
+wants to assess the translation quality further before any change to the prompt.
+ Commit to the `private` remote only.
